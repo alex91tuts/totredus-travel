@@ -1,8 +1,11 @@
+import { localizedAlternates } from '@/lib/localizedMetadata'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import Link from 'next/link'
 import { getTranslations, type Locale, locales } from '@/lib/translations'
 import ContactForm from '@/components/ContactForm'
+
+export const metadata = { title: 'Contact | TopLocuri', alternates: localizedAlternates('en', { ro: '/contact', en: '/en/contact' }) }
 
 export function generateStaticParams() {
   return locales.filter((locale) => locale !== 'ro').map((locale) => ({ locale }))

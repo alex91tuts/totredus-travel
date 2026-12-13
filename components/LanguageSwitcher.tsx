@@ -1,52 +1,44 @@
 'use client'
 
-import { usePathname, useRouter } from 'next/navigation'
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
+import { createContext, useContext, type ReactNode } from 'react'
 import { locales, type Locale } from '@/lib/translations'
+import { decodeSegment, localizedPath, staticPageSlugs, type LocalizedPaths } from '@/lib/localizedPaths'
+
+const LanguageRouteContext = createContext<LocalizedPaths | null>(null)
+
+export function LanguageRouteProvider({ paths, children }: { paths: LocalizedPaths; children: ReactNode }) {
+  return <LanguageRouteContext.Provider value={paths}>{children}</LanguageRouteContext.Provider>
+}
 
 export default function LanguageSwitcher() {
   const pathname = usePathname()
-  const router = useRouter()
-
-  const pathSegments = pathname.split('/').filter(Boolean)
-  // Check if first segment is a locale
-  const firstSegment = pathSegments[0]
-  const isFirstSegmentLocale = locales.includes(firstSegment as Locale)
-
-  const currentLocale = isFirstSegmentLocale ? (firstSegment as Locale) : 'ro'
-
-  // Get path without locale
-  const pathWithoutLocale = isFirstSegmentLocale
-    ? '/' + pathSegments.slice(1).join('/')
-    : '/' + pathSegments.join('/')
-
-  const switchLanguage = (newLocale: Locale) => {
-    // If switching to default locale (ro), remove locale prefix
-    if (newLocale === 'ro') {
-      // Ensure we don't end up with double slashes if pathWithoutLocale is just '/'
-      const newPath = pathWithoutLocale === '/' ? '/' : pathWithoutLocale
-      router.push(newPath)
-    } else {
-      // If switching to other locale, add locale prefix
-      // Remove leading slash from pathWithoutLocale to avoid double slash
-      const cleanPath = pathWithoutLocale.startsWith('/') ? pathWithoutLocale.substring(1) : pathWithoutLocale
-      const newPath = `/${newLocale}/${cleanPath}`
-      router.push(newPath.replace(/\/$/, '')) // Remove trailing slash if any
-    }
-  }
+  const paths = useContext(LanguageRouteContext)
+  const segments = pathname.split('/').filter(Boolean).map(decodeSegment)
+  const currentLocale: Locale = segments[0] === 'en' ? 'en' : 'ro'
+  const pageSegments = segments[0] === 'en' || segments[0] === 'ro' ? segments.slice(1) : segments
+  const staticSlug = pageSegments.length === 1 && staticPageSlugs.includes(pageSegments[0])
+    ? pageSegments[0]
+    : undefined
 
   return (
     <div className="flex items-center space-x-2">
-      {locales.map((locale) => (
-        <button
+      {locales.map(locale => (
+        <Link
           key={locale}
-          onClick={() => switchLanguage(locale)}
+          href={paths?.[locale] ?? localizedPath(locale, staticSlug)}
+          title={paths && !paths[locale] ? (locale === 'en' ? 'Versiunea în engleză nu există încă. Deschide pagina principală în engleză.' : 'Open the Romanian homepage') : undefined}
+          hrefLang={locale}
+          lang={locale}
+          aria-current={currentLocale === locale ? 'page' : undefined}
           className={`px-3 py-1 rounded-md text-sm font-medium transition-colors ${currentLocale === locale
-              ? 'bg-primary text-primary-foreground'
-              : 'text-foreground hover:bg-muted'
-            }`}
+            ? 'bg-primary text-primary-foreground'
+            : 'text-foreground hover:bg-muted'
+          }`}
         >
           {locale.toUpperCase()}
-        </button>
+        </Link>
       ))}
     </div>
   )

@@ -345,3 +345,8 @@
 @media (prefers-reduced-motion: reduce) {
   .article :where(.heroAction, .relatedPhoto img) { transition: none; }
 }
+
+.article[data-guide] .title { font-size:clamp(2rem,4vw,3.8rem); line-height:1.04; }
+.article[data-guide] .deck { font-size:.9rem; }
+.article[data-guide] .hero { border-radius:1.25rem; }
+.prose a[data-click-type] { font-weight:700; }

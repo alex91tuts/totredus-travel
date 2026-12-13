@@ -1,3 +1,4 @@
+import { localizedAlternates } from '@/lib/localizedMetadata'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import AboutHero from '@/components/AboutHero'
@@ -15,6 +16,8 @@ import {
   ArrowRight,
   Quote
 } from 'lucide-react'
+
+export const metadata = { title: 'About us | TopLocuri', alternates: localizedAlternates('en', { ro: '/about', en: '/en/about' }) }
 
 export function generateStaticParams() {
   return locales.filter((locale) => locale !== 'ro').map((locale) => ({ locale }))

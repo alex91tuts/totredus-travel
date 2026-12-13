@@ -1,14 +1,48 @@
-interface Env {
+import {receivePhoto, type PhotoEnv} from './contributions'
+import {countClick} from './outbound'
+
+interface Env extends PhotoEnv {
+    OUTBOUND_COUNTS?: string;
     DB: D1Database;
-    ASSETS: Fetcher;
+    ASSETS?: Fetcher;
 }
 
-export default {
-    async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+function romanianAlias(path: string): string | undefined {
+    if (path === '/ro' || path === '/ro/') return '/';
+
+    const match = /^\/ro\/(?:location\/)?([^/]+)\/?$/.exec(path);
+    if (!match) return;
+
+    try {
+        const slug = decodeURIComponent(match[1]);
+        if (/[\/\\\u0000-\u001f]/.test(slug) || ['.', '..', 'ro', 'en', '404', 'index', '_not-found'].includes(slug)) return;
+        return `/${encodeURIComponent(slug)}`;
+    } catch {
+        return;
+    }
+}
+
+async function notFound(request: Request, assets?: Fetcher): Promise<Response> {
+    if (assets && request.headers.get('Accept')?.includes('text/html')) {
+        const page = await assets.fetch(new Request(new URL('/404', request.url), { method: request.method }));
+        if (page.ok) return new Response(page.body, { status: 404, headers: page.headers });
+    }
+
+    return new Response(request.method === 'HEAD' ? null : 'Not Found', {
+        status: 404,
+        headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+    });
+}
+
+const worker = {
+    async fetch(request: Request, env: Env): Promise<Response> {
         try {
             const url = new URL(request.url);
 
-            // Handle API requests
+            if (url.pathname === '/api/photos') return await receivePhoto(request, env);
+            if (url.pathname === '/api/outbound' && env.OUTBOUND_COUNTS === '1') {
+                return await countClick(request, env.DB, env.ASSETS);
+            }
             if (url.pathname === '/api/contact' && request.method === 'POST') {
                 // Check if DB binding exists
                 if (!env.DB) {
@@ -51,8 +85,7 @@ export default {
                 } catch (error: any) {
                     console.error('Error processing API request:', error);
                     return new Response(JSON.stringify({
-                        error: 'Internal Server Error',
-                        details: error.message
+                        error: 'Internal Server Error'
                     }), {
                         status: 500,
                         headers: { 'Content-Type': 'application/json' },
@@ -60,16 +93,33 @@ export default {
                 }
             }
 
-            // Fallback to static assets
-            if (!env.ASSETS) {
-                console.error('ASSETS binding is missing');
-                return new Response('Site configuration error: Assets missing', { status: 500 });
+            if (request.method === 'GET' || request.method === 'HEAD') {
+                const alias = romanianAlias(url.pathname);
+                if (alias) {
+                    url.pathname = alias;
+                    if (env.ASSETS) {
+                        const destination = await env.ASSETS.fetch(new Request(url, { method: 'HEAD' }));
+                        if (destination.status >= 500) return destination;
+                        if (!destination.ok) return await notFound(request, env.ASSETS);
+                    }
+                    return Response.redirect(url.href, 308);
+                }
+
+                if (url.pathname === '/404' || url.pathname === '/404.html' || url.pathname === '/404/') {
+                    return await notFound(request, env.ASSETS);
+                }
             }
-            return await env.ASSETS.fetch(request);
+
+            const response = await env.ASSETS?.fetch(request);
+            if (response && response.status !== 404) return response;
+            if (response && request.method !== 'GET' && request.method !== 'HEAD') return response;
+            return await notFound(request, env.ASSETS);
 
         } catch (e: any) {
             console.error('Critical Worker Error:', e);
-            return new Response(`Critical Error: ${e.message}`, { status: 500 });
+            return new Response('Internal server error', { status: 500 });
         }
     }
 };
+
+export default worker;

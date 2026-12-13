@@ -10,7 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
     const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://toplocuri.ro'
 
     return {
-        title: `${t.contact.title} | Travel Blog`,
+        title: `${t.contact.title} | TopLocuri`,
         description: t.contact.subtitle,
         alternates: {
             canonical: `${siteUrl}/contact`,

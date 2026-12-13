@@ -307,7 +307,7 @@ export const translations = {
       blog: 'Blog',
     },
     hero: {
-      title: 'Travel Blog',
+      title: 'TopLocuri',
       subtitle: 'Stories, experiences and tips about the most beautiful destinations in the world. Discover the world through authentic guides and inspiration.',
       explore: 'Read Articles',
       learnMore: 'About the Blog',

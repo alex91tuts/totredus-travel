@@ -10,7 +10,7 @@ export function MobileMenuButton({ isOpen, onToggle }: MobileMenuButtonProps) {
     <button
       onClick={onToggle}
       className="md:hidden p-2 rounded-lg text-foreground hover:bg-muted transition-colors"
-      aria-label="Toggle menu"
+      aria-expanded={isOpen} aria-label="Meniu"
     >
       {isOpen ? (
         <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -36,7 +36,7 @@ export function MobileMenuContainer({
   
   return (
     <div 
-      className="md:hidden absolute inset-x-0 w-full bg-background border-b border-border shadow-lg z-50" 
+      className="md:hidden absolute max-h-[80vh] overflow-y-auto inset-x-0 w-full bg-background border-b border-border shadow-lg z-50"
       style={{ 
         top: '64px', 
         margin: 0, 

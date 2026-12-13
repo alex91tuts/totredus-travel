@@ -2,16 +2,15 @@ import Header from '@/components/Header'
 import Hero from '@/components/Hero'
 import CitiesAttractions from '@/components/CitiesAttractions'
 import Footer from '@/components/Footer'
-import { type Locale, getTranslations } from '@/lib/translations'
+import { type Locale } from '@/lib/translations'
 import type { Metadata } from 'next'
 
 export async function generateMetadata(): Promise<Metadata> {
-  const t = getTranslations('ro')
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://toplocuri.ro'
 
   return {
-    title: `Travel NextJS - ${t.hero.title}`,
-    description: t.hero.subtitle,
+    title: `TopLocuri | Locuri de vizitat în România și în Europa`,
+    description: 'Descoperă locuri de vizitat, excursii de o zi și idei de weekend în România și în Europa. Salvează ghidurile pentru următoarea călătorie.',
     alternates: {
       canonical: `${siteUrl}/`,
       languages: {

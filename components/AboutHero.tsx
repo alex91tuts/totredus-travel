@@ -39,14 +39,14 @@ export default function AboutHero({ locale }: { locale: Locale }) {
         </p>
         <div className="flex flex-wrap items-center justify-center gap-6">
           <Link
-            href={`/${locale}/destinations`}
+            href={`${locale === 'ro' ? '' : '/en'}/destinations`}
             className="group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-primary px-8 py-4 text-lg font-bold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-primary/25 hover:ring-4 hover:ring-primary/20"
           >
             <span className="relative z-10">{t.about.hero.ctaPrimary}</span>
             <div className="absolute inset-0 -z-10 bg-gradient-to-r from-violet-600 to-indigo-600 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
           </Link>
           <Link
-            href={`/${locale}/contact`}
+            href={`${locale === 'ro' ? '' : '/en'}/contact`}
             className="group inline-flex items-center gap-2 rounded-full border-2 border-white/30 bg-white/10 px-8 py-4 text-lg font-bold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white/20 hover:scale-105 hover:border-white/50"
           >
             <span>{t.about.hero.ctaSecondary}</span>

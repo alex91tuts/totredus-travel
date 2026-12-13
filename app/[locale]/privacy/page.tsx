@@ -1,9 +1,12 @@
+import { localizedAlternates } from '@/lib/localizedMetadata'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import { type Locale, getTranslations } from '@/lib/translations'
 
+export const metadata = { title: 'Privacy policy | TopLocuri', alternates: localizedAlternates('en', { ro: '/privacy', en: '/en/privacy' }) }
+
 export function generateStaticParams() {
-    return [{ locale: 'ro' }, { locale: 'en' }]
+    return [{ locale: 'en' }]
 }
 
 export default async function PrivacyPage({ params }: { params: Promise<{ locale: Locale }> }) {
@@ -27,14 +30,20 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                                 : 'Your privacy is important to us.'}
                         </p>
 
+                        {process.env.NEXT_PUBLIC_PHOTO_SITEKEY && <p>
+                          {locale==='ro' ? 'Fotografiile trimise trec prin verificarea anti-spam Cloudflare Turnstile și sunt stocate în Cloudflare R2 pentru moderare, împreună cu acordul de utilizare și pagina aleasă. Pentru retragere, trimite codul primit prin pagina de contact.' : 'Submitted photos use Cloudflare Turnstile for spam prevention and are stored in Cloudflare R2 for moderation with your permission and the selected page. To withdraw a submission, send its reference via the contact form.'}
+                        </p>}
+                        {process.env.NEXT_PUBLIC_OUTBOUND_COUNTS === '1' && <p>
+                          {locale==='ro' ? 'Numărăm zilnic clicurile către paginile de bilete și cazare după articol, limbă și poziția linkului. Tabelul de statistici nu conține identificatori de vizitatori.' : 'We count daily ticket and accommodation clicks by article, language and link position. The counter table contains no visitor identifiers.'}
+                        </p>}
                         <div className="space-y-4">
                             <h2 className="text-2xl font-semibold text-foreground">
                                 {locale === 'ro' ? '1. Colectarea informațiilor' : '1. Information Collection'}
                             </h2>
                             <p className="leading-relaxed">
                                 {locale === 'ro'
-                                    ? 'Colectăm informații atunci când vizitați site-ul nostru, vă înregistrați pe site, plasați o comandă, vă abonați la newsletter sau completați un formular. Informațiile colectate pot include numele, adresa de e-mail, numărul de telefon și/sau detaliile cardului de credit.'
-                                    : 'We collect information from you when you visit our site, register on our site, place an order, subscribe to our newsletter or fill out a form. The collected information may include your name, e-mail address, phone number and/or credit card details.'}
+                                    ? 'Dacă ne scrii prin formular, primim numele, adresa de e-mail și mesajul, pe care le stocăm în Cloudflare D1 împreună cu data și limba formularului.'
+                                    : 'When you contact us we store your name, email address, message, form language and submission date in Cloudflare D1.'}
                             </p>
                         </div>
 
@@ -44,8 +53,8 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                             </h2>
                             <p className="leading-relaxed">
                                 {locale === 'ro'
-                                    ? 'Oricare dintre informațiile pe care le colectăm de la dumneavoastră poate fi utilizată pentru a vă personaliza experiența, pentru a îmbunătăți site-ul nostru web, pentru a îmbunătăți serviciul clienți, pentru a procesa tranzacții sau pentru a trimite e-mailuri periodice.'
-                                    : 'Any of the information we collect from you may be used to personalize your experience, improve our website, improve customer service, process transactions, or send periodic emails.'}
+                                    ? 'Folosim mesajele pentru a răspunde solicitărilor și a corecta informațiile despre destinații.'
+                                    : 'We use messages to respond to questions and correct information about destinations.'}
                             </p>
                         </div>
 
@@ -62,12 +71,12 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
 
                         <div className="space-y-4">
                             <h2 className="text-2xl font-semibold text-foreground">
-                                {locale === 'ro' ? '4. Cookie-uri' : '4. Cookies'}
+                                {locale === 'ro' ? '4. Preferințe în browser' : '4. Browser preferences'}
                             </h2>
                             <p className="leading-relaxed">
                                 {locale === 'ro'
-                                    ? 'Utilizăm cookie-uri pentru a înțelege și a salva preferințele dumneavoastră pentru vizitele viitoare și pentru a compila date agregate despre traficul site-ului și interacțiunea site-ului, astfel încât să putem oferi experiențe și instrumente mai bune pe site în viitor.'
-                                    : 'We use cookies to understand and save your preferences for future visits and compile aggregate data about site traffic and site interaction so that we can offer better site experiences and tools in the future.'}
+                                    ? 'Tema și lista de locuri salvate sunt păstrate local în browser. Poți elimina locuri din listă sau poți șterge datele site-ului din browser.'
+                                    : 'Your theme and saved places are stored in your browser. You can remove places or clear site data in your browser.'}
                             </p>
                         </div>
 

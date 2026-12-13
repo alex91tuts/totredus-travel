@@ -1,5 +1,6 @@
 'use client'
 
+import { usePathname } from 'next/navigation'
 import { createContext, useContext, useEffect, useState } from 'react'
 
 type Theme = 'light' | 'dark'
@@ -19,12 +20,17 @@ export function useTheme() {
 }
 
 export default function ThemeProvider({ children }: { children: React.ReactNode }) {
+  const path = usePathname()
+  useEffect(() => {
+    document.documentElement.lang = /^\/en(?:\/|$)/.test(path) ? 'en' : 'ro'
+  }, [path])
   const [theme, setTheme] = useState<Theme>('light')
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
     setMounted(true)
-    const savedTheme = localStorage.getItem('theme') as Theme | null
+    let savedTheme: string | null = null
+    try { savedTheme = localStorage.getItem('theme') } catch { /* Optional preference */ }
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
     
     if (savedTheme && (savedTheme === 'light' || savedTheme === 'dark')) {
@@ -42,7 +48,7 @@ export default function ThemeProvider({ children }: { children: React.ReactNode 
       } else {
         root.classList.remove('dark')
       }
-      localStorage.setItem('theme', theme)
+      try { localStorage.setItem('theme', theme) } catch { /* Optional preference */ }
     }
   }, [theme, mounted])
 

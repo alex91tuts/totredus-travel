@@ -9,8 +9,8 @@ import './globals.css'
 import ThemeProvider from '@/components/ThemeProvider'
 
 export const metadata: Metadata = {
-  title: 'Travel NextJS - Discover the World',
-  description: 'Your travel and adventure website',
+  title: 'TopLocuri | Ghiduri de călătorie',
+  description: 'Destinații, idei de weekend și ghiduri de călătorie din România și Europa.',
   icons: {
     icon: '/logo.webp',
     shortcut: '/logo.webp',

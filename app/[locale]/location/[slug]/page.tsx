@@ -1,56 +1,33 @@
-import { permanentRedirect } from 'next/navigation'
-import { type Locale } from '@/lib/translations'
+import type { Metadata } from 'next'
+import { notFound, permanentRedirect } from 'next/navigation'
+import { getLocationPages, resolveLocalizedContent } from '@/lib/localizedContent'
+import { absoluteUrl, localizedPath } from '@/lib/localizedPaths'
 
-import { locales } from '@/lib/translations'
-import { cities, countries } from '@/lib/generated/locations'
+export const dynamicParams = false
 
-// Normalize function (same as in sitemap.ts)
-function normalizeLocation(value: string): string {
-  if (!value || typeof value !== 'string') return ''
-  return value
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .trim()
-    .toUpperCase()
+export function generateStaticParams() {
+  return getLocationPages('en').map(({ slug }) => ({ locale: 'en', slug }))
 }
 
-// Convert normalized location to lowercase slug
-function locationToSlug(value: string): string {
-  return normalizeLocation(value).toLowerCase()
-}
+type PageProps = { params: Promise<{ locale: string; slug: string }> }
 
-export async function generateStaticParams() {
-  const params: { locale: string; slug: string }[] = []
-
-  for (const locale of locales) {
-    // Add all countries
-    for (const country of countries) {
-      params.push({
-        locale,
-        slug: locationToSlug(country),
-      })
-    }
-
-    // Add all cities
-    for (const city of cities) {
-      params.push({
-        locale,
-        slug: locationToSlug(city),
-      })
-    }
-  }
-
-  return params
-}
-
-export default async function LocationPage({
-  params
-}: {
-  params: Promise<{ locale: Locale; slug: string }>
-}) {
+async function locationTarget({ params }: PageProps) {
   const { locale, slug } = await params
+  if (locale !== 'ro' && locale !== 'en') notFound()
 
-  // Redirect permanently (301) to the page without /location/ to avoid duplicate content
-  permanentRedirect(`/${locale}/${slug}`)
+  const content = resolveLocalizedContent(locale, slug)
+  if (content?.type !== 'location') notFound()
+
+  return localizedPath(locale, content.location.slug)
 }
 
+export async function generateMetadata(props: PageProps): Promise<Metadata> {
+  return {
+    alternates: { canonical: absoluteUrl(await locationTarget(props)) },
+    robots: { index: false, follow: true },
+  }
+}
+
+export default async function LocationPage(props: PageProps) {
+  permanentRedirect(await locationTarget(props))
+}

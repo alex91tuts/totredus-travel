@@ -1,3 +1,8 @@
+import PhotoContribution from './PhotoContribution'
+import OutboundEvents from './OutboundEvents'
+import TravelGallery from './TravelGallery'
+import { Save } from './SavedPlaces'
+import { mediaPath } from '@/lib/media'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import Image from 'next/image'
@@ -5,13 +10,13 @@ import Link from 'next/link'
 import { ArrowDown, ArrowRight, BookOpen, ChevronDown, MapPin } from 'lucide-react'
 import AuthorBox from '@/components/AuthorBox'
 import Breadcrumb from '@/components/Breadcrumb'
-import GalleryInitializer from '@/components/GalleryInitializer'
 import { getCategoryName } from '@/lib/categoryMap'
 import { type Post } from '@/lib/posts'
 import { getTranslations, type Locale } from '@/lib/translations'
 import styles from './AttractionArticle.module.css'
 
 interface AttractionArticleProps {
+  guide?: boolean
   post: Post
   relatedPosts: Post[]
   locale: Locale
@@ -54,7 +59,7 @@ function getDisplayDate(date: string, locale: Locale) {
   }
 }
 
-export default function AttractionArticle({ post, relatedPosts, locale }: AttractionArticleProps) {
+export default function AttractionArticle({ post, relatedPosts, locale, guide = false }: AttractionArticleProps) {
   const { frontmatter, tableOfContents, attractionContacts } = post
   const t = getTranslations(locale)
   const ro = locale === 'ro'
@@ -91,7 +96,7 @@ export default function AttractionArticle({ post, relatedPosts, locale }: Attrac
   )
 
   return (
-    <article className={styles.article}>
+    <article className={styles.article} data-guide={guide || undefined}>
       <div className={styles.shell}>
         <div className={styles.trail}>
           <Breadcrumb locale={locale} items={[
@@ -122,14 +127,15 @@ export default function AttractionArticle({ post, relatedPosts, locale }: Attrac
 
             {firstSection && (
               <a className={styles.heroAction} href={`#${firstSection}`}>
-                {ro ? 'Planifică vizita' : 'Plan your visit'}
+                {guide ? (ro ? 'Citește ghidul' : 'Read guide') : (ro ? 'Planifică vizita' : 'Plan your visit')}
                 <ArrowDown size={16} aria-hidden="true" />
               </a>
             )}
+            <Save href={prefix + '/' + frontmatter.slug} title={headline} locale={locale} label />
           </div>
           {photo && (
             <div className={styles.photo}>
-              <Image src={photo} alt={headline} fill priority sizes="(max-width: 767px) 100vw, (max-width: 1280px) 54vw, 680px" />
+              <Image src={mediaPath(photo, 960)} alt={headline} fill priority sizes="(max-width: 767px) 100vw, (max-width: 1280px) 54vw, 680px" />
             </div>
           )}
         </header>
@@ -173,7 +179,13 @@ export default function AttractionArticle({ post, relatedPosts, locale }: Attrac
 
           <div className={styles.readingColumn}>
             <div className={styles.prose} dangerouslySetInnerHTML={{ __html: post.htmlContent }} />
-            <GalleryInitializer />
+            <TravelGallery post={post} locale={locale} />
+            {process.env.NEXT_PUBLIC_OUTBOUND_COUNTS === '1' && (
+              <OutboundEvents slug={frontmatter.slug} locale={locale}/>
+            )}
+            {process.env.NEXT_PUBLIC_PHOTO_SITEKEY && (
+              <PhotoContribution slug={frontmatter.slug} locale={locale} sitekey={process.env.NEXT_PUBLIC_PHOTO_SITEKEY} />
+            )}
             {frontmatter.tags.length > 0 && (
               <ul className={`${styles.categories} ${styles.tags}`} aria-label={ro ? 'Etichete' : 'Tags'}>
                 {Array.from(new Set(frontmatter.tags)).map(tag => <li key={tag}>{tag}</li>)}
@@ -199,7 +211,7 @@ export default function AttractionArticle({ post, relatedPosts, locale }: Attrac
                     <Link href={`${prefix}/${item.slug}`} className={styles.relatedCard}>
                       {image && (
                         <div className={styles.relatedPhoto}>
-                          <Image src={image} alt="" fill sizes="(max-width: 639px) 100vw, (max-width: 959px) 50vw, 400px" />
+                          <Image src={mediaPath(image, 480)} alt="" fill sizes="(max-width: 639px) 100vw, (max-width: 959px) 50vw, 400px" />
                         </div>
                       )}
                       <span>{item.title}<ArrowRight size={18} aria-hidden="true" /></span>

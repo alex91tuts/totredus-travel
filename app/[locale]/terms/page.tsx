@@ -1,9 +1,12 @@
+import { localizedAlternates } from '@/lib/localizedMetadata'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import { type Locale, getTranslations } from '@/lib/translations'
 
+export const metadata = { title: 'Terms and conditions | TopLocuri', alternates: localizedAlternates('en', { ro: '/terms', en: '/en/terms' }) }
+
 export function generateStaticParams() {
-    return [{ locale: 'ro' }, { locale: 'en' }]
+    return [{ locale: 'en' }]
 }
 
 export default async function TermsPage({ params }: { params: Promise<{ locale: Locale }> }) {

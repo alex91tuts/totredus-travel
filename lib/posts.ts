@@ -6,6 +6,10 @@ import remarkGfm from 'remark-gfm'
 import remarkRehype from 'remark-rehype'
 import rehypeRaw from 'rehype-raw'
 import rehypeStringify from 'rehype-stringify'
+import type { Root } from 'hast'
+import { cities, countries } from './generated/locations'
+import { includeAttributes, renderAccommodation, renderTickets } from './legacy-includes'
+import { escapeHtml, linkKey, normalizeLegacyHref, normalizeLegacyLinks, webUrl } from './legacy-links'
 import { type Locale } from './translations'
 
 // Extended frontmatter interface to support both old and new formats
@@ -217,69 +221,40 @@ export async function getPostBySlug(
   const fileName = path.basename(fullPath)
   const normalizedFrontmatter = normalizeFrontmatter(data, fileName, locale)
 
-  // Process Liquid syntax in content before converting to HTML
-  let processedContent = content
+  const romanianRoutes = new Set([
+    'about', 'contact', 'destinations',
+    ...(locale === 'ro' ? allFilePaths.map(file => path.basename(file, path.extname(file))) : getAllPostSlugs('ro')),
+    ...[...cities, ...countries].map(location => location.toLowerCase().replace(/\s+/g, '-')),
+  ].map(encodeURIComponent))
+  const existingLinks = new Set<string>()
 
-  // Function to get value from frontmatter (supports nested paths like page.field)
-  const getFrontmatterValue = (path: string): string => {
-    // Remove 'page.' prefix if present
-    const cleanPath = path.replace(/^page\./, '')
-
-    // Handle nested properties (e.g., page.something.nested)
-    const parts = cleanPath.split('.')
-    let value: any = normalizedFrontmatter
+  const getFrontmatterValue = (fieldPath: string): string => {
+    const parts = fieldPath.trim().replace(/^page\./, '').split('.')
+    let value: unknown = normalizedFrontmatter
 
     for (const part of parts) {
-      if (value && typeof value === 'object' && part in value) {
-        value = value[part]
-      } else {
-        return '' // Return empty string if path doesn't exist
-      }
+      if (!value || typeof value !== 'object' || !Object.hasOwn(value, part)) return ''
+      value = (value as Record<string, unknown>)[part]
     }
 
-    // Convert value to string, handling arrays and objects
-    if (Array.isArray(value)) {
-      return value.join(', ')
-    }
-    if (value && typeof value === 'object') {
-      return JSON.stringify(value)
-    }
-    return value ? String(value) : ''
+    if (parts.length === 1 && parts[0] === 'website') return webUrl(value)?.href ?? ''
+    if (Array.isArray(value)) return value.join(', ')
+    if (value && typeof value === 'object') return JSON.stringify(value)
+    return value == null ? '' : String(value)
   }
 
-  // Replace {{ page.field }} or {{page.field}} with frontmatter values
-  processedContent = processedContent.replace(
-    /\{\{\s*page\.([^}]+)\s*\}\}/gi,
-    (match, fieldPath) => {
-      const value = getFrontmatterValue(fieldPath.trim())
-      return value || match // Return original if no value found
-    }
-  )
-
-  // Replace {{ field }} (without page. prefix) - try direct frontmatter access
-  processedContent = processedContent.replace(
-    /\{\{\s*([^}]+)\s*\}\}/gi,
-    (match, fieldPath) => {
-      // Skip if it looks like it was already processed or contains special chars
-      if (fieldPath.includes('page.') || fieldPath.includes('|') || fieldPath.includes('|')) {
-        return match
-      }
-      const value = getFrontmatterValue(fieldPath.trim())
-      return value || match
-    }
-  )
-
-  // Helper function to generate HTML for includes at BUILD TIME
-  const generateIncludeHtml = (includeName: string, frontmatter: any, locale: Locale): string => {
+  const generateIncludeHtml = (includeName: string, args: string): string => {
+    const frontmatter = normalizedFrontmatter
     switch (includeName) {
       case 'contacte-atractie.html': {
-        const hasAnyContact = frontmatter.website || frontmatter.phone || frontmatter.email || frontmatter.adresa || (frontmatter.latitudine && frontmatter.longitudine)
+        const website = webUrl(frontmatter.website)
+        const hasAnyContact = website || frontmatter.phone || frontmatter.email || frontmatter.adresa || (frontmatter.latitudine && frontmatter.longitudine)
         if (!hasAnyContact) return ''
 
         const contactBoxes: string[] = []
 
         // Website box
-        if (frontmatter.website) {
+        if (website) {
           contactBoxes.push(`
             <div class="bg-card border border-border rounded-lg p-4 hover:shadow-md transition-shadow">
               <div class="flex items-start gap-3">
@@ -290,8 +265,8 @@ export async function getPostBySlug(
                 </div>
                 <div class="flex-1 min-w-0">
                   <div class="text-xs font-medium text-muted-foreground mb-1">Website</div>
-                  <a href="${frontmatter.website}" target="_blank" rel="noopener noreferrer" class="text-sm text-primary hover:underline break-all">
-                    ${frontmatter.website.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+                  <a href="${escapeHtml(website.href)}" target="_blank" rel="noopener noreferrer" class="text-sm text-primary hover:underline break-all">
+                    ${escapeHtml(website.href.replace(/^https?:\/\//, '').replace(/\/$/, ''))}
                   </a>
                 </div>
               </div>
@@ -403,46 +378,23 @@ export async function getPostBySlug(
         `
       }
 
-      case 'bilete.html': {
-        // Temporarily hidden
-        return ''
-        // if (!frontmatter.website) return ''
-        // return `
-        //   <div class="my-6 sm:my-8 p-4 sm:p-6 bg-primary-50 dark:bg-primary-900/20 border border-primary-200 dark:border-primary-800 rounded-lg">
-        //     <h3 class="text-lg font-bold mb-3 text-gray-900 dark:text-white">
-        //       ${locale === 'ro' ? 'Bilete și Rezervări' : 'Tickets and Reservations'}
-        //     </h3>
-        //     <p class="text-sm text-gray-700 dark:text-gray-300 mb-4">
-        //       ${locale === 'ro' 
-        //         ? 'Pentru a rezerva bilete sau pentru informații actualizate despre prețuri și disponibilitate, vă recomandăm să consultați site-ul oficial sau să contactați direct atracția.'
-        //         : 'To book tickets or for updated information about prices and availability, we recommend checking the official website or contacting the attraction directly.'}
-        //     </p>
-        //     <a href="${frontmatter.website}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg transition-colors text-sm font-medium">
-        //       ${locale === 'ro' ? 'Site Oficial' : 'Official Website'}
-        //       <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        //         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-        //       </svg>
-        //     </a>
-        //   </div>
-        // `
-      }
+      case 'bilete.html':
+        return renderTickets(frontmatter.website, locale, existingLinks)
 
-      case 'cta-cazare.html': {
-        return `
-          <div class="my-6 sm:my-8 p-4 sm:p-6 bg-primary/10 border border-primary/20 rounded-lg">
-            <h3 class="text-lg font-bold mb-2 text-foreground">
-              ${locale === 'ro' ? 'Căutați cazare?' : 'Looking for accommodation?'}
-            </h3>
-            <p class="text-sm text-muted-foreground mb-4">
-              ${locale === 'ro'
-            ? 'Descoperiți cele mai bune oferte de cazare în zonă.'
-            : 'Discover the best accommodation deals in the area.'}
-            </p>
-            <a href="#" class="inline-flex items-center gap-2 px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg transition-colors text-sm font-medium">
-              ${locale === 'ro' ? 'Vezi Oferte' : 'View Offers'}
-            </a>
-          </div>
-        `
+      case 'cta-cazare.html':
+        return renderAccommodation(includeAttributes(args), slug, locale, existingLinks)
+
+      case 'link.html': {
+        const attributes = includeAttributes(args)
+        const label = attributes.get('anchor')?.trim()
+        const source = attributes.get('link')
+        if (!label || !source) return ''
+        const href = normalizeLegacyHref(source, romanianRoutes)
+        if (!href?.startsWith('/') || href.startsWith('//')) return ''
+        const route = href.slice(1).split(/[?#]/, 1)[0].replace(/\/$/, '')
+        if ((route && !romanianRoutes.has(route)) || existingLinks.has(linkKey(href))) return ''
+        existingLinks.add(linkKey(href))
+        return `<p><a href="${escapeHtml(href)}">${escapeHtml(label)}</a></p>`
       }
 
       case 'locuri-de-vizitat.html': {
@@ -537,7 +489,7 @@ export async function getPostBySlug(
             ${cleanIntro && cleanIntro.length > 0 ? cleanIntro : ''}
             
             <p class="mb-8 pb-8 border-b border-border">
-              <a href="/${locale}/${slug}" class="text-primary font-medium no-underline hover:underline break-words inline-flex items-center gap-2">
+              <a href="${locale === 'ro' ? '' : `/${locale}`}/${encodeURIComponent(slug)}" class="text-primary font-medium no-underline hover:underline break-words inline-flex items-center gap-2">
                 ${locale === 'ro' ? 'Citește articolul complet' : 'Read full article'}
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
@@ -606,7 +558,7 @@ export async function getPostBySlug(
               </div>
               <div class="flex-1 min-w-0 flex items-center gap-2">
                 <span class="text-sm font-medium text-muted-foreground">${locale === 'ro' ? 'Vezi și:' : 'See also:'}</span>
-                <a href="/${locale}/${lvSlug}#${encodeURIComponent(selectedAnchor.toLowerCase().replace(/\s+/g, '-'))}" class="text-base font-bold text-foreground hover:text-primary transition-colors">
+                <a href="${locale === 'ro' ? '' : `/${locale}`}/${encodeURIComponent(lvSlug)}" class="text-base font-bold text-foreground hover:text-primary transition-colors">
                   ${selectedAnchor}
                 </a>
               </div>
@@ -620,140 +572,44 @@ export async function getPostBySlug(
         `
       }
 
-      case 'galerie-atractie.html': {
-        // Check if folder exists in frontmatter
-        const folder = frontmatter.folder
-        if (!folder) {
-          return ''
-        }
-
-        // Check for gallery folder in public/images/travel/{folder}/galerie/
-        const galleryPath = path.join(process.cwd(), 'public', 'images', 'travel', folder, 'galerie')
-
-        if (!fs.existsSync(galleryPath)) {
-          return ''
-        }
-
-        // Read all image files from gallery folder
-        const imageExtensions = ['.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif']
-        const files = fs.readdirSync(galleryPath)
-        const images = files
-          .filter(file => {
-            const ext = path.extname(file).toLowerCase()
-            return imageExtensions.includes(ext)
-          })
-          .map(file => ({
-            name: file,
-            path: `/images/travel/${folder}/galerie/${file}`,
-            alt: `${frontmatter.title || 'Image'} - ${file.replace(/\.[^/.]+$/, '')}`,
-          }))
-          .sort((a, b) => a.name.localeCompare(b.name))
-
-        if (images.length === 0) {
-          return ''
-        }
-
-        // Generate complete HTML gallery with proper grid and data attributes for client-side initialization
-        const imagesJson = JSON.stringify(images).replace(/"/g, '&quot;')
-        const title = locale === 'ro' ? 'Galerie Foto' : 'Photo Gallery'
-
-        let galleryHtml = '<div class="my-8 sm:my-12 gallery-container" data-gallery-init data-images=\'' + imagesJson + '\' data-total="' + images.length + '">'
-        galleryHtml += '<h2 class="text-2xl sm:text-3xl font-bold mb-6 text-foreground">' + title + '</h2>'
-        galleryHtml += '<div class="grid grid-cols-2 sm:grid-cols-3 gap-3">'
-
-        const visibleCount = Math.min(6, images.length)
-
-        for (let i = 0; i < visibleCount; i++) {
-          if (i === visibleCount - 1 && images.length > visibleCount) {
-            const remaining = images.length - visibleCount
-            const seeMoreText = locale === 'ro' ? 'Vezi' : 'See'
-            galleryHtml += '<div class="group relative overflow-hidden rounded-lg bg-muted cursor-pointer gallery-see-more-btn" data-visible-count="' + visibleCount + '" style="aspect-ratio: 1 / 1; min-height: 0;">'
-            galleryHtml += '<img src="' + images[i].path + '" alt="' + images[i].alt + '" class="absolute inset-0 w-full h-full blur-sm transition-transform duration-500" loading="lazy" style="object-fit: cover; width: 100%; height: 100%; margin-top: 0;" />'
-            galleryHtml += '<div class="absolute inset-0 bg-black/50 flex items-center justify-center">'
-            galleryHtml += '<div class="text-center text-white">'
-            galleryHtml += '<div class="font-bold text-base sm:text-lg">' + seeMoreText + '</div>'
-            galleryHtml += '<div class="text-sm sm:text-base opacity-90">+' + remaining + '</div>'
-            galleryHtml += '</div></div></div>'
-          } else {
-            galleryHtml += '<div class="group relative overflow-hidden rounded-lg bg-muted cursor-pointer gallery-image" data-index="' + i + '" style="aspect-ratio: 1 / 1; min-height: 0;">'
-            galleryHtml += '<img src="' + images[i].path + '" alt="' + images[i].alt + '" class="absolute inset-0 w-full h-full transition-transform duration-500 group-hover:scale-110" loading="lazy" style="object-fit: cover; width: 100%; height: 100%; margin-top: 0;" />'
-            galleryHtml += '<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300"></div>'
-            galleryHtml += '</div>'
-          }
-        }
-
-        galleryHtml += '</div>' // close grid
-
-        if (images.length > visibleCount) {
-          galleryHtml += '<div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-6 gallery-more" style="display: none;">'
-          for (let i = visibleCount; i < images.length; i++) {
-            galleryHtml += '<div class="group relative overflow-hidden rounded-lg bg-muted cursor-pointer gallery-image" data-index="' + i + '" style="aspect-ratio: 1 / 1; min-height: 0;">'
-            galleryHtml += '<img src="' + images[i].path + '" alt="' + images[i].alt + '" class="absolute inset-0 w-full h-full transition-transform duration-500 group-hover:scale-110" loading="lazy" style="object-fit: cover; width: 100%; height: 100%; margin-top: 0;" />'
-            galleryHtml += '<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300"></div>'
-            galleryHtml += '</div>'
-          }
-          galleryHtml += '</div>'
-        }
-
-        galleryHtml += '</div>' // close container
-
-        return galleryHtml
-      }
-
-      // Other includes return empty for now
+      // TravelGallery only displays photos tied to this article.
+      case 'galerie-atractie.html':
       case 'sidebar-atractie.html':
       default:
         return ''
     }
   }
 
-  // Replace includes with HTML comment placeholders that WILL survive markdown processing
-  const includePlaceholders = new Map<string, string>()
-  let placeholderIndex = 0
-
-  processedContent = processedContent.replace(
-    /\{%\s*include\s+([^%]+)\s*%\}/gi,
-    (match, includeFile) => {
-      const includeName = includeFile.trim()
-      const placeholder = `<!--INCLUDE_PLACEHOLDER_${placeholderIndex}-->`
-      includePlaceholders.set(placeholder, includeName)
-      placeholderIndex++
+  // Comment placeholders keep block includes out of the Markdown parser.
+  const includePlaceholders = new Map<string, { name: string; args: string }>()
+  const processedContent = content
+    .replace(/\{%([\s\S]*?)%\}/g, (_match, tag: string) => {
+      const include = tag.trim().match(/^include\s+([\w-]+\.html)([\s\S]*)$/i)
+      if (!include) return ''
+      const [, name, args] = include
+      const placeholder = `<!--INCLUDE_PLACEHOLDER_${includePlaceholders.size}-->`
+      includePlaceholders.set(placeholder, { name: name.toLowerCase(), args })
       return placeholder
-    }
-  )
+    })
+    .replace(/\{\{\s*([^}]+)\}\}/g, (_match, fieldPath) => escapeHtml(getFrontmatterValue(fieldPath)))
 
-  // Remove other Liquid tags (for, if, etc.) - simple removal for now
-  processedContent = processedContent.replace(
-    /\{%\s*(?!include)[^%]+\s*%\}/gi,
-    '' // Remove other Liquid tags (but not includes)
-  )
-
-  // Convert markdown/MDX to HTML
-  // Use remark-rehype with rehype-raw to allow HTML in markdown/MDX
   const htmlProcessed = await remark()
-    .use(remarkGfm) // Enable GitHub Flavored Markdown (tables, strikethrough, etc.)
+    .use(remarkGfm)
     .use(remarkRehype, { allowDangerousHtml: true })
     .use(rehypeRaw)
+    .use(() => (tree: Root) => normalizeLegacyLinks(tree, romanianRoutes, existingLinks))
     .use(rehypeStringify, { allowDangerousHtml: true })
     .process(processedContent)
   let htmlContent = htmlProcessed.toString()
-
-  // Process any remaining Liquid syntax in HTML (e.g., in attributes)
-  htmlContent = htmlContent.replace(
-    /\{\{\s*page\.([^}]+)\s*\}\}/gi,
-    (match, fieldPath) => {
-      const value = getFrontmatterValue(fieldPath.trim())
-      return value || match
-    }
-  )
 
   let attractionContacts: string | undefined
   const separateContacts = separateAttractionContacts && isAttraction(normalizedFrontmatter)
 
   // Now replace comment placeholders with actual HTML (after markdown conversion)
-  includePlaceholders.forEach((includeName, placeholder) => {
-    const includeHtml = generateIncludeHtml(includeName, normalizedFrontmatter, locale)
-    if (separateContacts && includeName === 'contacte-atractie.html' && htmlContent.includes(placeholder)) {
+  includePlaceholders.forEach(({ name, args }, placeholder) => {
+    if (!htmlContent.includes(placeholder)) return
+    const includeHtml = generateIncludeHtml(name, args)
+    if (separateContacts && name === 'contacte-atractie.html') {
       attractionContacts = includeHtml || undefined
       htmlContent = htmlContent.split(placeholder).join('')
       return

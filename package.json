@@ -3,13 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "npm run extract-locations && next dev",
-    "build": "npm run extract-locations && next build",
+    "dev": "npm run extract-locations && npm run build:media && next dev",
+    "build": "npm run extract-locations && npm run build:media && next build",
     "start": "next start",
     "lint": "next lint",
     "extract-locations": "tsx scripts/extract-locations.ts",
     "convert-image": "tsx scripts/convert-image-to-webp.ts",
-    "ship": "npm run build && npx wrangler deploy && git add . && git commit -m \"chore: automated deployment\" && git push"
+    "ship": "npm run build && npx wrangler deploy && git add . && git commit -m \"chore: automated deployment\" && git push",
+    "check:worker": "tsc --target es2022 --types @cloudflare/workers-types --moduleResolution node --module esnext --lib es2022 --skipLibCheck --noEmit --strict src/index.ts",
+    "postbuild": "node scripts/finalize-export.mjs && node scripts/audit-export.mjs",
+    "build:media": "tsx scripts/build-media.ts"
   },
   "dependencies": {
     "@fontsource/montserrat": "^5.2.8",
@@ -40,6 +43,7 @@
     "postcss": "^8.4.32",
     "tailwindcss": "^3.4.0",
     "tsx": "^4.20.6",
-    "typescript": "^5.3.3"
+    "typescript": "^5.3.3",
+    "sharp": "0.34.4"
   }
 }
