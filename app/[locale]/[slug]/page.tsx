@@ -15,6 +15,8 @@ import { cities, countries, cityMap } from '@/lib/generated/locations'
 import FilteredPostsGrid from '@/components/FilteredPostsGrid'
 import { getCategoryName } from '@/lib/categoryMap'
 import AuthorBox from '@/components/AuthorBox'
+import AttractionArticle from '@/components/AttractionArticle'
+import { isAttraction } from '@/lib/posts'
 
 // Normalize function (same as in extract-locations.ts)
 function normalizeLocation(value: string): string {
@@ -320,7 +322,7 @@ export default async function PostPage({ params }: { params: Promise<{ locale: L
   }
 
   // Otherwise, try to get post
-  const post = await getPostBySlug(slug, locale)
+  const post = await getPostBySlug(slug, locale, { separateAttractionContacts: true })
 
   if (!post) {
     notFound()
@@ -426,7 +428,9 @@ export default async function PostPage({ params }: { params: Promise<{ locale: L
 
       <main className="min-h-screen bg-background w-full">
         <Header locale={locale} />
-        <article className="pb-8 sm:pb-16 w-full">
+        {isAttraction(post.frontmatter) ? (
+          <AttractionArticle post={post} relatedPosts={relatedPosts} locale={locale} />
+        ) : <article className="pb-8 sm:pb-16 w-full">
           {/* Table of Contents - Mobile (Fixed) */}
           <TableOfContents items={post.tableOfContents} locale={locale} variant="mobile" />
 
@@ -617,7 +621,7 @@ export default async function PostPage({ params }: { params: Promise<{ locale: L
               )}
             </div>
           </div>
-        </article>
+        </article>}
         <Footer locale={locale} />
       </main>
     </>

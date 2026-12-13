@@ -16,6 +16,8 @@ import { cities, countries, cityMap } from '@/lib/generated/locations'
 import FilteredPostsGrid from '@/components/FilteredPostsGrid'
 import { getCategoryName } from '@/lib/categoryMap'
 import AuthorBox from '@/components/AuthorBox'
+import AttractionArticle from '@/components/AttractionArticle'
+import { isAttraction } from '@/lib/posts'
 
 // Normalize function (same as in extract-locations.ts)
 function normalizeLocation(value: string): string {
@@ -356,7 +358,7 @@ export default async function CombinedPage({ params }: { params: Promise<{ local
   }
 
   // Otherwise, try to get post
-  const post = await getPostBySlug(slug, postLocale)
+  const post = await getPostBySlug(slug, postLocale, { separateAttractionContacts: true })
 
   if (!post) {
     notFound()
@@ -462,7 +464,9 @@ export default async function CombinedPage({ params }: { params: Promise<{ local
 
       <main className="min-h-screen bg-background w-full">
         <Header locale={postLocale} />
-        <article className="pb-8 sm:pb-16 w-full">
+        {isAttraction(post.frontmatter) ? (
+          <AttractionArticle post={post} relatedPosts={relatedPosts} locale={postLocale} />
+        ) : <article className="pb-8 sm:pb-16 w-full">
           {/* Table of Contents - Mobile (Fixed) */}
           <TableOfContents items={post.tableOfContents} locale={postLocale} variant="mobile" />
 
@@ -653,7 +657,7 @@ export default async function CombinedPage({ params }: { params: Promise<{ local
               )}
             </div>
           </div>
-        </article>
+        </article>}
         <Footer locale={postLocale} />
       </main>
     </>

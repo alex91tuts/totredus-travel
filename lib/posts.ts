@@ -33,6 +33,11 @@ export interface Post {
   content: string
   htmlContent: string
   tableOfContents: TableOfContentsItem[]
+  attractionContacts?: string
+}
+
+export function isAttraction(frontmatter: PostFrontmatter): boolean {
+  return frontmatter.cat === 'atractie' || frontmatter.layout === 'travel-attraction'
 }
 
 // Helper function to normalize frontmatter from different formats
@@ -187,7 +192,11 @@ export function getAllPosts(locale: Locale): Post[] {
   return allPostsData
 }
 
-export async function getPostBySlug(slug: string, locale: Locale): Promise<Post | null> {
+export async function getPostBySlug(
+  slug: string,
+  locale: Locale,
+  { separateAttractionContacts = false } = {}
+): Promise<Post | null> {
   const localeDirectory = path.join(postsDirectory, locale)
 
   // Find file with matching slug (filename without extension) recursively
@@ -738,9 +747,17 @@ export async function getPostBySlug(slug: string, locale: Locale): Promise<Post 
     }
   )
 
+  let attractionContacts: string | undefined
+  const separateContacts = separateAttractionContacts && isAttraction(normalizedFrontmatter)
+
   // Now replace comment placeholders with actual HTML (after markdown conversion)
   includePlaceholders.forEach((includeName, placeholder) => {
     const includeHtml = generateIncludeHtml(includeName, normalizedFrontmatter, locale)
+    if (separateContacts && includeName === 'contacte-atractie.html' && htmlContent.includes(placeholder)) {
+      attractionContacts = includeHtml || undefined
+      htmlContent = htmlContent.split(placeholder).join('')
+      return
+    }
     // HTML comments are preserved by remark/rehype, replace them with actual HTML
     htmlContent = htmlContent.split(placeholder).join(includeHtml)
   })
@@ -835,6 +852,7 @@ export async function getPostBySlug(slug: string, locale: Locale): Promise<Post 
     content,
     htmlContent,
     tableOfContents,
+    attractionContacts,
   }
 }
 
