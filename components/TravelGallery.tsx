@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { mediaPath } from '@/lib/media'
 import type { Post } from '@/lib/posts'
 import type { Locale } from '@/lib/translations'
@@ -7,12 +8,21 @@ import TravelGalleryLightbox from './TravelGalleryLightbox'
 interface TravelGalleryProps {
   post: Post
   locale: Locale
+  children: ReactNode
 }
 
-export default function TravelGallery({ post, locale }: TravelGalleryProps) {
+export default function TravelGallery({ post, locale, children }: TravelGalleryProps) {
   const photos = getTravelPhotos(post)
+  if (photos.length < 2) return children
+
   for (const photo of photos) {
     if (photo.credit) photo.thumbnailSrc = mediaPath(photo.src, 480)
+    photo.alt = photo.alt.trim().replace(/;+$/, '')
   }
-  return photos.length > 1 ? <TravelGalleryLightbox photos={photos} locale={locale} /> : null
+
+  return (
+    <TravelGalleryLightbox photos={photos} locale={locale}>
+      {children}
+    </TravelGalleryLightbox>
+  )
 }

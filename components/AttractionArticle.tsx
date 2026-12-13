@@ -1,6 +1,7 @@
 import PhotoContribution from './PhotoContribution'
 import OutboundEvents from './OutboundEvents'
 import TravelGallery from './TravelGallery'
+import { GalleryCover, GalleryPreview } from './TravelGalleryLightbox'
 import { Save } from './SavedPlaces'
 import { mediaPath } from '@/lib/media'
 import { existsSync } from 'node:fs'
@@ -95,7 +96,7 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
     </nav>
   )
 
-  return (
+  const article = (
     <article className={styles.article} data-guide={guide || undefined}>
       <div className={styles.shell}>
         <div className={styles.trail}>
@@ -135,7 +136,9 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
           </div>
           {photo && (
             <div className={styles.photo}>
-              <Image src={mediaPath(photo, 960)} alt={headline} fill priority sizes="(max-width: 767px) 100vw, (max-width: 1280px) 54vw, 680px" />
+              <GalleryCover>
+                <Image src={mediaPath(photo, 960)} alt={headline} fill priority sizes="(max-width: 767px) 100vw, (max-width: 1280px) 54vw, 680px" />
+              </GalleryCover>
             </div>
           )}
         </header>
@@ -179,7 +182,7 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
 
           <div className={styles.readingColumn}>
             <div className={styles.prose} dangerouslySetInnerHTML={{ __html: post.htmlContent }} />
-            <TravelGallery post={post} locale={locale} />
+            <GalleryPreview />
             {process.env.NEXT_PUBLIC_OUTBOUND_COUNTS === '1' && (
               <OutboundEvents slug={frontmatter.slug} locale={locale}/>
             )}
@@ -225,4 +228,6 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
       </div>
     </article>
   )
+
+  return <TravelGallery post={post} locale={locale}>{article}</TravelGallery>
 }
