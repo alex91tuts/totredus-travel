@@ -67,6 +67,9 @@ export function renderHotel(attributes: ReadonlyMap<string, string>, slug: strin
   const id = attributes.get('id')?.trim()
   const maps = address ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${name}, ${address}`) : ''
   const label = ro ? `Vezi prețuri pe ${partnerName(href)}` : `Check prices on ${partnerName(href)}`
+  // Pozele partenerului (descărcate local în public/images/travel/<oras>/hoteluri), creditate și legate la oferta lui.
+  const photos = list(attributes.get('poze')).filter(src => /^\/images\/[\w/.-]+\.webp$/.test(src)).slice(0, 3)
+  const gallery = photos.length ? `<a class="tl-hotel-photos tl-photos-${photos.length}" href="${escapeHtml(href)}" target="_blank" rel="sponsored nofollow noopener" data-click-type="${clickType(href)}" data-post-slug="${escapeHtml(slug)}">${photos.map((src, index) => `<img src="${escapeHtml(src)}" width="1024" height="683" loading="lazy" decoding="async" alt="${escapeHtml(index === 0 ? name : `${name}, ${ro ? 'fotografia' : 'photo'} ${index + 1}`)}">`).join('')}<span class="tl-photo-credit">${ro ? 'Foto' : 'Photo'}: ${partnerName(href)}.com</span></a>` : ''
 
   return `<section class="tl-hotel"${id ? ` id="${escapeHtml(id)}"` : ''}>
   <div class="tl-hotel-head">
@@ -77,6 +80,7 @@ export function renderHotel(attributes: ReadonlyMap<string, string>, slug: strin
     </div>
     ${score ? `<p class="tl-hotel-score"><strong>${escapeHtml(score)}</strong><span>${ro ? 'nota pe Google' : 'Google rating'}${reviews ? `<br>${reviews.toLocaleString(ro ? 'ro-RO' : 'en-US')} ${ro ? 'recenzii' : 'reviews'}` : ''}</span></p>` : ''}
   </div>
+  ${gallery}
   ${attributes.get('pentru') ? `<p class="tl-hotel-for"><strong>${ro ? 'Pentru cine:' : 'Best for:'}</strong> ${inline(attributes.get('pentru')!)}</p>` : ''}
   ${pros.length || cons.length ? `<ul class="tl-hotel-points">${pros.map(item => `<li class="tl-plus">${inline(item)}</li>`).join('')}${cons.map(item => `<li class="tl-minus">${inline(item)}</li>`).join('')}</ul>` : ''}
   <div class="tl-hotel-actions">
@@ -84,6 +88,52 @@ export function renderHotel(attributes: ReadonlyMap<string, string>, slug: strin
     ${maps ? `<a class="tl-link" href="${escapeHtml(maps)}" target="_blank" rel="noopener">${escapeHtml(address!)}</a>` : ''}
   </div>
 </section>`
+}
+
+// Card pentru un bilet sau un tur de la un partener (Tiqets, GetYourGuide, Viator...).
+export function renderTour(attributes: ReadonlyMap<string, string>, slug: string, locale: Locale) {
+  const name = attributes.get('nume')?.trim()
+  const href = partnerUrl(attributes.get('link'))
+  if (!name || !href) return ''
+  const ro = locale === 'ro'
+  const photo = attributes.get('poza')?.trim()
+  const price = attributes.get('pret')?.trim()
+  const score = attributes.get('nota')?.trim()
+  const reviews = Number(attributes.get('recenzii'))
+  const duration = attributes.get('durata')?.trim()
+  const points = list(attributes.get('puncte')).slice(0, 3)
+  const partner = partnerName(href)
+  const meta = [
+    score ? `★ ${escapeHtml(score)}${reviews ? ` <span>(${reviews.toLocaleString(ro ? 'ro-RO' : 'en-US')})</span>` : ''}` : '',
+    duration ? escapeHtml(duration) : '',
+  ].filter(Boolean).join('<span aria-hidden="true"> · </span>')
+  const link = (inner: string, cls: string) => `<a class="${cls}" href="${escapeHtml(href)}" target="_blank" rel="sponsored nofollow noopener" data-click-type="${clickType(href)}" data-post-slug="${escapeHtml(slug)}">${inner}</a>`
+  return `<div class="tl-tour">
+  ${photo && /^\/images\/[\w/.-]+\.webp$/.test(photo) ? link(`<img src="${escapeHtml(photo)}" width="600" height="400" loading="lazy" decoding="async" alt="${escapeHtml(name)}"><span class="tl-photo-credit">${ro ? 'Foto' : 'Photo'}: ${partner}</span>`, 'tl-tour-photo') : ''}
+  <div class="tl-tour-body">
+    <p class="tl-tour-partner">${partner}</p>
+    <p class="tl-tour-name">${escapeHtml(name)}</p>
+    ${meta ? `<p class="tl-tour-meta">${meta}</p>` : ''}
+    ${points.length ? `<ul>${points.map(point => `<li>${inline(point)}</li>`).join('')}</ul>` : ''}
+    <div class="tl-tour-actions">${price ? `<p class="tl-tour-price">${ro ? 'de la' : 'from'} <strong>${escapeHtml(price)}</strong></p>` : ''}${link(ro ? `Vezi pe ${partner}` : `See on ${partner}`, 'tl-button')}</div>
+  </div>
+</div>`
+}
+
+// Widget Travelpayouts (Kiwi.com, campania 111) cu zborurile ieftine spre destinație.
+// Scriptul extern se încarcă abia când cititorul ajunge aproape de widget (components/LazyWidgets.tsx).
+export function renderFlights(attributes: ReadonlyMap<string, string>, locale: Locale) {
+  const to = attributes.get('la')?.trim()
+  const from = attributes.get('de')?.trim() || 'OTP'
+  if (!to || !/^[a-z_]+$/i.test(to) || !/^[A-Z]{3}$/.test(from)) return ''
+  const ro = locale === 'ro'
+  const params = new URLSearchParams({
+    currency: 'eur', trs: '616730', shmarker: '208457', powered_by: 'true', locale: ro ? 'ro' : 'en',
+    from_name: from, to_name: to, show_header: 'true', limit: '3', primary_color: 'FFB81C',
+    results_background_color: 'FFFFFF', form_background_color: 'FFFFFF', campaign_id: '111', promo_id: '4478',
+  })
+  const title = attributes.get('titlu')?.trim()
+  return `<div class="tl-flights">${title ? `<p class="tl-answer-title">${escapeHtml(title)}</p>` : ''}<div class="tl-flights-slot" data-widget-src="https://tpemd.com/content?${escapeHtml(params.toString())}"><p class="tl-flights-wait">${ro ? 'Se încarcă zborurile…' : 'Loading flights…'}</p></div></div>`
 }
 
 export function renderCta(attributes: ReadonlyMap<string, string>, slug: string, locale: Locale) {

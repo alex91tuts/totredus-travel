@@ -345,7 +345,8 @@
   .layoutWithoutSidebar { grid-template-columns: minmax(0, 48rem); }
   .readingColumn { grid-column: 1; grid-row: 1; max-width: 48rem; }
   .sidebar { grid-column: 2; grid-row: 1; }
-  .desktopContents { display: block; }
+  .sidebar { align-self: stretch; }
+  .desktopContents { display: block; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; }
   .mobileContents { display: none; }
   .relatedGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
@@ -365,7 +366,6 @@
   margin: 1.4rem 0 1.8rem;
   padding: 1.1rem 1.25rem;
   border: 1px solid var(--line);
-  border-inline-start: 4px solid var(--accent);
   border-radius: .9rem;
   background: var(--surface);
 }
@@ -430,16 +430,31 @@
 .prose :global(.tl-button) {
   display: inline-flex;
   align-items: center;
-  min-height: 2.75rem;
-  padding: .55rem 1.1rem;
-  border-radius: .7rem;
-  background: var(--action);
-  color: var(--action-text);
-  font-size: .92rem;
-  font-weight: 700;
+  justify-content: center;
+  gap: .5rem;
+  padding: .625rem 1.5rem;
+  border-radius: .75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  /* Același buton ca „Vezi preț” de pe totredus.ro (btn-pret, cerut de Alex). */
+  background: linear-gradient(135deg, #ffd814 0%, #ffb81c 55%, #ffa41c 100%);
+  color: #0f1111;
+  box-shadow: 0 2px 6px rgba(255, 164, 28, 0.35);
   text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
 }
-.prose :global(.tl-button:hover) { background: var(--action-hover); }
+@media (hover: hover) {
+  .prose :global(.tl-button) {
+    background: linear-gradient(135deg, #fff8dc 0%, #ffedc7 100%);
+    color: #b45309;
+    box-shadow: none;
+  }
+  .prose :global(.tl-button:hover) {
+    background: linear-gradient(135deg, #ffd814 0%, #ffb81c 55%, #ffa41c 100%);
+    color: #0f1111;
+    box-shadow: 0 4px 12px rgba(255, 164, 28, 0.45);
+  }
+}
 .prose :global(.tl-link) { color: var(--quiet); font-size: .84rem; }
 .prose :global(.tl-cta) {
   display: flex;
@@ -462,3 +477,61 @@
   .prose :global(.tl-button) { width: 100%; justify-content: center; }
 }
 .prose :global(.tl-nowrap) { white-space: nowrap; }
+.meta .pricesChecked { padding: .18rem .6rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink, inherit); font-weight: 600; }
+.prose :global(.tl-hotel-photos) {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: .35rem;
+  height: clamp(12rem, 34vw, 18rem);
+  margin: .9rem 0 .2rem;
+  overflow: hidden;
+  border-radius: .8rem;
+}
+.prose :global(.tl-hotel-photos img) { width: 100% !important; height: 100% !important; min-height: 0; margin: 0 !important; object-fit: cover; border-radius: 0; }
+.prose :global(.tl-hotel-photos img:first-child) { grid-row: 1 / 3; }
+.prose :global(.tl-photos-1) { grid-template-columns: 1fr; }
+.prose :global(.tl-photos-2) { grid-template-rows: 1fr; }
+.prose :global(.tl-photos-2 img:first-child) { grid-row: auto; }
+.prose :global(.tl-photo-credit) {
+  position: absolute;
+  right: .45rem;
+  bottom: .45rem;
+  padding: .1rem .45rem;
+  border-radius: .35rem;
+  background: rgba(0, 0, 0, .55);
+  color: #fff;
+  font-size: .68rem;
+  line-height: 1.5;
+}
+.prose :global(.tl-tour) {
+  display: grid;
+  grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+  gap: 1rem;
+  margin: 1rem 0;
+  padding: .8rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+}
+.prose :global(.tl-tour-photo) { position: relative; display: block; overflow: hidden; border-radius: .7rem; min-height: 9rem; }
+.prose :global(.tl-tour-photo img) { position: absolute; inset: 0; width: 100% !important; height: 100% !important; margin: 0 !important; object-fit: cover; }
+.prose :global(.tl-tour-body) { display: flex; flex-direction: column; gap: .3rem; min-width: 0; }
+.prose :global(.tl-tour-body p), .prose :global(.tl-tour-body ul) { margin: 0; }
+.prose :global(.tl-tour-partner) { color: var(--quiet); font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.prose :global(.tl-tour-name) { font-size: 1rem; font-weight: 700; line-height: 1.35; }
+.prose :global(.tl-tour-meta) { color: var(--quiet); font-size: .84rem; }
+.prose :global(.tl-tour-body ul) { padding-inline-start: 1.1rem; font-size: .88rem; }
+.prose :global(.tl-tour-actions) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; margin-top: auto; padding-top: .4rem; }
+.prose :global(.tl-tour-price) { font-size: .9rem; }
+.prose :global(.tl-tour-price strong) { font-size: 1.15rem; }
+.prose :global(.tl-flights) { margin: 1.4rem 0; }
+.prose :global(.tl-flights-slot) { min-height: 16rem; }
+.prose :global(.tl-flights-wait) { color: var(--quiet); font-size: .85rem; }
+@media (max-width: 520px) {
+  .prose :global(.tl-tour) { grid-template-columns: 1fr; }
+  .prose :global(.tl-tour-photo) { aspect-ratio: 16 / 9; min-height: 0; }
+  .prose :global(.tl-hotel-photos) { height: 13rem; }
+}
+.prose :global(.tl-hotel-photos img), .prose :global(.tl-tour-photo img) { object-fit: cover !important; max-height: none !important; }

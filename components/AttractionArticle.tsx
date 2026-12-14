@@ -1,3 +1,4 @@
+import LazyWidgets from './LazyWidgets'
 import PhotoContribution from './PhotoContribution'
 import OutboundEvents from './OutboundEvents'
 import TravelGallery from './TravelGallery'
@@ -77,6 +78,11 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
     ? getDisplayDate(frontmatter['date-modified'], locale)
     : undefined
   const showUpdate = updated && (!date || updated.iso > date.iso)
+  // Data la care au fost verificate prețurile din articol (frontmatter `preturi-verificate`).
+  // Rutina trimestrială „toplocuri-preturi” o actualizează după reverificare.
+  const pricesChecked = typeof frontmatter['preturi-verificate'] === 'string'
+    ? getDisplayDate(frontmatter['preturi-verificate'], locale)
+    : null
   const categories = Array.from(new Set([
     frontmatter['categorie-generata-1'],
     frontmatter['categorie-generata-2'],
@@ -123,12 +129,17 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
             </h1>
             {frontmatter.excerpt && <p className={styles.deck}>{frontmatter.excerpt}</p>}
 
-            {(frontmatter.author || date || showUpdate) && (
+            {(frontmatter.author || date || showUpdate || pricesChecked) && (
               <div className={styles.meta}>
                 {frontmatter.author && <span>{frontmatter.author}</span>}
                 {showUpdate ? (
                   <time dateTime={updated.iso}>{ro ? 'Actualizat la' : 'Updated'} {updated.label}</time>
                 ) : date && <time dateTime={date.iso}>{date.label}</time>}
+                {pricesChecked && (
+                  <span className={styles.pricesChecked}>
+                    {ro ? 'Prețuri verificate la' : 'Prices checked on'} <time dateTime={pricesChecked.iso}>{pricesChecked.label}</time>
+                  </span>
+                )}
               </div>
             )}
 
@@ -189,6 +200,7 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
           <div className={styles.readingColumn}>
             <div id={guide ? 'ghid' : undefined} className={styles.prose} dangerouslySetInnerHTML={{ __html: post.htmlContent }} />
             <GalleryPreview />
+            {post.htmlContent.includes('data-widget-src') && <LazyWidgets />}
             {process.env.NEXT_PUBLIC_OUTBOUND_COUNTS === '1' && (
               <OutboundEvents slug={frontmatter.slug} locale={locale}/>
             )}
