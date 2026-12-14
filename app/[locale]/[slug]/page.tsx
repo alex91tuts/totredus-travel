@@ -86,12 +86,11 @@ export default async function PostPage({ params }: PageProps) {
 
   const city = post.frontmatter.oras || post.frontmatter.city
   const relatedPosts = city ? getRelatedPostsByCity(city, post.frontmatter.slug, locale) : []
-  const [articleJsonLd, breadcrumbJsonLd] = postStructuredData(post, locale, slug)
+  const jsonLd = postStructuredData(post, locale, slug)
 
   return (
     <LanguageRouteProvider paths={getPostPaths(slug)}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: articleJsonLd }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: breadcrumbJsonLd }} />
+      {jsonLd.map((data, index) => <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: data }} />)}
 
       <main className="min-h-screen bg-background w-full">
         <Header locale={locale} />

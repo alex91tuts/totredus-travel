@@ -1,0 +1,846 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "6.5976 sec.",
+ "cost": 0.004,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12141711-7346-0293-0000-f162832a8e7b",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "6.1350 sec.",
+   "cost": 0.004,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "business_data",
+    "google",
+    "hotel_searches",
+    "live"
+   ],
+   "data": {
+    "api": "business_data",
+    "function": "hotel_searches",
+    "se": "google",
+    "keyword": "hotels in Trastevere Rome",
+    "location_name": "Italy",
+    "language_code": "en",
+    "check_in": "2027-04-15",
+    "check_out": "2027-04-18",
+    "currency": "EUR",
+    "adults": 2,
+    "se_type": "hotel_searches",
+    "device": "desktop",
+    "os": "windows"
+   },
+   "result": [
+    {
+     "keyword": "hotels in Trastevere Rome, Italy",
+     "location_code": 2380,
+     "language_code": "en",
+     "check_url": "https://www.google.it/travel/search?q=hotels+in+Trastevere+Rome%2c+Italy&hl=en&gl=IT&ap=KigKEgkKv2jQB5k4QBE4RGw3YwALwBISCX2zg42zkk1AEZ9XjgiMgjxAMAA&ts=CAESCAoCCAMKAggDGmwKThIiOiBob3RlbHMgaW4gVHJhc3RldmVyZSBSb21lLCBJdGFseRooChIJCr9o0AeZOEAROERsN2MAC8ASEgl9s4ONs5JNQBGfV44IjII8QBIaEhQKBwjrDxAEGA8SBwjrDxAEGBIYAzICEAAqCQoFOgNFVVIaAA",
+     "datetime": "2026-12-14 17:11:11 +00:00",
+     "items_count": 20,
+     "items": [
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChcIs-f8uvK4ydtEGgsvZy8xdGdkdzg2YhAB",
+       "title": "Hotel Ripa roma",
+       "stars": 4,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.882569,
+        "longitude": 12.4705025
+       },
+       "reviews": {
+        "value": 4,
+        "votes_count": 2907,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdPORYMnDwXajcPWbgmz0hnejhkiXk-FJZEU1YYs2BlXbtAp8vsR3BLMOW1q8QGcr8N---lnZjFl4MvPtAO0OgNvUw4E676VSS2Fbo9AS25SjvSqleZiC6x9RbLngil-wzVKRwAUPhQtN_0=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfnot7ngjGyaAVnwNmLg4bYktSv3nl-BA1D6oVoLMI7-05ht6IsxGaFF-qmKNQu4W9UAV3fl6jxUPFd3zItH0MjZfPheKv6tiYQaE0Z9fO5QOKQhMrab2bdFSKb8FUHcj7BcU_X0g=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfLYdK6vc2tmoTK8sx-ryZdCSKKZNfAg2zJAyzNXMQeOuJZKoBXwH2CHd9GfeLs8o-KD9iL7_OCEuzxwLl8pBt8tSKrImlxKTF-KZ2G5b6Leg1k_SyFr68-8v3ZakxuGO9YE1rQyA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1S1AOPA05HzOtrTQoouUSHbgErS_yy6Qd_31AH-f71SaW5pdDP5ErpNZNCyYHSLaswOvklmM4NaYp9MJhTYHjy86Lcv4ACAdAoOPB4vOiN_XrCK720iEX5ZEFj6z58fatKsfkTPm5oa6IE5kNwhsKECM0Gbyix4JAVeGtgMvyNTflnTapDMeY=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLc7KTYpnm2MzpmFlnmWRGs0dy8eIwb-plwad__085nyVaH1nS40Ow_WoV3O9tLm2yS4M8aTVgSeqGu2wEjyu83a-uJIXbaozN1-EVuhy-pioieVytH0bL_QkzCl6i0Zbvk5GYKzQUouSvY=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdqkDzQKrlg-Jo8DrVhK8cWmlaMe5ZGGqRC0vYOD6UMEjBL0o2_u8Lj0JK_A1eGalSvlWD8Isgv2Aj8sPo0nq2bJBbSaHQNRl1NMx1ATN0EBzCQYFOY-E8BfN2jHD_TTA3CCiwiEyy0yMcO=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfGx3x5pOn576FhFn7aNeHhINm1OgmCJJboLvM50F_erMg9QkNQCFV4r4IxIEG-UM_lI_6ZPBVoG-n2FAcVZWJ_wL1cp_BYEGLe4p8WcIbE09PWr2tazo7JMhfnu8O2DBGIxQcn=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW21Md-Eg-JxoPmq4NWjXHZs5zL71XouvG3UEw4ERI-j-b7rOuhFumIxuz65krgTLPdOnIZwGdsYKaJwZBeWLZ6qp1JEfFqeFtLrsD3nxmMJx_LCAKxewLhDaVcW8IAxy2Kk1PWaJqiQ1ebb1-7-tK3OrObHFOj-KztQnKBh2FlxzfFxUEDMl-pQBA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLefahnpzlGFLyLEV86WtZJ0PL2a_x-YusgTUsbMYrrxg1cP8YGkF9uaaUcwJ4y8Tbav7Ua5YYmi2f0Hczpdv-4WlNoOSMjl3GtVDGKuAnvaArBrFcoH7HXgae5fLAHQjiGzgwmXQg=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 188,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChkI7tW60sDoi7QRGg0vZy8xMXEyOXdqdmNtEAE",
+       "title": "Giuditta In Trastevere",
+       "stars": 4,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8898667,
+        "longitude": 12.473228599999999
+       },
+       "reviews": {
+        "value": 4.8,
+        "votes_count": 88,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRADkdmMlapyUy3f3UAlRvhJ4JiUTDdIWPpR7MAbg2sjawTiSEHVgeCTF-Q2BMVgBV6a8WD_KJlvSNKNtUoIxciikqcEDoGuQ3fNfZWfF_BT1aRGKs96F0E3UvusLIG8dMOjq8KcN1ONBe3m764TqqrOWCeV9gGxGble5DNSK0X-x0GYlRlyFAew=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAcUdtF91DgdYApZblMek5yg2eDGdG-jMpcxhUw4nA_5w_iAGislxkIUNbVyKkr-7QqamqbLBlWCt46d_xBAJoYnyHMwwgK9gBzyWMv8WeWlAqUwZORDzBO27WVQQ_6GPUHOoSqvaFch04ZN6vkG0uSmoo9x1dDbkORv24evDBdPi7qzeZenho8SA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcqYVefxFUXysgXQry_h7Dtiqr1STCw9UvnApjjpiNTkGYAMW3j3GRi59q-qW3oNo4jC__zYiqWvvZLFiGkrJGrksMvMbhmnvGioe9alCkxWH38RYNbjFZ5cn5YXqleugom8sdG=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcJU2BlwYbFk1zIqwzyV0V5hZZHQY5XUkEbEhxxvrpKxpMVuT8x5Gbrje3rcOlUf3txbH-eQ0cbjAVfl9V04nDoDfOM-ychql-6iyrXs-Qja-vI4-r8NnQCBV9BYufVv_3b0tiRcQ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdilhmbh_M4mpasfjbsAy3tN2-riVbWOLU188vceUCjuZl31YaXdvnZFADyF3lZf3WbmjeMWF_hvKePqF02NccoBi1zKQ0Dylv4zDQhH4ik4zO7ENBE2K8CuTt68CNJ9dF0PeiCDg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAC752PM-z3eEfYyKfgTh2045fp77sWevT-ENbEHwB6kjPHLwHAHEFlPLOyKp-Fhwt8FHpm4EJtJE_ofGimbLhWGb1rqQqAvxtSjEuCzyrhg18J2yTDSjmxwJiRVyfSnBRanI8l2v95AGlnjNoaFSmHkp-jTXyXfMqlzALfMWZirMsc5-ld40mTJ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfJ13_WeBEgUHBbNhJcBhNuFapBM4bPcdZvTPUnISqYAcrQJgOg_w_OhaDG0_C8cWqyO07pf3gJa9YJXWkiHR8MehLpWJgtCa_LpY_skF2CPqgo-rPjhfrxCt5K7HZ1pa1CChNv=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeOpgeW4VqL7HyCwDB1yrx_cArz-_Urno-IAX5JOfhhG2vmsjq0DuC6Pk9t0sP1o7ODaLDJA6Nf4nO91vB7yo--ZSDOV3RiGs7abook6rZOKok4O-W8xFS0o2mmzUoBqdrLKuE=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcf7_55_iFJD6vGTn-p1fXYfwU2ZjQwngytxslm-vw5TH278OP4SqaobrbHKQX741RRXFqIWuxs1U5H2p4ft76dSzfoc3hyOmxNAKsjpkk9tOe2uPu5lC0E_TRSfltx90xRvxzjww=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 187,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChkIvJ-x17Ge_PmmARoML2cvMTJoazgzczh0EAE",
+       "title": "Grand Hotel del Gianicolo",
+       "stars": 4,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8877625,
+        "longitude": 12.460811999999999
+       },
+       "reviews": {
+        "value": 4.2,
+        "votes_count": 1020,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdq9YodHaOjPbj2fClSXp7Fzf3zFISuNMxH7rJ84Lgp2m8ff40F31OUmdwNQIJE6B_w4wqOQR5nYRkWpeDuagYH4WGkwvCZ_lNP39-7OdEdobJD5ZLrwcdipk3fykzil8LzzeSO=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfD0LUIrNbDVfbc6JIRJTIezGH5VueOR5UBx1z3--gwVUJnm0C5xy2wh4DJ3XUg9oVb0S4J_gLdtYS5RiRbqBUiF6KqCl7UJ1JaMBXZmXfo-FKw7-ah3s2WJm2dR2qURJ4B2dusAA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcuzQo6MKGSC0AKxLR8FDQNN98gtqI2-knOKI-PUI-gfzHQOenwJVetktcrcD7ft6iVbddorvwWO7ctz6t-Bou6rX7qdx6d7fxYxmK7o8G-DVR57U5U5JgXK1YK90huxV3l9syZ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLe68OJ9MkBgEA6f8SRQSd7NTn1TCUJ8HDKrrpuvzzGifRVADOJq1AYFzXOVmzYaBVeuUaAk95kwOGWyOSLowoPFeslXayDaUYVsYkj1LbIHzwvbAD9GvkMQFkD6OllYIEdur_nX=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdWgmwqA51OB1kojudXwGE7dED4vcBahXKLsEm2spATJlzJsn8g554e4XibvUop1a0_vwtyu8sMC0Q32yA3WtNvcGofj-Lb65RLlnEq6ZCvKsshWhyghrpiN-VxAWUQn5iy0Xf34w=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLciUORu8UrrFYpfDXbmNdZpxuaQdTZPBtG9p09jogGq2m3wsxA-EDNUwXSfCTLk84hj0zmBC_gUDzEe0-5CAk6bWhhFR_5r3VlBwnGd1jcXLajI3NZ6iZM9wep2AKIrAwNLinU83g=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfzXoCA_-pbvFkmpODxKnTALDDkeKAGKLFP2QyJnnCfMB-Gdcs1KV4k_HB2-ifRgxmCS2SmV6_yVvTBkgjSQGJ2b-a6l30OPAGHQY9AvRtp0OPGHJppUNsBOYbebwMoQwNTGljN=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeBPwXNJ6wdstsq47bhlO4QcJtMUs67lQ5kRRqJ1gkGwUcwefCir-P_qf9SaCWDiU-hTOSpbVpQMkUnXnTlyiq3XPY6B9W7xJr0MzDHJ3Qz0mm2qSBG_vkhHQ275zbGPXhZZoCfCw=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcigdBK2ne01hfemyffDxle6nyX6Ih03xj5VAOsefdFg03HN1xzaf74d_o0qlmIXCiovBfGdnYiVr5sD2G6BOPn-HN3LFNMv3lLOXt576siRDX6hHnUF8Gl0L47QuR0mHyBe5hs=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 0,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChoI6cSO1ZqrwfSXARoNL2cvMTFweDl5MV80MxAB",
+       "title": "Trastevere Roma | UNA Esperienze",
+       "stars": 4,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8861212,
+        "longitude": 12.4692691
+       },
+       "reviews": {
+        "value": 4.5,
+        "votes_count": 703,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjj4hkcJgWnL8cxtYab4ZY7JSORkbP_zh0hxzPDPDITA8Rs3Y-tWk9ZiMUbv3cz6CxPqMRptwuK_GeTkbDO0dRHqRsd4DENGhNYdltUMtmk7jodNoXgOZ9tcHTAJEwrNM-ftDK60dG2Ywc=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjrDjJKB7MgPI-LVwd8OwYbc7RFGznEYeD1txbnxXYllmV1YtGqX26vpoWj2zZgayB9h49yzmNyeK1jU2hJVhxqkN6JdQl1QCRk540PJQ8-G5TVwjeAEYzX6j2ZB6d4RyZjmIbv=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRABFyaOTlw24jTE8rJ_8xwDUzFdIquAAvSq0PCeiilknGfQC7UoQyIRl-4FbCgq_3bKIP1-8Yeh5GwTNgovRC6QHi9rmsLX0AQbQ96Tnv3mY_VvTAYLlnZkAQaM7HJa4WiB-YHHfzStT76O8JQ4F3SjPkg0IQ7BBRfDSQQsEyUP5sbWUnSjyq9A=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjmeXUU9pdm-Q2nig6YYtqxL1FHCvRvImgrUEMDu6hV5aPoMkqPDxgJp1Ch1-h46WjXERX4F-HOyeJibZhb-AY-Uk0YmpDjUMHi-rdPmEGGrcn_8aZhGVVV4OpB2SkI6hrDsfRH5mCCrsg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgY9rXqV67C8tiOW1Z23QMIkQO_vpxNaUlJRPfM25-J_TFpPgCxwrHyCIEkZyBOP6P7YvSWf9Wlbf8ZMV-fEac-c1JII3C8Ecb2o0_lVXjn9M-kWLpdW19YYl8UjjnouVYUvMu3TjiByBPF=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRADCfO3qkWeeZKwO4wVNZw9JxjtVGM2p5on4pUHDesKCZa75LZDeYwjOvTwXol7MIUJ-gS7zTt56w0NR3FttVzE7-MbOnwws5q1CCFrkR_PKUJGW6zNdENWoTrn7AwL2qaFGakOa2aFpAoEcciurB2oRa45Ndj1sL9yN24b1ekL_PdvhJt20P83c=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAA2yt87HlbGGEj7bF44-VD3lzPieyvYJ7j_ZNKAH6GaAWEgTq6dHIzrbwRQhS9ZKEvGyNAlLBc1oYuGUhhyLunpB4sQRG8jDY4dC2saS3_G2mY99AfOg_xDrT-qLcrOTtCpZMHcxsTdibuHHUDfl1ZN8cV8WpYGcO2vApZyZhGR1xmWAdJj65z6=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRACUeCYZyYrxEaOH0LnTRUGJIAUR6IvTFbjS7jRqG-O1ASLmSM5_YhA7X4NdgMmXSHpN8PMCQZvVj0PiQJhR3qClDVjrtIoTJ47L8rYWN08tI7BdlUvb96uxViA3x8dWAn2e2wqu1tFQN_Vn4-TbFgOEEklUgW7ROFeTZXCgGLwVq1I2OvhkxL8=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAD9eEOf-UJDLbGKOSHvoYh0ZaNLShW-rziI8ZtWsUkogGqcVmDR1uHxmfXrmsK1ZLZ3yOvecG3SCUM4px9qO3BzRPkAJzkqpwYFEcxBKT5k9O7LiyEUd_ZI-02fsKg6rhY4MMtd_5027tWTtHu2Zv6le0iLOO5tKTos8YvNGYtFeB_HbJs_lhfN=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 347,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChcIjsq0scb-99k6GgsvZy8xdGRyNWZtbhAB",
+       "title": "The Guest House “Ursuline Institute of Mary Immaculate”",
+       "stars": 0,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8844065,
+        "longitude": 12.4679524
+       },
+       "reviews": {
+        "value": 4.6,
+        "votes_count": 83,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRADEWC3hz3XpHL9tBHrNhOdxGgwvrMGHW3eKdKh8-wXKa10fV4FA6I61oAHeshV1XChvqirWaiSIN4cbwowwyNUP_XJJLdTEYUoYNYEXQOna9OlhYLkt2RlO_Sth4bPfMlr1Ae6lmLsviPc5TDXVFLM9fWKza6D5VPu9H9u5-QKqpuEiVjN2CPwN=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WhklzXQazHm9vAYr_ndpIEQjLgeedUdqRUasmJrmQmYGE59Tr3WdxHqYOTs7G_-OBnOjgG7sT26OAMVO5iEGsLQxU4-akJAUoU4iDtBp8MQYNe8yCowlW6m1V442AyNzG4piiJ4Y-cBgXUM=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRADar9yEQecjtK7B7IegkL4swpFnjlbOHfDfVXlU6NdpE-ly-73h8arXHYMVJ7mXEQeQJ5DwXqaV-qwQk-3Ew776meZXXoTZH9G1SvM6R-RlIv51EbonoGTbACvfUq84--zflw9FTf__AvSmumHepY2QH3qEQPjmyR2LwW0tn8U3ypftYiD9mCSDYQ=s287-w287-h192-n-k-no-v1",
+        "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0UUvqRCnKehMq5phHwA62g&cb_client=search.estubs.grass&w=287&h=192&yaw=289.62363&pitch=-16.078182&thumbfov=100&scale=2",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAlCS4SmyaULpuP-5kShI9NrGoPpnVSP1iv9YU5kP4Ap_qpDU1tQHEujJQ6TzEe0a0Mb7xwfzKZ9EdTvgUOGq-hrUSZ5Yk1j66E27VsEzdcEPaj0_0-mOK_jNGuYbxFr6CS_HqsaEAS17AJGAry0XxgiJcN37nLLTNuDJwE1X11A-EWYzJL8xnRMg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgV3UIYzgnh-26nHolEECukjkGzhJGq3rwSSYhhqu5-40r3StB5EAExHXLemZ-5eOfDvKrMAAGHkcl4jJ_s7ajbb-9ukTmY3KAvnIEoi73yf1y4EfffqiWZoKTEeHw4kP0bw2copw=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgAXOsptBc7KHW2_Do6Xal_Xh3IcoVjQMWy3gYLmQpAUlcLhjvlVrDZv_HPdW9HboISVntiI_lUOFOzGJ8_iJa7t29BdpIp1KpUYVX48yfyftbQXBawYfdZKf7xaI2vEdXCIZlnYrB_xBc=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2p7xH2K9Ug5zibxxVZtsV6rCHWYl-vgNZuO3OCneN1kgSQ8sC02LCzWbBlINRqBV-eWoN23T5a1mlz4ePH7RttgwUkwjSBtI2x1jSeVLDJlTp1yZsS9eRkXIaGytCfJIUVA4=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_dOO6eZGEfeiL5LqcrwoGBF6SMOBRZ5WdhaCblzMZpELsVMcPxI0I2r9hKaB2h7Mn71EU8dU-EAmOS4SeeXzMuuynqXDkkxQlubDpZmebiKGMXO1UHelJa83IpAaZy-IRqTADjloZD-I-=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 0,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChkIpouh3_Xzja1mGg0vZy8xMWJ6czJ3dnQ3EAE",
+       "title": "Guest House Villa Matissa",
+       "stars": 3,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.883851199999995,
+        "longitude": 12.4684556
+       },
+       "reviews": {
+        "value": 4.9,
+        "votes_count": 92,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcW2AWnDo4zTpt1kmkLRYRXkGiyoAPajJ1Ij5df2rVzPkqBQ_Gajegh0MywxJZJw21qbudVJ2vNQDKoTN-sV1aXO1ikSdeiP6MvlOcz9yW2tloCNmxxVW1FJ8L3zUZHpV-BdB_cNg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdasu_SR70YB5IowFJ9AiO2ZtjTIv7EVIuXu3HNYdzsMylo6zaliZNRE1wxXzFQcji7gkdFOg52-jsR_uVt16B0qnVogKytYXyaqcjhjZb_BMXFhEtPZ5Rq-afQ9sTZUCUi2KHFdAuXI3w1=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLc9S7yKBX0I8HmkZXDl514SFb2HuNyyL3ag2m80Eq4bg5_mks-zAwpW9mI8laCM5XHdVWVEt6G2ezzkLLJmECGpla1rWqDZLURAWIwYe0phyAx0bjQShSXmaiFZKMQFgp_VTTBD=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLd7qLILCY56cefq3jKp8HgBfHI7ykgMLS7ZmHNE7zTuN7YjBxjsWzVwaEJxpP1cPEiO7xYgJ8zPpgU0k4nKNRCwYjGddm3I01K9MxHz2enfVbarLnCyhDpX70rVKj-DOofXxf3kHOf_eSL8=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRACRvWyLWEscbTaF8iewLM2d9FtIKK_-_j2MxQTn3vncB0ZA8FFGuEaVa8xCSRXYwkww4ziz083lNS1otGlVrn9pA2K5E9KI4cwDFGhbM9AcLOVb9EC-oVF2YLCcNvqGC8Opv3qk5yIPrfgpR_Zd7thqqu_Of8HKGX5lQf8uA3rB2adPAoEdiqo=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeVQgxpw0YzcOntGX6aUTxLO9tV4vQR_Tlerwm4gyhdr4iuOt0AfAN6pFNpOVhcsj_sgvFe8X2qii28JBi1IPCn2dY_i-VPqwlW60E9vjIgRm27wb0-doSYIzhUm96xb8f2TVBgFuFNc8U=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAqF_VEBdH-2OitOE5oSu1AtKKMNBxIvOKeQ1Zaue4UOX2MCdbsiuDRdtyEgz6ZO5LkfDlScjrzli3FCRXP5b_uEQF1k_uElIsE7YRkn8xuAg0xInctsnZpH1UntfYk-aDWvn8HR6pzFeb0C-ocim92SKSzn_VSRzvE_HVxVLLe4MOpiuu3ML55wA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcIiL_G0bunxwEUAxf4DJxEVLeekWvZaxXFwAGnLVFCI1yFlXLMQlnZvq7UHXtnL-mAuKb2EwLD0cs-wWbRu5wWg_Ab4iXBbt79RiOAseewmMTHkreEWQO2tzfWhSLvHnyPa9_i=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRADSXUo8J59BzFmcgTJPgAN8Cfjoc0FlpYZwWeSYzq4PIA7d3_ftsmpVb4lfurcXY2f9hknm0H67mdutzozhq6anOaiQF9ejBSUwx1T78EIJjbLI2vRJVHBNE5-65PcMHR1Lh2aABT8DPwYv6X8gky1wzSLyN7Do_N2orX4VTEQduS4rSUo1BPbT7A=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 0,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChkI9taRqq2ZwN88Gg0vZy8xMXQ2bG5fcXdjEAE",
+       "title": "Liberty Trastevere B&B",
+       "stars": 4,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.882487399999995,
+        "longitude": 12.468241299999999
+       },
+       "reviews": {
+        "value": 4.4,
+        "votes_count": 22,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WiWsKBYNgwYds768uJmPfB-Ylxv-7GayGohVuQuXjiitEe6OuAxj6mcj3KbN5gGruhkCNKKpNTIU4bv3_TqmZVeOUZVSve2WZEMCXoCkd17gupxMJBp2bp8OoDGjjGcCCxE6ZDENA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg0Sob1F0G_bkGLCIeEo4GotDYvRu6qUr7H8hAMxXJz4FZ_wyQhjVjBSbW_zjxwWalKakIfqjrgO7JOTlz0G9fUhqIV0qqqq9Y-wZ1vBAZ_NoycO1wQKMk-CPKdkVPkFXco0VzZMA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgElawjngRZGOxzLJg3URhGfWsrdISg5Yg7PRQ8JyhiO6chZPXex55yD5pcyIJvjHWo2zcqdH73kCVK7gkABxqeifjZ2Oy6hzt9LQ65IDmr7w3z49BCBhKBp-SB-_QB6jmq0d8=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJg5ibpMYXwj5fQ-n9LMYZMscMeAfupdgS40GKQYHM3UG3iP8SzuwI44RmPmq99J_QOFk-hE5spx_0WIZ_HSTVawsE0XLoIxHwTrbjC1aGu6wUmliXhwetx7ejnvI3ueOSztBY=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIHzcNoXp1FXn5umsIbucqsZZvwZOB_4ypJ6gOAMY60QW8N7vw6u20bRyC47Fmo2qlDu5ve_w8q41O63eT2Lu2xJZSysuhCQDDLttrt-eC4BVFwkyHYOh3cILkSc9hVUrAZYO7rA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_fO6cmyNpyHtHlCRfmRjXo0hvQMcd6i8ZisaYUZLde0-Wucjp5DulgKZZv7q8U6YLzUhQ0-IhXU4rEaMzasO814Dw1cDJOxxNqfpqhs9NKcKW0knCcXuQATen3d0rEG9P=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjt90lrOZ8sWo0XK9B4cxlVZqBiIh0t44dM2LDALy_tgx5-6XiTfwfIDlTH9-ByjZR4gQp-ifkftW7M-gYhVijShAPl2lc30G1sAfaQjP1Qk6AWDepNOjCapEHSbWrenEnNcoIr=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg85K7Ts0A7PuAGu5qzJRFkx5lYMckqVxFylUSLWzPs0xquSj0PWKAIUupaw_nPERp6p9_TptfqtkFATw-Ns06MH1cGVZ10q4oorBVU0lq_ugdQW2l1UrjshmWnzDf6iqtrNZ_B=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Whnwz9myrUrYuIr23M0jLf979LvQVhYRZDFuKv5MqH4SuVYnWG29yCubw7sCQekIEAw3GUwq86Ux4hxYpGxirFpq7hogTL1NZQLI3hnlql_EtXw2WKU01tVtoTEDNvjZ4tlNuQ0bw=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 141,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChoI9t-52OP9zdCCARoNL2cvMTF5Zzd5X21yNhAB",
+       "title": "4 Seasons Roma Trastevere",
+       "stars": 0,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.881850199999995,
+        "longitude": 12.46933
+       },
+       "reviews": {
+        "value": 4.9,
+        "votes_count": 14,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRACWm1bcL44276BsfgFCE7dyFsMlq3y7qS_-CeDKhepOsmc9lLdhVgGRUZyRV9FcLQLJAgSfmBBS-CJYaCz0NvAhv8RKQa8FeazG2S93hFCF3DIrlRyBNqOM4sZnTJtwPTPMonq9egrAcG9V34SMNEL4mddDsRpbko4-NlbXfjN1wByvwDXgnRn-=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAR-PsysOx5f4D7xjsUL8x8ftrUm8xsXPsHALLgRqjH-7-byxD8VG84309ILmuInHXxAM4wDzE8BR1V2nxUlyexAls3BF9pvf5mbG5eOz9t2tN6Z-JGh_v7I-nalzHlBVmwRGLu4Xad1xDvG7ewohrQ2nMLEkrrVUmMRqSpWsLpgcGlPKIJ9cej=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAA6Rq9iyD4AvltywkaWsQkHkpNhOIWcIVSlKkpGqnoMbPM_aG0txbCR8KLb09_qUEzWd0jvIY77Doi4iHtLWwTZxswRWFyLelfXAYKLUVE4tiGu0oUOcjPTb2iuWizTVmAQmRtGf-Y5VSeFiA3zHcB29qvKBr7qN2EVxGwfaI3EttOYu5X-ZkcX=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRADPivTMgMmhnq1DveDWP9KFNi8WnP4zl7Ydn9_HlSD5q2ROmg1DWJ3zvKmvqUyqWitNenZ1tH_CPmyOJlX_Au6L-ae5f851EgeHK48LB0Tn1GOHN7lI72uBtzqB0wyxlQAzMFv0LFdTRr6WsHGpgFQm_2h7Qxbj2J7YtyVazFrmZwOYCS1vZ9uK=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7RG0W6DvuFMpVKdK0rM4H6Zf7p9Vl3zPUY0pt7nEtkUgh6QN3MQSzr4B1yRJdJ2GKNPUuxxGx4JlVvAtGIAk_se6a2a28vXsJ7G7ZY9uQN3w36QMNiKfDM3NN-sfWbEk7G9PxFQfmQGs=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjPXWtdnzLf7KuHP2TXUPE0cdHCJBvaCiK24Fl6VUYjJfRRhOktZBMVhVHwo7ua6gM5tEQEk2BXcSEIv1JYFPSSDF9ysq-ul_wLJ7SBzqNacf2KxcYlnfSS4UmGJNSpVK9Pt--Mn5-9Nk4m=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WisrDqIrczhbz8pNZd2_EfyIuKHdobzSu8Qoc1y9aITOMxeRRb0c5RaybYGHD3kqHN9aZeQAnLcICUGsyeADDJJGPbkoxM6Qga38IlSrda24li38gaMV1k6wC6HmeKdOnHUtLr8B_0X-p8X=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjlz_e8pgbMdk6JXlx9LpimHaOnHqfjpUjOOU4HCNa-KvQLkqgZV2GKBHsk8Vc4A1YcdmphZpMf3RTmwh2uw58bPQNntKL7z2byHkt2qGHPkF7xor24w7pv-QwsA1Ut9wTHjzrfv8_lhqFV=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCtq2ZhbR32OJApf5EuIqmIUi0316w6vHU8ntujI5142J6aoG6faqE-zz3X2_i4Ho0JIyYIfREwli2gFjT4szwbBMMho4N5Jxir_YyekvIWulbnP90NmlDno2xh9cWrv92iW7BVsEfPWYy=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 144,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChoIs_GA3dq8w9XCARoNL2cvMTFjMXhxNms1MxAB",
+       "title": "Trastevere Gianicolo",
+       "stars": 3,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8861528,
+        "longitude": 12.4654773
+       },
+       "reviews": {
+        "value": 4.1,
+        "votes_count": 9,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfZrKiK6qXS5XEila14-h7Ua1oYQNYpNMvT3Bgt9dh5n1uMWoAzeortSADyF0z7JITLLMYuQsIRKb26vO99fCAFvylO8ZnYcSbVKOxezkwbyIr_hvJ2cHlp4mwcz4TmpivPBWGAcA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfqEwJAqMrRpR_zbYy_YXpx4iIs3IMwOpHp5Oae-TP13Bvr7_P00-i15bpCsEg_3PyrgU4L74C4M83wREHHrPd_mnOSZHBHz6FDogLwLQpWtdGhBDBi_CUUlvKdGOUrk07q9PAH=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdqdYxWM6SWNuQNkLnRqjsA0nQ5ALorpCPNai704n5kNsnnlrcrRuvZDyR9hnS242f2AMQtNRqQdEqDvsY15xRZ8L7Vv0-H2y0KxqFgdWGynnoPXqmX-y6N9Ei9eq6MacnCOJLumA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeL1TI_x8Pz3yW4E8WnOoDEJgTBfgDGicw0r1kaJMm3f1yBTOVIhUZwHlagSlr-d6ofOwCw4rUIYNxCBxi7TAedMEXFEZO6AHdfO-DZ3y0imqhzyhw_0ko-lmuh9LaQjh8rrS89yA=s287-w287-h192-n-k-no-v1",
+        "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TFCog86lVJ-rrfbef1ppxA&cb_client=search.estubs.grass&w=287&h=192&yaw=223.22937&pitch=0&thumbfov=100&scale=2",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfjJbo164mg6n9qCEgBYHONHUrdJXJ8A-l50HfdNSlURdLDhrQN7v2IGyFlGsxmf1h67T7d0TGl1lly-SAGIPN0pmbSEhh-rfGv9act41m5t4miOWReu3RHhKRhAg4POD9jpy8=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 0,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChoIltvq3uSbuJ_nARoNL2cvMTFyY2w4c3BsdhAB",
+       "title": "Bloom Hotel Roma",
+       "stars": 3,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8955583,
+        "longitude": 12.4580054
+       },
+       "reviews": {
+        "value": 4.6,
+        "votes_count": 374,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WhS89Q0aOF4chu5k2J0YEh6pSjK2iUxY7gN6vgcHSLmiIyuW7M1HKL3yw4AoGLJAPYg-CpQws7F6r2BuX6Fjubkb12C5rfkjB9Ed0MEVmnc13H-r2AQ-fNw26xuCxUuVDaOd38Ylw=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_zYLFmhyQa7w7pZr-G5q4UWFCfGDaz4DChEkDCWB1H_GGJLswYqVcTpl2QYlFeGksZCPDGiUnZ4QAIQEIDM9ThmJZGiLmAiIujRDxp8Imv91OqwO9dCs970L-VBJkz5SraKGSGg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Winsi6s3o5cx95L28YVWKKeZbojbkDMQOJ6AxPz_t1ZQlw0bYuySGrpFJ-HDOYUIElLftTaLlJX5HafCJ7Xatbnfy1sZCNUGCwqqCC4lM7UMV416REjO3UXxeyySd2GPaRxxYaH=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2Xz4BMN9WF3-2eQHULDpMFp-esS5ijtn3Mibd6ulA4oDYSbCruL-PXcoN8VJ7inMcnpr7GyWwysmsUyUXu63MnRzMUaheXrDW-6cAf_7O6yQqYMsjsNbSpcl8XL4KvotQJqWnyZXFBZvJmgGjXLYKbK8R9I4cZQmpUYJig24DVCfId1H0s5WHE=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Whgd35lYRVzB_s9nbKVq7yKbbHqpDeDYClR7A4Fiyxa4nUbvbfzYfh_9An8amEBwFdAu6sUVs5hF8itqOaTrE5KPOJK7bcR1N5yyz_a48IIXL9u4xxJojIPymvLUg-tdtyObRF8oA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3IFXjvgXngrLMkV8mRT7pkrEiCVUcHtbKmZoOjTuPQ1EGk548Tk3ci2SGKA_BUtU-_etKQOGuuW2Z26IQKHcjBP3RPDbGPTmCW8DEntq12kVZWUGRlyjb_Wbjnp23rUiZGSadnQvCoT9M38gw_x6Nbca2_HUTMxMMl9CQFRBCnxk9YOxiHbFFeYA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXDsVzlpoN19Qfdah0rnujqj23LvAMr_nl_807NBJtnPkP3c25fYJ6nErbb-5JEdWxuoiFOEzIB6UNW1GtaGtXnqeLNlly_dvIo5V3muVX9VPBaGsPJyhw_9kqs-xYOzEsBNa2=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0cbe0m2h2t--qdH_mxKkAuhtMHnGoxLOVxN4a1C4PIRTOB8IRDf901_4wnlLAnBf97a9ygoFKsuuwGjdu2mN_0wkYtZmTdTqB_m2NMipNLLBfLRGhafcCDW57AX5p3cdQgaxlc9A6CT2sIa7-Z0s_EK0C89bEZ4LQQaj9e9MiJuaD3PSKGnmOZuQ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6wUKf9SF3FnHNMTe8jaVOKPQM5cUYwmWrGnmCOzwJm1_ab0MuY-mDoZ_2vCmP8wQef-e6OXRqLVgg3udgT4JQIqBXCG_A4dBmMa28kVRGgTbdCZVkxwZdCc5472vrlHyn8ARn=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 194,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChkIiPOc68HCjrc_Gg0vZy8xMWtxcndfejFzEAE",
+       "title": "B&B Vatican Stories",
+       "stars": 0,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8996141,
+        "longitude": 12.4561525
+       },
+       "reviews": {
+        "value": 4.8,
+        "votes_count": 94,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLftCjI_Qd1UHymrNaQr99MNbQYSYSaANRGT71QBZq1TLTC_JUzsbd5rhEqU0Aa75yYYh-z2w9yReMXaygsveKbG0AR5sPLwg1-rV_Vl7k0SFpqDykFdsKlrA4sp9ydjIh5thpbj=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLePscoPSmYz-XRLQQ_qZJO3sG8yr8qoCjLiXUs2bqwYH5Tg9LfAA9Lq5H5MBaiwJe9r1gDrn6tw67mgLzsbOZuQR8ElpJzst-5qGZLv-srlFRERZHsckzEU6beHfZlnf8i-gM6f=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcpf9J9G515DxG9TjVzuOHwVb8qr0-3O8QmYJ3_8qexQR_OZyFV37Wlt7HMm3XUKjt7BOLkyzFqbWJYOv5o859g7ZziyDqOL9gkGfL_JoZ35Q9LGiFCyjJg91zgt4ejCo7CR1D2=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLetADlWJigxVp4Z41Wm9j_70W0ZkItuU2rQCU6qMTTPB3PvrhGm8olru4UeyyIQcWVXutNVMmaEcNSK_M2E6rjagCxQTjkH3JGbeX7kU9A45tIoYwnHKU4EQoNOjtdHPsx38ik2NQ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdeDzxF1KcjJXM1v0-7bj8yzcxahqP-kg9MCkmR4abdVfsc31a_rNR1QjuCjFK0ZTPW_IbiYrjOFZaUjuuHWXipGa6ZSlWrora_GIEqTSf_FGxu9fu5BRAgP3J1jOZP2R_s080p=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdU0BIBW6aMuItBjX1jr5Jj682akngsq2XH8AZTfyNn_TG2rI3Q6BID7ZCjEmDNrM2eIcOJdrAlYAw2ilDWCwXbbBqjT2H46iFVcvDfUZsHCwz4pyFJ76bHhrRRMUmpxanG1M0m=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcw0oFnRMZ6fNlzqUAu_VvrmPPUY6XCZeOPumw73U97_L7EKzt8ivikk7d33XB9AUwexc51Jix6wCr_nQnduef1v-IK5JJEeTTvcgqRTYfKXjunUzkh5o-qbz4hqZq_8thtKPQS=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLc_FaDLBeBGRQU8tWI03Rk6OF_uEyabByWqv1fHofkwKjjMMKyi25PejguMoiV6rvF1wVV8ICJ0p9kaalHmGlxLBKVWpfcbaGzCgEHlimR2cwGi2rw6nDWidiQZZhDE4qxakeIO=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLedTgq67iPfMvFk3W01YJWoxBzfFRlkPFPmFyAq6Wa49K9AxU_0Q8Ru8fwDoWRMXi73tOa8eugw3KDBnU5adBIPXfGnRB5AYCU3XdbbbKSZJqxzd3AKgHnSRD-kT6kpzz6b4Mwt=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 126,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChgIkLzk-vPT8-YYGgwvZy8xMWdfNnBjOGYQAQ",
+       "title": "Hotel Trastevere",
+       "stars": 3,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8878882,
+        "longitude": 12.4698005
+       },
+       "reviews": {
+        "value": 4.3,
+        "votes_count": 339,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLefXIeHOlzEj8lX6EIpCF2U4zdxd3KInkFxiRpKK4btkXtJzsNfJ5BAxdNeTEEtug0TNFWky-Ta_XkTeKDwzq21bmAUXdASOqCY9cX5L4v_hKnbJ2QDQz17mFXbX4bVS3utUv_j=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfTJX2Mbu3RSwuFPFM6BTSdR_zJiRIv8FSrPZIZXbH36u6yaVDLphk_ni97Kz1FJusfesvq_aRWqSXw6XDQ5peTrXTsynbK6XBkbSqK9on76fTRHBJEn4afcXHfD7bSfzFSvZok=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcfC_vTbdcJ1K_ZlQDJ8zctqJOrCWaT9RSmh5L8n3xS2B1G0RMTPuATKgfk6MUk-wic66GBLbAYtvB1gTsXdttCg-5KqgrUOHISFeqAbK68iEM3VadEnujINcqbSTnM9E8pNHw=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfJ13IU9fZlT2sC_YR1ar4yYNuLr-iPzttedv4U37eOi2ku1L5c5JlpS-M75drJ9KwE6tcrqMXwXk7S7UhzcDim96_nYMTOLY-aTkUcCQaZeiaO7HCM9oQ7A7mchSnaC6-PtQbg2Q=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdOVZ4xUNL_kJ9xhNRkQEBva8XPSu8sTs_W3EqMIjW08rgbqLTAw5_H12rW892aeyHbWXhswMuJ3wyJpDtfk4Sx9gnTIcMPO_QiFDoDMMhpY0u-_3XNXgIkS8-WHmNuBUTAZt5XJA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLecNU3WhcRhyyjVC9Uo3pKl5VLfU1OCO4iSnpzTkd08U1tAfTz3Fm0BRj3uPQhZkER2qTUFMyntlY5z2tUrPon0eDmh_O6d8pCNzkVcqcD-W38EjasmtVb65JmNjpAAZhttalDD0Q=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1J0I3er07AGzroyW8T3Uhz54V3A06aUrmx321GTYGDNFSL_wY0ENiIGmPjlSc36JXTRxMqff6kfWTLJLDpw1rwgB8DXyAqv80QO62Mw3gQMm0Dxn0vKNYExqPH1N-Yk24fFX5-pQ4hBmIM1XRixw655JlgU-OuL6a6oUBHZY3DhF5um1zyUCk0_Q=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLc9kEndfJh1ERb-uIAK-DHz25G5lsb73hRel6vnSPOXiJvmL88L147i9ya2iSjj806ZJWNpPpYJlEC2MUvfkKet4qLDreMRz8kuYD2uflDGq69RYVElZdHkIvJnJ-B4LCGp-36V=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLefa_MIMrdvJPY32fzWvElfVnJJ3smtyURHp7-y8dCUFdESAPwI4qIsfkpUTSttmG5C4fAh_S9syIDWADcCxhvaPkLeushn1PA3AY9PIS1Km_03_E6EljjSqaRyCLkCSnReOD1EkQ=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 190,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChgIwNS_gcajnPWCARoLL2cvMXRkdDMyNzcQAQ",
+       "title": "Hotel Carmel Trastevere",
+       "stars": 2,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8864595,
+        "longitude": 12.4679901
+       },
+       "reviews": {
+        "value": 3.8,
+        "votes_count": 250,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0uWHtneqEBtWjEBL_tk2rYByyXNJdgisFZ_bITfC-l-scjGm-1I8wiRtwYcGH00LHpYsUOkgVIl2FNoJqi-4JbM7N_SSfZ4cW0eKQoDwzaJKmXv6tOjyPlwYx9rmHJSnXF2XJcDL5xiits-PayHye6cNbZDefWylPiirGoRTYD7qmzTNPWP7Sa=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdTadu82-t7SYEiZlAeLztmIvif1JhiDt_jNGduymqKbl7pGOSm9b_z5ag3uaLSf40ANaEcwMbNtc4Ho0K38IpPs3X9-HB3rR2hC1D0bC-4tV9AVrqwVWZzu47Ab9EP0Xg1Ho6U=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeYaDr01O82lbIstk0KuA_mwJAODivK37C4vDhrSttdsUI9ToyDTwvJ4Iy64N8Ahtlzcen4mlIvLMc12ustWXhCHwBvGMEFP9VumpkiT9CUsVHhqEiP5VRSRpJPjri-6M2LavT1=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3GT794SWWwBR2WsSj5j0IeStflQFuVfjibDZstV1P_bJNwCzYuo0SdR3BgicgSYxRp7tYQyVvTVLzX0l2yctuqQkoRrIWD6Wu0zji0q9vUmiwEwTA9wZOj3uU6F9guR_RMKw6Q0MpfuxiN4NdmhjchlGvXahIc4M9BQxvdeoccRxl8=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2v7RykiA-npbSl1eh0BZJHl2to8SAnvHz8o87wjjdGgowmObdfIICoH-hOh6JhltnCjaY6rfrE8L2EoNdGm-B878k8lFRPFlSn1x0UYQWnxD_vLRl1v82VnoGhGKa7zRFznwt5mS-8FBJqTgl52gNwdoN6-FasbEEfTx_UUVidFgtl4qHVN5M=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLd9esKb6hbVUjs0O-OCqHlrc2Zm86rm47f91-bC-Mq9iZWdUlXe_Nbjnr5DyDQ1_59TukQQgVS8sSEP892cQ_aLh-13DB2BZOu_04PfELd4GNVmmQi29Tv88DEKZLAXyu4aXjrx=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfTEk7DYuX7X7i7m-HvAhYMxEPS0Aybu_go9iMY7Fg00SSTaC8NfNt_BprFjm46xmxPPwreCd2Y67bt3o94Og8eDA0QJ9fFPRfC3Q9mmhl09SfMa4gGMXmL-YgdkQ5JzNjTDa6O=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLenVkEfAOl5veSNKTMIkoc2k5nXGq2w5tYXPxpZPkyO0nXznrTk264ALXM_qRnCbLuAmVbBoiB0sTuQRdJP_J0NKKq_jwzhm0vQA3LP_mwGGJy65GnE8nSdgOjsNj2Mp3TZg0Od=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLePPbs8Kj0Z6TMU1WthE_wUxt9PtKVL23yDtTX004aHF9pjmDRbBDPQugIJnvRUp5VCsK7PXlia86k9Y-I796kNf0hJWxqadRmpDPLsktADW_2vU0_Fb7QA5kye_0VCKDfLeofU=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 136,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChcIlvG6t5TYot0YGgsvZy8xdGd2OHpibhAB",
+       "title": "La Residenza Dell'Angelo",
+       "stars": 4,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.9006051,
+        "longitude": 12.465947
+       },
+       "reviews": {
+        "value": 4.2,
+        "votes_count": 207,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcBfzFuczTGRK9zqYvxpV6fildtPx-tLn0M6nI35HmtH7-uNkLWILH8Io1dACsopEGNz6N6W1gYaOevmfwZiNDiA7f6tg1RPuKaRbP0uH3gQi_FKMH6R4_BYhidnx5AeUyaoLyn=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeO3wt3rBKrfvV60OZECUa_MrhlW_F6Ka9B8nK_UahJWmKkUe28IppwkRhOMjb8l9P0Bm6lZE0E9TmrLkLnYwt82cFocSTcmPT7Vwi_0McDZczoqbYpuKNEg_kgX6da7X2cyBvvTA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3KJZNJwj6LS98HrKAHsuTC7caNFJgZ0dWjmjkU9vVe4g3ts-RZJmYNiiwaL7f1CmQxwIqAUVxXj-67pbycJGb2-k5CjfIR-XoQEEouFE8C-huSz8NTsDn1Q9xhCcdgPbxHeJlYTkkTopTQAUCyZEfN6t3vVDgswU-0UOjiftEQKPEPQNQi-l0=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeRn4MeJ0ojyA2-1wFmC83gOlwQM9LvLvwRKyRz4fr66vQo4rukVJz00uYgPVzuIeWYYwzZart0vpsfffFRcIigl4apLz2oPHygk2lnqgurD5trBjOy0RbJVg80WeNzS2Fy_EYGDQ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3MmnWWSOmk0-7ALvY_CjvggE4aBZ-B0jSjRKyTuI9TMdGTJbk5RpyzffmKapwpVjGNYbL5tQPypY-eQZLaTsJAQW6AnRg9cVZDFNoXqTldNhQbVltMX4Q8ws4SofsOQsodnyZMrS6yFGd5CgBskwbP4GcRxCzDAde9Tz81f62Oqh7PVx7IZUU=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0kjB4QbjVyKIfwmwiRpCXHStfWckzs6B5zH-Fl-bDi_-pPdHrUnPvKXqF_OvhTjYt2fb_F5DqiLfw_tks7C4H7g6wEi2aw_guZKF8LaHCAofK6P5Assspi7f1JDtM9yA1IInKcfb3pKyiS7G2mOvkxNvo00dOLsdElW-TUEwYBje0UCfnJWep4=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2QtYp975__T4pR-CC022W9ncIycK8ix_xHRZbAJ0mu2bwQHJ8TmGRkrwludoulA9p9jHMKTDCFg4q4cc3fEhl6PrWi5As-vMDGkOe1pYWdTXSoq-6YDlc6l6TWOLuC0BADrQrHAT-QMbMAWy2kkTqwtEnr7AC15fodDIDlslFxLnPcT0f77EZiHw=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2J9wIraFK8JG_mmSZ2jVlXVHd3gCxWHW-Xjxc4bJlrD_Hl9fhH3uUCdKEJVCkB4tq-HAt4iO1Q5m2UYZzvNLoyH_S65ErwMg7ITYxFbzDUNJHfHdvKbHiZbQVXuHvG0R0HVD7eL_UsfDp1Q6rfbF1xb_7vgGKhFkI0CY9DSrktRQSebknXs7FmKQ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1wnLSvqZX9qBlBFJ92ioasyYLUGMuzTE5AI2wrjne4VdrtLRtdxZ-GI49NZtwmL_izJjPJqFlhv1hjJWAf1ttb2XMudproKrPPibFsBeN1nJDb6rPpA-Rdzm1FwotnHiSFkwJ2hZ4o0JRpCpxu9gpRW3IuFjGVIdDwY1t4MYci8fh4T3wg_2UBAQ=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 140,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChoIiabcsrPdhJb2ARoNL2cvMTF2MTNmMDhwcBAB",
+       "title": "Borgo Ripa Urban Travel",
+       "stars": 4,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8869203,
+        "longitude": 12.4783334
+       },
+       "reviews": {
+        "value": 4.3,
+        "votes_count": 385,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLe5T5lRGOtct68HewjlyaJcusu9036_5v9tg-c3MB39rmmwM_E4AkO9RHXib1ISMdzSMbYE1jMwDMHgyKsWsJ0nvYquUaAp6Ef1ItJ4UCCE6pcyHFEXEGeLpUg60VqZ40oPA7uk=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdbathQuwuWE4DbwfmeJlcLKuPi5uj-Tg1RuifG8akd3EPC56jBu-JmiloLPLYTDe9NrpH5UD6gYrVUm3l_Q6-dpSe4woEg8iiXWbNrPm1JBKHWsIuAzknsh5c9eLLhkM3wGw3R=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeI_S4RhWhFjkk_w0Wep-IaYxUhqok6-IMDs--xMC80l3twqnYeAwuzSMF37QGpLtw31CsNM9tFfAtnHOnr_FHc1po8-fBl8VtchagrRnDIwebeq5dg3ve83CeiModmvMgNCxBFYQ2qVwYG=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLf7rHBT_XaFfr3_Epvy1ndp5yDkOgM8WxCNiicUPjC0aPtLcuO63TOcEdQLBFJbiB_3AKJ9SazDihL9UIl_Rtx_OgZOLDICh3LsGt2-QDz8Gz7L4dPn3D8x5dttQF8Rf2uAaZ44KPE5VGTx=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdzt3Y_lMRk2-eZZJ_yOcMN1D7xD9b6DXRswOXqOE2M6AL_Kd0ZljhXENNxdtmIobJM8aAp4NGz1FT4nyDJBPbT7QckUza-u6qRRZohZlyK8xkCAhXex16z7iX54vNj_wiVkdD7=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdwLaiNX5YbHTVw2OCmk8ACDXKuVH8OLuZjhooo4yHrFMclQNTAVfbrIFSPi3meAylQgun-1fslp1K3hrOpfJEiK3lXH8vs7-O_3LDhEI4ozNmsRIsOh48KOhqc6eSW2Y4xYHjS3mPbhXM=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeEBBGbI0hT-mg1OtsHq9ilWhtyrOWzbbKfwT7uGxxKcBGOPMTil4FjhFoeS1zAW5XZDGSrXdx3HJfegNbCVQCheDNTDsfx5gwdMzjUVIqhuP_3Dy0c7naRGqgtFfmObMqnstVC1s8dH1_Y=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcfA2SNaIVKrbK8lD9I-W-D2iF3OSILjNmNXxvKzFdJFqVFIdPhSbRcB8wDler1nqRFBPuxISi9lfeuXu0IHYwKCNPftqZF3QFjIANvBzj04FZ-EVLTAYcXVQ21LNO8vwTsYxoNMyhhtfg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLds2qdE4XMljwau56XamTqFf9pcAyt0Hkvoj7CvkDYoFOGKndqvpZQsZ7SrbWeowO2Z0J-T8IZTcSka1iEtec8SaqeS_FgU4kKw-ptaCPJMNe5DwqazKPtRsTaDE2QVXN8OxM8SxeJMihyB=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 171,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChoIwc7Z_f77-vmzARoNL2cvMTFmNHd2M21ydxAB",
+       "title": "Hotel Parrasio",
+       "stars": 3,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8894652,
+        "longitude": 12.4657231
+       },
+       "reviews": {
+        "value": 3.9,
+        "votes_count": 219,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WiIn4s2oH5HbQqjpSppN7Auohy8tV-bblIyvI53aVM3GEoapOdQbzrOSt0oSwh7COGXXzlnaiy5JJK9QZOzMYPSUf-bzXKx6tfSJGgIFdIXC_EB3o84Wg3d2sECHWHFldXM8bBZ4XH5cgWZ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Whjc78eE37zW4hDRDOGrlfL4lTOtWb4xrSN5XkSksiPqu6fPn-ura7-F_vw0SIKFA9VgJ1cTA47q3FtWOo67q6RcMeQ2_QrdkM9F8lwdxkyPAfGi1ddyQa9JZLq9dRDFcXnMPWbBPoPOZo=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAA8KY3JjhU9LyL_ODMgmwEUIuXM3imdGpFao3DwJ-WfdBSAkUnL2AOwZ1dMKUJnqVlULHPOb6J1ykGxymBAkvRrjJxdjFFZbmN7Dhv3DjWHacYhXAo2jmtlUIHHxmSaomIfuaCBumMsibpkcfuWXMc1MS8F1WdPjH55If2twMMx65Cmg_160APISQ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAC8A_YVfNEn-IbaCS1Opxy2p9FMcxxm3LuNaFh_cXztLVnZntW6BkVIyuZdHftG5aCgCzSEk7M7QaNy9DqK_1pmnArfh3KUUBnTW-z21-WxXHSzPQ6cwQKTF5NGPbgIfe7gEJA4KtbboCu6vSk9NOmOEH5xpAxirG-gj7ViJLgHJ_XDUOhItqRe=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WiLD3cDEocWA-TjCN963FH9S3fVaxyoB2U0Kn_-KXFgUH6pjfsh5HDQ07IYXJuuHWBw82bvzrvm5VpcGi3gut0I7K_YMPit2M8WCU3rqdPCMNlm2zhRX1J14ay_4EDmwb41QK5V4a4yEiM=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRACBn-IP1fx7mGGxTj9YGxK1lre-MXokAe1QLw-vzt6SqIqC9OAbDi-PpM7kIxFeBpApEPVld47J4SXFGFD2-QfbPyyTnBHdEgmVj5rqauzPfIM9hf6abhCw-7NDhsCES3JH5boHYbvzFyNYXgSPurRe4fk8hmANGGBqTCM07Nd3PJHaxcga3_9EUQ=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AJKnRAANsGfFvkW899iHgRHIO2NhWVyaBu-2tqrUNpUiBDJbBGJKaW-oda3f_xjm4ml8iMwIvbL_XapSKOX-S15WZrHWtOhKsouKhrw_AjpfYapaxvDcJzZWmo5qGxBPpJYwHsa1n9I1-IHFfUZ_Y3QtbX_7c3ZIR7DhHRYa3jBt0kJ27fK4QwmzUhws=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTkCXlmJgEXHL7Ef4UWGMGwNyoEVyPRU1l6puWfGpKrZUFoEU-YAv2kkgGetp2S5-OzjJKYS1P3dJjWU5RobRrEtDhUBtW6qcadMnGEroqBf3M460j6_cxOxUuW-hTSVKMxQVj6neiLelj=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgnBOmObpLkFTfswh84x2wz1gSh3dl18bdU5MSFJyCn__hPiJDaTysBBKLuQ_GNIUtmeekaYFrbzmNreAMrg_RC4U7w3ZhsY0H35dtu-qRjS8GvjipsTTxGuiMdzgu-4f0QXhSqhdsx-6Qz=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 191,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChoI4Oidv8jVrsGyARoNL2cvMTFoeW44bXYzMRAB",
+       "title": "Santini House",
+       "stars": 0,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.886972899999996,
+        "longitude": 12.468736400000001
+       },
+       "reviews": {
+        "value": 3,
+        "votes_count": 7,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeuCHoh0NmD4xT-Txt6XcDoJ0sForB5M8-4dyoqSTxy5kYqb9yWfslD0aR8YVyeM_R3qybh2pSiGvXYH2iRzgSpiOsfbRsu1iE-BHb4wQIfW-nL3fH1LaTERRhxP7M6_RAXMRyD=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfjYso5_8hSzBo6oWe3Yc3wN3E0s52OKIDtc_Lj-FasQPH-zEjh4ZVfqmcMEtR4vQj52Sn2G9tRW-mTBAD_rbXNXAJuv2EM247Vf7d1yZPf5dTQWwuR4DPSR21z_4Fl_8HTLF3x=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeZPiAUSZgdJchFHhLOyNIkVy20gA2BSPkBv0tIchGTaE03otOUE0cTwKudk5pb6rd6isIUU9B2qPKtMzUATjYoqUmUx0m8FhGf8s4lTQnD9zrdgc4F6WgjV44YbS73lFBWELxXB5aCgMA=s287-w287-h192-n-k-no-v1",
+        "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_uApSLk4ZY-5Vxs1T10CFQ&cb_client=search.estubs.grass&w=287&h=192&yaw=181.21193&pitch=0&thumbfov=100&scale=2",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdjmS1ur0o8GLxg1f7zlzWAOGNx3zI-MGbjv71HKCwEM3x1dYQ-tUxHlxQhDwEgpZ792sW-JcJavRoDOphsk9wFeYc5p_MfXw-CyrzvGdpC8h2XBh_0vykjVi4WiQmZ7UXrmFA=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 0,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChoIpZzpybnjz97uARoNL2cvMTFmX3FqMnk5axAB",
+       "title": "Reginella Suites",
+       "stars": 4,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.8936535,
+        "longitude": 12.477475199999999
+       },
+       "reviews": {
+        "value": 4.3,
+        "votes_count": 67,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Whcrjs0brJBFKqaLb5JTJY984otTN6Rs2Gr_xV1icxbuasW3T8A3eFWnhV2q-l9QhzpRBdV7Y0-NB5l0nANyaD_X5dpGW0KpQyGeIesRcudxd7L1Z5qTHpS22tCoZZOrdAUEh3O=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wje7VDa2CpQuoMeqa30df3AImQMrx3mGpPWqmQW5jDkmhIio1DigBiaStu_jMO5wKsNFRIRsvRb4i29OfNF9yf_2vuZDRQNiV6xZLMxG2tw3iopUcA2fAmdDWjtbnTTAHaN73g_=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYFX7kaptlH8SsWXFZbbrexKVzWICjIrCY5aHr_rhtjR6J0iJl9VpcK_t6cR9Kfpc3FLFZwi2TZgXWU8_JHaJPWq4lMZ7iFcckIeUs31JM1FFkitA91df6EhyWgbeZYHF3WbhaOA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgAvZBMsz1OwPFG3Q2Qvz0n59S9efI2wZQoI0aYyJrfcwBDEEpB3fGAZhnaDLs6prcI3oOhu_7Uhd3vJgUknN9YzHJnndwoO6zHdw0vhhqoSoacCjc11LTyn2t-T_kV0nb8fTZh=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiSfLgGwA9svcM6aCOLODwoUf-H4mTJ9V4xi_fLBGm1jqxSrX3MbpgsGkgyNEUvIo0zsEiEc5r-0UbE9U9hSqlMyIhbzhAR7jXRD6kGmasZoF_P82Ns4uNSFfzTySWTnrGECVU=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNUNYzCVs0V7iGhVtGYVEM1eMAGesWlrZ-_E5nXt2R0R386CUDPbDtkoy2KO3cKUSPaQtI8aIsieCHWhaQuErS38PCofr6CVnax6HjUV__raj-xPXQIG_qKu_zAyXhWStdNA_M=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIe1kSstIKWCsYyfXokE_K5H9amSFhyEK9W1UG1TbAe7RqELitZOs7PxyYdrhmeIeY7GnNFE5zDiM-pqwHqgEhEHtuzjqZENCgrV8Dvrtj9afjLhK4xNK1w0G1eho9aqJ0Q0zf=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgwIddEV2Oi785YTx24Eg9JBl7lF9cRzhJJhSIorCieZ_t38P_vxV7cWn9btgsN7g0zyaUUWR-A8DW7vCYp-Fee81Kq31R3UG5aN8O1lhn3CSJfzK30sxXlS90pJ7kn2YktPsTj=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSDt_b65lQqwu7eypW3UglXksTVk9yvfSAIxWFmfs3hqAstb-5D_ikOO9BNqXHVuP1vzChpU5lp848klizPhu5pAYGKD-sbtdI4T-Lh_ct9lchFgl_aVLnZ6dvZLpkYuHp-Q_dRg=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 127,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChkQ2_D16-qNwdkiGg0vZy8xMW5odzc4aDVqEAI",
+       "title": "La Casetta Monteverde",
+       "stars": 0,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.88179016113281,
+        "longitude": 12.463567733764648
+       },
+       "reviews": {
+        "value": 4.65,
+        "votes_count": 33,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0iCo4tz44WC1_hruD6KExiUaNL1ebC0f83JEqlxFAXIu3JE939b9ojg1o6_-2mIj3OOVE_pm3Jot38mqHeDwgJsBrLZtRC0MPkgSwvUPd71UBf-cRjeru_ktBWUisUGghlbJjEVFVQEC65ghfCPFp18QyEVFnET9_HmtMOJ8uLdabLvLOWAIg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0nmfe7BRlUGmG2UejdWPZhhM7rXO1wxL4W4n3AyjxTWIKYiE0XHLJuTAHPl01bO7XZxVVvt5kEmYPi_Lp60uJeIIbaJm05YGv6nfiguxg_onIilunCNBkPnVui47YQjuDR8vN2V9s7MDOKOfGTk4sS540oa-QF_Ehgto2ZxgAuFqa2z44Jaw5mNg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2Zr5UFxSSqPKLHGc9M6FDchEUkENmvl4HnJXKjZQajP5RJ9eyF6fM4S6vr7B1lB4soYPNxrlYe5b4SKWijgf10I-wR015NE6MrEO30kRAF-7LmjDmrsffMdOkNVzHck-FBrGdGk1OqgaZ15SgSqDCoRgIKSuadV1paSw9u9EiaGQnjbrND_4U6=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW15QUUFfrRUaeU6GufM04lTYeKdSsR0izkyTr2IDlZv5_EK5457NcKKrKKiNixiCDfZii1qFUsK-FEAvWQmBHjaI61aOKp7meOtOrZ8iP4jtRIW4eGSSQpW6TsU_S-8gP10hAj_uLz8JzAP0Ohp_1ubVIRr1PmbSW0GSE2DZiCVWmuV6yVE2hCs=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW14hYa2uCdvbGbz3TgYAEJ-dHAshjBbuuZn0I1BndLYIZinZ7Gfnq4Y61_k3q65VNmh5JgLQytWXEON5pcVId0AQ35Jr8mQ_oXhddPMGv2bvmkIm8_c5Ncuz274W7KuYC_20VgKWaetD8ammmF06FnHsVGkwE-A8mjg0y3LHHvAFo8S_27U7qnw_g=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1F_zQ-bZTnx99cfGcMln0UBIUMtEmu0rqBrvy7RKIRSpE1PsDoM00upPzvlljWDdeHHOisSI_u0y0x9Oob9BB05NrN68T6sqBkybTjugiYBVxB0rMm7SZgXIje1xg1x-MUNYO40W_RRPcsHNhyaMwfveY3n_oabOpr8Jvh60YLn1CBANCcGybGvA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2uha9C26M0szPGFD5zUzRZxepDMuyahkG7ypuUakr1iYbA5THbsFiYXbLWcmMLLmNqlWKZYqfIjuMgoWlkWPYLSfn7hh3YCdKM77f5OYfxDhPwdadrV97kdoK2o2yCYCoCmQ_BR0_llmJb1jfSOfbbP_73kGMl1MTKxUtFTlEg4utBaBjzlnRn=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW17BTRU5_CMbiePtGdP3chejv3BWVM1J7NGbngQjit3AUxiW3rlw8OKwMtBwA8t0mqHVveEPAD5PxTW_4A3SCq3AGXDq-M-qGN5qwMznsrs1rWlOOzJ_gd4vAz2ZidX-JdhBCBVM4v5dJ3obw5Gy702nup6rIxmEqx95aQx5dJTb8UIgT0041A=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0WOG5E472F75fCBmoS7vVruzFZI3coWnQx_p19-AHCcMVEz8EJa29e3-wLBMdIPUCNp58FYvhIe0m3fD34BCSs2wAByrO1PEYDbggPLQIbTYqfdP0z9pCOjE3z-9nfYCi4Nf-bOEMaRPkYUyGYdTPrAZq-N-9oMS4SzRNQWmypP3Ky5VtYXBzvfA=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 134,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      },
+      {
+       "type": "hotel_search_item",
+       "hotel_identifier": "ChoQi9mC-sDd9vCNARoNL2cvMTF4ZnN5cHE2eRAC",
+       "title": "On the rooftops of Rome 2",
+       "stars": 0,
+       "is_paid": false,
+       "location": {
+        "latitude": 41.89057540893555,
+        "longitude": 12.468803405761719
+       },
+       "reviews": {
+        "value": 4.2,
+        "votes_count": 10,
+        "mentions": null,
+        "rating_distribution": null,
+        "other_sites_reviews": null
+       },
+       "overview_images": [
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3bEqoYOir4959vaRBeWj50CPDPrTG-NDPKZQlDe0WuX8qNJYd6k7funYhnZbkF4Q21a2knQ6c-sb4of3YPPmhnXAPNCc-KKI4h3K_CJjej30B3h7rZDaDv0a9hEgbgkYlzaV5hB1_60SjApRFNlxs-7_u7aE-v7x1hc7l5U1lgZhprA01Lvu1AtA=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1LtaEMQn_akWKnLwHY-na05XZ9FmtODmFsCDK3ZHEIz6j9MDlM4N2m2yDoyTEW6GGf74W4Nhw4dV3kyof3HC2FheW7_Ifqml2BqkUsATmJkWCVTVAY5cGr2i_1CpDzBMYiIK-1Bw9NtLhPdieA7H62XrF6lCw2y4WQRnlcutujhZKhW40oTH2l=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3atZUqSbCIuekMBqCAWmdMDMHf8zGqDMm4pC_n1BgQkpQkQrqFs8q-B2t3m0ifv13URWN1zgjoyJjJpMAUKfn2sqpS1lHD5eVc0ut14DEm1OMWJ8mx-QZe89j25JO5U6kIZHyOlhaF5HduxFlF53M9J51hNN-SeapnyGHHQCUmtGSvuEe5GyI54Q=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0UmmeeMfLIxL8heeLvmMhsSGw0c-sSsfphi7XbebTGnCzDmeX2kWoF62GEKs5wA8_mUjmMRYc_vWbwtnoocuUPIauS76hCg7hfCat3t3kasn9DNh3L6mWNdOTSkRF_vIz_IvqjZJ55czt0N-Pt2HQWGEo8fa26gZw_hse_tAHHX7rzvpaG417Omg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2SOcXdtzhad8_MS2TIlj19ngQSYSP50T_ub11dvGE_8GOPO6Zn-nKMcgvf8UAgsAWANPxre4EV12RvnGTl-69udBGX3KhQvD53DnvYdHtCzPSiCdYtcr3dEr6I0Jq_xyY8ydalCVZlpXYwv81Oj4Cgm1mTtnQHVnHQ4eZfiCy9i9FHEqC-c3F6=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0pN_YGtyQdF2SxLJvstvpvGLlY0tlTvx0VBKZTNVP1VqWegnSW8k9ut3UaGcmWzVNaI1i7JDXGZjZgfmujmqlwJI6ZfHo_iWuWCgeraKLsiq7jmYBgo0yiLCLF1JAGUxFj7q5kdN1WPGI8uH63FteOkEjqMzDiLj4EvAo-ipkFJYCHoMb32H9LDg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0gDBNNuYx6WmtXReCnz6uXg4GLmx7LSlnuWjpD8I2VB0sf4QNEsmat_URdRbVPLej4NBcdzIpoDha2CQxjcZTyGmtZ8r6lucCHJdCmeFY76UVSEqNV-PkenP0LYjzTrx5XMB0fMwQMcAcO-w0t5RhkP20Yti9zx_Q0EZ_sJYiymwc60dinrD4=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0kN_7FTkG3UpznSRxqYFqaTT1BVSesl6_dWBIMdV6IaVWrdD14EaYAYI92867QOdEgfBadXZhNVw6V41d25ENNzhPaPxNVFpvUTknBptFL-t-Ivlw4rNdYFQTQ8z1g1Zag1YyqerUiEXiAkAKsP5OBy6ZX2Nbte4DOLS7q86Uzbk0aZPH_qAfdCg=s287-w287-h192-n-k-no-v1",
+        "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0FoIjepFX0gqRr43J2c-V35Msu2mAbBTVk4x6z63OF-4U6r__VVJoKJe432Lc6hNRbu1co9mMFYxkW_qNx7aVL43mEn23mr3c2NPV7o3MBps3qa_XjYgb_pMizDG6MgcU8q4p7dszm8AFiWVbmrdJd5LWOfd5Y_dcRo8dC-2MxLpG-utga5Zms=s287-w287-h192-n-k-no-v1"
+       ],
+       "prices": {
+        "price": 136,
+        "price_without_discount": null,
+        "currency": "EUR",
+        "discount_text": null,
+        "check_in": "2027-04-15 00:00:00 +00:00",
+        "check_out": "2027-04-18 00:00:00 +00:00",
+        "visitors": 2,
+        "items": null,
+        "prices_by_dates": null
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

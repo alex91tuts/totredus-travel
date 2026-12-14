@@ -1,0 +1,13 @@
+{
+ "Eccelso Hotel Rome": [
+  {
+   "nume": "Eccelso Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 294,
+   "pret_noapte": 178,
+   "lat": 41.906738,
+   "lng": 12.459097100000001
+  }
+ ]
+}

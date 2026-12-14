@@ -11,6 +11,7 @@ import { normalizeRenderedArtifacts } from './normalize-rendered'
 import { mediaPath } from './media'
 import { cities, countries } from './generated/locations'
 import { includeAttributes, renderAccommodation, renderTickets } from './legacy-includes'
+import { renderAnswer, renderCta, renderDisclosure, renderHotel } from './commercial-includes'
 import { escapeHtml, linkKey, normalizeLegacyHref, normalizeLegacyLinks, webUrl } from './legacy-links'
 import { type Locale } from './translations'
 
@@ -382,6 +383,18 @@ export async function getPostBySlug(
 
       case 'bilete.html':
         return renderTickets(frontmatter.website, locale, existingLinks)
+
+      case 'raspuns.html':
+        return renderAnswer(includeAttributes(args), locale)
+
+      case 'hotel.html':
+        return renderHotel(includeAttributes(args), slug, locale)
+
+      case 'cta.html':
+        return renderCta(includeAttributes(args), slug, locale)
+
+      case 'afiliere.html':
+        return renderDisclosure(locale)
 
       case 'cta-cazare.html':
         return renderAccommodation(includeAttributes(args), slug, locale, existingLinks)

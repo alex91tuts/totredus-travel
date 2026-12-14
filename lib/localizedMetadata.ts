@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { faqFromMarkdown } from './commercial-includes'
 import type { Post } from './posts'
 import { getTranslations, type Locale } from './translations'
 import { absoluteUrl, localizedPath, SITE_NAME, type LocalizedPaths } from './localizedPaths'
@@ -146,5 +147,16 @@ export function postStructuredData(post: Post, locale: Locale, slug: string) {
     ],
   }
 
-  return [article, breadcrumbs].map(data => JSON.stringify(data).replace(/</g, '\\u003c'))
+  const questions = faqFromMarkdown(post.content)
+  const faq = questions.length >= 2 ? {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: questions.map(({ question, answer }) => ({
+      '@type': 'Question',
+      name: question,
+      acceptedAnswer: { '@type': 'Answer', text: answer },
+    })),
+  } : undefined
+
+  return [article, breadcrumbs, faq].filter(Boolean).map(data => JSON.stringify(data).replace(/</g, '\\u003c'))
 }

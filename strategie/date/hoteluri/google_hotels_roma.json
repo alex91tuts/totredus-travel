@@ -1,0 +1,1499 @@
+{
+ "centro": [],
+ "monti": [
+  {
+   "name": "Hotel Giglio Dell'Opera",
+   "stars": 3,
+   "rating": 3.1,
+   "votes": 1673,
+   "pret3n": 104,
+   "lat": 41.900157899999996,
+   "lng": 12.4983682,
+   "id": "ChgIhMvn95mzy7aDARoLL2cvMXRkOHZyejIQAQ"
+  },
+  {
+   "name": "Hotel Cortina Rome",
+   "stars": 3,
+   "rating": 4.4,
+   "votes": 499,
+   "pret3n": 187,
+   "lat": 41.900947599999995,
+   "lng": 12.493860999999999,
+   "id": "ChgIx_Dl9oeYmfXrARoLL2cvMXRqeDB2Z3IQAQ"
+  },
+  {
+   "name": "Hotel Regina Giovanna",
+   "stars": 3,
+   "rating": 3.2,
+   "votes": 275,
+   "pret3n": 136,
+   "lat": 41.9010065,
+   "lng": 12.4934386,
+   "id": "ChgIhM_dg82n0dVDGgwvZy8xMnZ0djQ2dnAQAQ"
+  },
+  {
+   "name": "Profumo Maison Colosseo",
+   "stars": 4,
+   "rating": 4.3,
+   "votes": 211,
+   "pret3n": 199,
+   "lat": 41.889108199999995,
+   "lng": 12.497368499999999,
+   "id": "ChkIxof8kcmpvIDsARoML2cvMTJ2c2w1d3A3EAE"
+  },
+  {
+   "name": "Hotel relais monti",
+   "stars": 0,
+   "rating": 4.4,
+   "votes": 453,
+   "pret3n": 220,
+   "lat": 41.896622699999995,
+   "lng": 12.4944885,
+   "id": "ChkIh9mVrLTf_7EjGg0vZy8xMWJ3bjdkanQxEAE"
+  },
+  {
+   "name": "SantaMaria Inn",
+   "stars": 4,
+   "rating": 3.8,
+   "votes": 290,
+   "pret3n": 124,
+   "lat": 41.8969336,
+   "lng": 12.5025011,
+   "id": "ChcI7aXJjOLX5Nx0GgsvZy8xdGYxN194bhAB"
+  },
+  {
+   "name": "Hotel Canova",
+   "stars": 3,
+   "rating": 4.1,
+   "votes": 397,
+   "pret3n": 193,
+   "lat": 41.8975216,
+   "lng": 12.495310799999999,
+   "id": "ChgIy-7dtMqxzshgGgwvZy8xcTVibF94cmcQAQ"
+  },
+  {
+   "name": "Imperial Rooms",
+   "stars": 3,
+   "rating": 4.1,
+   "votes": 202,
+   "pret3n": 153,
+   "lat": 41.8899575,
+   "lng": 12.4944726,
+   "id": "ChgIhMnroou_zeH9ARoLL2cvMXRoOTZ3NXcQAQ"
+  },
+  {
+   "name": "DoubleTree by Hilton Rome Monti",
+   "stars": 4,
+   "rating": 4.6,
+   "votes": 1325,
+   "pret3n": 365,
+   "lat": 41.8989641,
+   "lng": 12.4966601,
+   "id": "ChoI-fWntdn1xN2KARoNL2cvMTFoNGt2MHg0cBAB"
+  },
+  {
+   "name": "La Locanda Viminale",
+   "stars": 0,
+   "rating": 4.2,
+   "votes": 241,
+   "pret3n": 175,
+   "lat": 41.900006399999995,
+   "lng": 12.4934547,
+   "id": "ChcIg8SziazHsulbGgsvZy8xeG56MXpiNBAB"
+  },
+  {
+   "name": "Monti Palace Hotel",
+   "stars": 4,
+   "rating": 4.3,
+   "votes": 790,
+   "pret3n": 301,
+   "lat": 41.8954175,
+   "lng": 12.4937705,
+   "id": "ChoI6tictrTN4cf8ARoNL2cvMTFjcnN0c2h0cRAB"
+  },
+  {
+   "name": "Kennedy Hotel Rome",
+   "stars": 3,
+   "rating": 3.8,
+   "votes": 1772,
+   "pret3n": 162,
+   "lat": 41.8984838,
+   "lng": 12.5021568,
+   "id": "ChgI1Y60udW46a80GgwvZy8xMWdfMGgzZjEQAQ"
+  },
+  {
+   "name": "Hotel Colosseum",
+   "stars": 3,
+   "rating": 4.4,
+   "votes": 983,
+   "pret3n": 265,
+   "lat": 41.8961849,
+   "lng": 12.496042000000001,
+   "id": "ChgIpKeB3cmJ07fEARoLL2cvMXRjdHR0N3YQAQ"
+  },
+  {
+   "name": "Hotel Amalfi",
+   "stars": 3,
+   "rating": 4.6,
+   "votes": 713,
+   "pret3n": 194,
+   "lat": 41.8963621,
+   "lng": 12.4992887,
+   "id": "ChgIyov-k5XtjOZpGgwvZy8xMWgxNDV2dHkQAQ"
+  },
+  {
+   "name": "Hotel Valentino Palace",
+   "stars": 3,
+   "rating": 4,
+   "votes": 478,
+   "pret3n": 137,
+   "lat": 41.8988203,
+   "lng": 12.501624699999999,
+   "id": "ChkI4p_PgcTZn52XARoML2cvMTEzaHBseHoxEAE"
+  },
+  {
+   "name": "Colosseo Prestige Rooms",
+   "stars": 4,
+   "rating": 4.7,
+   "votes": 132,
+   "pret3n": 179,
+   "lat": 41.8947286,
+   "lng": 12.4929612,
+   "id": "ChkIlOy8_pi90bB9Gg0vZy8xMWZqYjE4bGw4EAE"
+  },
+  {
+   "name": "Ostello Bello Roma Colosseo - Hostel and Bar",
+   "stars": 3,
+   "rating": 4.6,
+   "votes": 783,
+   "pret3n": 145,
+   "lat": 41.890792999999995,
+   "lng": 12.4999992,
+   "id": "ChoIzvzApPC6_6PMARoNL2cvMTFyeTNobmI3cRAB"
+  },
+  {
+   "name": "B & B St. John Villa",
+   "stars": 4,
+   "rating": 4.3,
+   "votes": 128,
+   "pret3n": 139,
+   "lat": 41.881846,
+   "lng": 12.505281199999999,
+   "id": "ChgI0c2s_c3o-pBlGgwvZy8xcTZrazV4M2cQAQ"
+  },
+  {
+   "name": "Small mezzanine apartment Colosseo - One-Bedroom Apartment",
+   "stars": 0,
+   "rating": 3.8,
+   "votes": 6,
+   "pret3n": 157,
+   "lat": 41.895198822021484,
+   "lng": 12.491809844970703,
+   "id": "ChkQyMfAqLTRmK55Gg0vZy8xMXoxNDQ4OTB6EAI"
+  },
+  {
+   "name": "Amazing Penthouse with Terrace by Caracalla",
+   "stars": 0,
+   "rating": 4,
+   "votes": 16,
+   "pret3n": 178,
+   "lat": 41.88141632080078,
+   "lng": 12.502446174621582,
+   "id": "ChkQp7WWjMvDm9tGGg0vZy8xMXo1NmpnXzBoEAI"
+  }
+ ],
+ "trastevere": [
+  {
+   "name": "Bloom Hotel Roma",
+   "stars": 3,
+   "rating": 4.6,
+   "votes": 374,
+   "pret3n": 143,
+   "lat": 41.8955583,
+   "lng": 12.4580054,
+   "id": "ChoIltvq3uSbuJ_nARoNL2cvMTFyY2w4c3BsdhAB"
+  },
+  {
+   "name": "Trastevere Roma | UNA Esperienze",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 703,
+   "pret3n": 309,
+   "lat": 41.8861212,
+   "lng": 12.4692691,
+   "id": "ChoI6cSO1ZqrwfSXARoNL2cvMTFweDl5MV80MxAB"
+  },
+  {
+   "name": "Hotel Ripa roma",
+   "stars": 4,
+   "rating": 4,
+   "votes": 2907,
+   "pret3n": 184,
+   "lat": 41.882569,
+   "lng": 12.4705025,
+   "id": "ChcIs-f8uvK4ydtEGgsvZy8xdGdkdzg2YhAB"
+  },
+  {
+   "name": "Giuditta In Trastevere",
+   "stars": 4,
+   "rating": 4.8,
+   "votes": 88,
+   "pret3n": 187,
+   "lat": 41.8898667,
+   "lng": 12.473228599999999,
+   "id": "ChkI7tW60sDoi7QRGg0vZy8xMXEyOXdqdmNtEAE"
+  },
+  {
+   "name": "Liberty Trastevere B&B",
+   "stars": 4,
+   "rating": 4.4,
+   "votes": 22,
+   "pret3n": 141,
+   "lat": 41.882487399999995,
+   "lng": 12.468241299999999,
+   "id": "ChkI9taRqq2ZwN88Gg0vZy8xMXQ2bG5fcXdjEAE"
+  },
+  {
+   "name": "Hotel Parrasio",
+   "stars": 3,
+   "rating": 3.9,
+   "votes": 219,
+   "pret3n": 190,
+   "lat": 41.8894652,
+   "lng": 12.4657231,
+   "id": "ChoIwc7Z_f77-vmzARoNL2cvMTFmNHd2M21ydxAB"
+  },
+  {
+   "name": "Trastevere Royal Suite",
+   "stars": 4,
+   "rating": 4.3,
+   "votes": 107,
+   "pret3n": 161,
+   "lat": 41.8879761,
+   "lng": 12.4735677,
+   "id": "ChoI-rONjevUuOavARoNL2cvMTFkeHJuNGdichAB"
+  },
+  {
+   "name": "Paola A Trastevere",
+   "stars": 4,
+   "rating": 4.8,
+   "votes": 112,
+   "pret3n": 170,
+   "lat": 41.8879761,
+   "lng": 12.4735677,
+   "id": "ChgI9rjB9_3L_MgdGgwvZy8xMnZzazFqemMQAQ"
+  },
+  {
+   "name": "4 Seasons Roma Trastevere",
+   "stars": 0,
+   "rating": 4.9,
+   "votes": 14,
+   "pret3n": 144,
+   "lat": 41.881850199999995,
+   "lng": 12.46933,
+   "id": "ChoI9t-52OP9zdCCARoNL2cvMTF5Zzd5X21yNhAB"
+  },
+  {
+   "name": "Trastevere Welcome Home",
+   "stars": 0,
+   "rating": 5,
+   "votes": 2,
+   "pret3n": 116,
+   "lat": 41.8806194,
+   "lng": 12.4694469,
+   "id": "ChkIy9SO5KfI69NoGg0vZy8xMXk2NjRrZjU5EAE"
+  },
+  {
+   "name": "SuitInn19",
+   "stars": 4,
+   "rating": 4.7,
+   "votes": 106,
+   "pret3n": 194,
+   "lat": 41.887136399999996,
+   "lng": 12.4730159,
+   "id": "ChkI8ba2s8HNtK44Gg0vZy8xMWI2ZGY2X240EAE"
+  },
+  {
+   "name": "secret rHome - Luxury Inn in Rome",
+   "stars": 3,
+   "rating": 3.8,
+   "votes": 146,
+   "pret3n": 129,
+   "lat": 41.899032299999995,
+   "lng": 12.4648459,
+   "id": "ChkIu97b_f_ghI4gGg0vZy8xMWR4czRjZHExEAE"
+  },
+  {
+   "name": "Hotel Carmel Trastevere",
+   "stars": 2,
+   "rating": 3.8,
+   "votes": 250,
+   "pret3n": 136,
+   "lat": 41.8864595,
+   "lng": 12.4679901,
+   "id": "ChgIwNS_gcajnPWCARoLL2cvMXRkdDMyNzcQAQ"
+  },
+  {
+   "name": "Residenza del Cedro",
+   "stars": 4,
+   "rating": 4.6,
+   "votes": 73,
+   "pret3n": 179,
+   "lat": 41.8898645,
+   "lng": 12.4675379,
+   "id": "ChkIv4yMw8awgrwSGg0vZy8xMWNuNXNkX252EAE"
+  },
+  {
+   "name": "Reginella Suites",
+   "stars": 4,
+   "rating": 4.3,
+   "votes": 67,
+   "pret3n": 127,
+   "lat": 41.8936535,
+   "lng": 12.477475199999999,
+   "id": "ChoIpZzpybnjz97uARoNL2cvMTFmX3FqMnk5axAB"
+  },
+  {
+   "name": "Donna Camilla Savelli",
+   "stars": 4,
+   "rating": 4.6,
+   "votes": 1348,
+   "pret3n": 318,
+   "lat": 41.8899986,
+   "lng": 12.4662701,
+   "id": "ChgInOOk9fDFvJLfARoLL2cvMXRkaGhzOHMQAQ"
+  },
+  {
+   "name": "Trastevere Gianicolo",
+   "stars": 3,
+   "rating": 4.1,
+   "votes": 9,
+   "pret3n": 0,
+   "lat": 41.8861528,
+   "lng": 12.4654773,
+   "id": "ChoIs_GA3dq8w9XCARoNL2cvMTFjMXhxNms1MxAB"
+  },
+  {
+   "name": "B&B Vatican Stories",
+   "stars": 0,
+   "rating": 4.8,
+   "votes": 94,
+   "pret3n": 126,
+   "lat": 41.8996141,
+   "lng": 12.4561525,
+   "id": "ChkIiPOc68HCjrc_Gg0vZy8xMWtxcndfejFzEAE"
+  }
+ ],
+ "prati": [
+  {
+   "name": "Hotel NH Collection Roma Giustiniano",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 2266,
+   "pret3n": 255,
+   "lat": 41.9069303,
+   "lng": 12.465692500000001,
+   "id": "ChgIqaX30pr22JH-ARoLL2cvMXRnbTAzNmcQAQ"
+  },
+  {
+   "name": "94Rooms Vatican - Scipioni Guesthouse",
+   "stars": 4,
+   "rating": 3.9,
+   "votes": 194,
+   "pret3n": 123,
+   "lat": 41.9089131,
+   "lng": 12.458817999999999,
+   "id": "ChcIvNPnx_eZhO10GgsvZy8xdHJ5cGx3eRAB"
+  },
+  {
+   "name": "Hotel Prati",
+   "stars": 2,
+   "rating": 4.2,
+   "votes": 404,
+   "pret3n": 145,
+   "lat": 41.9057724,
+   "lng": 12.461426999999999,
+   "id": "ChgItabv_Kymza9PGgwvZy8xcHR3ams4N3MQAQ"
+  },
+  {
+   "name": "Domus Alberico",
+   "stars": 4,
+   "rating": 4.9,
+   "votes": 409,
+   "pret3n": 229,
+   "lat": 41.904610399999996,
+   "lng": 12.4640919,
+   "id": "ChgI_aTEzMG9234aDS9nLzExaHpkMWIydzQQAQ"
+  },
+  {
+   "name": "R.T. HOUSE'S",
+   "stars": 3,
+   "rating": 3.4,
+   "votes": 79,
+   "pret3n": 93,
+   "lat": 41.90723,
+   "lng": 12.458764299999999,
+   "id": "ChkI_MLLvuGvo911Gg0vZy8xMWZrZHRzbmszEAE"
+  },
+  {
+   "name": "MDM Luxury Rooms",
+   "stars": 4,
+   "rating": 4.1,
+   "votes": 181,
+   "pret3n": 165,
+   "lat": 41.90856,
+   "lng": 12.457690999999999,
+   "id": "ChgI14mcsOzL95GrARoLL2cvMXRteDVtanYQAQ"
+  },
+  {
+   "name": "Star Vatican Rooms",
+   "stars": 3,
+   "rating": 3.9,
+   "votes": 180,
+   "pret3n": 146,
+   "lat": 41.9077355,
+   "lng": 12.4589387,
+   "id": "ChoIypy2xb3Uqs_PARoNL2cvMTFiNmdoZmQ5ahAB"
+  },
+  {
+   "name": "Maison Vaticana",
+   "stars": 4,
+   "rating": 4.7,
+   "votes": 86,
+   "pret3n": 131,
+   "lat": 41.907495999999995,
+   "lng": 12.458056299999999,
+   "id": "ChcIs-3S16y6lsBAGgsvZy8xdGdsY25zaBAB"
+  },
+  {
+   "name": "The B Place Hotel",
+   "stars": 3,
+   "rating": 3.9,
+   "votes": 545,
+   "pret3n": 149,
+   "lat": 41.9105303,
+   "lng": 12.4657071,
+   "id": "ChgImpzKsv3o4LmkARoLL2cvMXRrcnpxMGsQAQ"
+  },
+  {
+   "name": "Piccolo Imperiale",
+   "stars": 3,
+   "rating": 3.9,
+   "votes": 125,
+   "pret3n": 127,
+   "lat": 41.9057733,
+   "lng": 12.467303399999999,
+   "id": "ChcIteKf1tWBpcM8GgsvZy8xdmNta3Z4NRAB"
+  },
+  {
+   "name": "Hotel Arcangelo",
+   "stars": 3,
+   "rating": 4,
+   "votes": 515,
+   "pret3n": 210,
+   "lat": 41.9066109,
+   "lng": 12.4649398,
+   "id": "ChcIpuTsndOKzN9pGgsvZy8xdzkzNWdyaxAB"
+  },
+  {
+   "name": "Casa Zavatti",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 64,
+   "pret3n": 110,
+   "lat": 41.9076881,
+   "lng": 12.4603948,
+   "id": "ChoIjqm2idGMrNjoARoNL2cvMTFiNzNzcjZrZhAB"
+  },
+  {
+   "name": "Hotel Adriatic",
+   "stars": 2,
+   "rating": 3.8,
+   "votes": 732,
+   "pret3n": 133,
+   "lat": 41.904387899999996,
+   "lng": 12.4622681,
+   "id": "ChgI1IXn8f_-8o-PARoLL2cvMXRmOTF5dzgQAQ"
+  },
+  {
+   "name": "Apollo Boutique Hotel",
+   "stars": 4,
+   "rating": 4.6,
+   "votes": 278,
+   "pret3n": 173,
+   "lat": 41.912453500000005,
+   "lng": 12.4687585,
+   "id": "ChkI37TotOfpkZ9VGg0vZy8xMWoxYjEyZnZ4EAE"
+  },
+  {
+   "name": "Le Stanze di Elisa - Rome Luxury Suites",
+   "stars": 4,
+   "rating": 4.7,
+   "votes": 62,
+   "pret3n": 178,
+   "lat": 41.907548999999996,
+   "lng": 12.466359299999999,
+   "id": "ChoIrMimlqWCzrP-ARoNL2cvMTFiNl9mYmxnMxAB"
+  },
+  {
+   "name": "Pietra",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 28,
+   "pret3n": 139,
+   "lat": 41.9097126,
+   "lng": 12.4669219,
+   "id": "ChoI57rlzJLpk8nDARoNL2cvMTFnZ3M4czBkeRAB"
+  },
+  {
+   "name": "I Prati di Roma Suite",
+   "stars": 4,
+   "rating": 4.3,
+   "votes": 35,
+   "pret3n": 120,
+   "lat": 41.9074962,
+   "lng": 12.458056599999999,
+   "id": "ChkI16iZpdnlz6B7Gg0vZy8xMWJ4ZHpiOHFtEAE"
+  },
+  {
+   "name": "co.sleep B&B a Roma Prati",
+   "stars": 4,
+   "rating": 4.2,
+   "votes": 34,
+   "pret3n": 160,
+   "lat": 41.906973,
+   "lng": 12.4667869,
+   "id": "ChoIzfXC__zgrL65ARoNL2cvMTFncjYzeXhuchAB"
+  }
+ ],
+ "termini": [
+  {
+   "name": "Best Western Hotel Royal Santina",
+   "stars": 4,
+   "rating": 4.3,
+   "votes": 2210,
+   "pret3n": 168,
+   "lat": 41.9031127,
+   "lng": 12.501602799999999,
+   "id": "ChkI4OufjfrPifvFARoML2cvMXB0eWRrcjl5EAE"
+  },
+  {
+   "name": "UNA Hotels Decò Roma",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 2791,
+   "pret3n": 178,
+   "lat": 41.8999922,
+   "lng": 12.499701900000002,
+   "id": "ChcI1P7Bj7bmmqY0GgsvZy8xdGsxdl9qNBAB"
+  },
+  {
+   "name": "Yes Hotel - Boutique Hotel Rome",
+   "stars": 3,
+   "rating": 4.4,
+   "votes": 1099,
+   "pret3n": 176,
+   "lat": 41.903348199999996,
+   "lng": 12.502589799999999,
+   "id": "ChgInbOezJOm_cjTARoLL2cvMXRmcTE4eDUQAQ"
+  },
+  {
+   "name": "Hotel NH Collection Roma Palazzo Cinquecento",
+   "stars": 5,
+   "rating": 4.6,
+   "votes": 2487,
+   "pret3n": 304,
+   "lat": 41.902523099999996,
+   "lng": 12.5016612,
+   "id": "ChgIldW3rcn7tLDkARoLL2cvMTIydHZmOHMQAQ"
+  },
+  {
+   "name": "Dream Station",
+   "stars": 0,
+   "rating": 4.6,
+   "votes": 292,
+   "pret3n": 99,
+   "lat": 41.8992846,
+   "lng": 12.5021585,
+   "id": "ChgItIKJkMfolu79ARoLL2cvMXRkNmp4bWIQAQ"
+  },
+  {
+   "name": "Room Santa Maria Maggiore",
+   "stars": 3,
+   "rating": 4,
+   "votes": 363,
+   "pret3n": 145,
+   "lat": 41.899535799999995,
+   "lng": 12.5003655,
+   "id": "ChoIrqXLz7__ooeaARoNL2cvMTF2YjNtMXo3NBAB"
+  },
+  {
+   "name": "Hotel Gioberti",
+   "stars": 4,
+   "rating": 4,
+   "votes": 922,
+   "pret3n": 203,
+   "lat": 41.899386799999995,
+   "lng": 12.5013815,
+   "id": "ChkIvNjPrcDFqN34ARoML2cvMXlmZHJ6bXhuEAE"
+  },
+  {
+   "name": "Boutique Marco Polo Rome",
+   "stars": 0,
+   "rating": 4.5,
+   "votes": 8,
+   "pret3n": 176,
+   "lat": 41.9022551,
+   "lng": 12.5038412,
+   "id": "ChkIwMLErevuzNouGg0vZy8xMXpibG5jMTNsEAE"
+  },
+  {
+   "name": "NOBILE CASA ROMA TERMINI",
+   "stars": 0,
+   "rating": 5,
+   "votes": 2,
+   "pret3n": 108,
+   "lat": 41.9023299,
+   "lng": 12.504643699999999,
+   "id": "ChkI-cj7gonc64orGg0vZy8xMWgycHcyODh5EAE"
+  },
+  {
+   "name": "Hotel Marco Polo",
+   "stars": 3,
+   "rating": 3.7,
+   "votes": 1007,
+   "pret3n": 150,
+   "lat": 41.9022551,
+   "lng": 12.5038412,
+   "id": "ChgI9rGZ3uyf-KjdARoLL2cvMXRxN2NtdDQQAQ"
+  },
+  {
+   "name": "Madison Hotel in Rome",
+   "stars": 3,
+   "rating": 3.6,
+   "votes": 1739,
+   "pret3n": 146,
+   "lat": 41.9018678,
+   "lng": 12.5034095,
+   "id": "ChgIhuDzibn-r6PvARoLL2cvMXRmajU5ODIQAQ"
+  },
+  {
+   "name": "Hotel Rimini Roma Termini",
+   "stars": 3,
+   "rating": 3.6,
+   "votes": 671,
+   "pret3n": 141,
+   "lat": 41.9023183,
+   "lng": 12.5035647,
+   "id": "ChgI9I_5qPL-9eTpARoLL2cvMXdka3pkNDUQAQ"
+  },
+  {
+   "name": "Hotel Archimede",
+   "stars": 4,
+   "rating": 3.2,
+   "votes": 2014,
+   "pret3n": 152,
+   "lat": 41.9026156,
+   "lng": 12.5044385,
+   "id": "ChgIs__C3IOEiZqlARoLL2cvMXdjOXAwbDMQAQ"
+  },
+  {
+   "name": "Relais Marco Polo Rome",
+   "stars": 4,
+   "rating": 4.1,
+   "votes": 29,
+   "pret3n": 175,
+   "lat": 41.9022551,
+   "lng": 12.5038412,
+   "id": "ChoIoMWGsJ_Ry9P6ARoNL2cvMTF4OTc3enNtYhAB"
+  },
+  {
+   "name": "Hotel Aphrodite",
+   "stars": 4,
+   "rating": 3.6,
+   "votes": 894,
+   "pret3n": 197,
+   "lat": 41.9013901,
+   "lng": 12.5041389,
+   "id": "ChcIv4uN59LfmL9JGgsvZy8xdnlwZjF0eRAB"
+  },
+  {
+   "name": "Gioberti Art Hotel",
+   "stars": 4,
+   "rating": 4.1,
+   "votes": 778,
+   "pret3n": 205,
+   "lat": 41.899482299999995,
+   "lng": 12.5009427,
+   "id": "ChoIwqiHhrHyt_HIARoNL2cvMTFiOHp6MnhmdxAB"
+  },
+  {
+   "name": "Hotel Marisa | BZAR hotels",
+   "stars": 3,
+   "rating": 4,
+   "votes": 1267,
+   "pret3n": 155,
+   "lat": 41.901114,
+   "lng": 12.50456,
+   "id": "ChgIhcqHp7n1sMzEARoLL2cvMXRqcV9xNTEQAQ"
+  },
+  {
+   "name": "Hotel Mirage",
+   "stars": 2,
+   "rating": 3.1,
+   "votes": 880,
+   "pret3n": 102,
+   "lat": 41.9016503,
+   "lng": 12.5038184,
+   "id": "ChcIqdHI28j8x-A5GgsvZy8xdGZkdnQ1ahAB"
+  }
+ ],
+ "tridente": [
+  {
+   "name": "The Inn At The Spanish Steps",
+   "stars": 4,
+   "rating": 4.2,
+   "votes": 407,
+   "pret3n": 230,
+   "lat": 41.9056016,
+   "lng": 12.481507299999999,
+   "id": "ChcIq_LClOeOzB0aDC9nLzFoYzIybDd6chAB"
+  },
+  {
+   "name": "Mario de' Fiori 37",
+   "stars": 4,
+   "rating": 4.7,
+   "votes": 148,
+   "pret3n": 253,
+   "lat": 41.9062931,
+   "lng": 12.480632799999999,
+   "id": "ChcIoZK47OvGiqkFGgsvZy8xdGQ4ZjBjbRAB"
+  },
+  {
+   "name": "Hotel Condotti",
+   "stars": 4,
+   "rating": 4.1,
+   "votes": 858,
+   "pret3n": 251,
+   "lat": 41.906172,
+   "lng": 12.480661000000001,
+   "id": "ChkIx5jitsia3OCEARoML2cvMTIzMzE0NHh2EAE"
+  },
+  {
+   "name": "HELMIRAGE PIAZZA DI SPAGNA SUITE",
+   "stars": 0,
+   "rating": 4.7,
+   "votes": 23,
+   "pret3n": 207,
+   "lat": 41.9059558,
+   "lng": 12.4813952,
+   "id": "ChkI6Yip6_im2tBQGg0vZy8xMXRqYjc5NHlsEAE"
+  },
+  {
+   "name": "PiazzaDiSpagna9 Boutique Hotel",
+   "stars": 0,
+   "rating": 4.9,
+   "votes": 499,
+   "pret3n": 291,
+   "lat": 41.9067785,
+   "lng": 12.4818041,
+   "id": "ChgImqC_xu3LxPVfGgwvZy8xcHY1XzF5MnoQAQ"
+  },
+  {
+   "name": "Spagna Royal Suite",
+   "stars": 5,
+   "rating": 4.2,
+   "votes": 288,
+   "pret3n": 224,
+   "lat": 41.904546200000006,
+   "lng": 12.4818675,
+   "id": "ChgI17OljqSoqJnuARoLL2cvMXZrNDg0ZjMQAQ"
+  },
+  {
+   "name": "Hotel Manfredi",
+   "stars": 3,
+   "rating": 4.8,
+   "votes": 541,
+   "pret3n": 232,
+   "lat": 41.9074277,
+   "lng": 12.480969499999999,
+   "id": "ChgIqP3U0avrsPvOARoLL2cvMXRsNm1mXzUQAQ"
+  },
+  {
+   "name": "QT Suites & Apartments",
+   "stars": 0,
+   "rating": 4.7,
+   "votes": 140,
+   "pret3n": 252,
+   "lat": 41.9051636,
+   "lng": 12.4847948,
+   "id": "ChoI0_ztnvT3jvGjARoNL2cvMTFiY2RfajZ2YxAB"
+  },
+  {
+   "name": "Suite Sistina for Brave Lovers",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 559,
+   "pret3n": 190,
+   "lat": 41.9050891,
+   "lng": 12.4850818,
+   "id": "ChgIvKyI4OqQtZa3ARoLL2cvMXZ4djNibm4QAQ"
+  },
+  {
+   "name": "Internazionale Domus Guest House",
+   "stars": 0,
+   "rating": 4.6,
+   "votes": 48,
+   "pret3n": 212,
+   "lat": 41.906278400000005,
+   "lng": 12.482584099999999,
+   "id": "ChgIvrvX39TuxvP_ARoLL2cvMXRxa3J6aDQQAQ"
+  },
+  {
+   "name": "Les Diamants",
+   "stars": 4,
+   "rating": 5,
+   "votes": 2,
+   "pret3n": 246,
+   "lat": 41.906278400000005,
+   "lng": 12.482584099999999,
+   "id": "ChkIqcHhpPHtz65_Gg0vZy8xMXdmZ2ZnNDk1EAE"
+  },
+  {
+   "name": "Youroom - Carrozze",
+   "stars": 4,
+   "rating": 4.8,
+   "votes": 17,
+   "pret3n": 198,
+   "lat": 41.9059053,
+   "lng": 12.4815246,
+   "id": "ChoIruKD3sPWh-H5ARoNL2cvMTFoNW1iaHc0YhAB"
+  },
+  {
+   "name": "Condotti Palace",
+   "stars": 0,
+   "rating": 4.1,
+   "votes": 53,
+   "pret3n": 258,
+   "lat": 41.9063145,
+   "lng": 12.4804709,
+   "id": "ChkIicaP2aqrpoh7Gg0vZy8xMXMzMW44N2Y4EAE"
+  },
+  {
+   "name": "Bocca di Leone Luxury Suite",
+   "stars": 0,
+   "rating": 4.7,
+   "votes": 19,
+   "pret3n": 186,
+   "lat": 41.904394700000005,
+   "lng": 12.480776599999999,
+   "id": "ChkI4_nTpd3m7PEHGg0vZy8xMXhkYjZwaDg2EAE"
+  },
+  {
+   "name": "AGH Babuino",
+   "stars": 0,
+   "rating": 5,
+   "votes": 10,
+   "pret3n": 274,
+   "lat": 41.906659999999995,
+   "lng": 12.481174999999999,
+   "id": "ChoIovqomfff-oyVARoNL2cvMTF4N2J3N3dncBAB"
+  },
+  {
+   "name": "Residenza Piranesi Boutique Hotel",
+   "stars": 4,
+   "rating": 4.4,
+   "votes": 142,
+   "pret3n": 282,
+   "lat": 41.9050316,
+   "lng": 12.485177700000001,
+   "id": "ChkIpdz8jbrPh-xHGg0vZy8xMWwybGxmcHd3EAE"
+  },
+  {
+   "name": "Hotel d'Inghilterra Roma - Starhotels Collezione",
+   "stars": 5,
+   "rating": 4.5,
+   "votes": 836,
+   "pret3n": 504,
+   "lat": 41.9047114,
+   "lng": 12.4806045,
+   "id": "ChgIhp6Rzd7p6qagARoLL20vMDEyM2xyeTUQAQ"
+  },
+  {
+   "name": "My Suites Piazza di Spagna",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 78,
+   "pret3n": 192,
+   "lat": 41.9069214,
+   "lng": 12.482467699999999,
+   "id": "ChoIsbK_j5e6h6CbARoNL2cvMTFoNzZsbHNrYxAB"
+  }
+ ],
+ "campo": [
+  {
+   "name": "Hotel Campo de' Fiori",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 472,
+   "pret3n": 368,
+   "lat": 41.8956185,
+   "lng": 12.4728552,
+   "id": "ChkI_oa4gICd58izARoML2cvMTF4bnJjXzIxEAE"
+  },
+  {
+   "name": "Casa de Fiori",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 178,
+   "pret3n": 206,
+   "lat": 41.8955881,
+   "lng": 12.4730879,
+   "id": "ChgI7Y2zhNLi15fEARoLL2cvMXRkNXRkbWQQAQ"
+  },
+  {
+   "name": "Essence Collection Hotel",
+   "stars": 0,
+   "rating": 4.7,
+   "votes": 15,
+   "pret3n": 174,
+   "lat": 41.8961418,
+   "lng": 12.4706998,
+   "id": "ChoI5OG2nYOomcHYARoNL2cvMTF5aGJia3A0eRAB"
+  },
+  {
+   "name": "Luxury Apartment in Old Town",
+   "stars": 0,
+   "rating": 4.9,
+   "votes": 6,
+   "pret3n": 227,
+   "lat": 41.894996643066406,
+   "lng": 12.47265338897705,
+   "id": "ChoQns3P5N6k79iXARoNL2cvMTF4ZGxfN3lsbBAC"
+  },
+  {
+   "name": "Limani - Campo de' Fiori Private Retreat",
+   "stars": 0,
+   "rating": 4.05,
+   "votes": 31,
+   "pret3n": 166,
+   "lat": 41.8966178894043,
+   "lng": 12.468917846679688,
+   "id": "ChoQv42ryJmR8MyFARoNL2cvMTF6Nm0ycmxnahAC"
+  },
+  {
+   "name": "Hotel Damaso",
+   "stars": 3,
+   "rating": 4.9,
+   "votes": 1568,
+   "pret3n": 408,
+   "lat": 41.896727999999996,
+   "lng": 12.472332000000002,
+   "id": "ChoIjOz1tp3jtdXaARoNL2cvMTFkZmdwNWh2eBAB"
+  },
+  {
+   "name": "Mama's Home Rome",
+   "stars": 3,
+   "rating": 4.7,
+   "votes": 188,
+   "pret3n": 247,
+   "lat": 41.895948999999995,
+   "lng": 12.4717016,
+   "id": "ChkI3ubChe2yr9VOGg0vZy8xMWJ0djY3NHRtEAE"
+  },
+  {
+   "name": "Campo De Fiori 27 Suite Rome",
+   "stars": 0,
+   "rating": 5,
+   "votes": 5,
+   "pret3n": 233,
+   "lat": 41.896001,
+   "lng": 12.471739999999999,
+   "id": "ChkI7fb4wvj5nKBJGg0vZy8xMXowMjA1NWxiEAE"
+  },
+  {
+   "name": "Pellegrino Campo de' Fiori Suite",
+   "stars": 0,
+   "rating": 3.988393,
+   "votes": 28,
+   "pret3n": 163,
+   "lat": 41.89616012573242,
+   "lng": 12.471592903137207,
+   "id": "ChkQ-ca___momdcoGg0vZy8xMXNzZzlzZG5xEAI"
+  },
+  {
+   "name": "Palazzo Navona Hotel",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 837,
+   "pret3n": 375,
+   "lat": 41.8977921,
+   "lng": 12.474431099999999,
+   "id": "ChgIi8D6ydqbuYDIARoLL2cvMXRnY3Y5bGcQAQ"
+  },
+  {
+   "name": "Hotel Residenza in Farnese",
+   "stars": 4,
+   "rating": 4.1,
+   "votes": 474,
+   "pret3n": 213,
+   "lat": 41.894180299999995,
+   "lng": 12.470722199999999,
+   "id": "ChcI9b_w3az6_bx0GgsvZy8xdGZ3c2Q5NhAB"
+  },
+  {
+   "name": "Hotel Ponte Sisto",
+   "stars": 4,
+   "rating": 4.4,
+   "votes": 1122,
+   "pret3n": 323,
+   "lat": 41.8932618,
+   "lng": 12.471823100000002,
+   "id": "ChkI9uqrzpbigrPzARoML2cvMTJ4cGpkNHgyEAE"
+  },
+  {
+   "name": "Navona Gallery Suites Rome",
+   "stars": 4,
+   "rating": 4.8,
+   "votes": 111,
+   "pret3n": 248,
+   "lat": 41.89819670000001,
+   "lng": 12.471401100000001,
+   "id": "ChkIqefp5uHllaZfGg0vZy8xMXQ2ajM4cGJqEAE"
+  },
+  {
+   "name": "Campo24roma",
+   "stars": 4,
+   "rating": 4.9,
+   "votes": 98,
+   "pret3n": 218,
+   "lat": 41.8959461,
+   "lng": 12.4716443,
+   "id": "ChoI98aLhK_SgqvpARoNL2cvMTFoeTl0Z2o5axAB"
+  },
+  {
+   "name": "Little Queen Navona",
+   "stars": 4,
+   "rating": 4.3,
+   "votes": 98,
+   "pret3n": 248,
+   "lat": 41.8965999,
+   "lng": 12.472958199999999,
+   "id": "ChkIuZfttqHo0c9YGg0vZy8xMWJ5c2p0ZDB6EAE"
+  },
+  {
+   "name": "Giubbonari Suites",
+   "stars": 4,
+   "rating": 4.1,
+   "votes": 76,
+   "pret3n": 145,
+   "lat": 41.894272699999995,
+   "lng": 12.4740887,
+   "id": "ChoIxfzb7oWHypC6ARoNL2cvMTFoODgxNnk0ehAB"
+  },
+  {
+   "name": "Navona Essence Hotel",
+   "stars": 3,
+   "rating": 4.6,
+   "votes": 229,
+   "pret3n": 199,
+   "lat": 41.896073699999995,
+   "lng": 12.4709066,
+   "id": "ChkI257Lx6ijg7kFGg0vZy8xMWZ5XzVudDU3EAE"
+  },
+  {
+   "name": "Hotel Lunetta",
+   "stars": 4,
+   "rating": 4.7,
+   "votes": 881,
+   "pret3n": 326,
+   "lat": 41.895948399999995,
+   "lng": 12.4734875,
+   "id": "ChgI35OH0su_5tkGGgwvZy8xMm52cHozN18QAQ"
+  },
+  {
+   "name": "C10 Boutique Hotel",
+   "stars": 3,
+   "rating": 4.4,
+   "votes": 63,
+   "pret3n": 217,
+   "lat": 41.8941164,
+   "lng": 12.4745879,
+   "id": "ChkIpeDL-qT6zsw_Gg0vZy8xMXdiZGNyOXI1EAE"
+  },
+  {
+   "name": "Apartment in Campo de' Fiori",
+   "stars": 0,
+   "rating": 4.65,
+   "votes": 23,
+   "pret3n": 513,
+   "lat": 41.89597702026367,
+   "lng": 12.472249031066895,
+   "id": "ChoQm9KRybLPw4jzARoNL2cvMTFuaGxqODU1eRAC"
+  }
+ ],
+ "testaccio": [
+  {
+   "name": "Hotel San Anselmo",
+   "stars": 4,
+   "rating": 4.6,
+   "votes": 718,
+   "pret3n": 220,
+   "lat": 41.8821217,
+   "lng": 12.479415099999999,
+   "id": "ChgIxOaY-NiHvu9_GgwvZy8xMWh2NDRxNWsQAQ"
+  },
+  {
+   "name": "Hotel Villa San Pio",
+   "stars": 3,
+   "rating": 4.6,
+   "votes": 1503,
+   "pret3n": 254,
+   "lat": 41.8819212,
+   "lng": 12.480847899999999,
+   "id": "ChgI19vZtfTT3LDTARoLL2cvMXRybHI3emoQAQ"
+  },
+  {
+   "name": "Aventino Guest House",
+   "stars": 2,
+   "rating": 4.5,
+   "votes": 223,
+   "pret3n": 168,
+   "lat": 41.881532899999996,
+   "lng": 12.4849699,
+   "id": "ChgI85r3p--hmeCcARoLL2cvMXRuMXluYzEQAQ"
+  },
+  {
+   "name": "Hotel Aventino",
+   "stars": 3,
+   "rating": 4.5,
+   "votes": 377,
+   "pret3n": 258,
+   "lat": 41.8829363,
+   "lng": 12.480335799999999,
+   "id": "ChcItY-C0OqYtLItGgsvZy8xdGYyMTBtbRAB"
+  },
+  {
+   "name": "Hotel Santa Prisca",
+   "stars": 2,
+   "rating": 4.4,
+   "votes": 833,
+   "pret3n": 167,
+   "lat": 41.8794472,
+   "lng": 12.479047300000001,
+   "id": "ChgI85nJ3LqWpsG0ARoLL2cvMXcwbWR3bDUQAQ"
+  },
+  {
+   "name": "BePlace Aventino",
+   "stars": 4,
+   "rating": 4.8,
+   "votes": 103,
+   "pret3n": 166,
+   "lat": 41.8784345,
+   "lng": 12.4845484,
+   "id": "ChoIrJ2UqN-rtKGqARoNL2cvMTFoNTloYms2bhAB"
+  },
+  {
+   "name": "Hotel Ripa roma",
+   "stars": 4,
+   "rating": 4,
+   "votes": 2907,
+   "pret3n": 188,
+   "lat": 41.882569,
+   "lng": 12.4705025,
+   "id": "ChcIs-f8uvK4ydtEGgsvZy8xdGdkdzg2YhAB"
+  },
+  {
+   "name": "Circo Massimo Guest House",
+   "stars": 4,
+   "rating": 4.7,
+   "votes": 103,
+   "pret3n": 256,
+   "lat": 41.8830623,
+   "lng": 12.485226599999999,
+   "id": "ChoIiZHCibT036SpARoNL2cvMTFiN2hqazg4aBAB"
+  },
+  {
+   "name": "Bob W Rome Testaccio",
+   "stars": 0,
+   "rating": 4.5,
+   "votes": 87,
+   "pret3n": 194,
+   "lat": 41.876820099999996,
+   "lng": 12.473858499999999,
+   "id": "ChkI1I7R09qD079TGg0vZy8xMXl5Mng3cnQyEAE"
+  },
+  {
+   "name": "SuitInn19",
+   "stars": 4,
+   "rating": 4.7,
+   "votes": 106,
+   "pret3n": 194,
+   "lat": 41.887136399999996,
+   "lng": 12.4730159,
+   "id": "ChkI8ba2s8HNtK44Gg0vZy8xMWI2ZGY2X240EAE"
+  },
+  {
+   "name": "Hotel San Francesco",
+   "stars": 3,
+   "rating": 4.2,
+   "votes": 326,
+   "pret3n": 247,
+   "lat": 41.8849805,
+   "lng": 12.472605,
+   "id": "ChoIkL-j8o-Tiq7SARoNL2cvMTFiYnJubmJzOBAB"
+  },
+  {
+   "name": "LandLord Trastevere",
+   "stars": 0,
+   "rating": 4.7,
+   "votes": 88,
+   "pret3n": 235,
+   "lat": 41.8859188,
+   "lng": 12.4689444,
+   "id": "ChoI5OXpz9zyuOrZARoNL2cvMTFjNTQ0Z3EzXxAB"
+  },
+  {
+   "name": "La Corte dei Panni",
+   "stars": 0,
+   "rating": 4.9,
+   "votes": 13,
+   "pret3n": 180,
+   "lat": 41.8795256,
+   "lng": 12.4783142,
+   "id": "ChkIoOO2-qbCie0kGg0vZy8xMXcxeGhmbjdqEAE"
+  },
+  {
+   "name": "Hotel Major Aventinus",
+   "stars": 1,
+   "rating": 4.1,
+   "votes": 235,
+   "pret3n": 0,
+   "lat": 41.8815246,
+   "lng": 12.4796471,
+   "id": "ChgIu_HR3KiV-bqfARoLL2cvMXRrYl9idmcQAQ"
+  },
+  {
+   "name": "Casa di Santa Francesca Romana",
+   "stars": 4,
+   "rating": 4.1,
+   "votes": 211,
+   "pret3n": 229,
+   "lat": 41.888093,
+   "lng": 12.477625999999999,
+   "id": "ChoI5de-5_W2pfmxARoNL2cvMTFoMXNtN2xoaxAB"
+  },
+  {
+   "name": "Borgo Ripa Urban Travel",
+   "stars": 4,
+   "rating": 4.3,
+   "votes": 385,
+   "pret3n": 171,
+   "lat": 41.8869203,
+   "lng": 12.4783334,
+   "id": "ChoIiabcsrPdhJb2ARoNL2cvMTF2MTNmMDhwcBAB"
+  },
+  {
+   "name": "Vespucci Palace Roma",
+   "stars": 0,
+   "rating": 4.9,
+   "votes": 157,
+   "pret3n": 259,
+   "lat": 41.882306199999995,
+   "lng": 12.4761293,
+   "id": "ChoI5Pa7gdH4l4ChARoNL2cvMTF5NDdzNGN5YxAB"
+  },
+  {
+   "name": "Hotel Trastevere",
+   "stars": 3,
+   "rating": 4.3,
+   "votes": 339,
+   "pret3n": 213,
+   "lat": 41.8878882,
+   "lng": 12.4698005,
+   "id": "ChgIkLzk-vPT8-YYGgwvZy8xMWdfNnBjOGYQAQ"
+  }
+ ],
+ "buget": [
+  {
+   "name": "Hotel Roma Tor Vergata",
+   "stars": 4,
+   "rating": 3.7,
+   "votes": 3073,
+   "pret3n": 66,
+   "lat": 41.8662019,
+   "lng": 12.6301635,
+   "id": "ChgIz5iys9Wrp931ARoLL2cvMXRtZzhwYm0QAQ"
+  },
+  {
+   "name": "Albergo Anna",
+   "stars": 1,
+   "rating": 3.2,
+   "votes": 150,
+   "pret3n": 47,
+   "lat": 41.803481,
+   "lng": 12.597894799999999,
+   "id": "ChcI7czm8_zK46MjGgsvZy8xdHA1bnRuehAB"
+  },
+  {
+   "name": "Seven Hills Camping & Village",
+   "stars": 4,
+   "rating": 3,
+   "votes": 698,
+   "pret3n": 28,
+   "lat": 41.9927053,
+   "lng": 12.4159271,
+   "id": "ChgI84HU_bPnqqSkARoLL2cvMXRmNDUyOHAQAQ"
+  },
+  {
+   "name": "Happy Village e Camping Roma",
+   "stars": 3,
+   "rating": 3.6,
+   "votes": 1128,
+   "pret3n": 50,
+   "lat": 42.0035593,
+   "lng": 12.452449,
+   "id": "ChcIvueJuYmf065JGgsvZy8xdGg0NjB4MhAB"
+  },
+  {
+   "name": "ibis Roma Fiera",
+   "stars": 3,
+   "rating": 4.2,
+   "votes": 3577,
+   "pret3n": 82,
+   "lat": 41.8222136,
+   "lng": 12.3939019,
+   "id": "ChgI4tD5zJvM2ojqARoLL2cvMXRmbl9xMDQQAQ"
+  },
+  {
+   "name": "Hotel Artis",
+   "stars": 4,
+   "rating": 3.9,
+   "votes": 1534,
+   "pret3n": 97,
+   "lat": 41.8662987,
+   "lng": 12.5762033,
+   "id": "ChcI38bY8ZKolK1qGgsvZy8xdHMybHNjMhAB"
+  },
+  {
+   "name": "Hotel Domidea",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 1106,
+   "pret3n": 105,
+   "lat": 41.9091762,
+   "lng": 12.5894177,
+   "id": "ChgIs_jKh7ne9Y7QARoLL2cvMXdmNHFwZzAQAQ"
+  },
+  {
+   "name": "Art In Accommodation",
+   "stars": 3,
+   "rating": 2.2,
+   "votes": 185,
+   "pret3n": 65,
+   "lat": 41.8927902,
+   "lng": 12.504246499999999,
+   "id": "ChgI6I2im5nvxsL6ARoLL2cvMXR5ZHE1czAQAQ"
+  },
+  {
+   "name": "Guest House De",
+   "stars": 0,
+   "rating": 2.7,
+   "votes": 22,
+   "pret3n": 60,
+   "lat": 41.8433407,
+   "lng": 12.5979688,
+   "id": "ChkI1cqZr5DN-eFIGg0vZy8xMWwzMXF6c2Y4EAE"
+  },
+  {
+   "name": "Hotel Beauty",
+   "stars": 1,
+   "rating": 2.6,
+   "votes": 534,
+   "pret3n": 71,
+   "lat": 41.8968347,
+   "lng": 12.501699499999999,
+   "id": "ChkI_-fXu5OJ-ef9ARoML2cvMTJ2cjV2cXZ3EAE"
+  },
+  {
+   "name": "Arneil Rooms Rome",
+   "stars": 0,
+   "rating": 2.2,
+   "votes": 6,
+   "pret3n": 70,
+   "lat": 41.897667,
+   "lng": 12.504858,
+   "id": "ChkIsuCU4-G12fRBGg0vZy8xMXlnZm53bmt4EAE"
+  },
+  {
+   "name": "Best Western Ars Hotel",
+   "stars": 4,
+   "rating": 3.8,
+   "votes": 722,
+   "pret3n": 87,
+   "lat": 41.9369365,
+   "lng": 12.5332207,
+   "id": "ChgIj5zfpdHmzvGdARoLL2cvMXRkaHBrdG4QAQ"
+  },
+  {
+   "name": "Occidental Aran Park",
+   "stars": 4,
+   "rating": 4.1,
+   "votes": 4977,
+   "pret3n": 83,
+   "lat": 41.821183999999995,
+   "lng": 12.5081951,
+   "id": "ChkIycrz9-zR3uVQGg0vZy8xMWI2aHgwbWxfEAE"
+  },
+  {
+   "name": "Bed & Breakfast Rome Center - 21 Aprile House",
+   "stars": 4,
+   "rating": 4.1,
+   "votes": 92,
+   "pret3n": 101,
+   "lat": 41.9201936,
+   "lng": 12.518936199999999,
+   "id": "ChgI07TQ6_XzwIfqARoLL2cvMXZwMTc1OWgQAQ"
+  },
+  {
+   "name": "Rome Bed and Breakfast A Due Passi Dal Centro",
+   "stars": 0,
+   "rating": 4.6,
+   "votes": 72,
+   "pret3n": 88,
+   "lat": 41.8822742,
+   "lng": 12.5079392,
+   "id": "ChoIwIydgpn6mO-2ARoNL2cvMTFiNnJ0eWptYhAB"
+  },
+  {
+   "name": "Tiber Suite",
+   "stars": 4,
+   "rating": 4.5,
+   "votes": 89,
+   "pret3n": 78,
+   "lat": 42.0102579,
+   "lng": 12.503556,
+   "id": "ChkIo72O2cLfmO0dGg0vZy8xMXlieTRkdnhiEAE"
+  },
+  {
+   "name": "Rome Ciampino Smart Hotel",
+   "stars": 3,
+   "rating": 4.6,
+   "votes": 367,
+   "pret3n": 84,
+   "lat": 41.8026534,
+   "lng": 12.5972978,
+   "id": "ChoI7bSYnPHBzI_QARoNL2cvMTFsZDJyXzhrbBAB"
+  },
+  {
+   "name": "BB Hotels Smarthotel Saint Paul",
+   "stars": 4,
+   "rating": 4.9,
+   "votes": 7,
+   "pret3n": 86,
+   "lat": 41.855209699999996,
+   "lng": 12.471244299999999,
+   "id": "ChkI4bOHx8PopdQaGg0vZy8xMV8wbmg5Y3QxEAE"
+  }
+ ]
+}

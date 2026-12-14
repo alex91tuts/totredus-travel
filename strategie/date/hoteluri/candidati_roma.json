@@ -1,0 +1,232 @@
+{
+ "Albergo Santa Chiara": {
+  "zona": "centro",
+  "gasit": "Albergo Santa Chiara",
+  "stars": 3,
+  "rating": 4.5,
+  "votes": 634,
+  "pret_noapte": 383,
+  "lat": 41.8976928,
+  "lng": 12.4769816
+ },
+ "Albergo del Senato": {
+  "zona": "centro",
+  "gasit": "Hotel Albergo del Senato",
+  "stars": 3,
+  "rating": 4.8,
+  "votes": 1558,
+  "pret_noapte": 459,
+  "lat": 41.899174099999996,
+  "lng": 12.477281699999999
+ },
+ "Palazzo Navona Hotel": {
+  "zona": "centro",
+  "gasit": "Palazzo Navona Hotel",
+  "stars": 4,
+  "rating": 4.5,
+  "votes": 837,
+  "pret_noapte": 451,
+  "lat": 41.8977921,
+  "lng": 12.474431099999999
+ },
+ "Hotel Primavera Navona": {
+  "zona": "centro",
+  "gasit": null,
+  "stars": null,
+  "rating": null,
+  "votes": null,
+  "pret_noapte": null,
+  "lat": null,
+  "lng": null
+ },
+ "Navona Hotel": {
+  "zona": "centro",
+  "gasit": null,
+  "stars": null,
+  "rating": null,
+  "votes": null,
+  "pret_noapte": null,
+  "lat": null,
+  "lng": null
+ },
+ "Trevi Beau Boutique Hotel": {
+  "zona": "centro",
+  "gasit": "Trevi Beau Boutique Hotel",
+  "stars": 3,
+  "rating": 4.6,
+  "votes": 553,
+  "pret_noapte": 0,
+  "lat": 41.9011778,
+  "lng": 12.4842373
+ },
+ "Boutique Hotel Campo de' Fiori": {
+  "zona": "centro",
+  "gasit": null,
+  "stars": null,
+  "rating": null,
+  "votes": null,
+  "pret_noapte": null,
+  "lat": null,
+  "lng": null
+ },
+ "Hotel Smeraldo": {
+  "zona": "centro",
+  "gasit": null,
+  "stars": null,
+  "rating": null,
+  "votes": null,
+  "pret_noapte": null,
+  "lat": null,
+  "lng": null
+ },
+ "Hotel Ponte Sisto": {
+  "zona": "centro",
+  "gasit": "Hotel Ponte Sisto",
+  "stars": 4,
+  "rating": 4.4,
+  "votes": 1122,
+  "pret_noapte": 5539,
+  "lat": 41.8932618,
+  "lng": 12.471823100000002
+ },
+ "Nerva Boutique Hotel": {
+  "zona": "monti",
+  "gasit": "Nerva Boutique Hotel",
+  "stars": 3,
+  "rating": 4.8,
+  "votes": 488,
+  "pret_noapte": 559,
+  "lat": 41.8945666,
+  "lng": 12.4871951
+ },
+ "Monti Palace Hotel": {
+  "zona": "monti",
+  "gasit": "Monti Palace Hotel",
+  "stars": 4,
+  "rating": 4.3,
+  "votes": 790,
+  "pret_noapte": 306,
+  "lat": 41.8954175,
+  "lng": 12.4937705
+ },
+ "Hotel Artemide": {
+  "zona": "monti",
+  "gasit": "Hotel Artemide",
+  "stars": 4,
+  "rating": 4.8,
+  "votes": 2076,
+  "pret_noapte": 361,
+  "lat": 41.90081860000001,
+  "lng": 12.493654699999999
+ },
+ "Fifteen Keys Hotel": {
+  "zona": "monti",
+  "gasit": "The Fifteen Keys Hotel",
+  "stars": 4,
+  "rating": 4.8,
+  "votes": 255,
+  "pret_noapte": 480,
+  "lat": 41.897706799999995,
+  "lng": 12.495480899999999
+ },
+ "Hotel Paba": {
+  "zona": "monti",
+  "gasit": null,
+  "stars": null,
+  "rating": null,
+  "votes": null,
+  "pret_noapte": null,
+  "lat": null,
+  "lng": null
+ },
+ "Hotel Celio": {
+  "zona": "monti",
+  "gasit": "Imperial Rooms",
+  "stars": 3,
+  "rating": 4.1,
+  "votes": 202,
+  "pret_noapte": 143,
+  "lat": 41.8899575,
+  "lng": 12.4944726
+ },
+ "Hotel Santa Maria Trastevere": {
+  "zona": "trastevere",
+  "gasit": null,
+  "stars": null,
+  "rating": null,
+  "votes": null,
+  "pret_noapte": null,
+  "lat": null,
+  "lng": null
+ },
+ "Relais Le Clarisse Trastevere": {
+  "zona": "trastevere",
+  "gasit": "Relais Le Clarisse a Trastevere",
+  "stars": 4,
+  "rating": 4.5,
+  "votes": 370,
+  "pret_noapte": 311,
+  "lat": 41.88751,
+  "lng": 12.472265
+ },
+ "Horti 14 Borgo Trastevere": {
+  "zona": "trastevere",
+  "gasit": "Horti 14 Borgo Trastevere Hotel",
+  "stars": 4,
+  "rating": 4.7,
+  "votes": 498,
+  "pret_noapte": 354,
+  "lat": 41.8939788,
+  "lng": 12.4631075
+ },
+ "Eccelso Hotel": {
+  "zona": "prati",
+  "gasit": "Eccelso Hotel",
+  "stars": 3,
+  "rating": 4.7,
+  "votes": 294,
+  "pret_noapte": 171,
+  "lat": 41.906738,
+  "lng": 12.459097100000001
+ },
+ "Hotel Atlante Star": {
+  "zona": "prati",
+  "gasit": "Atlante Star Hotel",
+  "stars": 4,
+  "rating": 4.3,
+  "votes": 1926,
+  "pret_noapte": 307,
+  "lat": 41.904957599999996,
+  "lng": 12.461893
+ },
+ "Hotel Silla": {
+  "zona": "prati",
+  "gasit": "Hotel Silla",
+  "stars": 2,
+  "rating": 4.3,
+  "votes": 255,
+  "pret_noapte": 0,
+  "lat": 41.9093173,
+  "lng": 12.4590449
+ },
+ "The Beehive Rome": {
+  "zona": "termini",
+  "gasit": "The Beehive Hostel",
+  "stars": 1,
+  "rating": 4.7,
+  "votes": 409,
+  "pret_noapte": 115,
+  "lat": 41.9031009,
+  "lng": 12.5043692
+ },
+ "Hotel Mecenate Palace": {
+  "zona": "termini",
+  "gasit": "Mecenate Palace Hotel",
+  "stars": 4,
+  "rating": 4.2,
+  "votes": 1126,
+  "pret_noapte": 272,
+  "lat": 41.8967877,
+  "lng": 12.4998744
+ }
+}
