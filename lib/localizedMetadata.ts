@@ -120,7 +120,7 @@ export function postStructuredData(post: Post, locale: Locale, slug: string) {
     publisher: {
       '@type': 'Organization',
       name: SITE_NAME,
-      logo: { '@type': 'ImageObject', url: absoluteUrl('/logo.webp') },
+      logo: { '@type': 'ImageObject', url: absoluteUrl('/icon-512.png') },
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     articleSection: frontmatter.cat || 'Travel',
