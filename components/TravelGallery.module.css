@@ -39,7 +39,7 @@
 }
 
 .heading h2 {
-  font: 600 clamp(1.65rem, 3.5vw, 2.5rem)/1.1 Georgia, serif;
+  font: 600 clamp(1.35rem, 2.7vw, 2rem)/1.2 Georgia, serif;
   letter-spacing: -.035em;
 }
 

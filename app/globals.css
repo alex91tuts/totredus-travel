@@ -75,6 +75,10 @@
 }
 
 @layer components {
+  @media (width < 768px) {
+    :is(h1, h2, h3).text-4xl { font-size: 1.65rem; line-height: 1.18; letter-spacing: -.03em; }
+    :is(h2, h3).text-3xl { font-size: 1.375rem; line-height: 1.2; }
+  }
   .btn-primary {
     @apply bg-primary hover:bg-primary/90 text-primary-foreground font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
   }

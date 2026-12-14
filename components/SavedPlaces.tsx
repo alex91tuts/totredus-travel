@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Heart, X } from 'lucide-react'
 import Link from 'next/link'
 import type { Locale } from '@/lib/translations'
@@ -20,7 +20,7 @@ function read(): Place[] {
   return []
 }
 
-function useSaved() {
+export function useSaved() {
   const [list, set] = useState<Place[]>([])
   useEffect(() => {
     const sync = () => set(memory ?? read())
@@ -31,7 +31,8 @@ function useSaved() {
     return () => { window.removeEventListener(event, sync); window.removeEventListener('storage', reload) }
   }, [])
   function toggle(place: Place) {
-    const next = list.some(p => p.href === place.href) ? list.filter(p => p.href !== place.href) : [place, ...list]
+    const current = memory ?? read()
+    const next = current.some(p => p.href === place.href) ? current.filter(p => p.href !== place.href) : [place, ...current]
     memory = next
     try { localStorage.setItem(key, JSON.stringify(next)) } catch { /* Use session memory. */ }
     window.dispatchEvent(new Event(event))
@@ -49,24 +50,25 @@ export function Save({ href, title, locale, label = false }: Place & { locale: L
   </button>
 }
 
-export function SavedPlaces({ locale }: { locale: Locale }) {
-  const { list, toggle } = useSaved()
-  const modal = useRef<HTMLDialogElement>(null)
+export function SavedList({ locale, list, onRemove, onNavigate, rowClassName = s.line }: {
+  locale: Locale
+  list: Place[]
+  onRemove: (place: Place) => void
+  onNavigate: () => void
+  rowClassName?: string
+}) {
   const ro = locale === 'ro'
-  const title = ro ? 'Locuri salvate' : 'Saved places'
   return <>
-    <button className={s.openSaved} aria-label={title} onClick={() => modal.current?.showModal()}>
-      <Heart size={19}/><span>{ro ? 'Salvate' : 'Saved'}</span>{list.length > 0 && <b>{list.length}</b>}
-    </button>
-    <dialog ref={modal} className={s.dialog} aria-label={title} onClick={e => { if (e.target === modal.current) modal.current.close() }}>
-      <div>
-        <div className={s.line}><h2>{title}</h2><button aria-label={ro ? 'Închide' : 'Close'} onClick={() => modal.current?.close()}><X/></button></div>
-        {!list.length && <p>{ro ? 'Apasă pe inimă lângă un loc sau un ghid ca să îl păstrezi în acest browser.' : 'Tap the heart on a place or guide to save it in this browser.'}</p>}
-        {list.map(p => <div key={p.href} className={s.line}>
-          <Link href={p.href} onClick={() => modal.current?.close()}>{p.title}</Link>
-          <button aria-label={(ro ? 'Elimină ' : 'Remove ') + p.title} onClick={() => toggle(p)}><X size={18}/></button>
-        </div>)}
-      </div>
-    </dialog>
+    {!list.length && <p>{ro ? 'Apasă pe inimă lângă un loc sau un ghid ca să îl păstrezi în acest browser.' : 'Tap the heart on a place or guide to save it in this browser.'}</p>}
+    {list.map(place => <div key={place.href} className={rowClassName}>
+      <Link href={place.href} onNavigate={onNavigate}>{place.title}</Link>
+      <button type="button" aria-label={(ro ? 'Elimină ' : 'Remove ') + place.title} onClick={event => {
+        const row = event.currentTarget.parentElement
+        const neighbor = row?.nextElementSibling ?? row?.previousElementSibling
+        const nextButton = neighbor?.querySelector('button') ?? row?.closest('dialog')?.querySelector('button')
+        nextButton?.focus({ preventScroll: true })
+        onRemove(place)
+      }}><X size={18} aria-hidden="true"/></button>
+    </div>)}
   </>
 }

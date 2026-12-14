@@ -27,7 +27,8 @@ export const locations = {
     "RASNOV",
     "SOVATA",
     "TARGU NEAMT",
-    "TIMISOARA"
+    "TIMISOARA",
+    "ZARNESTI"
   ],
   "countries": [
     "CEHIA",
@@ -43,13 +44,17 @@ export const locations = {
       "tara": "ROMANIA",
       "oras": "BUCURESTI"
     },
-    "ROMANIA_SOVATA": {
-      "tara": "ROMANIA",
-      "oras": "SOVATA"
-    },
     "ROMANIA_TIMISOARA": {
       "tara": "ROMANIA",
       "oras": "TIMISOARA"
+    },
+    "ROMANIA_RASNOV": {
+      "tara": "ROMANIA",
+      "oras": "RASNOV"
+    },
+    "ROMANIA_SOVATA": {
+      "tara": "ROMANIA",
+      "oras": "SOVATA"
     },
     "CEHIA_CESKY KRUMLOV": {
       "tara": "CEHIA",
@@ -58,10 +63,6 @@ export const locations = {
     "CEHIA_PRAGA": {
       "tara": "CEHIA",
       "oras": "PRAGA"
-    },
-    "ROMANIA_RASNOV": {
-      "tara": "ROMANIA",
-      "oras": "RASNOV"
     },
     "ROMANIA_BICAZ": {
       "tara": "ROMANIA",
@@ -94,6 +95,10 @@ export const locations = {
     "ROMANIA_PRAID": {
       "tara": "ROMANIA",
       "oras": "PRAID"
+    },
+    "ROMANIA_ZARNESTI": {
+      "tara": "ROMANIA",
+      "oras": "ZARNESTI"
     },
     "ROMANIA_AGAPIA": {
       "tara": "ROMANIA",

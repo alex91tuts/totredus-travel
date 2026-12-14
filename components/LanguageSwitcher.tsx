@@ -12,7 +12,7 @@ export function LanguageRouteProvider({ paths, children }: { paths: LocalizedPat
   return <LanguageRouteContext.Provider value={paths}>{children}</LanguageRouteContext.Provider>
 }
 
-export default function LanguageSwitcher() {
+export default function LanguageSwitcher({ onNavigate }: { onNavigate?: () => void }) {
   const pathname = usePathname()
   const paths = useContext(LanguageRouteContext)
   const segments = pathname.split('/').filter(Boolean).map(decodeSegment)
@@ -31,6 +31,7 @@ export default function LanguageSwitcher() {
           title={paths && !paths[locale] ? (locale === 'en' ? 'Versiunea în engleză nu există încă. Deschide pagina principală în engleză.' : 'Open the Romanian homepage') : undefined}
           hrefLang={locale}
           lang={locale}
+          onNavigate={onNavigate}
           aria-current={currentLocale === locale ? 'page' : undefined}
           className={`px-3 py-1 rounded-md text-sm font-medium transition-colors ${currentLocale === locale
             ? 'bg-primary text-primary-foreground'

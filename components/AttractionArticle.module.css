@@ -70,9 +70,9 @@
 .title {
   font-family: Georgia, 'Times New Roman', serif;
   font-weight: 600;
-  font-size: clamp(2.5rem, 5vw, 4.6rem);
-  line-height: .99;
-  letter-spacing: -.052em;
+  font-size: clamp(1.75rem, 4vw, 3.65rem);
+  line-height: 1.12;
+  letter-spacing: -.035em;
   overflow-wrap: anywhere;
 }
 
@@ -244,7 +244,7 @@
 }
 
 .prose :where(h1, h2) {
-  font: 600 clamp(1.65rem, 3.5vw, 2.45rem) / 1.1 Georgia, 'Times New Roman', serif;
+  font: 600 clamp(1.35rem, 2.7vw, 2rem) / 1.22 Georgia, 'Times New Roman', serif;
   letter-spacing: -.035em;
 }
 
@@ -283,7 +283,7 @@
 }
 
 .relatedHeader h2 {
-  font: 600 clamp(1.7rem, 3.8vw, 2.75rem) / 1.1 Georgia, 'Times New Roman', serif;
+  font: 600 clamp(1.35rem, 2.8vw, 2.2rem) / 1.2 Georgia, 'Times New Roman', serif;
   letter-spacing: -.035em;
 }
 
@@ -354,7 +354,7 @@
   .article :where(.heroAction, .relatedPhoto img) { transition: none; }
 }
 
-.article[data-guide] .title { font-size:clamp(2rem,4vw,3.8rem); line-height:1.04; }
+.article[data-guide] .title { font-size:clamp(1.6rem,3.4vw,3.15rem); line-height:1.16; }
 .article[data-guide] .deck { font-size:.9rem; }
 .article[data-guide] .hero { border-radius:1.25rem; }
 .prose a[data-click-type] { font-weight:700; }

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import '@fontsource/montserrat/300.css'
 import '@fontsource/montserrat/400.css'
 import '@fontsource/montserrat/500.css'
@@ -17,6 +17,8 @@ export const metadata: Metadata = {
     apple: '/logo.webp',
   },
 }
+
+export const viewport: Viewport = { viewportFit: 'cover' }
 
 export default function RootLayout({
   children,

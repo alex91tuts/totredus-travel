@@ -1,8 +1,5 @@
 import Link from 'next/link'
-import LanguageSwitcher from './LanguageSwitcher'
-import ThemeSwitcher from './ThemeSwitcher'
-import MobileMenuWrapper from './MobileMenuWrapper'
-import { SavedPlaces } from './SavedPlaces'
+import HeaderNavigation from './HeaderNavigation'
 import { getTranslations, type Locale } from '@/lib/translations'
 import s from './Explore.module.css'
 
@@ -20,9 +17,8 @@ export default function Header({ locale }: { locale: Locale }) {
   const ro = locale === 'ro'
   const prefix = ro ? '' : '/en'
   const t = getTranslations(locale)
-  const countries = ro ? [{name:'România',slug:'romania'},{name:'Idei de weekend',slug:'#weekend'},{name:'În Europa',slug:'#europa'}] : []
-  return <header className={s.header}>
-    <nav className={s.nav} aria-label={ro ? 'Navigare principală' : 'Main navigation'}>
+  return (
+    <HeaderNavigation locale={locale}>
       <Brand locale={locale}/>
       <div className={s.menu}>
         <Link href={prefix + '/destinations'}>{ro ? 'Destinații' : 'Destinations'}</Link>
@@ -30,11 +26,6 @@ export default function Header({ locale }: { locale: Locale }) {
         <Link href={prefix + '/about'}>{t.nav.about}</Link>
         {!ro && <Link href="/en/contact">Contact</Link>}
       </div>
-      <div className={s.actions}>
-        <SavedPlaces locale={locale}/>
-        <div className={s.desktopSettings}><LanguageSwitcher/><ThemeSwitcher/></div>
-        <MobileMenuWrapper locale={locale} countries={countries} t={t}/>
-      </div>
-    </nav>
-  </header>
+    </HeaderNavigation>
+  )
 }

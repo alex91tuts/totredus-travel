@@ -1,10 +1,11 @@
 'use client'
 
 import Link from 'next/link'
-import { useState, useRef } from 'react'
-import { ArrowLeft, ArrowRight, MapPin, Search } from 'lucide-react'
+import { useState } from 'react'
+import { ArrowLeft, ArrowRight, MapPin } from 'lucide-react'
 import type { Locale } from '@/lib/translations'
 import { mediaPath } from '@/lib/media'
+import PlaceSearch from './PlaceSearch'
 import s from './Explore.module.css'
 
 const covers = [
@@ -12,33 +13,10 @@ const covers = [
   { src: '/images/travel/cetatea-rasnov/cetatea-rasnov-main.webp', name: 'Râșnov, Brașov', href: '/locuri-vizitat-rasnov' },
   { src: '/images/travel/recJVbbVooSbWU5ak/main-2-image-l-recJVbbVooSbWU5ak.webp', name: 'Český Krumlov, Cehia', href: '/locuri-de-vizitat-in-cesky-krumlov-atractii-obiective-turistice' },
 ]
-const normalize = (v:string) => v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim()
-type Row = [string,string,string,string]
-
 export default function Hero({ locale }: { locale: Locale }) {
   const ro = locale === 'ro'
   const [slide, move] = useState(0)
-  const [query, change] = useState('')
-  const [open, toggle] = useState(false)
-  const [articles, setArticles] = useState<Row[]>()
-  const [error, setError] = useState(false)
-  const request = useRef<Promise<void>>()
-  const prefix = ro ? '' : '/en'
   const photo = ro ? covers[slide] : { src: '/images/travel/recxlu2xBrdkwxy7Y/main-2-image-l-recxlu2xBrdkwxy7Y.webp', name:'Bucharest, Romania', href:'/en/bucharest' }
-  const load = () => {
-    toggle(true)
-    if (!request.current) {
-      setError(false)
-      request.current = fetch('/media/' + locale + '.json').then(r => r.json()).then(setArticles)
-        .catch(() => { setError(true); request.current = undefined })
-    }
-  }
-  const q = normalize(query)
-  const rank = (row:Row) => Number(normalize(row[1]).startsWith(q)) + 2 * Number(normalize(row[2])===q && row[0].startsWith('locuri-'))
-  const matches = articles?.filter(row => {
-    const text = normalize(row.join(' ').replace(/-/g,' '))
-    return q.split(/\s+/).every(word => text.includes(word))
-  }).sort((a,b) => rank(b) - rank(a)).slice(0,6)
 
   return <section className={s.hero}>
     <picture key={photo.src}>
@@ -52,23 +30,7 @@ export default function Hero({ locale }: { locale: Locale }) {
       <div className={s.heroText}>
         <p className={s.kicker}>{ro ? 'Ghiduri de călătorie' : 'Travel guides'}</p>
         <h1>{ro ? 'Unde mergem' : 'Discover'}<br/><em>{ro ? 'în weekend?' : 'Bucharest'}</em></h1>
-        <div className={s.search} onBlur={e=>{ if (!e.currentTarget.contains(e.relatedTarget)) toggle(false) }}
-          onKeyDown={e=>{if(e.key==='Escape') toggle(false)}}>
-          <form onSubmit={e=>{e.preventDefault(); load(); if(q && matches?.length) window.location.assign(prefix+'/'+matches[0][0])}}>
-            <Search size={22} aria-hidden="true"/>
-            <input type="search" value={query} onFocus={load} onChange={e=>{change(e.target.value);load()}}
-              placeholder={ro ? 'Caută o destinație' : 'Search places and guides'}
-              aria-label={ro ? 'Caută pe TopLocuri' : 'Search TopLocuri'}/>
-            <button type="submit">{ro ? 'Caută' : 'Search'}<ArrowRight size={17}/></button>
-          </form>
-          {open && <div className={s.results}>
-            {q && !error && !articles && <p>{ro?'Se caută…':'Searching…'}</p>}
-            {q && matches?.map(([slug,title])=><Link key={slug} href={prefix+'/'+slug}>{title}</Link>)}
-            {q && matches?.length === 0 && <p>{ro ? 'Nu am găsit acel loc. Încearcă alt nume.' : 'No matches. Try a different name.'}</p>}
-            {!q && ro && <>{['Râșnov','București','Timișoara','Bicaz'].map(city=><Link key={city} href={'/'+normalize(city)}><MapPin size={16}/>{city}</Link>)}</>}
-            <Link href={prefix+'/destinations'}>{ro ? 'Toate destinațiile' : 'Browse destinations'}<ArrowRight size={16}/></Link>
-          </div>}
-        </div>
+        <PlaceSearch key={locale} locale={locale}/>
       </div>
       <div className={s.controls}>
         <div className={s.credit}>
