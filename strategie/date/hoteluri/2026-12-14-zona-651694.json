@@ -1,0 +1,157 @@
+{
+ "castle hotel Romania": [
+  {
+   "nume": "Brătescu Mansion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 744,
+   "pret_noapte": 143,
+   "lat": 45.5126552,
+   "lng": 25.3735882
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 105,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Csipkeszeg Bed & Breakfast, táncház and museum Sic/Szék, Romania",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 160,
+   "pret_noapte": 45,
+   "lat": 46.9309051,
+   "lng": 23.893736
+  },
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3516,
+   "pret_noapte": 0,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  },
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 74,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  },
+  {
+   "nume": "La Ceaune & Hanul Ceaunelor Voronet",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 353,
+   "pret_noapte": 56,
+   "lat": 47.5199788,
+   "lng": 25.8653074
+  },
+  {
+   "nume": "Székely land Inn",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1244,
+   "pret_noapte": 0,
+   "lat": 46.678122099999996,
+   "lng": 25.391980999999998
+  },
+  {
+   "nume": "Conacul Bernady Gyorgy",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 28,
+   "pret_noapte": 0,
+   "lat": 46.60372650000001,
+   "lng": 25.0897941
+  },
+  {
+   "nume": "Casa Dilu",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 26,
+   "pret_noapte": 33,
+   "lat": 47.784303099999995,
+   "lng": 23.971154499999997
+  },
+  {
+   "nume": "Pensiune La Padure",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 230,
+   "pret_noapte": 34,
+   "lat": 45.3945289,
+   "lng": 21.964967299999998
+  },
+  {
+   "nume": "Casa Gore",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 108,
+   "pret_noapte": 33,
+   "lat": 43.953383599999995,
+   "lng": 28.6322622
+  },
+  {
+   "nume": "Urusos Sziklakert",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 38,
+   "pret_noapte": 69,
+   "lat": 46.3959185,
+   "lng": 25.3039557
+  },
+  {
+   "nume": "Restaurant – Pensiune Casa Albă",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 189,
+   "pret_noapte": 39,
+   "lat": 44.999547799999995,
+   "lng": 22.8095423
+  },
+  {
+   "nume": "Resort EuroPark Fundata",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 2158,
+   "pret_noapte": 70,
+   "lat": 45.433255599999995,
+   "lng": 25.2978521
+  },
+  {
+   "nume": "Thaya Rooms",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 79,
+   "pret_noapte": 52,
+   "lat": 43.8138487,
+   "lng": 28.5772864
+  },
+  {
+   "nume": "Pensiunea El Passo",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 642,
+   "pret_noapte": 34,
+   "lat": 46.559509299999995,
+   "lng": 24.5776272
+  },
+  {
+   "nume": "Pensiunea Tihuța",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 159,
+   "pret_noapte": 28,
+   "lat": 47.2321064,
+   "lng": 24.9650137
+  }
+ ]
+}

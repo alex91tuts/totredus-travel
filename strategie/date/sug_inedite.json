@@ -1,0 +1,308 @@
+{
+"cazari inedite romania": {
+"vol": 390,
+"cpc": 0.61,
+"kd": 0,
+"intent": "navigational"
+},
+"cazari inedite": {
+"vol": 70,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"cazari inedite langa bucuresti": {
+"vol": 40,
+"cpc": 0.67,
+"kd": 37,
+"intent": "commercial"
+},
+"cazari inedite la munte": {
+"vol": 40,
+"cpc": 0.64,
+"kd": 0,
+"intent": "informational"
+},
+"cazari inedite pentru cupluri": {
+"vol": 30,
+"cpc": 1.09,
+"kd": null,
+"intent": "commercial"
+},
+"cazari inedite in romania": {
+"vol": 30,
+"cpc": 0.54,
+"kd": null,
+"intent": "commercial"
+},
+"cazari inedite transilvania": {
+"vol": 20,
+"cpc": 0.47,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite romania cu piscina": {
+"vol": 20,
+"cpc": 0.51,
+"kd": null,
+"intent": "commercial"
+},
+"cazari inedite brasov": {
+"vol": 20,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"cazari inedite bucovina": {
+"vol": 20,
+"cpc": 0.58,
+"kd": null,
+"intent": "informational"
+},
+"cele mai inedite cazari romania": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite buzau": {
+"vol": 10,
+"cpc": 0.82,
+"kd": null,
+"intent": "informational"
+},
+"aventurescu cazari inedite": {
+"vol": 10,
+"cpc": null,
+"kd": 41,
+"intent": "informational"
+},
+"cazari inedite la mare": {
+"vol": 10,
+"cpc": null,
+"kd": 37,
+"intent": "commercial"
+},
+"cazari inedite hunedoara": {
+"vol": 10,
+"cpc": 0.44,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite litoral": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite romania aventurescu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite maramures": {
+"vol": 10,
+"cpc": 0.32,
+"kd": 38,
+"intent": "navigational"
+},
+"cazari inedite aproape de bucuresti": {
+"vol": 10,
+"cpc": 0.54,
+"kd": null,
+"intent": "commercial"
+},
+"cazari inedite munte": {
+"vol": 10,
+"cpc": 0.34,
+"kd": 6,
+"intent": "informational"
+},
+"cazari inedite apuseni": {
+"vol": 10,
+"cpc": 0.47,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite vatra dornei": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite sibiu": {
+"vol": 10,
+"cpc": 0.46,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite romania iarna": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "commercial"
+},
+"cazari inedite delta dunarii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite moldova": {
+"vol": 10,
+"cpc": 0.66,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite romania munte": {
+"vol": 10,
+"cpc": 0.67,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite cazanele dunarii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite sighisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite toplita": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazari inedite valea prahovei": {
+"vol": 10,
+"cpc": 0.31,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite cluj": {
+"vol": 10,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite alba iulia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite arges": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite dobrogea": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite in brasov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazari inedite judetul alba": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite romania cupluri": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite judetul cluj": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite valea doftanei": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite valcea": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite dunare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite cu piscina romania": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazari inedite banat": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite mures": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite oradea": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazari inedite romania cu ciubar": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite muntenia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazari inedite busteni": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazari inedite oltenia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}

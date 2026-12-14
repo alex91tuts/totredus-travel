@@ -1,0 +1,319 @@
+{
+ "treehouse Romania": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 350,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  },
+  {
+   "nume": "Castelul Ugron din Filiaș",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 174,
+   "pret_noapte": 128,
+   "lat": 46.2694955,
+   "lng": 25.0121693
+  },
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 66,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  },
+  {
+   "nume": "Chalet Royal",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 65,
+   "pret_noapte": 141,
+   "lat": 45.351755,
+   "lng": 25.5377661
+  },
+  {
+   "nume": "Casa AYA Colibita",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 23,
+   "pret_noapte": 270,
+   "lat": 47.1765518,
+   "lng": 24.9259627
+  },
+  {
+   "nume": "CASA SINCU",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 46,
+   "pret_noapte": 46,
+   "lat": 45.779488,
+   "lng": 24.024329
+  },
+  {
+   "nume": "Transylvania Hut",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 55,
+   "pret_noapte": 334,
+   "lat": 45.45201780000001,
+   "lng": 25.3252299
+  },
+  {
+   "nume": "Cabana Stânca Căprioarei",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 26,
+   "pret_noapte": 27,
+   "lat": 46.449706,
+   "lng": 22.819277
+  },
+  {
+   "nume": "Biotour Ghimeș-Făget",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 363,
+   "pret_noapte": 30,
+   "lat": 46.571320199999995,
+   "lng": 26.079953200000002
+  },
+  {
+   "nume": "Popas Turistic Transfagarasan",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 153,
+   "pret_noapte": 0,
+   "lat": 45.6768516,
+   "lng": 24.5783687
+  },
+  {
+   "nume": "AnturAge",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 15,
+   "pret_noapte": 0,
+   "lat": 45.1552325,
+   "lng": 23.6436836
+  },
+  {
+   "nume": "The View",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 103,
+   "pret_noapte": 91,
+   "lat": 47.0029952,
+   "lng": 26.0914115
+  },
+  {
+   "nume": "Colina Farm",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 59,
+   "pret_noapte": 33,
+   "lat": 45.028827899999996,
+   "lng": 25.9490995
+  },
+  {
+   "nume": "Occo by the Mountains",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 3,
+   "pret_noapte": 0,
+   "lat": 45.634830099999995,
+   "lng": 25.6286486
+  },
+  {
+   "nume": "Farmhouse Rosehip Flower Romania Brasov Rasnov",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 217,
+   "lat": 45.524608,
+   "lng": 25.441368999999998
+  },
+  {
+   "nume": "Skylark - Singapore Penthouse with Jacuzzi & Panoramic View",
+   "stele": 0,
+   "nota": 4.9100003,
+   "recenzii": 80,
+   "pret_noapte": 43,
+   "lat": 45.66727828979492,
+   "lng": 25.560338973999023
+  },
+  {
+   "nume": "Adult only fantasy room",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 115,
+   "pret_noapte": 53,
+   "lat": 44.4029426574707,
+   "lng": 25.987186431884766
+  },
+  {
+   "nume": "FARMHOUSE MOUNTAIN SANCTUARY,ROSIA MONTANA PRECIOUS HOLIDAY WITH ANIMALS",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 20,
+   "lat": 46.3065185546875,
+   "lng": 23.120849609375
+  },
+  {
+   "nume": "^ Safari ^",
+   "stele": 0,
+   "nota": 4.77,
+   "recenzii": 166,
+   "pret_noapte": 55,
+   "lat": 44.43952941894531,
+   "lng": 26.100717544555664
+  },
+  {
+   "nume": "Cazare La Cetate",
+   "stele": 0,
+   "nota": 4.95,
+   "recenzii": 48,
+   "pret_noapte": 74,
+   "lat": 46.0926513671875,
+   "lng": 24.394325256347656
+  },
+  {
+   "nume": "Potcoava Mountain Hideaway",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 322,
+   "pret_noapte": 220,
+   "lat": 45.17585,
+   "lng": 25.35995
+  },
+  {
+   "nume": "Balvanyos Resort",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 3536,
+   "pret_noapte": 122,
+   "lat": 46.1166704,
+   "lng": 25.944185899999997
+  },
+  {
+   "nume": "Doka Valea Sebesului",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 235,
+   "pret_noapte": 136,
+   "lat": 45.694126,
+   "lng": 25.056244
+  },
+  {
+   "nume": "Farm under Penteleu",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 328,
+   "pret_noapte": 208,
+   "lat": 45.5431753,
+   "lng": 26.403505799999998
+  },
+  {
+   "nume": "Timian Chalet",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 147,
+   "pret_noapte": 122,
+   "lat": 46.376306899999996,
+   "lng": 25.7184486
+  },
+  {
+   "nume": "Forest Retreat & Spa",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1724,
+   "pret_noapte": 122,
+   "lat": 44.752632999999996,
+   "lng": 24.0135911
+  },
+  {
+   "nume": "Elexus Poiana Brasov",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1597,
+   "pret_noapte": 103,
+   "lat": 45.6043492,
+   "lng": 25.543056999999997
+  },
+  {
+   "nume": "CASA SINCU",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 46,
+   "pret_noapte": 46,
+   "lat": 45.779488,
+   "lng": 24.024329
+  },
+  {
+   "nume": "Castelnor Hotel & SPA",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 750,
+   "pret_noapte": 147,
+   "lat": 45.6842744,
+   "lng": 23.9592876
+  },
+  {
+   "nume": "Tinutul Luanei Glamping Resort",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 141,
+   "pret_noapte": 206,
+   "lat": 45.411226299999996,
+   "lng": 26.461855099999998
+  },
+  {
+   "nume": "Occo by the Mountains",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 3,
+   "pret_noapte": 0,
+   "lat": 45.634830099999995,
+   "lng": 25.6286486
+  },
+  {
+   "nume": "Farmhouse Rosehip Flower Romania Brasov Rasnov",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 217,
+   "lat": 45.524608,
+   "lng": 25.441368999999998
+  },
+  {
+   "nume": "Silver Mountain RESORT & SPA",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 3906,
+   "pret_noapte": 87,
+   "lat": 45.6044189,
+   "lng": 25.5430521
+  },
+  {
+   "nume": "Hotel Roser House Colibita",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2258,
+   "pret_noapte": 162,
+   "lat": 47.170613599999996,
+   "lng": 24.887262399999997
+  },
+  {
+   "nume": "Biotour Ghimeș-Făget",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 363,
+   "pret_noapte": 30,
+   "lat": 46.5712334,
+   "lng": 26.0799231
+  }
+ ]
+}

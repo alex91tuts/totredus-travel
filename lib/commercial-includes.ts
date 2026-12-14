@@ -78,7 +78,7 @@ export function renderHotel(attributes: ReadonlyMap<string, string>, slug: strin
       <h3>${escapeHtml(name)}</h3>
       <p class="tl-hotel-meta">${[zone, stars > 0 ? `<span class="tl-nowrap">${'★'.repeat(stars)}<span class="sr-only"> ${stars} stele</span></span>` : '', price ? `<span class="tl-nowrap" title="${ro ? 'Nivel de preț' : 'Price level'}">${escapeHtml(price)}</span>` : ''].filter(Boolean).join('<span aria-hidden="true"> · </span>')}</p>
     </div>
-    ${score ? `<p class="tl-hotel-score"><strong>${escapeHtml(score)}</strong><span>${ro ? 'nota pe Google' : 'Google rating'}${reviews ? `<br>${reviews.toLocaleString(ro ? 'ro-RO' : 'en-US')} ${ro ? 'recenzii' : 'reviews'}` : ''}</span></p>` : ''}
+    ${score ? `<p class="tl-hotel-score"><strong>${escapeHtml(score)}</strong><span>${attributes.get('sursa-nota')?.trim() === 'Booking' ? (ro ? 'nota pe Booking' : 'Booking score') : (ro ? 'nota pe Google' : 'Google rating')}${reviews ? `<br>${reviews.toLocaleString(ro ? 'ro-RO' : 'en-US')} ${ro ? 'recenzii' : 'reviews'}` : ''}</span></p>` : ''}
   </div>
   ${gallery}
   ${attributes.get('pentru') ? `<p class="tl-hotel-for"><strong>${ro ? 'Pentru cine:' : 'Best for:'}</strong> ${inline(attributes.get('pentru')!)}</p>` : ''}

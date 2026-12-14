@@ -1,0 +1,146 @@
+{
+ "Pensiunea Dealul Verde Porumbacu": [
+  {
+   "nume": "Pensiunea Dealul Verde",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 15,
+   "pret_noapte": 0,
+   "lat": 45.6882416,
+   "lng": 24.508047599999998
+  }
+ ],
+ "Porumbacu Treehouse": [
+  {
+   "nume": "Porumbacu treehouse",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 236,
+   "pret_noapte": 0,
+   "lat": 45.7148086,
+   "lng": 24.4723014
+  }
+ ],
+ "Harmonie Tree house Predeal": [
+  {
+   "nume": "Elexus Boutique",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 380,
+   "pret_noapte": 74,
+   "lat": 45.506241700000004,
+   "lng": 25.579868299999998
+  }
+ ],
+ "Ursa Mica Glamping Resort Sirnea": [
+  {
+   "nume": "Ursa Mica Glamping Resort",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 584,
+   "pret_noapte": 148,
+   "lat": 45.457735199999995,
+   "lng": 25.255362599999998
+  }
+ ],
+ "Sunrise Glamping Retreat Galesu": [
+  {
+   "nume": "Sunrise Glamping Retreat",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 166,
+   "pret_noapte": 234,
+   "lat": 45.246846,
+   "lng": 24.7694427
+  }
+ ],
+ "Green Camp Adventure Glamping Gura Teghii": [
+  {
+   "nume": "Green Camp - Adventure Glamping",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 470,
+   "pret_noapte": 0,
+   "lat": 45.52445600000001,
+   "lng": 26.4535169
+  }
+ ],
+ "Hygge Hut Vama": [],
+ "Zaga Zaga Sat Tecuci": [
+  {
+   "nume": "Zaga Zaga Sat",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 4842,
+   "pret_noapte": 80,
+   "lat": 45.8491244,
+   "lng": 27.2989288
+  }
+ ],
+ "5 Chirpici Murighiol": [
+  {
+   "nume": "5 Chirpici",
+   "stele": 5,
+   "nota": 4.9,
+   "recenzii": 323,
+   "pret_noapte": 128,
+   "lat": 45.030406899999996,
+   "lng": 29.173017500000004
+  }
+ ],
+ "Arsenal Park Transilvania Orastie": [
+  {
+   "nume": "Arsenal Park Transilvania",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 6175,
+   "pret_noapte": 75,
+   "lat": 45.8309669,
+   "lng": 23.1658817
+  }
+ ],
+ "Cob Village Berca": [
+  {
+   "nume": "COB Green Village",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 290,
+   "pret_noapte": 0,
+   "lat": 45.291522799999996,
+   "lng": 26.6613993
+  }
+ ],
+ "Zabola Estate Zabala": [
+  {
+   "nume": "Zabola Estate - Transylvania",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1532,
+   "pret_noapte": 133,
+   "lat": 45.8918174,
+   "lng": 26.199364499999998
+  }
+ ],
+ "Count Kalnoky Guesthouses Miclosoara": [
+  {
+   "nume": "Count Kálnoky's Transilvanian Guesthouses",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 149,
+   "pret_noapte": 125,
+   "lat": 46.009066999999995,
+   "lng": 25.5812094
+  }
+ ],
+ "Wegloo Azuga": [
+  {
+   "nume": "Wegloo",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 108,
+   "pret_noapte": 0,
+   "lat": 45.4435934,
+   "lng": 25.5887958
+  }
+ ]
+}
