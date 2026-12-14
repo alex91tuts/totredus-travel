@@ -134,9 +134,10 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
             {(author || date || showUpdate || pricesChecked) && (
               <div className={styles.meta}>
                 {author && <a className={styles.byline} href={ro ? '/about' : '/en/about'} rel="author">{author}</a>}
-                {showUpdate ? (
+                {date && <time dateTime={date.iso}>{date.label}</time>}
+                {showUpdate && (
                   <time dateTime={updated.iso}>{ro ? 'Actualizat la' : 'Updated'} {updated.label}</time>
-                ) : date && <time dateTime={date.iso}>{date.label}</time>}
+                )}
                 {pricesChecked && (
                   <span className={styles.pricesChecked}>
                     {ro ? 'Prețuri verificate la' : 'Prices checked on'} <time dateTime={pricesChecked.iso}>{pricesChecked.label}</time>
