@@ -1,6 +1,14 @@
 # TopLocuri.ro · jurnal de implementare
 
-## Stare la 13 decembrie 2026
+## Stare la 14 decembrie 2026
+
+Versiunea publicată înaintea rescrierilor este 667bd84. [Lotul editorial de 33 de ghiduri în română](RAPORT-GHIDURI.md) și corecțiile din șapte fișe de obiective sunt locale. Aceasta este o lucrare separată, solicitată pentru toate ghidurile existente. Ritmul automatizării zilnice rămâne neschimbat.
+
+Am retras includerea automată a descrierilor din fișele atracțiilor. Păstrează traseele și recomandările în corpul ghidului. La modificarea randării, rulează `npx tsx scripts/test-render.ts` și `npm run build`. Testele verifică și urmele vizibile de Markdown sau șabloane vechi.
+
+Exportul local izolat a trecut verificarea celor 387 de pagini din sitemap, inclusiv 349 de articole, 43 de galerii, 16 pagini cu trimiteri spre cazare și 35 cu bilete. Toate cele 41 de adrese de previzualizare din raport au răspuns cu succes. Modificarea locală preexistentă a fișei Arcul de Triumf este exclusă din acest export.
+
+## Istoric · verificări înainte de lansarea din 13 decembrie 2026
 
 Prima etapă tehnică a trecut validarea locală. Compilarea a generat 394 de pagini Next.js, inclusiv rute auxiliare. Auditul a validat 387 de pagini din sitemap, 349 de articole, 36 de galerii, 17 poziții de cazare pe 16 pagini și 35 pentru bilete. Verificarea HTTP a confirmat cele șase adrese Unicode, redirecționări 308, pagini inexistente 404 și limba EN în HTML. Cele trei teste Worker au trecut. Nicio publicare externă. Niciun cont, bucket R2, serviciu de imagini, flux de încărcare sau migrare D1 activat în producție.
 

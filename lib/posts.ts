@@ -7,6 +7,8 @@ import remarkRehype from 'remark-rehype'
 import rehypeRaw from 'rehype-raw'
 import rehypeStringify from 'rehype-stringify'
 import type { Root } from 'hast'
+import { normalizeRenderedArtifacts } from './normalize-rendered'
+import { mediaPath } from './media'
 import { cities, countries } from './generated/locations'
 import { includeAttributes, renderAccommodation, renderTickets } from './legacy-includes'
 import { escapeHtml, linkKey, normalizeLegacyHref, normalizeLegacyLinks, webUrl } from './legacy-links'
@@ -397,113 +399,6 @@ export async function getPostBySlug(
         return `<p><a href="${escapeHtml(href)}">${escapeHtml(label)}</a></p>`
       }
 
-      case 'locuri-de-vizitat.html': {
-        // Only process for aggregated articles with cat: "blog-oras"
-        if (frontmatter.cat !== 'blog-oras' || !frontmatter['id-oras'] || !frontmatter['no-atractii']) {
-          return ''
-        }
-
-        const idOras = String(frontmatter['id-oras'])
-        const noAtractii = parseInt(String(frontmatter['no-atractii']), 10) || 0
-
-        if (noAtractii === 0) return ''
-
-        // Get all posts and filter for travel-attraction with matching id-oras
-        const allPosts = getAllPosts(locale)
-        const attractions = allPosts
-          .filter(post => {
-            const postFrontmatter = post.frontmatter
-            return (
-              postFrontmatter.layout === 'travel-attraction' &&
-              String(postFrontmatter['id-oras']) === idOras
-            )
-          })
-          .sort((a, b) => {
-            const posA = parseInt(String(a.frontmatter.position || 9999), 10)
-            const posB = parseInt(String(b.frontmatter.position || 9999), 10)
-            return posA - posB
-          })
-          .slice(0, noAtractii)
-
-        if (attractions.length === 0) return ''
-
-        // Generate HTML for each attraction
-        const attractionItems = attractions.map(attraction => {
-          const attFrontmatter = attraction.frontmatter
-          const slug = attFrontmatter.slug
-          const title = attFrontmatter.atractie || ''
-
-          // Access text-intro directly from frontmatter
-          // The ...data spread in normalizeFrontmatter preserves all original fields
-          const rawTextIntro = attFrontmatter['text-intro'] ||
-            attFrontmatter.descriere ||
-            attFrontmatter.description ||
-            attFrontmatter.excerpt ||
-            ''
-
-          const image = attFrontmatter.featuredImage || '/images/posts/default.jpg'
-
-          // Process text-intro: clean and truncate to 1000 characters
-          let cleanIntro = ''
-          if (rawTextIntro) {
-            // Convert to string and clean
-            cleanIntro = String(rawTextIntro)
-              // Replace <hr> tags with paragraph break (</p><p>)
-              .replace(/<hr\s*\/?>/gi, '</p><p class="text-foreground text-[15px] sm:text-[17px] leading-relaxed mb-4 sm:mb-6">')
-              // Normalize whitespace (but preserve paragraph breaks)
-              .replace(/\s+/g, ' ')
-              .trim()
-
-            if (cleanIntro.length > 0) {
-              // Wrap in paragraph tags if not already wrapped
-              if (!cleanIntro.startsWith('<p')) {
-                cleanIntro = `<p class="text-foreground text-[15px] sm:text-[17px] leading-relaxed mb-4 sm:mb-6">${cleanIntro}`
-              }
-              if (!cleanIntro.endsWith('</p>')) {
-                cleanIntro = `${cleanIntro}</p>`
-              }
-
-              // Limit to 1000 chars if too long
-              if (cleanIntro.length > 1000) {
-                // Try to cut at a sentence boundary if possible
-                const truncated = cleanIntro.substring(0, 1000)
-                const lastPeriod = truncated.lastIndexOf('.')
-                if (lastPeriod > 800) {
-                  // If we find a period in the last 200 chars, cut there
-                  cleanIntro = truncated.substring(0, lastPeriod + 1) + '</p>'
-                } else {
-                  // Otherwise just cut at 1000 chars
-                  cleanIntro = truncated.trim() + '...</p>'
-                }
-              }
-            }
-          }
-
-          return `
-            <h2 class="text-xl sm:text-2xl font-bold mb-3 sm:mb-4 mt-6 sm:mt-10 pb-2 text-foreground">
-              ${parseInt(String(attFrontmatter.position || 999), 10)}. ${title}
-            </h2>
-            
-            <img src="${image}" alt="${title}" class="rounded-xl shadow-lg my-6 sm:my-8 w-full h-auto max-w-full" loading="lazy" />
-            
-            ${cleanIntro && cleanIntro.length > 0 ? cleanIntro : ''}
-            
-            <p class="mb-8 pb-8 border-b border-border">
-              <a href="${locale === 'ro' ? '' : `/${locale}`}/${encodeURIComponent(slug)}" class="text-primary font-medium no-underline hover:underline break-words inline-flex items-center gap-2">
-                ${locale === 'ro' ? 'Citește articolul complet' : 'Read full article'}
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                </svg>
-              </a>
-            </p>
-          `
-        }).join('')
-
-        return `
-              ${attractionItems}
-        `
-      }
-
       case 'a-anchor-backlink.html': {
         // Get current article's id-oras
         const currentIdOras = frontmatter['id-oras'] || frontmatter.idOras
@@ -598,6 +493,7 @@ export async function getPostBySlug(
     .use(remarkRehype, { allowDangerousHtml: true })
     .use(rehypeRaw)
     .use(() => (tree: Root) => normalizeLegacyLinks(tree, romanianRoutes, existingLinks))
+    .use(() => (tree: Root) => normalizeRenderedArtifacts(tree))
     .use(rehypeStringify, { allowDangerousHtml: true })
     .process(processedContent)
   let htmlContent = htmlProcessed.toString()
@@ -646,6 +542,15 @@ export async function getPostBySlug(
 
       // Add optimization attributes if they don't exist
       let optimizedAttributes = attributes
+      const src = attributes.match(/\ssrc="(\/images\/[\w./-]+)"/)?.[1]
+      const width = Number(attributes.match(/\swidth="(\d+)"/)?.[1])
+      if (src && width > 480 && !/\ssrcset=/.test(attributes)) {
+        const small = mediaPath(src, 480)
+        const large = width > 960 ? mediaPath(src, 960) : src
+        if ([small, large].every(url => fs.existsSync(path.join(process.cwd(), 'public', url)))) {
+          optimizedAttributes += ` srcset="${small} 480w, ${large} ${Math.min(width, 960)}w" sizes="(max-width: 800px) 94vw, 768px"`
+        }
+      }
       if (!hasLoading) {
         optimizedAttributes += ' loading="lazy"'
       }

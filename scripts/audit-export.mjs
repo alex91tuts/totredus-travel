@@ -8,6 +8,18 @@ const files = new Set(fs.readdirSync(root, {recursive:true}).map(name => '/' + n
 const pages = new Map()
 const problems = new Map()
 const stats = { articles:0, galleries:0, lodging:0, tickets:0 }
+const postSource = path.resolve('content/posts')
+function sourceFiles(directory) {
+  return fs.readdirSync(directory, { withFileTypes:true }).flatMap(entry => {
+    const file=path.join(directory,entry.name)
+    return entry.isDirectory()?sourceFiles(file):/\.mdx?$/i.test(entry.name)?[file]:[]
+  })
+}
+for(const source of sourceFiles(postSource)) {
+  const content=fs.readFileSync(source,'utf8')
+  if(/\{%\s*include\s+locuri-de-vizitat\.html\s*%\}/i.test(content))
+    issue('Retired include locuri-de-vizitat.html',path.relative(process.cwd(),source))
+}
 function issue(label, source) {
   const values = problems.get(label) || []
   values.push(source)
@@ -22,6 +34,8 @@ for(const url of urls) {
   if (!files.has(file)) {issue('Missing page',url);continue}
   const html=read(file).replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '')
   pages.set(url,html)
+  if(/\*\*|\]\((?:https?:|\/)|\[object Object\]|�/.test(html.replace(/<[^>]*>/g, ' '))) issue('Unrendered text',url)
+  if(/\{%|\{\{|\}\}|\{:\s*[.#\w-]+|&lt;\/?(?:[a-z][\w-]*|!doctype)\b/i.test(html)) issue('Visible source residue',url)
   const lang = url === '/en' || url.startsWith('/en/') ? 'en' : 'ro'
   if (!html.includes('<html lang="' + lang + '"')) issue('Language',url)
   if(html.includes('{%') || html.includes('{{page.')) issue('Raw MDX',url)

@@ -73,6 +73,10 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
   const location = Array.from(new Set([city?.name, country?.name].filter(Boolean))).join(', ')
   const photo = getImage(frontmatter.featuredImage)
   const date = getDisplayDate(frontmatter.date, locale)
+  const updated = typeof frontmatter['date-modified'] === 'string'
+    ? getDisplayDate(frontmatter['date-modified'], locale)
+    : undefined
+  const showUpdate = updated && (!date || updated.iso > date.iso)
   const categories = Array.from(new Set([
     frontmatter['categorie-generata-1'],
     frontmatter['categorie-generata-2'],
@@ -83,7 +87,7 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
   const headline = hasSubtitle ? frontmatter.title.slice(0, split) : frontmatter.title
   const subtitle = hasSubtitle ? frontmatter.title.slice(split + 2) : ''
   const contentsLabel = ro ? 'Cuprins' : 'Contents'
-  const firstSection = attractionContacts ? 'informatii-vizita' : tableOfContents[0]?.id
+  const firstSection = guide ? 'ghid' : attractionContacts ? 'informatii-vizita' : tableOfContents[0]?.id
   const hasSidebar = Boolean(attractionContacts || tableOfContents.length)
 
   const contentsLinks = tableOfContents.length > 0 && (
@@ -119,10 +123,12 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
             </h1>
             {frontmatter.excerpt && <p className={styles.deck}>{frontmatter.excerpt}</p>}
 
-            {(frontmatter.author || date) && (
+            {(frontmatter.author || date || showUpdate) && (
               <div className={styles.meta}>
                 {frontmatter.author && <span>{frontmatter.author}</span>}
-                {date && <time dateTime={date.iso}>{date.label}</time>}
+                {showUpdate ? (
+                  <time dateTime={updated.iso}>{ro ? 'Actualizat la' : 'Updated'} {updated.label}</time>
+                ) : date && <time dateTime={date.iso}>{date.label}</time>}
               </div>
             )}
 
@@ -181,7 +187,7 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
           )}
 
           <div className={styles.readingColumn}>
-            <div className={styles.prose} dangerouslySetInnerHTML={{ __html: post.htmlContent }} />
+            <div id={guide ? 'ghid' : undefined} className={styles.prose} dangerouslySetInnerHTML={{ __html: post.htmlContent }} />
             <GalleryPreview />
             {process.env.NEXT_PUBLIC_OUTBOUND_COUNTS === '1' && (
               <OutboundEvents slug={frontmatter.slug} locale={locale}/>

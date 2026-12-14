@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react'
+import { existsSync } from 'node:fs'
+import { join } from 'node:path'
 import { mediaPath } from '@/lib/media'
 import type { Post } from '@/lib/posts'
 import type { Locale } from '@/lib/translations'
@@ -16,7 +18,8 @@ export default function TravelGallery({ post, locale, children }: TravelGalleryP
   if (photos.length < 2) return children
 
   for (const photo of photos) {
-    if (photo.credit) photo.thumbnailSrc = mediaPath(photo.src, 480)
+    const thumbnail = mediaPath(decodeURIComponent(photo.src), 480)
+    if (existsSync(join(process.cwd(), 'public', thumbnail))) photo.thumbnailSrc = thumbnail
     photo.alt = photo.alt.trim().replace(/;+$/, '')
   }
 
