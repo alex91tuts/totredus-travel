@@ -27,19 +27,38 @@ export function parseContentDate(value: unknown): Date | undefined {
   if (!Number.isNaN(date.getTime())) return date
 }
 
-export function locationMetadata(name: string, count: number, locale: Locale, paths: LocalizedPaths): Metadata {
-  const title = `${name} | ${SITE_NAME}`
+export function locationMetadata(rawName: string, count: number, locale: Locale, paths: LocalizedPaths, image?: string): Metadata {
+  // Numele din frontmatter vin uneori cu majuscule („BICAZ”).
+  const name = rawName === rawName.toUpperCase() ? rawName.toLowerCase().replace(/(^|[\s-])\p{L}/gu, m => m.toUpperCase()) : rawName
+  const title = pageTitle(locale === 'ro' ? `${name}: locuri de vizitat și ghiduri` : `${name}: places to visit and guides`)
   const description = locale === 'ro'
-    ? `${count} ${count === 1 ? 'articol' : 'articole'} despre ${name}`
-    : `${count} ${count === 1 ? 'article' : 'articles'} about ${name}`
+    ? `Ce să vizitezi în ${name}: ${count} ${count === 1 ? 'ghid' : 'ghiduri și fișe'} cu obiective turistice, program, prețuri și sfaturi pentru o vizită reușită.`
+    : `What to see in ${name}: ${count} ${count === 1 ? 'guide' : 'guides'} with attractions, opening hours, prices and practical tips for your visit.`
   const alternates = localizedAlternates(locale, paths)
+  const images = image ? [{ url: absoluteUrl(image) }] : undefined
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates,
-    openGraph: { title, description, url: alternates.canonical, siteName: SITE_NAME },
+    openGraph: { title, description, url: alternates.canonical, siteName: SITE_NAME, images },
   }
+}
+
+// Meta description: prima variantă între 70 și 165 de caractere (description, apoi excerpt), altfel cea mai lungă, tăiată la ~160 pe cuvânt.
+function pickDescription(...values: unknown[]) {
+  const texts = values.filter((v): v is string => typeof v === 'string' && v.trim().length > 0).map(v => v.replace(/\s+/g, ' ').trim())
+  const good = texts.find(t => t.length >= 70 && t.length <= 165)
+  const text = good ?? texts.sort((a, b) => b.length - a.length)[0] ?? ''
+  if (text.length <= 165) return text
+  const cut = text.slice(0, 160)
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:–-]+$/, '') + '…'
+}
+
+// Titlul din <title>: sufixul „| TopLocuri” doar dacă încape în ~65 de caractere.
+export function pageTitle(title: string) {
+  const suffix = ` | ${SITE_NAME}`
+  return title.length + suffix.length <= 65 ? title + suffix : title
 }
 
 function articleDetails(post: Post, locale: Locale, slug: string) {
@@ -49,7 +68,7 @@ function articleDetails(post: Post, locale: Locale, slug: string) {
   return {
     url: absoluteUrl(localizedPath(locale, slug)),
     title: frontmatter.title,
-    description: frontmatter.excerpt || frontmatter.description || frontmatter.descriere || '',
+    description: pickDescription(frontmatter.description, frontmatter.excerpt, frontmatter.descriere),
     image: absoluteUrl(frontmatter.featuredImage || '/images/posts/default.jpg'),
     author: frontmatter.author || SITE_NAME,
     publishedTime,
@@ -62,7 +81,7 @@ export function postMetadata(post: Post, locale: Locale, slug: string, paths: Lo
   const { url, title, description, image, author, publishedTime, modifiedTime, keywords } = articleDetails(post, locale, slug)
 
   return {
-    title: `${title} | ${SITE_NAME}`,
+    title: { absolute: pageTitle(title) },
     description,
     keywords,
     authors: [{ name: author }],
@@ -85,7 +104,6 @@ export function postMetadata(post: Post, locale: Locale, slug: string, paths: Lo
       title,
       description,
       images: [image],
-      creator: `@${author.replace(/\s+/g, '').toLowerCase()}`,
     },
     robots: {
       index: true,
@@ -111,7 +129,7 @@ export function postStructuredData(post: Post, locale: Locale, slug: string) {
   const article = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: title,
+    headline: title.length > 110 ? title.slice(0, title.lastIndexOf(' ', 107)) + '…' : title,
     description,
     image,
     datePublished: publishedTime,

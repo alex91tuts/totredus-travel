@@ -133,7 +133,7 @@ export function renderFlights(attributes: ReadonlyMap<string, string>, locale: L
     results_background_color: 'FFFFFF', form_background_color: 'FFFFFF', campaign_id: '111', promo_id: '4478',
   })
   const title = attributes.get('titlu')?.trim()
-  return `<div class="tl-flights">${title ? `<p class="tl-answer-title">${escapeHtml(title)}</p>` : ''}<div class="tl-flights-slot" data-widget-src="https://tpemd.com/content?${escapeHtml(params.toString())}"><p class="tl-flights-wait">${ro ? 'Se încarcă zborurile…' : 'Loading flights…'}</p></div></div>`
+  return `<div class="tl-flights" id="zboruri">${title ? `<p class="tl-answer-title">${escapeHtml(title)}</p>` : ''}<div class="tl-flights-slot" data-widget-src="https://tpemd.com/content?${escapeHtml(params.toString())}"><div class="tl-flights-wait" aria-hidden="true"><span></span><span></span><span></span></div><noscript><a href="https://www.kiwi.com/ro/" rel="sponsored nofollow noopener">Caută zboruri pe Kiwi.com</a></noscript></div></div>`
 }
 
 export function renderCta(attributes: ReadonlyMap<string, string>, slug: string, locale: Locale) {

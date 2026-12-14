@@ -443,17 +443,9 @@
   text-decoration: none;
   transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
 }
-@media (hover: hover) {
-  .prose :global(.tl-button) {
-    background: linear-gradient(135deg, #fff8dc 0%, #ffedc7 100%);
-    color: #b45309;
-    box-shadow: none;
-  }
-  .prose :global(.tl-button:hover) {
-    background: linear-gradient(135deg, #ffd814 0%, #ffb81c 55%, #ffa41c 100%);
-    color: #0f1111;
-    box-shadow: 0 4px 12px rgba(255, 164, 28, 0.45);
-  }
+.prose :global(.tl-button:hover) {
+  box-shadow: 0 4px 12px rgba(255, 164, 28, 0.45);
+  filter: brightness(1.04);
 }
 .prose :global(.tl-link) { color: var(--quiet); font-size: .84rem; }
 .prose :global(.tl-cta) {
@@ -527,11 +519,24 @@
 .prose :global(.tl-tour-price) { font-size: .9rem; }
 .prose :global(.tl-tour-price strong) { font-size: 1.15rem; }
 .prose :global(.tl-flights) { margin: 1.4rem 0; }
-.prose :global(.tl-flights-slot) { min-height: 16rem; }
-.prose :global(.tl-flights-wait) { color: var(--quiet); font-size: .85rem; }
+.prose :global(.tl-flights-slot) { position: relative; min-height: 34rem; }
+.prose :global(.tl-flights-slot.is-ready) { min-height: 0; }
+.prose :global(.tl-flights-wait) { display: grid; gap: .75rem; }
+.prose :global(.tl-flights-wait span) { display: block; height: 9.5rem; border-radius: .9rem; background: linear-gradient(90deg, var(--surface) 0%, var(--line) 50%, var(--surface) 100%); background-size: 200% 100%; animation: tl-shimmer 1.4s ease-in-out infinite; }
+.prose :global(.tl-flights-wait span:first-child) { height: 7rem; }
+.prose :global(.is-ready .tl-flights-wait) { display: none; }
+@keyframes tl-shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@media (prefers-reduced-motion: reduce) { .prose :global(.tl-flights-wait span) { animation: none; } }
 @media (max-width: 520px) {
   .prose :global(.tl-tour) { grid-template-columns: 1fr; }
   .prose :global(.tl-tour-photo) { aspect-ratio: 16 / 9; min-height: 0; }
   .prose :global(.tl-hotel-photos) { height: 13rem; }
 }
 .prose :global(.tl-hotel-photos img), .prose :global(.tl-tour-photo img) { object-fit: cover !important; max-height: none !important; }
+@media (max-width: 640px) {
+  .prose table { font-size: .8rem; }
+  .prose :where(th, td) { padding: .45rem .5rem; }
+}
+.heroFlights { margin-inline-start: .5rem; background: linear-gradient(135deg, #ffd814 0%, #ffb81c 55%, #ffa41c 100%); color: #0f1111; box-shadow: 0 2px 6px rgba(255, 164, 28, 0.35); }
+.heroFlights:hover { background: linear-gradient(135deg, #ffd814 0%, #ffb81c 55%, #ffa41c 100%); box-shadow: 0 4px 12px rgba(255, 164, 28, 0.45); }
+.prose :global(.tl-flights) { scroll-margin-top: 1rem; }

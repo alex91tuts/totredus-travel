@@ -2,36 +2,55 @@
 
 import { useEffect } from 'react'
 
-// Încarcă scripturile widgeturilor externe (zboruri Travelpayouts) doar când cititorul ajunge aproape de ele,
-// ca să nu încetinească încărcarea articolului.
+// Widgeturile externe (zboruri Travelpayouts / Kiwi) se încarcă după ce pagina s-a încărcat complet,
+// în primul moment liber al browserului: nu încetinesc încărcarea articolului, dar sunt gata
+// înainte ca cititorul să ajungă la ele (dacă le încărcam abia la vedere, rămânea un gol câteva secunde).
 export default function LazyWidgets() {
   useEffect(() => {
-    const slots = Array.from(document.querySelectorAll<HTMLElement>('[data-widget-src]'))
-    if (!slots.length) return
-    const load = (slot: HTMLElement) => {
-      const src = slot.dataset.widgetSrc
-      if (!src || slot.dataset.widgetLoaded) return
-      slot.dataset.widgetLoaded = '1'
-      const script = document.createElement('script')
-      script.async = true
-      script.charset = 'utf-8'
-      script.src = src
-      script.addEventListener('load', () => slot.querySelector('.tl-flights-wait')?.remove())
-      slot.appendChild(script)
-    }
-    if (!('IntersectionObserver' in window)) {
-      slots.forEach(load)
-      return
-    }
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return
-        observer.unobserve(entry.target)
-        load(entry.target as HTMLElement)
+    let cancelled = false
+    let idleId: number | undefined
+    let timer: ReturnType<typeof setTimeout> | undefined
+
+    const inject = () => {
+      if (cancelled) return
+      document.querySelectorAll<HTMLElement>('[data-widget-src]').forEach(slot => {
+        const src = slot.dataset.widgetSrc
+        if (!src || slot.dataset.widgetLoaded) return
+        slot.dataset.widgetLoaded = '1'
+        const script = document.createElement('script')
+        script.async = true
+        script.charset = 'utf-8'
+        script.src = src
+        slot.appendChild(script)
+        // Placeholderul dispare când widgetul își inserează conținutul.
+        const observer = new MutationObserver(() => {
+          const frame = slot.querySelector('iframe')
+          if (frame) {
+            if (!frame.title) frame.title = document.documentElement.lang === 'en' ? 'Cheap flights search' : 'Căutare de zboruri ieftine'
+            slot.classList.add('is-ready')
+            observer.disconnect()
+          }
+        })
+        observer.observe(slot, { childList: true, subtree: true })
       })
-    }, { rootMargin: '600px 0px' })
-    slots.forEach(slot => observer.observe(slot))
-    return () => observer.disconnect()
+    }
+
+    const schedule = () => {
+      const w = window as Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number }
+      if (w.requestIdleCallback) idleId = w.requestIdleCallback(inject, { timeout: 2500 })
+      else timer = setTimeout(inject, 800)
+    }
+
+    if (document.readyState === 'complete') schedule()
+    else window.addEventListener('load', schedule, { once: true })
+
+    return () => {
+      cancelled = true
+      window.removeEventListener('load', schedule)
+      if (timer) clearTimeout(timer)
+      const w = window as Window & { cancelIdleCallback?: (id: number) => void }
+      if (idleId !== undefined) w.cancelIdleCallback?.(idleId)
+    }
   }, [])
   return null
 }

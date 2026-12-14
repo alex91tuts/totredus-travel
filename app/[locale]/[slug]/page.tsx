@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (content.type === 'location') {
     const { location } = content
-    return locationMetadata(location.name, location.posts.length, locale, getLocationPaths(locale, location))
+    return locationMetadata(location.name, location.posts.length, locale, getLocationPaths(locale, location), location.posts.find(p => p.frontmatter.featuredImage && !p.frontmatter.featuredImage.includes("default"))?.frontmatter.featuredImage)
   }
 
   const post = await getPostBySlug(content.slug, locale)

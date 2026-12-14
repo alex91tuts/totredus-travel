@@ -16,7 +16,7 @@
 .line{padding:.65rem 0;border-bottom:1px solid hsl(var(--border));font-size:.95rem}
 .line button{padding:.65rem}
 .dialog p{padding:1rem 0}
-.hero{position:relative;isolation:isolate;color:#fff;background:#254739}
+.hero{position:relative;z-index:6;isolation:isolate;color:#fff;background:#254739}
 .backdrop,.shade{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 56%;z-index:-2}
 .shade{z-index:-1;background:linear-gradient(90deg,rgba(8,30,26,.76),rgba(8,30,26,.35) 49%,rgba(8,30,26,.02) 85%),linear-gradient(0deg,#071d17a6,transparent 39%)}
 .heroInner{min-height:clamp(470px,39vw,580px);display:flex;align-items:center;position:relative;padding:3.75rem 0 4.75rem}
@@ -98,3 +98,23 @@
 
 .filtered{row-gap:2rem}.filtered h3{font-size:clamp(1.1rem,1.4vw,1.35rem);line-height:1.22}.filtered .frame{aspect-ratio:1.5}
 @media(max-width:550px){.filtered{grid-template-columns:1fr}}
+.sectionTitle{align-items:flex-end}
+.sectionIntro{margin-top:.35rem;color:hsl(var(--muted-foreground));font-size:.92rem;line-height:1.5;max-width:40rem}
+.sectionTitle a{flex:0 0 auto}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding-top:1.6rem}
+.chips a{display:inline-flex;align-items:center;min-height:2.5rem;padding:.4rem .95rem;border:1px solid hsl(var(--border));border-radius:999px;background:hsl(var(--card));font-size:.84rem;font-weight:600;color:hsl(var(--primary));white-space:nowrap}
+.chips a:hover{border-color:hsl(var(--primary))}
+.chips a:focus-visible,.card a:focus-visible,.sectionTitle a:focus-visible{outline:2px solid hsl(var(--primary));outline-offset:3px;border-radius:.6rem}
+.rail{list-style:none;padding:0;margin:0}
+.rail>li{min-width:0}
+@media(min-width:961px){.rail{grid-template-columns:repeat(4,minmax(0,1fr))}.rail>li:nth-child(n+5){display:none}}
+@media(min-width:1101px){.rail:has(>li:nth-child(5)){grid-template-columns:repeat(6,minmax(0,1fr))}.rail>li:nth-child(n+5){display:block}}
+@media(width < 768px){
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-1.125rem;padding-inline:1.125rem;padding-top:1.1rem}
+  .chips::-webkit-scrollbar{display:none}
+  .sectionTitle{align-items:flex-start}
+  .sectionIntro{font-size:.84rem}
+  .rail{display:grid;grid-auto-flow:column;grid-auto-columns:68%;grid-template-columns:none;gap:.85rem;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:1.125rem;margin-inline:-1.125rem;padding:0 1.125rem .4rem;scrollbar-width:none}
+  .rail::-webkit-scrollbar{display:none}
+  .rail>li{scroll-snap-align:start}
+}

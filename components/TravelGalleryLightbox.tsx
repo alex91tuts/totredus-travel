@@ -34,7 +34,7 @@ export function GalleryCover({ children }: { children: ReactNode }) {
   if (!gallery) return children
   return (
     <button className={styles.cover} type="button" aria-haspopup="dialog"
-      aria-label={gallery.locale === 'ro' ? 'Deschide galeria foto' : 'Open photo gallery'}
+      aria-label={gallery.locale === 'ro' ? `${gallery.photos.length} fotografii: deschide galeria` : `${gallery.photos.length} photos: open the gallery`}
       onClick={event => gallery.open(0, event.currentTarget)}>
       {children}
       <span><Images size={17} />{gallery.photos.length} {gallery.locale === 'ro' ? 'fotografii' : 'photos'}</span>

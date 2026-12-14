@@ -9,7 +9,7 @@ import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowDown, ArrowRight, BookOpen, ChevronDown, MapPin } from 'lucide-react'
+import { ArrowDown, ArrowRight, BookOpen, ChevronDown, MapPin, Plane } from 'lucide-react'
 import AuthorBox from '@/components/AuthorBox'
 import Breadcrumb from '@/components/Breadcrumb'
 import { getCategoryName } from '@/lib/categoryMap'
@@ -147,6 +147,12 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
               <a className={styles.heroAction} href={`#${firstSection}`}>
                 {guide ? (ro ? 'Citește ghidul' : 'Read guide') : (ro ? 'Planifică vizita' : 'Plan your visit')}
                 <ArrowDown size={16} aria-hidden="true" />
+              </a>
+            )}
+            {post.htmlContent.includes('id="zboruri"') && (
+              <a className={`${styles.heroAction} ${styles.heroFlights}`} href="#zboruri">
+                <Plane size={16} aria-hidden="true" />
+                {ro ? 'Vezi zboruri' : 'See flights'}
               </a>
             )}
             <Save href={prefix + '/' + frontmatter.slug} title={headline} locale={locale} label />

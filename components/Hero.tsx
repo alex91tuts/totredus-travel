@@ -20,7 +20,7 @@ export default function Hero({ locale }: { locale: Locale }) {
 
   return <section className={s.hero}>
     <picture key={photo.src}>
-      <source media="(max-width: 760px)" srcSet={mediaPath(photo.src,960)}/>
+      <source media="(max-width: 760px)" srcSet={`${mediaPath(photo.src,480)} 480w, ${mediaPath(photo.src,960)} 960w`} sizes="100vw"/>
       {/* Local static export with responsive variants. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className={s.backdrop} src={photo.src} alt="" fetchPriority="high"/>
