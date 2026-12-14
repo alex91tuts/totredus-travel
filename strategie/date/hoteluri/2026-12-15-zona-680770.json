@@ -1,0 +1,166 @@
+{
+ "pensiuni Sovata": [
+  {
+   "nume": "Niko",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 112,
+   "pret_noapte": 28,
+   "lat": 46.589788299999995,
+   "lng": 25.0696825
+  },
+  {
+   "nume": "Pensiunea Andres",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 184,
+   "pret_noapte": 34,
+   "lat": 46.6083807,
+   "lng": 25.0732426
+  },
+  {
+   "nume": "Janka",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 43,
+   "pret_noapte": 22,
+   "lat": 46.616161700000006,
+   "lng": 25.0648223
+  },
+  {
+   "nume": "Pensiunea Eden Sovata",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 32,
+   "pret_noapte": 0,
+   "lat": 46.6014029,
+   "lng": 25.0821626
+  },
+  {
+   "nume": "Pensiunea Aby",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 369,
+   "pret_noapte": 49,
+   "lat": 46.5935085,
+   "lng": 25.0787645
+  },
+  {
+   "nume": "Paula",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 85,
+   "pret_noapte": 0,
+   "lat": 46.5982377,
+   "lng": 25.073715699999997
+  },
+  {
+   "nume": "Casa Bocskai-Vendégház Sovata",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 178,
+   "pret_noapte": 54,
+   "lat": 46.604917799999996,
+   "lng": 25.0732336
+  },
+  {
+   "nume": "Casa Rustica Fehér Fekete Vendégházak",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 205,
+   "pret_noapte": 0,
+   "lat": 46.5781857,
+   "lng": 25.0730495
+  },
+  {
+   "nume": "Casa Ana Sofia",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 58,
+   "pret_noapte": 0,
+   "lat": 46.611193799999995,
+   "lng": 25.0709576
+  },
+  {
+   "nume": "Casa Karina Sovata",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 37,
+   "pret_noapte": 0,
+   "lat": 46.6024633,
+   "lng": 25.091139
+  },
+  {
+   "nume": "Pensiunea Sylvania",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 107,
+   "pret_noapte": 0,
+   "lat": 46.6008114,
+   "lng": 25.086157999999998
+  },
+  {
+   "nume": "Beatrice",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 103,
+   "pret_noapte": 37,
+   "lat": 46.581776399999995,
+   "lng": 25.058424799999997
+  },
+  {
+   "nume": "Pensiunea Eurosandoor",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 102,
+   "pret_noapte": 40,
+   "lat": 46.588514499999995,
+   "lng": 25.0673086
+  },
+  {
+   "nume": "Csáki",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 124,
+   "pret_noapte": 32,
+   "lat": 46.595882599999996,
+   "lng": 25.073921100000003
+  },
+  {
+   "nume": "Pensiunea Andrei",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 120,
+   "pret_noapte": 0,
+   "lat": 46.6016677,
+   "lng": 25.0963359
+  },
+  {
+   "nume": "Bambi",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 55,
+   "pret_noapte": 0,
+   "lat": 46.6155042,
+   "lng": 25.0719152
+  },
+  {
+   "nume": "Vila Silvia",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 359,
+   "pret_noapte": 0,
+   "lat": 46.5997355,
+   "lng": 25.086376899999998
+  },
+  {
+   "nume": "Cabana-Restaurant Stâna de Vale Sovata",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 814,
+   "pret_noapte": 0,
+   "lat": 46.6075315,
+   "lng": 25.098202999999998
+  }
+ ]
+}

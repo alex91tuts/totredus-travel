@@ -1,0 +1,166 @@
+{
+ "spa hotel Sovata Bai": [
+  {
+   "nume": "Orizont",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 2834,
+   "pret_noapte": 67,
+   "lat": 45.5115313,
+   "lng": 25.5707807
+  },
+  {
+   "nume": "Lux Garden",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 790,
+   "pret_noapte": 72,
+   "lat": 45.4429892,
+   "lng": 25.589995899999998
+  },
+  {
+   "nume": "Aqvatonic Med Spa - Steaua De Mare",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 3524,
+   "pret_noapte": 43,
+   "lat": 44.076592399999996,
+   "lng": 28.6371686
+  },
+  {
+   "nume": "Silver Mountain RESORT & SPA",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 3906,
+   "pret_noapte": 87,
+   "lat": 45.6044189,
+   "lng": 25.5430521
+  },
+  {
+   "nume": "Nedei Hotel & Spa",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 1651,
+   "pret_noapte": 97,
+   "lat": 45.806539699999995,
+   "lng": 23.623261
+  },
+  {
+   "nume": "DoubleTree by Hilton Sighisoara - Cavaler",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 3008,
+   "pret_noapte": 69,
+   "lat": 46.2206128,
+   "lng": 24.7962082
+  },
+  {
+   "nume": "Mercure Medias Binderbubi Hotel And Spa",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1522,
+   "pret_noapte": 75,
+   "lat": 46.1610963,
+   "lng": 24.3690879
+  },
+  {
+   "nume": "Hotel Fenyő",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1650,
+   "pret_noapte": 84,
+   "lat": 46.3584723,
+   "lng": 25.800598200000003
+  },
+  {
+   "nume": "Hotel Sinaia",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 8863,
+   "pret_noapte": 72,
+   "lat": 45.3518627,
+   "lng": 25.5496186
+  },
+  {
+   "nume": "Club Vila Bran",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 9962,
+   "pret_noapte": 46,
+   "lat": 45.523011,
+   "lng": 25.371147800000003
+  },
+  {
+   "nume": "Stein Collection Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 213,
+   "pret_noapte": 75,
+   "lat": 45.7916695,
+   "lng": 21.241032399999998
+  },
+  {
+   "nume": "Splendid & New Splendid Hotel (Adults only 16+)",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1687,
+   "pret_noapte": 72,
+   "lat": 44.2538889,
+   "lng": 28.6186111
+  },
+  {
+   "nume": "Ensana Sovata",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2760,
+   "pret_noapte": 148,
+   "lat": 46.602089799999995,
+   "lng": 25.0877666
+  },
+  {
+   "nume": "Pensiunea Mușatinii cu Restaurant și Spa",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1600,
+   "pret_noapte": 38,
+   "lat": 47.8712825,
+   "lng": 25.613675399999998
+  },
+  {
+   "nume": "Hotel Moldavia",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 593,
+   "pret_noapte": 79,
+   "lat": 46.2062685,
+   "lng": 26.4355129
+  },
+  {
+   "nume": "Cattaleya Boutique",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2059,
+   "pret_noapte": 75,
+   "lat": 46.508715699999996,
+   "lng": 26.823166399999998
+  },
+  {
+   "nume": "Balvanyos Resort",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 3536,
+   "pret_noapte": 135,
+   "lat": 46.1166704,
+   "lng": 25.944185899999997
+  },
+  {
+   "nume": "Mandachi Hotel & Spa",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 2327,
+   "pret_noapte": 65,
+   "lat": 47.6217852,
+   "lng": 26.240237999999998
+  }
+ ]
+}

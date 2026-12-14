@@ -1,0 +1,26 @@
+{
+ "Hotel Muresul Sovata": [
+  {
+   "nume": "Ensana Sovata",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2760,
+   "pret_noapte": 133,
+   "lat": 46.602089799999995,
+   "lng": 25.0877666
+  }
+ ],
+ "Vila Între Lacuri Sovata hotel": [],
+ "Hotel Fabesca Sovata": [
+  {
+   "nume": "Fabesca Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1618,
+   "pret_noapte": 0,
+   "lat": 46.5999876,
+   "lng": 25.0879133
+  }
+ ],
+ "Hotel Crystal Wellness Sovata": []
+}

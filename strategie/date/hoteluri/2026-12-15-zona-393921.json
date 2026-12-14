@@ -1,0 +1,184 @@
+{
+ "hotels in Sovata Romania": [
+  {
+   "nume": "Ensana Sovata",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2760,
+   "pret_noapte": 133,
+   "lat": 46.602089799999995,
+   "lng": 25.0877666
+  },
+  {
+   "nume": "Hotel Crystal",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 778,
+   "pret_noapte": 149,
+   "lat": 46.597581,
+   "lng": 25.0822596
+  },
+  {
+   "nume": "RiverSide Sovata",
+   "stele": 0,
+   "nota": 4.75,
+   "recenzii": 6,
+   "pret_noapte": 184,
+   "lat": 46.60469436645508,
+   "lng": 25.09653663635254
+  },
+  {
+   "nume": "Cataleya House Sovata",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 6,
+   "pret_noapte": 199,
+   "lat": 46.5932731628418,
+   "lng": 25.077301025390625
+  },
+  {
+   "nume": "Muskatli Villa Sovata",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 41,
+   "pret_noapte": 46,
+   "lat": 46.6011272,
+   "lng": 25.0864314
+  },
+  {
+   "nume": "Ensana Brădet",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 783,
+   "pret_noapte": 116,
+   "lat": 46.602202999999996,
+   "lng": 25.088687999999998
+  },
+  {
+   "nume": "Sora",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 928,
+   "pret_noapte": 37,
+   "lat": 46.5738949,
+   "lng": 25.0792899
+  },
+  {
+   "nume": "Vila Parc",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 128,
+   "pret_noapte": 51,
+   "lat": 46.6044014,
+   "lng": 25.088652600000003
+  },
+  {
+   "nume": "Hotel Relax",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 891,
+   "pret_noapte": 0,
+   "lat": 46.5997097,
+   "lng": 25.0885853
+  },
+  {
+   "nume": "Salt Lake Hotel",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 34,
+   "pret_noapte": 106,
+   "lat": 46.6010177,
+   "lng": 25.0855318
+  },
+  {
+   "nume": "Naomi vendégház - Two-Bedroom Deluxe Apartment",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 58,
+   "lat": 46.600799560546875,
+   "lng": 25.07084083557129
+  },
+  {
+   "nume": "Hotel Alunis Health Spa",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2639,
+   "pret_noapte": 0,
+   "lat": 46.60273,
+   "lng": 25.0897298
+  },
+  {
+   "nume": "Fabesca Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1618,
+   "pret_noapte": 0,
+   "lat": 46.5999876,
+   "lng": 25.0879133
+  },
+  {
+   "nume": "Pensiunea Regal",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 205,
+   "pret_noapte": 56,
+   "lat": 46.6028709,
+   "lng": 25.078878399999997
+  },
+  {
+   "nume": "Bellacya Resort & SPA",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 205,
+   "pret_noapte": 114,
+   "lat": 46.6067089,
+   "lng": 25.079694999999997
+  },
+  {
+   "nume": "Ensana Ursina",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1654,
+   "pret_noapte": 126,
+   "lat": 46.6012887,
+   "lng": 25.088924799999997
+  },
+  {
+   "nume": "Amethyst",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 102,
+   "pret_noapte": 65,
+   "lat": 46.602299300000006,
+   "lng": 25.086073900000002
+  },
+  {
+   "nume": "Vila Ursul Negru",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 709,
+   "pret_noapte": 68,
+   "lat": 46.593454,
+   "lng": 25.072214
+  },
+  {
+   "nume": "Accommodations in Sovata-Băi—peace, comfort, and views of the forest!",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 50,
+   "lat": 46.5930290222168,
+   "lng": 25.077749252319336
+  },
+  {
+   "nume": "Hotel Lacul Ursu",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1293,
+   "pret_noapte": 0,
+   "lat": 46.597944899999995,
+   "lng": 25.0807462
+  }
+ ]
+}

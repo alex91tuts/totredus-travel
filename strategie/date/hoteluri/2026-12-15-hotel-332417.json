@@ -1,0 +1,104 @@
+{
+ "Hotel Pacsirta Sovata": [
+  {
+   "nume": "Hotel Pacsirta Restaurant",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 810,
+   "pret_noapte": 0,
+   "lat": 46.600109599999996,
+   "lng": 25.086156199999998
+  }
+ ],
+ "Vila Intre Lacuri Sovata": [
+  {
+   "nume": "The Loft",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 58,
+   "pret_noapte": 213,
+   "lat": 46.599609375,
+   "lng": 25.08463478088379
+  }
+ ],
+ "Pensiunea Senin Sovata": [
+  {
+   "nume": "Pensiunea Senin",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 395,
+   "pret_noapte": 98,
+   "lat": 46.599776999999996,
+   "lng": 25.087535799999998
+  }
+ ],
+ "Hotel Muresul Health Spa Sovata": [],
+ "Hotel Relax Sovata": [
+  {
+   "nume": "Hotel Relax",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 891,
+   "pret_noapte": 0,
+   "lat": 46.5997097,
+   "lng": 25.0885853
+  }
+ ],
+ "Fabesca Boutique Hotel Sovata": [],
+ "Vila Silvia Sovata": [
+  {
+   "nume": "Vila Silvia",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 359,
+   "pret_noapte": 0,
+   "lat": 46.5997355,
+   "lng": 25.086376899999998
+  }
+ ],
+ "Pensiunea Aby Sovata": [
+  {
+   "nume": "Pensiunea Aby",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 369,
+   "pret_noapte": 49,
+   "lat": 46.5935085,
+   "lng": 25.0787645
+  }
+ ],
+ "Pensiunea Sylvania Sovata": [
+  {
+   "nume": "Pensiunea Sylvania",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 107,
+   "pret_noapte": 0,
+   "lat": 46.6008114,
+   "lng": 25.086157999999998
+  }
+ ],
+ "Hotel Alunis Sovata": [
+  {
+   "nume": "Hotel Alunis Health Spa",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2639,
+   "pret_noapte": 0,
+   "lat": 46.60273,
+   "lng": 25.0897298
+  }
+ ],
+ "Vila Ursul Negru Sovata": [
+  {
+   "nume": "Vila Ursul Negru",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 709,
+   "pret_noapte": 73,
+   "lat": 46.593454,
+   "lng": 25.072214
+  }
+ ],
+ "Hotel Crystal Sovata": []
+}

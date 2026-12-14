@@ -1,0 +1,26 @@
+{
+ "Hotel Muresul Sovata Trandafirilor 74": [],
+ "Vila Intre Lacuri Strada Bradului Sovata": [
+  {
+   "nume": "The Loft",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 58,
+   "pret_noapte": 213,
+   "lat": 46.599609375,
+   "lng": 25.08463478088379
+  }
+ ],
+ "Vila Noblesse Sovata": [
+  {
+   "nume": "Vila Noblesse",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 368,
+   "pret_noapte": 75,
+   "lat": 46.597722999999995,
+   "lng": 25.0805561
+  }
+ ],
+ "Hotel Relax Resort Sovata Campul Mic": []
+}
