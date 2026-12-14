@@ -1,0 +1,1202 @@
+{
+"bucharest roma": {
+"vol": 74000,
+"cpc": 0.81,
+"kd": 54,
+"intent": "informational"
+},
+"roma": {
+"vol": 27100,
+"cpc": 0.5,
+"kd": 12,
+"intent": "informational"
+},
+"fc as roma": {
+"vol": 22200,
+"cpc": 0.73,
+"kd": 32,
+"intent": "informational"
+},
+"as roma football team": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 33,
+"intent": "informational"
+},
+"a s roma": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 33,
+"intent": "navigational"
+},
+"as roma": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 33,
+"intent": "informational"
+},
+"as roma it": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 33,
+"intent": "informational"
+},
+"roma inter": {
+"vol": 18100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inter as roma": {
+"vol": 18100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inter milan roma": {
+"vol": 18100,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"inter roma": {
+"vol": 18100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea roma": {
+"vol": 12100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vreme roma": {
+"vol": 12100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs roma": {
+"vol": 8100,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"real madrid vs as roma": {
+"vol": 8100,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"real madrid as roma": {
+"vol": 8100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valentino born in roma": {
+"vol": 8100,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"roma vs real madrid": {
+"vol": 8100,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"roma real madrid": {
+"vol": 8100,
+"cpc": 0.66,
+"kd": null,
+"intent": "informational"
+},
+"vecchia roma": {
+"vol": 5400,
+"cpc": 1.61,
+"kd": 0,
+"intent": "informational"
+},
+"cazari roma": {
+"vol": 5400,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"meteo roma": {
+"vol": 5400,
+"cpc": 0.09,
+"kd": 41,
+"intent": "informational"
+},
+"trattoria vecchia roma": {
+"vol": 5400,
+"cpc": 1.61,
+"kd": 0,
+"intent": "navigational"
+},
+"roma tenis": {
+"vol": 5400,
+"cpc": 0.79,
+"kd": 8,
+"intent": "informational"
+},
+"trattoria roma": {
+"vol": 5400,
+"cpc": 0.92,
+"kd": 0,
+"intent": "navigational"
+},
+"roma city": {
+"vol": 5400,
+"cpc": 0.99,
+"kd": 18,
+"intent": "informational"
+},
+"vecchia roma ristorante": {
+"vol": 5400,
+"cpc": 1.41,
+"kd": 14,
+"intent": "navigational"
+},
+"cazare roma": {
+"vol": 5400,
+"cpc": 0.65,
+"kd": 0,
+"intent": "commercial"
+},
+"roma open": {
+"vol": 5400,
+"cpc": 1.42,
+"kd": 9,
+"intent": "informational"
+},
+"tenis roma": {
+"vol": 5400,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"napoli roma": {
+"vol": 4400,
+"cpc": 0.45,
+"kd": 8,
+"intent": "informational"
+},
+"citybreak roma": {
+"vol": 3600,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"man utd vs roma": {
+"vol": 3600,
+"cpc": 0.74,
+"kd": null,
+"intent": "informational"
+},
+"roma vs manchester united": {
+"vol": 3600,
+"cpc": 0.74,
+"kd": 44,
+"intent": "informational"
+},
+"roma genoa": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ferrari roma": {
+"vol": 3600,
+"cpc": 0.1,
+"kd": 0,
+"intent": "navigational"
+},
+"wta roma 2026": {
+"vol": 3600,
+"cpc": null,
+"kd": 3,
+"intent": "transactional"
+},
+"city break roma": {
+"vol": 3600,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"roma milan": {
+"vol": 3600,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"roma-milan": {
+"vol": 3600,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"atp roma 2026": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"juventus roma": {
+"vol": 2900,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"tenis roma 2026": {
+"vol": 2900,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"as roma fc": {
+"vol": 2900,
+"cpc": 0.36,
+"kd": 21,
+"intent": "informational"
+},
+"como roma": {
+"vol": 2900,
+"cpc": 1.52,
+"kd": 0,
+"intent": "informational"
+},
+"roma juventus": {
+"vol": 2900,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"roma fotbal": {
+"vol": 2900,
+"cpc": 0.34,
+"kd": 15,
+"intent": "informational"
+},
+"bologna roma": {
+"vol": 2900,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"roma fc": {
+"vol": 2900,
+"cpc": 0.34,
+"kd": 32,
+"intent": "informational"
+},
+"roma atalanta": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valentino born in roma intensely": {
+"vol": 2400,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"parma roma": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma fiorentina": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inter vs roma": {
+"vol": 2400,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"colosseum roma": {
+"vol": 2400,
+"cpc": 0.62,
+"kd": 13,
+"intent": "informational"
+},
+"roma vs inter": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"calciomercato roma": {
+"vol": 2400,
+"cpc": 0.58,
+"kd": 74,
+"intent": "informational"
+},
+"valentino born in roma intense": {
+"vol": 2400,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"roma manchester united": {
+"vol": 2400,
+"cpc": 0.36,
+"kd": 44,
+"intent": "informational"
+},
+"inter milan vs roma": {
+"vol": 2400,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"roma vs inter milan": {
+"vol": 2400,
+"cpc": 0.33,
+"kd": 2,
+"intent": "informational"
+},
+"strada roma": {
+"vol": 2400,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"roma vs milan": {
+"vol": 2400,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"roma colosseum": {
+"vol": 2400,
+"cpc": 0.62,
+"kd": 36,
+"intent": "informational"
+},
+"wta roma": {
+"vol": 1900,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"fco roma": {
+"vol": 1900,
+"cpc": 1.84,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete avion roma": {
+"vol": 1900,
+"cpc": 0.25,
+"kd": 1,
+"intent": "transactional"
+},
+"bilete avion bucuresti roma": {
+"vol": 1900,
+"cpc": 0.39,
+"kd": 0,
+"intent": "transactional"
+},
+"bilet avion bucuresti roma": {
+"vol": 1900,
+"cpc": 0.39,
+"kd": 0,
+"intent": "transactional"
+},
+"aeroport roma fco": {
+"vol": 1900,
+"cpc": 1.84,
+"kd": 47,
+"intent": "navigational"
+},
+"roma cagliari": {
+"vol": 1900,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"panteonul din roma": {
+"vol": 1900,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"wta roma 2026 flashscore": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pantheon din roma": {
+"vol": 1900,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"roma antica": {
+"vol": 1900,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"roma fco": {
+"vol": 1900,
+"cpc": 1.84,
+"kd": 47,
+"intent": "navigational"
+},
+"atalanta roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"genoa vs roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto italia 5/90 roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"lazio roma": {
+"vol": 1600,
+"cpc": 0.57,
+"kd": 14,
+"intent": "informational"
+},
+"zbor bucuresti roma": {
+"vol": 1600,
+"cpc": 0.38,
+"kd": 0,
+"intent": "commercial"
+},
+"termini roma": {
+"vol": 1600,
+"cpc": 0.76,
+"kd": 0,
+"intent": "informational"
+},
+"roma magyar fordító": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma open 2026": {
+"vol": 1600,
+"cpc": null,
+"kd": 1,
+"intent": "transactional"
+},
+"loto italia 5 90 roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs as roma": {
+"vol": 1600,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"genoa roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri bucurești roma": {
+"vol": 1600,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"scor roma": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"roma vs genoa": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea roma italia": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma vs bologna": {
+"vol": 1600,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"genoa-roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vecchia roma vaslui": {
+"vol": 1600,
+"cpc": 1.46,
+"kd": 9,
+"intent": "informational"
+},
+"zboruri bucuresti roma": {
+"vol": 1600,
+"cpc": 0.38,
+"kd": 0,
+"intent": "commercial"
+},
+"roma antică": {
+"vol": 1600,
+"cpc": 0.14,
+"kd": 10,
+"intent": "informational"
+},
+"poziții inter milan vs as roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atp roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti roma": {
+"vol": 1600,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"turneul de master series de la roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma termini": {
+"vol": 1600,
+"cpc": 0.82,
+"kd": 0,
+"intent": "informational"
+},
+"atalanta as roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucurești roma": {
+"vol": 1600,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma lecce": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma pisa": {
+"vol": 1600,
+"cpc": 0.79,
+"kd": null,
+"intent": "informational"
+},
+"roma lazio": {
+"vol": 1600,
+"cpc": 0.49,
+"kd": 14,
+"intent": "informational"
+},
+"meteo în roma": {
+"vol": 1300,
+"cpc": 0.1,
+"kd": 13,
+"intent": "informational"
+},
+"fiumicino roma": {
+"vol": 1300,
+"cpc": 0.84,
+"kd": 11,
+"intent": "navigational"
+},
+"cazare roma italia": {
+"vol": 1300,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"roma webcam": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea la roma": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeroporturi roma": {
+"vol": 1300,
+"cpc": 0.82,
+"kd": 0,
+"intent": "informational"
+},
+"roma vs ac milan": {
+"vol": 1300,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"webcam roma": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna vs roma": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma fiumicino": {
+"vol": 1300,
+"cpc": 0.61,
+"kd": 11,
+"intent": "navigational"
+},
+"ac milan vs roma": {
+"vol": 1300,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"milan vs roma": {
+"vol": 1300,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"live cam roma": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"roma sassuolo": {
+"vol": 1300,
+"cpc": 0.61,
+"kd": 3,
+"intent": "informational"
+},
+"roma webcams": {
+"vol": 1300,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"roma napoli": {
+"vol": 1300,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"turneu tenis roma 2026": {
+"vol": 1300,
+"cpc": null,
+"kd": 5,
+"intent": "transactional"
+},
+"pizza roma": {
+"vol": 1300,
+"cpc": 0.69,
+"kd": 0,
+"intent": "navigational"
+},
+"aeroport roma": {
+"vol": 1300,
+"cpc": 0.82,
+"kd": 0,
+"intent": "navigational"
+},
+"roma live cam": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma monza": {
+"vol": 1300,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"ac milan vs as roma": {
+"vol": 1300,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"roma italia": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"gara roma termini": {
+"vol": 1000,
+"cpc": 0.3,
+"kd": 17,
+"intent": "informational"
+},
+"panteonul roma": {
+"vol": 1000,
+"cpc": 0.4,
+"kd": 15,
+"intent": "informational"
+},
+"fenerbahce-roma": {
+"vol": 1000,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"roma ciampino airport": {
+"vol": 1000,
+"cpc": 1.36,
+"kd": 23,
+"intent": "navigational"
+},
+"vremea in roma": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma vs fiorentina": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cafe roma": {
+"vol": 1000,
+"cpc": 0.65,
+"kd": 0,
+"intent": "navigational"
+},
+"pantheon roma": {
+"vol": 1000,
+"cpc": 0.55,
+"kd": 15,
+"intent": "informational"
+},
+"cagliari roma": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma vreme": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma vremea": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma como": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"circus maximus roma": {
+"vol": 1000,
+"cpc": 0.97,
+"kd": 8,
+"intent": "navigational"
+},
+"focacceria roma": {
+"vol": 880,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"verona roma": {
+"vol": 880,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"valentino donna born in roma": {
+"vol": 880,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"juventus fc vs as roma": {
+"vol": 880,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"como vs roma": {
+"vol": 880,
+"cpc": 1.9,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice roma": {
+"vol": 880,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"avion bucuresti roma": {
+"vol": 880,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"bucuresti roma avion": {
+"vol": 880,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"roma vs juventus": {
+"vol": 880,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"sorana cîrstea roma": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"juventus vs as roma": {
+"vol": 880,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"ostia roma": {
+"vol": 880,
+"cpc": 0.63,
+"kd": 7,
+"intent": "informational"
+},
+"tenis roma 2026 feminin": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"roma v atalanta": {
+"vol": 880,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"born in roma": {
+"vol": 880,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"verona-roma": {
+"vol": 880,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"vremea roma botosani": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"casa roma": {
+"vol": 720,
+"cpc": 2.07,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel roma": {
+"vol": 720,
+"cpc": 0.89,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare roma centru": {
+"vol": 720,
+"cpc": 0.68,
+"kd": 0,
+"intent": "commercial"
+},
+"roma people": {
+"vol": 720,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+"metro roma": {
+"vol": 720,
+"cpc": 0.46,
+"kd": 39,
+"intent": "navigational"
+},
+"meteo roma italia": {
+"vol": 720,
+"cpc": 0.26,
+"kd": 65,
+"intent": "informational"
+},
+"bazilica sfântul petru din roma": {
+"vol": 720,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"born in roma intense": {
+"vol": 720,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"roma cafe": {
+"vol": 720,
+"cpc": 1.57,
+"kd": 0,
+"intent": "navigational"
+},
+"osteria roma": {
+"vol": 720,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"valentino born in roma coral fantasy": {
+"vol": 720,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"zbor roma": {
+"vol": 720,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"lecce vs roma": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valentino born in roma extradose": {
+"vol": 720,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"valentino uomo born in roma": {
+"vol": 720,
+"cpc": 0.25,
+"kd": 7,
+"intent": "informational"
+},
+"roma stuttgart": {
+"vol": 720,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"as roma news": {
+"vol": 720,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"zboruri roma": {
+"vol": 720,
+"cpc": 0.25,
+"kd": 1,
+"intent": "commercial"
+},
+"real madrid roma": {
+"vol": 720,
+"cpc": 0.82,
+"kd": 5,
+"intent": "informational"
+},
+"torino vs roma": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"scor roma analiza": {
+"vol": 720,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"atp roma 2026 flashscore": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"diana și roma": {
+"vol": 590,
+"cpc": null,
+"kd": 23,
+"intent": "informational"
+},
+"roma metro map": {
+"vol": 590,
+"cpc": 0.91,
+"kd": 7,
+"intent": "informational"
+},
+"roma events": {
+"vol": 590,
+"cpc": 0.83,
+"kd": 0,
+"intent": "informational"
+},
+"roma vs napoli": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"casa di roma": {
+"vol": 590,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"vremea roma 30 zile": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"juventus vs roma": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sorana cîrstea roma 2026": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"airbnb roma": {
+"vol": 590,
+"cpc": 0.63,
+"kd": 20,
+"intent": "navigational"
+},
+"policlinica roma": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"roma tennis": {
+"vol": 590,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"roma pass": {
+"vol": 590,
+"cpc": 1.03,
+"kd": 16,
+"intent": "informational"
+},
+"vacanță la roma": {
+"vol": 590,
+"cpc": 0.22,
+"kd": 6,
+"intent": "commercial"
+},
+"tennis roma": {
+"vol": 590,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"metro roma maps": {
+"vol": 590,
+"cpc": 0.04,
+"kd": 7,
+"intent": "informational"
+},
+"metro roma map": {
+"vol": 590,
+"cpc": 0.91,
+"kd": 7,
+"intent": "informational"
+},
+"booking roma": {
+"vol": 590,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"piazzale roma": {
+"vol": 590,
+"cpc": 0.25,
+"kd": 5,
+"intent": "navigational"
+}
+}

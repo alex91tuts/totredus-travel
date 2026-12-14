@@ -25,6 +25,7 @@ export const locations = {
     "PRAGUE",
     "PRAID",
     "RASNOV",
+    "ROMA",
     "SOVATA",
     "TARGU NEAMT",
     "TIMISOARA",
@@ -55,6 +56,10 @@ export const locations = {
     "ROMANIA_SOVATA": {
       "tara": "ROMANIA",
       "oras": "SOVATA"
+    },
+    "ITALIA_ROMA": {
+      "tara": "ITALIA",
+      "oras": "ROMA"
     },
     "CEHIA_CESKY KRUMLOV": {
       "tara": "CEHIA",
