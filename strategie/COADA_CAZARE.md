@@ -6,7 +6,7 @@ Stare: ☐ de făcut · ◐ în lucru · ✅ publicat
 
 | # | Stare | Articol | Interogare (vol/lună) | Slug | Note |
 |---|---|---|---|---|---|
-| 1 | ◐ | Cazare Râșnov și Zărnești | cazare rasnov (2.900), cazare zarnesti (1.300) | unde-te-cazezi-in-rasnov (rescriere) | + tururi în locuri-vizitat-rasnov |
+| 1 | ✅ | Cazare Râșnov și Zărnești | cazare rasnov (2.900), cazare zarnesti (1.300) | unde-te-cazezi-in-rasnov (rescriere) | + tururi în locuri-vizitat-rasnov |
 | 2 | ☐ | Unde să stai în București | cazare bucuresti (9.900), hotel bucuresti (6.600) | cazare-bucuresti (nou) | zone: Centrul Vechi, Universitate, Piața Romană, Floreasca, Gara de Nord |
 | 3 | ☐ | Excursii de o zi din București | excursii de o zi din bucuresti (720) | excursii-zi-bucuresti (rescriere) | rețeta excursii.md, tururi GYG |
 | 4 | ☐ | Cazare Sovata | cazare sovata (6.600), hoteluri sovata (590) | cazare-sovata (nou) | + cazare în sovata-obiective-turistice și obiective-turistice-praid |
