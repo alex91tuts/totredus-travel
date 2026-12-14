@@ -27,12 +27,18 @@ export const viewport: Viewport = { viewportFit: 'cover' }
 
 // Travelpayouts site verification and Drive loader, copied as given in the Travelpayouts account
 // (Tools → project → Drive). Must stay in <head> of every page for the ownership check.
+// 14.12.2026: același loader, pornit după evenimentul load, în primul moment liber (scriptul bloca ~1 s pe mobil
+// și strica LCP/TBT). Linkurile partenerilor sunt convertite tot de el, la câteva sute de ms după afișare.
 const travelpayoutsDrive = `(function () {
-  var script = document.createElement("script");
-  script.async = 1;
-  script.setAttribute("data-cmp-ab","2");
-  script.src = 'https://emrld.ltd/NjE2NzMw.js?t=616730';
-  document.head.appendChild(script);
+  function load() {
+    var script = document.createElement("script");
+    script.async = 1;
+    script.setAttribute("data-cmp-ab","2");
+    script.src = 'https://emrld.ltd/NjE2NzMw.js?t=616730';
+    document.head.appendChild(script);
+  }
+  function idle() { window.requestIdleCallback ? requestIdleCallback(load, { timeout: 2000 }) : setTimeout(load, 300); }
+  if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
 })();`
 
 export default function RootLayout({
