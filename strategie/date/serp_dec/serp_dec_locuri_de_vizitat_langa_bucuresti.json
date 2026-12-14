@@ -1,0 +1,215 @@
+{
+"tipuri": [
+"ai_overview",
+"local_pack",
+"compare_sites",
+"organic",
+"images"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "www.google.com",
+"titlu": "Mănăstirea Cernica"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "www.google.com",
+"titlu": "Parcul Mogoșoaia"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "www.google.com",
+"titlu": "Vulcanii Noroioși Pâclele Mari"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.partner.viator.com",
+"titlu": "https://www.partner.viator.com/en/18499/Bucharest/..."
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://bestmarkets.ro",
+"titlu": "Los Destinos de un Día más Hermosos Cerca de Bucarest"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://ropenet.ro",
+"titlu": "Locuri de vizitat în județul Ilfov aproape de București"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://stirileprotv.ro",
+"titlu": "Publicitate"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.capitalaverde.ro",
+"titlu": "Ce locuri frumoase poti vizita intr-o zi in jurul Bucurestiului"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.campcruisers.com",
+"titlu": "Application error: a client-side exception has occurred (see ..."
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://adevarul.ro",
+"titlu": "Escapadă de o zi în jurul Bucureștiului. Descoperă ..."
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://ro.scribd.com",
+"titlu": "9 Locuri de Vizitat in Apropierea Bucurestiului - Amintiri de ..."
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://stirileprotv.ro",
+"titlu": "Oaze de liniște la doi pași de București. Care sunt ..."
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://bestmarkets.ro",
+"titlu": "The Most Beautiful Day Trip Destinations Near Bucharest"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://www.ozicatovacanta.ro",
+"titlu": "Vrei sa vizitezi imprejurimile Bucurestiului? Iata ce excursie ..."
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.pedrumuri.info",
+"titlu": "locuri frumoase aproape de București - Pe Drumurile României"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://mail.campuscluj.ro",
+"titlu": "5 locuri superbe de vizitat in apropiere de Bucuresti"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://vervtrip.com",
+"titlu": "Back to destination"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://turism365.ro",
+"titlu": "Top 10 locuri de vizitat la 200 km de Bucuresti - Turism365"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.wowbiz.ro",
+"titlu": "Destinații de vis aproape de București. Unde te relaxezi ..."
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://www.libertatea.ro",
+"titlu": "Locuri de vizitat lângă București - imagine nr. 1"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://playtech.ro",
+"titlu": "Locuri de vizitat lângă București cu copiii. Descoperă 20 ..."
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://roscata.ro",
+"titlu": "Unde evadezi rapid din oras: idei de locuri aproape de ..."
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.momondo.ro",
+"titlu": "Top 10 lucruri de făcut pe lângă București"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://calatoriiclandestini.ro",
+"titlu": "Idei pentru un weekend reușit în/pe lângă București"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://evz.ro",
+"titlu": "Escapada perfectă de weekend lângă București. Plaje ..."
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://www.eucalator.ro",
+"titlu": "Locuri Aproape De București | EuCalator"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.impact.ro",
+"titlu": "Top 5 stațiuni montane lângă București - IMPACT.ro"
+},
+{
+"tip": "images",
+"rank": 2,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://consilierturism.ro",
+"titlu": "Aventură în natură aproape de București. Destinații la ..."
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://www.youtube.com",
+"titlu": "Locuri frumoase de vizitat langa Bucuresti"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://www.romaniatv.net",
+"titlu": "Cele mai frumoase locuri de lângă Bucureşti unde ne ..."
+}
+]
+}

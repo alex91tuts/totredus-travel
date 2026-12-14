@@ -1,0 +1,223 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"images",
+"google_reviews",
+"third_party_reviews",
+"knowledge_graph",
+"related_searches"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.facebook.com",
+"titlu": "Sala Palatului - Home"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.viagogo.com",
+"titlu": "Events at Sala Palatului Romania"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://events.musicofourdesire.com",
+"titlu": "Sala Palatului Upcoming Events - Bucharest - Mood"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://maps.apple.com",
+"titlu": "Sala Palatului in Bucharest, Romania"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://open.spotify.com",
+"titlu": "Sala Palatului"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.roevents.ro",
+"titlu": "Sala Palatului Bucuresti - www.roevents.ro"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.youtube.com",
+"titlu": "SalaPalatului"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.stubhub.com",
+"titlu": "Sala Palatului Tickets | Events at Sala Palatului Romania"
+},
+{
+"tip": "knowledge_graph",
+"rank": 1,
+"site": "",
+"titlu": "Sala Palatului"
+},
+{
+"tip": "google_reviews",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "third_party_reviews",
+"rank": 1,
+"site": "",
+"titlu": "Tripadvisor"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://events.musicofourdesire.com",
+"titlu": "Sala Palatului Komende events - Boekarest | Mood"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.facebook.com",
+"titlu": "Sala Palatului, Orchestra Simfonica Bucuresti - Home"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://open.spotify.com",
+"titlu": "Sala Palatului"
+},
+{
+"tip": "images",
+"rank": 2,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.instagram.com",
+"titlu": "Sala Palatului"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://www.facebook.com",
+"titlu": "Sala Palatului Bucuresti - Home"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://fr-ca.facebook.com",
+"titlu": "Sala Palatului - Accueil"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://www.stubhub.com",
+"titlu": "Sala Palatului Tickets | Events at Sala Palatului Romania"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.instagram.com",
+"titlu": "Sala Palatului, București"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://eventseeker.com",
+"titlu": "Sala Palatului, Bucharest, eventseeker"
+},
+{
+"tip": "related_searches",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://events.musicofourdesire.com",
+"titlu": "Sala Palatului Bucharest - Αίθουσα Συναυλιών - Mood"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://www.facebook.com",
+"titlu": "Sala Palatului - Home"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.plimbaursul.ro",
+"titlu": "Sala Palatului - Piata Revolutiei Bucuresti | PlimbaUrsul.ro"
+},
+{
+"tip": "images",
+"rank": 3,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.livenation.lat",
+"titlu": "Sala Palatului Tickets and Event Listings"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://www.bandsintown.com",
+"titlu": "Sala Palatului"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://www.viagogo.co.uk",
+"titlu": "Events at Sala Palatului Romania"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://socialpeople.ro",
+"titlu": "Sala Palatului: concerte și bilete până în martie"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://yandex.com",
+"titlu": "Sala Palatului, concert hall, Bucharest, Victoriei way, 63"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://www.instagram.com",
+"titlu": "Sala Palatului"
+},
+{
+"tip": "related_searches",
+"rank": 2,
+"site": "",
+"titlu": ""
+}
+]
+}

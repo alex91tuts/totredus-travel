@@ -6,11 +6,21 @@ Date: export GSC 12 luni (13.12.2026), comparație GSC mai vs. noiembrie 2026, v
 
 - 12 luni: ~39.800 de clicuri, 1,6 mil. afișări, 98% din România, 7 clicuri pe EN.
 - Vârf în mai 2026 (6.461 clicuri/lună, poziție medie 8,9). Două căderi: începutul lui iunie (poziție 9 → 13, afișări −50%) și octombrie–noiembrie (poziție → 16–19). Noiembrie: 688 clicuri. Decembrie merge spre ~400.
-- Fără acțiune manuală, 364 de pagini indexate. E o retrogradare algoritmică (core update), nu o problemă tehnică. Tiparul e tipic pentru site-urile cu multe pagini generate în serie: ~300 de fișe de obiective cu titluri „Ghid complet pentru…” și ghiduri vechi de tip listă.
+- Fără acțiune manuală, 364 de pagini indexate, deci nu e o problemă tehnică. Căderea combină sezonalitatea cu o scădere de clasament a ghidurilor (vezi verificarea de mai jos). Ipoteza inițială, că fișele de obiective au tras site-ul în jos, nu s-a confirmat.
 - Ghidurile mari au pierdut 90–99%: lângă Timișoara 822 → 35, lângă București 773 → 9, Râșnov 603 → 97 (mai vs. noiembrie).
 - Practic nu există trafic comercial: în 1.000 de interogări există o singură interogare de tip „cazare”, iar „zbor” și „tur” lipsesc.
 
-Concluzie: nu putem doar adăuga pagini noi peste un domeniu retrogradat. Mai întâi curățăm, apoi construim puține pagini foarte bune, cu intenție comercială.
+### Verificare (14.12, la cererea lui Alex): sezonalitate, AI și fișele de obiective
+
+Comparație pe aceleași interogări și pagini, mai vs. noiembrie 2026 (GSC), plus volumele lunare Google Ads pentru 533 de interogări ale site-ului (`date/gsc_vol.json`, `date/gsc_mai_nov_interogari.json`):
+
+- **Sezonalitatea e reală.** Cererea Google din noiembrie e 0,61 din cea din mai (ponderat; mediana 0,52). Interogările „locuri de vizitat lângă București/Timișoara” scad la 0,16, „ce să faci în București” la 0,44. Ea explică însă doar o parte din căderea afișărilor, care au ajuns la 0,14 din mai.
+- **Fișele de obiective NU au fost retrogradate.** Poziția medie e 8,0 în mai și 9,3 în noiembrie. În noiembrie, 275 de fișe sunt în primele 10 rezultate. Problema lor e alta: aproape nu primesc clicuri nici în sezon. Rata de clic e 0,1% pe locurile 1–3 și 0,7% pe locurile 6–10 în mai, respectiv ~1% în noiembrie. Căutarea după numele unui loc (Agapia, Bellu, Herăstrău, Sala Palatului) e rezolvată direct de Google: caseta cu informații, recenzii, hartă și, în majoritatea cazurilor, rezumatul AI.
+- **Ghidurile au pierdut în clasament.** Poziția medie a urcat de la 10,2 la 27,4, iar clicurile au scăzut de la 4.168 la 369 (42 de ghiduri). Numai cu sezonalitatea ar fi rămas ~30–40% din clicuri, nu 9%.
+- **AI: nu există dovadă că a crescut efectul între mai și noiembrie.** La interogările cu poziție stabilă, rata de clic a urcat de la 3,3% la 3,7%. Rezumatul AI apare însă pe 9 din 12 SERP-uri verificate, deci plafonul de clicuri e jos pe toate interogările informaționale, de la început. Search Console nu separă clicurile din AI Overview.
+- Pozițiile luate punctual din DataForSEO nu sunt stabile între rulări (Râșnov: 1 la o rulare, după locul 27 la alta; GSC îl arată pe 2,5). Pentru poziții se folosește doar GSC.
+
+**Concluzie corectată:** fișele nu trebuie șterse și nu sunt o cauză dovedită a căderii. Ele se clasează bine, dar sunt prin natura lor fără clicuri. Le lăsăm așa, fără investiție, și le adăugăm doar blocuri utile (bilete, tururi, cazare în zonă) unde există intenție. Pierderea reală e pe ghiduri, unde se combină sezonalitatea cu o scădere de clasament. Ghidurile rescrise pe 13–14.12 se evaluează în aprilie–mai 2027, comparat cu mai 2026. Direcția comercială (secțiunile 2–5) rămâne valabilă, pentru că exact acolo AI-ul și casetele Google iau cele mai puține clicuri.
 
 ## 2. Ce arată cererea
 
@@ -76,7 +86,7 @@ Marker per articol, ca pe celelalte site-uri: `tl-<slug>` ca SubID Travelpayouts
 ## 5. Plan
 
 ### Faza 0 · curățenie (săptămâna 1)
-- Inventarul celor ~307 fișe de obiective. Păstrăm și îmbunătățim fișele care au avut clicuri sau afișări relevante. Pe celelalte le unim în ghidul orașului (301) sau le scoatem din index. Decizia e a ta: vezi întrebarea din chat.
+- Fișele de obiective rămân cum sunt (vezi verificarea din 14.12). Primesc doar blocuri comerciale acolo unde există bilete, tururi sau cazare relevante.
 - Toate linkurile Booking/Momondo trec pe linkuri Travelpayouts cu SubID.
 - Ghidurile care încă aduc trafic (Râșnov, Bicaz, Târgu Neamț, lângă Timișoara/București) primesc blocuri comerciale: cazare pe zone, tururi, transfer.
 - Pagina de autor reală și pagina „Cum lucrăm” (surse, verificarea programului și a prețurilor, poze proprii sau cu licență).

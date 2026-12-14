@@ -1,0 +1,239 @@
+{
+"tipuri": [
+"ai_overview",
+"local_pack",
+"compare_sites",
+"organic",
+"images"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "www.google.com",
+"titlu": "Cetatea Râșnov"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "www.google.com",
+"titlu": "Dino Parc"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "www.google.com",
+"titlu": "Peștera Valea Cetății"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "google.com",
+"titlu": "Dino Parc, Râșnov"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "google.com",
+"titlu": "Peștera Valea Cetății"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "google.com",
+"titlu": "Castelul Peleș"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.vacante-excursii.ro",
+"titlu": "cetatea rasnov - Vacante Excursii Circuite"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.tripadvisor.com",
+"titlu": "THE 5 BEST Rasnov Outdoor Activities (Updated 2026)"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.tripadvisor.com",
+"titlu": "THE 10 BEST Things to Do Near Pensiunea Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://ae.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.tripadvisor.com",
+"titlu": "THE 5 BEST Fun Things to Do in Rasnov (Updated 2026)"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "270+",
+"titlu": "Râșnov, ce să vizitezi și ce activități poți face"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.tripadvisor.com",
+"titlu": "THE 10 BEST Things to Do Near La NOI (2026)"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://ae.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://en.tripadvisor.com.hk",
+"titlu": "THE 10 BEST Things to Do Near Pensiunea Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://ae.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "images",
+"rank": 2,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://ae.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://in.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://uk.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://www.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://thehatwanderer.com",
+"titlu": "Trei zile in Rasnov: ce sa vezi pe langa oras - The Hat Wanderer"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://guidebrasov.ro",
+"titlu": "Cetatea Râșnov: vizite ghidate - GuideBrasov"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://au.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://www.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://www.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://au.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://www.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://sg.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "images",
+"rank": 3,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://ae.trip.com",
+"titlu": "2026's Best Things to Do in Rasnov"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://en.tripadvisor.com.hk",
+"titlu": "THE 5 BEST Fun Things to Do in Rasnov (2026) - Tripadvisor"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://sg.trip.com",
+"titlu": "10 Top Attractions in Rasnov (2026)"
+}
+]
+}

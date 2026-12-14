@@ -27,7 +27,8 @@ def main():
         d = dfs.call('POST', 'keywords_data/google_ads/search_volume/live', [{**where(loc, lang), 'keywords': kws}])
         rows = d['tasks'][0]['result'] or []
         data = {r['keyword']: {'vol': r.get('search_volume'), 'cpc': r.get('cpc'), 'comp': r.get('competition'),
-                               'luni': [m['search_volume'] for m in (r.get('monthly_searches') or [])][:12]} for r in rows}
+                               'luni': {f"{m['year']}-{m['month']:02}": m['search_volume']
+                                        for m in (r.get('monthly_searches') or [])}} for r in rows}
     elif cmd == 'sugestii':
         limit = int(sys.argv[6]) if len(sys.argv) > 6 else 200
         d = dfs.call('POST', 'dataforseo_labs/google/keyword_suggestions/live',
@@ -40,7 +41,7 @@ def main():
                                'intent': (i.get('search_intent_info') or {}).get('main_intent')} for i in items}
     elif cmd == 'serp':
         d = dfs.call('POST', 'serp/google/organic/live/advanced',
-                     [{'keyword': arg, 'location_code': int(loc), 'language_code': lang, 'device': 'mobile', 'depth': 10}])
+                     [{'keyword': arg, 'location_code': int(loc), 'language_code': lang, 'device': 'desktop', 'depth': 30}])
         res = d['tasks'][0]['result'][0]
         data = {'tipuri': res.get('item_types'), 'rezultate': [
             {'tip': i['type'], 'rank': i.get('rank_group'),
