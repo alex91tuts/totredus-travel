@@ -16,15 +16,18 @@ Volume (Google România, DataForSEO, 14.12.2026): `strategie/date/ghiduri_vol.js
 | 1 | ✅ 14.12 | Bilete de avion ieftine: cum le găsești | bilete avion ieftine (27.100), bilete de avion ieftine (22.200), zboruri ieftine (14.800), cele mai ieftine bilete de avion (1.300), când sunt cele mai ieftine bilete de avion (210) | bilete-de-avion-ieftine |
 | 2 | ✅ 14.12 | Asigurare de călătorie: ce acoperă și cum o alegi | asigurare calatorie (9.900), asigurare de calatorie (3.600), asigurare medicala de calatorie (1.600), asigurare calatorie online (1.600), asigurare storno (590) | asigurare-de-calatorie |
 | 3 | ✅ 14.12 | Cum planifici o călătorie în străinătate (hub) | planificare vacanta, cum planifici o calatorie (volum mic, pagină-hub) | cum-planifici-o-calatorie |
-| 4 | ☐ | Cardul european de sănătate: ce acoperă și cum îl obții | card european de sanatate (18.100), solicitare online (3.600), acte necesare (1.300) | card-european-de-sanatate |
-| 5 | ☐ | eSIM pentru călătorii: cum funcționează și ce alegi | esim (5.400), esim calatorie (70) | esim-calatorie |
-| 6 | ☐ | Închiriere mașină în străinătate: ce trebuie să știi | inchirieri auto (3.600), permis international (480) | inchiriere-masina-strainatate |
-| 7 | ☐ | Zbor întârziat sau anulat: ce despăgubiri primești | zbor intarziat despagubire (110), compensatie zbor intarziat (70) | zbor-intarziat-despagubire |
-| 8 | ☐ | Bagaj de mână: dimensiuni și reguli la Wizz Air, Ryanair, Tarom | (de verificat volumele cu diacritice și pe companii) | bagaj-de-mana |
-| 9 | ☐ | Pașaportul: cum îl faci, cât costă, cât durează | pasaport (4.400), pasaport temporar (320) | pasaport |
+| 4 | ✅ 15.12 | Cardul european de sănătate: ce acoperă și cum îl obții | card european de sanatate (18.100), solicitare online (3.600), acte necesare (1.300) | card-european-de-sanatate |
+| 5 | ✅ 15.12 | eSIM pentru călătorii: cum funcționează și ce alegi | esim (5.400), esim turcia (1.300), esim orange (1.300), roaming turcia (260) | esim-calatorie |
+| 6 | ✅ 15.12 | Închiriere mașină în străinătate: ce trebuie să știi | rent a car (8.100), inchirieri auto (3.600), inchiriere masina (2.900), permis de conducere international (720) | inchiriere-masina-strainatate |
+| 7 | ✅ 15.12 | Zbor întârziat sau anulat: ce despăgubiri primești | airhelp (1.600), despagubire zbor intarziat (390), despagubire zbor anulat (260), zbor anulat (260) | zbor-intarziat-despagubire |
+| 8 | ✅ 15.12 | Bagaj de mână: dimensiuni și reguli la Wizz Air, Ryanair, Tarom | bagaj de mână (1.300), bagaj cală (320) | bagaj-de-mana |
+| 9 | ✅ 15.12 | Pașaportul: programare, acte necesare, cât costă, cât durează | programare pasaport (14.800), acte necesare pasaport (6.600), pasaport (4.400), pasaport copil (2.400), cat costa pasaportul (480), pasaport temporar (320) | pasaport |
 | 10 | ☐ | Cum găsești cazare ieftină | cazare ieftina (590) | cazare-ieftina |
 | 11 | ☐ | City break ieftin: cum îl organizezi | city break (18.100), city break ieftin (1.000) | city-break-ieftin |
 | 12 | ☐ | Jet lag: cum îl reduci | jet lag (1.000) | jet-lag |
 | 13 | ☐ | Plata cu cardul în străinătate: comisioane și conversie | (volum mic; util pentru hub) | plata-cu-cardul-in-strainatate |
 | 14 | ☐ | Ce este un hostel și când merită | hostel (5.400), ce este un hostel (70) | ce-este-un-hostel |
 | 15 | ☐ | Lista de bagaje pentru vacanță | lista bagaj vacanta (110) | lista-bagaje-vacanta |
+| 16 | ✅ 15.12 | Vigneta în Europa: Ungaria, Austria, Cehia, Slovenia, Elveția (cu mașina din România) | vigneta austria (4.400), rovinieta ungaria (1.000), vigneta elvetia (140) | vigneta-europa |
+
+Volume suplimentare: `strategie/date/ghiduri_vol2.json`.
