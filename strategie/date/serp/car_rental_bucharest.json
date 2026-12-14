@@ -1,0 +1,108 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"find_results_on",
+"local_pack",
+"people_also_ask",
+"people_also_search"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.sixt.co.uk",
+"titlu": "Car Hire in Bucharest | Great Deals"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.kayak.co.uk",
+"titlu": "Car Hire in Bucharest from £4/day"
+},
+{
+"tip": "find_results_on",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "www.autonom.ro",
+"titlu": "Autonom"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "wlc.ro",
+"titlu": "Wlc rent a car Bucuresti"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.skyscanner.net",
+"titlu": "Cheap car hire in Bucharest, Romania from £5/day in 2027"
+},
+{
+"tip": "people_also_ask",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.europcar.co.uk",
+"titlu": "Car and van hire in Bucharest Airport"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.eurocars.ro",
+"titlu": "Car Rental Bucharest from 17€/day | 245 Cars with Real Prices"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.alamo.co.uk",
+"titlu": "Bucharest Henri Coandă Int'l. Arpt. (OTP) Car Hire | Book Now"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.klasswagen.com",
+"titlu": "Bucharest Airport Car Rental – No Deposit Options"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.autoeurope.co.uk",
+"titlu": "Car hire in Bucharest – Great rates in Romania"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://pricecars.com",
+"titlu": "Car Rental Bucharest & Romania from €9/day | No Deposit"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.hertz.com",
+"titlu": "Car Rental Bucharest"
+},
+{
+"tip": "people_also_search",
+"rank": 1,
+"site": "",
+"titlu": "People also search for"
+}
+]
+}

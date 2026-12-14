@@ -1,0 +1,9247 @@
+{
+"ce sa faci in roma": {
+"vol": 40,
+"cpc": 0.13,
+"comp": "MEDIUM",
+"luni": [
+10,
+40,
+20,
+30,
+20,
+20,
+50,
+30,
+50,
+50,
+70,
+30
+]
+},
+"unde sa stai in roma": {
+"vol": 20,
+"cpc": 1.21,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+30,
+10,
+10,
+20,
+10,
+10,
+20,
+30,
+30,
+10
+]
+},
+"roma itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"roma in 3 zile": {
+"vol": 20,
+"cpc": 0.25,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+30,
+40,
+20,
+20,
+20,
+10
+]
+},
+"roma plaje": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+20,
+30,
+20,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"cele mai frumoase plaje din roma": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport roma": {
+"vol": 30,
+"cpc": 0.66,
+"comp": "HIGH",
+"luni": [
+20,
+30,
+20,
+10,
+10,
+10,
+40,
+30,
+30,
+40,
+40,
+20
+]
+},
+"inchirieri masini roma": {
+"vol": 20,
+"cpc": 0.86,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+30,
+30,
+20,
+30,
+20,
+20,
+40,
+20
+]
+},
+"excursii roma": {
+"vol": 140,
+"cpc": 0.6,
+"comp": "HIGH",
+"luni": [
+90,
+110,
+110,
+140,
+110,
+110,
+170,
+170,
+140,
+140,
+210,
+110
+]
+},
+"vacanta roma": {
+"vol": 210,
+"cpc": 0.33,
+"comp": "MEDIUM",
+"luni": [
+140,
+210,
+210,
+210,
+170,
+260,
+210,
+170,
+210,
+260,
+320,
+140
+]
+},
+"roma pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in roma": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"vremea in roma": {
+"vol": 1000,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+1000,
+1600,
+880,
+590,
+590,
+720,
+1300,
+1300,
+1600,
+1600,
+1600,
+880
+]
+},
+"bilete roma": {
+"vol": 480,
+"cpc": 0.25,
+"comp": "HIGH",
+"luni": [
+260,
+390,
+480,
+390,
+320,
+390,
+480,
+480,
+590,
+720,
+720,
+390
+]
+},
+"sejur roma": {
+"vol": 110,
+"cpc": 0.4,
+"comp": "HIGH",
+"luni": [
+70,
+90,
+140,
+140,
+110,
+90,
+90,
+110,
+110,
+140,
+170,
+90
+]
+},
+"zboruri roma": {
+"vol": 720,
+"cpc": 0.28,
+"comp": "HIGH",
+"luni": [
+590,
+720,
+720,
+720,
+590,
+590,
+720,
+880,
+1000,
+1000,
+1000,
+590
+]
+},
+"city break roma": {
+"vol": 3600,
+"cpc": 0.41,
+"comp": "HIGH",
+"luni": [
+1600,
+2400,
+3600,
+3600,
+2900,
+2900,
+3600,
+2900,
+3600,
+5400,
+5400,
+2400
+]
+},
+"roma atractii": {
+"vol": 30,
+"cpc": 0.08,
+"comp": "MEDIUM",
+"luni": [
+10,
+20,
+20,
+20,
+20,
+20,
+30,
+30,
+40,
+40,
+30,
+20
+]
+},
+"ce sa faci in istanbul": {
+"vol": 50,
+"cpc": 0.33,
+"comp": "MEDIUM",
+"luni": [
+30,
+50,
+50,
+50,
+50,
+40,
+50,
+50,
+50,
+70,
+70,
+50
+]
+},
+"unde sa stai in istanbul": {
+"vol": 10,
+"cpc": 0.68,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"istanbul itinerar": {
+"vol": 10,
+"cpc": 0.35,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"istanbul in 3 zile": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"istanbul plaje": {
+"vol": 40,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+70,
+110,
+110,
+50,
+30,
+20,
+40,
+50,
+10
+]
+},
+"cele mai frumoase plaje din istanbul": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10
+]
+},
+"transfer aeroport istanbul": {
+"vol": 320,
+"cpc": 2.82,
+"comp": "HIGH",
+"luni": [
+110,
+140,
+1600,
+590,
+320,
+320,
+110,
+140,
+170,
+140,
+140,
+110
+]
+},
+"inchirieri masini istanbul": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii istanbul": {
+"vol": 320,
+"cpc": 0.47,
+"comp": "HIGH",
+"luni": [
+210,
+260,
+320,
+390,
+390,
+320,
+260,
+320,
+260,
+390,
+480,
+260
+]
+},
+"vacanta istanbul": {
+"vol": 320,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+210,
+320,
+320,
+480,
+390,
+320,
+260,
+260,
+260,
+480,
+480,
+260
+]
+},
+"istanbul pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in istanbul": {
+"vol": 10,
+"cpc": 0.26,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+20,
+30,
+10
+]
+},
+"vremea in istanbul": {
+"vol": 14800,
+"cpc": 0.69,
+"comp": "LOW",
+"luni": [
+22200,
+27100,
+14800,
+8100,
+6600,
+6600,
+14800,
+27100,
+18100,
+18100,
+14800,
+14800
+]
+},
+"bilete istanbul": {
+"vol": 480,
+"cpc": 0.31,
+"comp": "HIGH",
+"luni": [
+390,
+480,
+480,
+590,
+390,
+390,
+390,
+390,
+390,
+590,
+590,
+390
+]
+},
+"sejur istanbul": {
+"vol": 210,
+"cpc": 0.48,
+"comp": "HIGH",
+"luni": [
+140,
+170,
+260,
+320,
+320,
+210,
+140,
+140,
+90,
+210,
+210,
+110
+]
+},
+"zboruri istanbul": {
+"vol": 1000,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+880,
+1000,
+1300,
+1300,
+880,
+720,
+720,
+880,
+1000,
+1300,
+1300,
+880
+]
+},
+"city break istanbul": {
+"vol": 2400,
+"cpc": 0.43,
+"comp": "HIGH",
+"luni": [
+1600,
+2400,
+2900,
+2900,
+2400,
+1900,
+1900,
+1900,
+1600,
+3600,
+3600,
+1900
+]
+},
+"istanbul atractii": {
+"vol": 30,
+"cpc": 1.36,
+"comp": "MEDIUM",
+"luni": [
+10,
+20,
+40,
+50,
+30,
+20,
+20,
+30,
+20,
+50,
+30,
+20
+]
+},
+"ce sa faci in budapesta": {
+"vol": 70,
+"cpc": 0.38,
+"comp": "MEDIUM",
+"luni": [
+70,
+70,
+70,
+90,
+90,
+50,
+70,
+50,
+70,
+70,
+70,
+70
+]
+},
+"unde sa stai in budapesta": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"budapesta itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"budapesta in 3 zile": {
+"vol": 10,
+"cpc": 0.12,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"budapesta plaje": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cele mai frumoase plaje din budapesta": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport budapesta": {
+"vol": 110,
+"cpc": 0.81,
+"comp": "HIGH",
+"luni": [
+110,
+110,
+170,
+140,
+140,
+140,
+140,
+110,
+90,
+90,
+90,
+110
+]
+},
+"inchirieri masini budapesta": {
+"vol": 10,
+"cpc": 0.62,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10
+]
+},
+"excursii budapesta": {
+"vol": 140,
+"cpc": 0.31,
+"comp": "MEDIUM",
+"luni": [
+140,
+140,
+110,
+140,
+170,
+140,
+140,
+110,
+90,
+110,
+140,
+110
+]
+},
+"vacanta budapesta": {
+"vol": 50,
+"cpc": 0.45,
+"comp": "HIGH",
+"luni": [
+70,
+70,
+50,
+50,
+50,
+50,
+30,
+30,
+50,
+70,
+70,
+70
+]
+},
+"budapesta pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in budapesta": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in budapesta": {
+"vol": 1300,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+1900,
+1300,
+720,
+1300,
+880,
+1000,
+1000,
+1300,
+880,
+1000,
+1900,
+1600
+]
+},
+"bilete budapesta": {
+"vol": 140,
+"cpc": 0.28,
+"comp": "HIGH",
+"luni": [
+170,
+210,
+140,
+140,
+70,
+90,
+110,
+110,
+110,
+110,
+110,
+170
+]
+},
+"sejur budapesta": {
+"vol": 40,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+40,
+50,
+50,
+30,
+40,
+30,
+30,
+20,
+30,
+40,
+70,
+50
+]
+},
+"zboruri budapesta": {
+"vol": 590,
+"cpc": 0.29,
+"comp": "HIGH",
+"luni": [
+720,
+720,
+720,
+590,
+480,
+390,
+390,
+480,
+480,
+480,
+480,
+480
+]
+},
+"city break budapesta": {
+"vol": 480,
+"cpc": 0.4,
+"comp": "HIGH",
+"luni": [
+480,
+590,
+480,
+590,
+390,
+320,
+320,
+390,
+390,
+590,
+720,
+480
+]
+},
+"budapesta atractii": {
+"vol": 30,
+"cpc": 0.18,
+"comp": "HIGH",
+"luni": [
+20,
+30,
+50,
+30,
+20,
+10,
+20,
+40,
+10,
+20,
+30,
+50
+]
+},
+"ce sa faci in barcelona": {
+"vol": 50,
+"cpc": 0.11,
+"comp": "MEDIUM",
+"luni": [
+10,
+30,
+40,
+50,
+50,
+50,
+70,
+50,
+70,
+90,
+90,
+70
+]
+},
+"unde sa stai in barcelona": {
+"vol": 10,
+"cpc": 1.26,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+20,
+20,
+20,
+10
+]
+},
+"barcelona itinerar": {
+"vol": 20,
+"cpc": 0.37,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+30,
+10,
+10,
+20,
+30,
+20,
+20,
+30,
+10
+]
+},
+"barcelona in 3 zile": {
+"vol": 10,
+"cpc": 0.4,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"barcelona plaje": {
+"vol": 40,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+20,
+20,
+70,
+50,
+70,
+40,
+40,
+20,
+40,
+40,
+20
+]
+},
+"cele mai frumoase plaje din barcelona": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+20,
+10
+]
+},
+"transfer aeroport barcelona": {
+"vol": 20,
+"cpc": 2.7,
+"comp": "HIGH",
+"luni": [
+20,
+10,
+10,
+20,
+20,
+40,
+30,
+20,
+20,
+40,
+40,
+20
+]
+},
+"inchirieri masini barcelona": {
+"vol": 20,
+"cpc": 1.2,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+40,
+20,
+30,
+20,
+20,
+10,
+20,
+30,
+10
+]
+},
+"excursii barcelona": {
+"vol": 30,
+"cpc": 0.7,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+20,
+40,
+30,
+20,
+20,
+30,
+30,
+20,
+30,
+10
+]
+},
+"vacanta barcelona": {
+"vol": 320,
+"cpc": 0.3,
+"comp": "HIGH",
+"luni": [
+170,
+170,
+210,
+210,
+320,
+390,
+320,
+320,
+320,
+390,
+590,
+260
+]
+},
+"barcelona pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in barcelona": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+20,
+20
+]
+},
+"vremea in barcelona": {
+"vol": 12100,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+9900,
+14800,
+9900,
+5400,
+5400,
+6600,
+9900,
+12100,
+14800,
+14800,
+14800,
+9900
+]
+},
+"bilete barcelona": {
+"vol": 590,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+480,
+480,
+720,
+590,
+590,
+320,
+480,
+590,
+880,
+880,
+880,
+590
+]
+},
+"sejur barcelona": {
+"vol": 140,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+90,
+70,
+110,
+210,
+210,
+140,
+110,
+140,
+210,
+170,
+260,
+90
+]
+},
+"zboruri barcelona": {
+"vol": 880,
+"cpc": 0.29,
+"comp": "HIGH",
+"luni": [
+390,
+590,
+720,
+720,
+720,
+720,
+590,
+720,
+880,
+1000,
+1300,
+880
+]
+},
+"city break barcelona": {
+"vol": 1600,
+"cpc": 0.42,
+"comp": "HIGH",
+"luni": [
+720,
+1000,
+1300,
+1600,
+1600,
+1600,
+1600,
+1300,
+1600,
+1900,
+2400,
+1300
+]
+},
+"barcelona atractii": {
+"vol": 30,
+"cpc": 0.33,
+"comp": "MEDIUM",
+"luni": [
+20,
+20,
+20,
+50,
+30,
+40,
+20,
+50,
+40,
+50,
+50,
+20
+]
+},
+"ce sa faci in milano": {
+"vol": 70,
+"cpc": 0.17,
+"comp": "MEDIUM",
+"luni": [
+30,
+40,
+50,
+40,
+70,
+70,
+40,
+70,
+140,
+110,
+110,
+50
+]
+},
+"unde sa stai in milano": {
+"vol": 10,
+"cpc": 0.71,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"milano itinerar": {
+"vol": 10,
+"cpc": 0.27,
+"comp": "HIGH",
+"luni": [
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10
+]
+},
+"milano in 3 zile": {
+"vol": 10,
+"cpc": 0.25,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"milano plaje": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cele mai frumoase plaje din milano": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport milano": {
+"vol": 10,
+"cpc": 6.47,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"inchirieri masini milano": {
+"vol": 40,
+"cpc": 1.04,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+30,
+40,
+40,
+50,
+50,
+40,
+50,
+50,
+50,
+40
+]
+},
+"excursii milano": {
+"vol": 30,
+"cpc": 0.94,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+30,
+10,
+30,
+50,
+50,
+30,
+30,
+30,
+20,
+20
+]
+},
+"vacanta milano": {
+"vol": 110,
+"cpc": 0.48,
+"comp": "HIGH",
+"luni": [
+50,
+90,
+70,
+70,
+110,
+90,
+110,
+90,
+110,
+140,
+170,
+110
+]
+},
+"milano pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in milano": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in milano": {
+"vol": 12100,
+"cpc": 0.49,
+"comp": "LOW",
+"luni": [
+9900,
+12100,
+9900,
+8100,
+9900,
+8100,
+14800,
+14800,
+14800,
+14800,
+9900,
+6600
+]
+},
+"bilete milano": {
+"vol": 320,
+"cpc": 0.23,
+"comp": "HIGH",
+"luni": [
+170,
+260,
+320,
+260,
+260,
+260,
+320,
+390,
+390,
+390,
+390,
+260
+]
+},
+"sejur milano": {
+"vol": 30,
+"cpc": 0.42,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+40,
+40,
+30,
+20,
+30,
+20,
+40,
+40,
+40,
+20
+]
+},
+"zboruri milano": {
+"vol": 590,
+"cpc": 0.28,
+"comp": "HIGH",
+"luni": [
+480,
+590,
+720,
+590,
+590,
+590,
+590,
+720,
+720,
+720,
+720,
+480
+]
+},
+"city break milano": {
+"vol": 720,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+320,
+590,
+720,
+720,
+720,
+590,
+880,
+880,
+880,
+1000,
+1000,
+480
+]
+},
+"milano atractii": {
+"vol": 20,
+"cpc": 0.25,
+"comp": "HIGH",
+"luni": [
+20,
+10,
+30,
+10,
+20,
+20,
+20,
+30,
+30,
+30,
+40,
+20
+]
+},
+"ce sa faci in thassos": {
+"vol": 20,
+"cpc": 0.04,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+70,
+40,
+50,
+40,
+10,
+10,
+10,
+10,
+10
+]
+},
+"unde sa stai in thassos": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+10,
+20,
+20,
+10,
+10,
+10,
+10,
+10
+]
+},
+"thassos itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"thassos in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"thassos plaje": {
+"vol": 170,
+"cpc": 0.74,
+"comp": "LOW",
+"luni": [
+40,
+30,
+70,
+320,
+480,
+480,
+260,
+170,
+110,
+90,
+140,
+40
+]
+},
+"cele mai frumoase plaje din thassos": {
+"vol": 140,
+"cpc": 0.27,
+"comp": "MEDIUM",
+"luni": [
+30,
+20,
+70,
+320,
+320,
+260,
+170,
+70,
+70,
+110,
+140,
+20
+]
+},
+"transfer aeroport thassos": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini thassos": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0
+]
+},
+"excursii thassos": {
+"vol": 30,
+"cpc": 0.12,
+"comp": "HIGH",
+"luni": [
+10,
+0,
+10,
+70,
+70,
+70,
+40,
+30,
+40,
+30,
+20,
+10
+]
+},
+"vacanta thassos": {
+"vol": 260,
+"cpc": 0.55,
+"comp": "HIGH",
+"luni": [
+50,
+30,
+50,
+260,
+390,
+720,
+390,
+170,
+170,
+260,
+260,
+70
+]
+},
+"thassos pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in thassos": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10
+]
+},
+"vremea in thassos": {
+"vol": 880,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+140,
+260,
+1600,
+1900,
+1900,
+2400,
+1000,
+880,
+260,
+170,
+210,
+210
+]
+},
+"bilete thassos": {
+"vol": 10,
+"cpc": 0.1,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+40,
+20,
+10,
+10,
+10,
+20,
+10
+]
+},
+"sejur thassos": {
+"vol": 90,
+"cpc": 0.34,
+"comp": "HIGH",
+"luni": [
+30,
+20,
+30,
+170,
+260,
+210,
+140,
+70,
+50,
+90,
+90,
+20
+]
+},
+"zboruri thassos": {
+"vol": 90,
+"cpc": 0.11,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+30,
+140,
+170,
+210,
+110,
+70,
+70,
+90,
+110,
+20
+]
+},
+"city break thassos": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+10,
+20,
+20,
+10,
+10,
+10,
+10,
+10,
+0
+]
+},
+"thassos atractii": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+0,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"ce sa faci in viena": {
+"vol": 30,
+"cpc": 0.19,
+"comp": "MEDIUM",
+"luni": [
+50,
+30,
+30,
+30,
+20,
+30,
+40,
+30,
+30,
+30,
+40,
+50
+]
+},
+"unde sa stai in viena": {
+"vol": 10,
+"cpc": 0.4,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10
+]
+},
+"viena itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"viena in 3 zile": {
+"vol": 10,
+"cpc": 0.15,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"viena plaje": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cele mai frumoase plaje din viena": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport viena": {
+"vol": 10,
+"cpc": 2.07,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+20,
+10
+]
+},
+"inchirieri masini viena": {
+"vol": 10,
+"cpc": 0.94,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"excursii viena": {
+"vol": 70,
+"cpc": 0.43,
+"comp": "MEDIUM",
+"luni": [
+90,
+70,
+90,
+70,
+90,
+50,
+30,
+30,
+50,
+70,
+90,
+110
+]
+},
+"vacanta viena": {
+"vol": 50,
+"cpc": 0.41,
+"comp": "HIGH",
+"luni": [
+90,
+90,
+40,
+50,
+50,
+20,
+40,
+20,
+40,
+90,
+50,
+70
+]
+},
+"viena pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in viena": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in viena": {
+"vol": 1000,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+1900,
+1000,
+720,
+1300,
+880,
+880,
+720,
+1000,
+880,
+1300,
+1300,
+1900
+]
+},
+"bilete viena": {
+"vol": 170,
+"cpc": 0.29,
+"comp": "HIGH",
+"luni": [
+260,
+260,
+210,
+170,
+140,
+70,
+70,
+90,
+70,
+110,
+140,
+210
+]
+},
+"sejur viena": {
+"vol": 30,
+"cpc": 0.47,
+"comp": "HIGH",
+"luni": [
+90,
+40,
+40,
+50,
+30,
+20,
+10,
+10,
+10,
+20,
+20,
+40
+]
+},
+"zboruri viena": {
+"vol": 480,
+"cpc": 0.26,
+"comp": "HIGH",
+"luni": [
+880,
+880,
+720,
+590,
+390,
+260,
+320,
+260,
+320,
+390,
+390,
+480
+]
+},
+"city break viena": {
+"vol": 480,
+"cpc": 0.45,
+"comp": "HIGH",
+"luni": [
+590,
+590,
+480,
+480,
+260,
+210,
+260,
+210,
+320,
+590,
+590,
+590
+]
+},
+"viena atractii": {
+"vol": 10,
+"cpc": 0.39,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+20
+]
+},
+"ce sa faci in paris": {
+"vol": 20,
+"cpc": 0.41,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+20,
+20,
+20,
+10,
+30,
+10,
+40,
+40,
+50,
+10
+]
+},
+"unde sa stai in paris": {
+"vol": 10,
+"cpc": 0.63,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+30,
+30,
+10
+]
+},
+"paris itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"paris in 3 zile": {
+"vol": 10,
+"cpc": 0.57,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"paris plaje": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+20,
+40,
+30,
+20,
+10,
+10,
+10,
+10,
+10
+]
+},
+"cele mai frumoase plaje din paris": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport paris": {
+"vol": 10,
+"cpc": 0.51,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+20,
+10,
+10,
+10,
+10
+]
+},
+"inchirieri masini paris": {
+"vol": 10,
+"cpc": 0.7,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+20,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"excursii paris": {
+"vol": 30,
+"cpc": 0.55,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+20,
+40,
+40,
+30,
+30,
+40,
+30,
+50,
+50,
+30
+]
+},
+"vacanta paris": {
+"vol": 210,
+"cpc": 0.37,
+"comp": "HIGH",
+"luni": [
+140,
+170,
+210,
+210,
+170,
+170,
+170,
+170,
+210,
+260,
+390,
+260
+]
+},
+"paris pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in paris": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in paris": {
+"vol": 12100,
+"cpc": 0.92,
+"comp": "LOW",
+"luni": [
+6600,
+9900,
+8100,
+8100,
+12100,
+22200,
+18100,
+9900,
+12100,
+12100,
+9900,
+5400
+]
+},
+"bilete paris": {
+"vol": 390,
+"cpc": 0.25,
+"comp": "HIGH",
+"luni": [
+260,
+480,
+480,
+390,
+320,
+260,
+320,
+320,
+390,
+480,
+720,
+320
+]
+},
+"sejur paris": {
+"vol": 90,
+"cpc": 0.46,
+"comp": "HIGH",
+"luni": [
+50,
+90,
+110,
+110,
+90,
+70,
+50,
+70,
+110,
+140,
+170,
+90
+]
+},
+"zboruri paris": {
+"vol": 720,
+"cpc": 0.29,
+"comp": "HIGH",
+"luni": [
+480,
+720,
+880,
+720,
+720,
+720,
+590,
+720,
+720,
+880,
+1300,
+720
+]
+},
+"city break paris": {
+"vol": 1300,
+"cpc": 0.41,
+"comp": "HIGH",
+"luni": [
+720,
+1000,
+1600,
+1600,
+1000,
+1000,
+1000,
+1000,
+1300,
+1900,
+2400,
+1300
+]
+},
+"paris atractii": {
+"vol": 110,
+"cpc": 0.27,
+"comp": "HIGH",
+"luni": [
+70,
+110,
+90,
+70,
+70,
+110,
+140,
+90,
+140,
+140,
+140,
+90
+]
+},
+"ce sa faci in grecia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"unde sa stai in grecia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"grecia itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"grecia in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"grecia plaje": {
+"vol": 390,
+"cpc": 0.38,
+"comp": "LOW",
+"luni": [
+90,
+70,
+110,
+480,
+720,
+880,
+480,
+390,
+320,
+320,
+480,
+170
+]
+},
+"cele mai frumoase plaje din grecia": {
+"vol": 390,
+"cpc": 0.27,
+"comp": "MEDIUM",
+"luni": [
+90,
+70,
+140,
+480,
+590,
+720,
+480,
+320,
+320,
+480,
+590,
+210
+]
+},
+"transfer aeroport grecia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini grecia": {
+"vol": 20,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+40,
+40,
+40,
+30,
+10,
+20,
+20,
+30,
+10
+]
+},
+"excursii grecia": {
+"vol": 260,
+"cpc": 0.28,
+"comp": "HIGH",
+"luni": [
+50,
+70,
+170,
+390,
+480,
+480,
+390,
+210,
+170,
+210,
+260,
+90
+]
+},
+"vacanta grecia": {
+"vol": 1600,
+"cpc": 0.43,
+"comp": "HIGH",
+"luni": [
+390,
+260,
+480,
+1900,
+2900,
+4400,
+2400,
+1300,
+1300,
+1600,
+1600,
+480
+]
+},
+"grecia pe cont propriu": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+20,
+20,
+10,
+10,
+10,
+10,
+10
+]
+},
+"cand sa mergi in grecia": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"vremea in grecia": {
+"vol": 720,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+480,
+720,
+880,
+720,
+1000,
+880,
+720,
+720,
+480,
+480,
+720,
+480
+]
+},
+"bilete grecia": {
+"vol": 210,
+"cpc": 0.18,
+"comp": "MEDIUM",
+"luni": [
+50,
+50,
+110,
+320,
+390,
+390,
+260,
+170,
+210,
+170,
+260,
+110
+]
+},
+"sejur grecia": {
+"vol": 720,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+140,
+140,
+210,
+1000,
+1600,
+1900,
+1000,
+720,
+720,
+720,
+880,
+260
+]
+},
+"zboruri grecia": {
+"vol": 480,
+"cpc": 0.2,
+"comp": "HIGH",
+"luni": [
+90,
+110,
+170,
+720,
+880,
+1300,
+590,
+480,
+390,
+390,
+590,
+140
+]
+},
+"city break grecia": {
+"vol": 140,
+"cpc": 0.28,
+"comp": "HIGH",
+"luni": [
+20,
+30,
+90,
+210,
+320,
+320,
+170,
+140,
+140,
+140,
+110,
+40
+]
+},
+"grecia atractii": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+0,
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"ce sa faci in malta": {
+"vol": 70,
+"cpc": 0.19,
+"comp": "MEDIUM",
+"luni": [
+40,
+70,
+50,
+70,
+90,
+110,
+70,
+70,
+90,
+70,
+110,
+70
+]
+},
+"unde sa stai in malta": {
+"vol": 30,
+"cpc": 6.87,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+40,
+40,
+10,
+20,
+30,
+20,
+20,
+30,
+50,
+10
+]
+},
+"malta itinerar": {
+"vol": 20,
+"cpc": 1.18,
+"comp": "MEDIUM",
+"luni": [
+10,
+20,
+10,
+20,
+20,
+20,
+20,
+10,
+10,
+20,
+10,
+10
+]
+},
+"malta in 3 zile": {
+"vol": 10,
+"cpc": 0.35,
+"comp": "LOW",
+"luni": [
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10
+]
+},
+"malta plaje": {
+"vol": 1000,
+"cpc": 0.33,
+"comp": "LOW",
+"luni": [
+320,
+390,
+720,
+1300,
+1600,
+1900,
+1600,
+1000,
+1000,
+1300,
+1300,
+390
+]
+},
+"cele mai frumoase plaje din malta": {
+"vol": 30,
+"cpc": 0.12,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+20,
+30,
+50,
+70,
+40,
+30,
+20,
+40,
+30,
+10
+]
+},
+"transfer aeroport malta": {
+"vol": 30,
+"cpc": 1.81,
+"comp": "HIGH",
+"luni": [
+30,
+30,
+30,
+20,
+30,
+30,
+30,
+10,
+30,
+30,
+30,
+30
+]
+},
+"inchirieri masini malta": {
+"vol": 20,
+"cpc": 0.71,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+30,
+30,
+30,
+20,
+10,
+30,
+30,
+40,
+10
+]
+},
+"excursii malta": {
+"vol": 320,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+170,
+210,
+210,
+260,
+320,
+390,
+320,
+210,
+210,
+390,
+590,
+210
+]
+},
+"vacanta malta": {
+"vol": 1000,
+"cpc": 0.32,
+"comp": "HIGH",
+"luni": [
+480,
+480,
+590,
+1000,
+1300,
+1600,
+1000,
+880,
+880,
+1300,
+1900,
+480
+]
+},
+"malta pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in malta": {
+"vol": 30,
+"cpc": 0.03,
+"comp": "LOW",
+"luni": [
+40,
+30,
+30,
+20,
+30,
+20,
+30,
+10,
+30,
+40,
+90,
+40
+]
+},
+"vremea in malta": {
+"vol": 5400,
+"cpc": 0.6,
+"comp": "LOW",
+"luni": [
+6600,
+8100,
+6600,
+2900,
+2900,
+2900,
+4400,
+5400,
+6600,
+6600,
+8100,
+6600
+]
+},
+"bilete malta": {
+"vol": 170,
+"cpc": 0.27,
+"comp": "HIGH",
+"luni": [
+140,
+110,
+110,
+170,
+260,
+260,
+210,
+210,
+170,
+170,
+210,
+90
+]
+},
+"sejur malta": {
+"vol": 480,
+"cpc": 0.39,
+"comp": "HIGH",
+"luni": [
+260,
+210,
+320,
+480,
+720,
+720,
+480,
+480,
+320,
+590,
+880,
+260
+]
+},
+"zboruri malta": {
+"vol": 880,
+"cpc": 0.25,
+"comp": "HIGH",
+"luni": [
+590,
+720,
+720,
+1000,
+1300,
+1000,
+880,
+880,
+880,
+1000,
+1300,
+720
+]
+},
+"city break malta": {
+"vol": 480,
+"cpc": 0.39,
+"comp": "HIGH",
+"luni": [
+390,
+390,
+480,
+480,
+590,
+480,
+480,
+480,
+390,
+720,
+880,
+390
+]
+},
+"malta atractii": {
+"vol": 20,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+20,
+20,
+10,
+20,
+20,
+20,
+10,
+20,
+30,
+20,
+10
+]
+},
+"ce sa faci in praga": {
+"vol": 50,
+"cpc": 0.21,
+"comp": "MEDIUM",
+"luni": [
+30,
+40,
+30,
+50,
+50,
+30,
+40,
+50,
+50,
+70,
+70,
+70
+]
+},
+"unde sa stai in praga": {
+"vol": 10,
+"cpc": 0.53,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+30,
+0,
+0
+]
+},
+"praga itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"praga in 3 zile": {
+"vol": 10,
+"cpc": 0.2,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+10
+]
+},
+"praga plaje": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cele mai frumoase plaje din praga": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport praga": {
+"vol": 10,
+"cpc": 1.04,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+30,
+10,
+10,
+20,
+10
+]
+},
+"inchirieri masini praga": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii praga": {
+"vol": 90,
+"cpc": 0.28,
+"comp": "MEDIUM",
+"luni": [
+90,
+70,
+90,
+70,
+90,
+70,
+70,
+110,
+90,
+70,
+110,
+70
+]
+},
+"vacanta praga": {
+"vol": 50,
+"cpc": 0.43,
+"comp": "HIGH",
+"luni": [
+50,
+50,
+70,
+70,
+70,
+40,
+30,
+40,
+70,
+50,
+70,
+70
+]
+},
+"praga pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in praga": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in praga": {
+"vol": 720,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+720,
+590,
+390,
+720,
+480,
+480,
+590,
+880,
+880,
+720,
+880,
+880
+]
+},
+"bilete praga": {
+"vol": 90,
+"cpc": 0.28,
+"comp": "HIGH",
+"luni": [
+140,
+170,
+140,
+90,
+70,
+50,
+50,
+50,
+70,
+110,
+110,
+110
+]
+},
+"sejur praga": {
+"vol": 30,
+"cpc": 0.47,
+"comp": "HIGH",
+"luni": [
+30,
+40,
+40,
+40,
+30,
+30,
+20,
+20,
+20,
+40,
+40,
+40
+]
+},
+"zboruri praga": {
+"vol": 480,
+"cpc": 0.28,
+"comp": "HIGH",
+"luni": [
+590,
+720,
+720,
+720,
+390,
+260,
+320,
+320,
+480,
+480,
+590,
+480
+]
+},
+"city break praga": {
+"vol": 720,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+590,
+720,
+880,
+880,
+590,
+480,
+590,
+480,
+590,
+590,
+1000,
+590
+]
+},
+"praga atractii": {
+"vol": 20,
+"cpc": 0.27,
+"comp": "MEDIUM",
+"luni": [
+20,
+30,
+20,
+20,
+20,
+20,
+20,
+10,
+20,
+10,
+20,
+20
+]
+},
+"ce sa faci in dubai": {
+"vol": 30,
+"cpc": 0.29,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+70,
+90,
+110
+]
+},
+"unde sa stai in dubai": {
+"vol": 10,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+10,
+0,
+10,
+10,
+10,
+0,
+10,
+0,
+10,
+20,
+30,
+10
+]
+},
+"dubai itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"dubai in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"dubai plaje": {
+"vol": 260,
+"cpc": 0.55,
+"comp": "MEDIUM",
+"luni": [
+140,
+90,
+110,
+210,
+140,
+110,
+110,
+70,
+260,
+590,
+720,
+480
+]
+},
+"cele mai frumoase plaje din dubai": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+0,
+10,
+10,
+0,
+0,
+10,
+0,
+10,
+10,
+10
+]
+},
+"transfer aeroport dubai": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+10,
+0,
+0,
+10,
+10,
+20,
+30,
+20
+]
+},
+"inchirieri masini dubai": {
+"vol": 40,
+"cpc": 0.97,
+"comp": "HIGH",
+"luni": [
+20,
+10,
+20,
+20,
+20,
+20,
+10,
+10,
+20,
+90,
+140,
+70
+]
+},
+"excursii dubai": {
+"vol": 110,
+"cpc": 0.45,
+"comp": "HIGH",
+"luni": [
+70,
+50,
+70,
+70,
+40,
+40,
+30,
+70,
+140,
+320,
+390,
+260
+]
+},
+"vacanta dubai": {
+"vol": 1300,
+"cpc": 0.32,
+"comp": "HIGH",
+"luni": [
+1000,
+880,
+720,
+880,
+880,
+590,
+480,
+590,
+1000,
+2900,
+4400,
+2400
+]
+},
+"dubai pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in dubai": {
+"vol": 40,
+"cpc": 0.12,
+"comp": "LOW",
+"luni": [
+20,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+30,
+110,
+170,
+90
+]
+},
+"vremea in dubai": {
+"vol": 6600,
+"cpc": 0.27,
+"comp": "LOW",
+"luni": [
+4400,
+3600,
+1900,
+2900,
+2400,
+4400,
+2400,
+1900,
+4400,
+14800,
+18100,
+18100
+]
+},
+"bilete dubai": {
+"vol": 480,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+390,
+390,
+260,
+320,
+210,
+210,
+170,
+210,
+480,
+880,
+1000,
+880
+]
+},
+"sejur dubai": {
+"vol": 880,
+"cpc": 0.29,
+"comp": "HIGH",
+"luni": [
+590,
+480,
+480,
+480,
+390,
+320,
+260,
+260,
+590,
+1600,
+2400,
+1600
+]
+},
+"zboruri dubai": {
+"vol": 1600,
+"cpc": 0.39,
+"comp": "HIGH",
+"luni": [
+1000,
+1000,
+720,
+720,
+590,
+480,
+480,
+720,
+5400,
+3600,
+2900,
+1900
+]
+},
+"city break dubai": {
+"vol": 260,
+"cpc": 0.46,
+"comp": "HIGH",
+"luni": [
+210,
+170,
+170,
+170,
+90,
+70,
+50,
+90,
+170,
+590,
+720,
+480
+]
+},
+"dubai atractii": {
+"vol": 20,
+"cpc": 0.08,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+20,
+70,
+90,
+40
+]
+},
+"ce sa faci in halkidiki": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+0,
+10,
+30,
+30,
+30,
+20,
+20,
+10,
+10,
+10,
+10
+]
+},
+"unde sa stai in halkidiki": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+0,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"halkidiki itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"halkidiki in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"halkidiki plaje": {
+"vol": 170,
+"cpc": 0.37,
+"comp": "LOW",
+"luni": [
+30,
+10,
+50,
+260,
+320,
+480,
+260,
+210,
+170,
+210,
+170,
+40
+]
+},
+"cele mai frumoase plaje din halkidiki": {
+"vol": 110,
+"cpc": 0.63,
+"comp": "LOW",
+"luni": [
+20,
+10,
+50,
+210,
+260,
+320,
+170,
+90,
+90,
+110,
+140,
+40
+]
+},
+"transfer aeroport halkidiki": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini halkidiki": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii halkidiki": {
+"vol": 20,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+40,
+70,
+50,
+30,
+10,
+20,
+10,
+20,
+10
+]
+},
+"vacanta halkidiki": {
+"vol": 170,
+"cpc": 0.32,
+"comp": "HIGH",
+"luni": [
+50,
+30,
+30,
+210,
+320,
+480,
+210,
+170,
+110,
+170,
+210,
+70
+]
+},
+"halkidiki pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in halkidiki": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in halkidiki": {
+"vol": 390,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+40,
+140,
+880,
+880,
+880,
+880,
+390,
+260,
+90,
+70,
+90,
+50
+]
+},
+"bilete halkidiki": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"sejur halkidiki": {
+"vol": 110,
+"cpc": 0.29,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+30,
+170,
+210,
+260,
+210,
+90,
+70,
+70,
+90,
+10
+]
+},
+"zboruri halkidiki": {
+"vol": 30,
+"cpc": 0.22,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+40,
+50,
+70,
+30,
+20,
+20,
+30,
+40,
+10
+]
+},
+"city break halkidiki": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"halkidiki atractii": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"ce sa faci in bulgaria": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"unde sa stai in bulgaria": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"bulgaria itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"bulgaria in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"bulgaria plaje": {
+"vol": 50,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+20,
+70,
+140,
+170,
+90,
+40,
+50,
+40,
+40,
+10
+]
+},
+"cele mai frumoase plaje din bulgaria": {
+"vol": 70,
+"cpc": 0.28,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+20,
+140,
+170,
+170,
+110,
+50,
+40,
+30,
+40,
+10
+]
+},
+"transfer aeroport bulgaria": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini bulgaria": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii bulgaria": {
+"vol": 140,
+"cpc": 0.36,
+"comp": "MEDIUM",
+"luni": [
+30,
+70,
+90,
+210,
+260,
+260,
+260,
+170,
+210,
+140,
+110,
+40
+]
+},
+"vacanta bulgaria": {
+"vol": 880,
+"cpc": 0.55,
+"comp": "HIGH",
+"luni": [
+210,
+110,
+110,
+1000,
+1600,
+1900,
+1000,
+720,
+590,
+880,
+880,
+260
+]
+},
+"bulgaria pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in bulgaria": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in bulgaria": {
+"vol": 2900,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+1600,
+880,
+1600,
+5400,
+8100,
+3600,
+3600,
+2900,
+880,
+1900,
+1600,
+1000
+]
+},
+"bilete bulgaria": {
+"vol": 30,
+"cpc": 0.6,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+30,
+70,
+50,
+70,
+20,
+30,
+30,
+30,
+10
+]
+},
+"sejur bulgaria": {
+"vol": 480,
+"cpc": 0.84,
+"comp": "HIGH",
+"luni": [
+110,
+50,
+110,
+720,
+1000,
+1000,
+720,
+390,
+320,
+320,
+390,
+90
+]
+},
+"zboruri bulgaria": {
+"vol": 30,
+"cpc": 0.11,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+50,
+70,
+90,
+30,
+40,
+20,
+20,
+20,
+10
+]
+},
+"city break bulgaria": {
+"vol": 40,
+"cpc": 0.33,
+"comp": "MEDIUM",
+"luni": [
+20,
+20,
+20,
+50,
+50,
+70,
+70,
+40,
+40,
+20,
+30,
+10
+]
+},
+"bulgaria atractii": {
+"vol": 10,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"ce sa faci in londra": {
+"vol": 20,
+"cpc": 0.17,
+"comp": "MEDIUM",
+"luni": [
+20,
+10,
+20,
+20,
+10,
+10,
+30,
+10,
+20,
+30,
+30,
+20
+]
+},
+"unde sa stai in londra": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"londra itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"londra in 3 zile": {
+"vol": 10,
+"cpc": 0.24,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"londra plaje": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cele mai frumoase plaje din londra": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport londra": {
+"vol": 10,
+"cpc": 1.03,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"inchirieri masini londra": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii londra": {
+"vol": 30,
+"cpc": 0.3,
+"comp": "HIGH",
+"luni": [
+30,
+40,
+40,
+50,
+30,
+10,
+20,
+10,
+20,
+70,
+50,
+20
+]
+},
+"vacanta londra": {
+"vol": 20,
+"cpc": 0.65,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+20,
+30,
+30,
+20,
+20,
+30,
+10,
+30,
+40,
+20
+]
+},
+"londra pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in londra": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in londra": {
+"vol": 1300,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+1000,
+1000,
+880,
+1300,
+1300,
+1900,
+1300,
+1000,
+1000,
+1000,
+1300,
+880
+]
+},
+"bilete londra": {
+"vol": 260,
+"cpc": 0.3,
+"comp": "HIGH",
+"luni": [
+260,
+320,
+260,
+260,
+210,
+170,
+170,
+170,
+260,
+210,
+320,
+260
+]
+},
+"sejur londra": {
+"vol": 20,
+"cpc": 0.29,
+"comp": "MEDIUM",
+"luni": [
+20,
+20,
+20,
+20,
+20,
+10,
+10,
+10,
+20,
+30,
+30,
+10
+]
+},
+"zboruri londra": {
+"vol": 390,
+"cpc": 0.33,
+"comp": "HIGH",
+"luni": [
+320,
+390,
+590,
+480,
+320,
+210,
+260,
+260,
+320,
+390,
+480,
+320
+]
+},
+"city break londra": {
+"vol": 320,
+"cpc": 0.44,
+"comp": "HIGH",
+"luni": [
+260,
+390,
+480,
+390,
+320,
+210,
+210,
+210,
+320,
+320,
+480,
+320
+]
+},
+"londra atractii": {
+"vol": 10,
+"cpc": 0.1,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+20,
+20,
+10,
+20,
+10
+]
+},
+"ce sa faci in venetia": {
+"vol": 40,
+"cpc": 0.17,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+30,
+30,
+50,
+30,
+50,
+50,
+50,
+50,
+20
+]
+},
+"unde sa stai in venetia": {
+"vol": 10,
+"cpc": 0.37,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"venetia itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"venetia in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"venetia plaje": {
+"vol": 110,
+"cpc": 0.26,
+"comp": "LOW",
+"luni": [
+10,
+10,
+40,
+140,
+210,
+260,
+170,
+110,
+70,
+110,
+90,
+20
+]
+},
+"cele mai frumoase plaje din venetia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport venetia": {
+"vol": 10,
+"cpc": 0.3,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10
+]
+},
+"inchirieri masini venetia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii venetia": {
+"vol": 50,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+30,
+50,
+70,
+70,
+70,
+40,
+40,
+70,
+50,
+90,
+90,
+40
+]
+},
+"vacanta venetia": {
+"vol": 70,
+"cpc": 0.41,
+"comp": "MEDIUM",
+"luni": [
+20,
+40,
+40,
+50,
+70,
+70,
+50,
+70,
+70,
+110,
+140,
+50
+]
+},
+"venetia pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in venetia": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+20,
+10
+]
+},
+"vremea in venetia": {
+"vol": 590,
+"cpc": 0.65,
+"comp": "LOW",
+"luni": [
+390,
+720,
+480,
+390,
+320,
+320,
+720,
+880,
+880,
+1000,
+880,
+260
+]
+},
+"bilete venetia": {
+"vol": 110,
+"cpc": 0.23,
+"comp": "HIGH",
+"luni": [
+50,
+110,
+110,
+90,
+90,
+70,
+110,
+110,
+110,
+170,
+210,
+70
+]
+},
+"sejur venetia": {
+"vol": 30,
+"cpc": 0.66,
+"comp": "HIGH",
+"luni": [
+10,
+40,
+20,
+30,
+30,
+30,
+20,
+20,
+40,
+30,
+50,
+30
+]
+},
+"zboruri venetia": {
+"vol": 260,
+"cpc": 0.24,
+"comp": "HIGH",
+"luni": [
+110,
+170,
+210,
+210,
+210,
+210,
+210,
+210,
+260,
+390,
+480,
+210
+]
+},
+"city break venetia": {
+"vol": 590,
+"cpc": 0.56,
+"comp": "HIGH",
+"luni": [
+210,
+390,
+480,
+480,
+590,
+480,
+480,
+590,
+590,
+880,
+880,
+390
+]
+},
+"venetia atractii": {
+"vol": 10,
+"cpc": 0.1,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"ce sa faci in tenerife": {
+"vol": 50,
+"cpc": 0.07,
+"comp": "MEDIUM",
+"luni": [
+20,
+40,
+40,
+40,
+50,
+30,
+50,
+50,
+70,
+70,
+110,
+50
+]
+},
+"unde sa stai in tenerife": {
+"vol": 10,
+"cpc": 0.75,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+20,
+20,
+40,
+10
+]
+},
+"tenerife itinerar": {
+"vol": 10,
+"cpc": 0.37,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+20
+]
+},
+"tenerife in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"tenerife plaje": {
+"vol": 90,
+"cpc": 0.19,
+"comp": "LOW",
+"luni": [
+50,
+70,
+70,
+140,
+90,
+110,
+90,
+50,
+70,
+110,
+140,
+70
+]
+},
+"cele mai frumoase plaje din tenerife": {
+"vol": 30,
+"cpc": 0.22,
+"comp": "MEDIUM",
+"luni": [
+10,
+20,
+20,
+40,
+40,
+40,
+30,
+20,
+40,
+30,
+70,
+30
+]
+},
+"transfer aeroport tenerife": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini tenerife": {
+"vol": 40,
+"cpc": 1.36,
+"comp": "HIGH",
+"luni": [
+30,
+40,
+50,
+40,
+30,
+30,
+30,
+20,
+50,
+40,
+40,
+50
+]
+},
+"excursii tenerife": {
+"vol": 40,
+"cpc": 0.33,
+"comp": "HIGH",
+"luni": [
+30,
+30,
+30,
+40,
+30,
+30,
+30,
+40,
+40,
+40,
+70,
+40
+]
+},
+"vacanta tenerife": {
+"vol": 1900,
+"cpc": 0.35,
+"comp": "HIGH",
+"luni": [
+1600,
+1600,
+1900,
+1900,
+1900,
+1900,
+1600,
+1300,
+1600,
+1900,
+2900,
+1600
+]
+},
+"tenerife pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in tenerife": {
+"vol": 70,
+"cpc": 0.15,
+"comp": "LOW",
+"luni": [
+70,
+50,
+70,
+50,
+50,
+50,
+20,
+50,
+70,
+90,
+210,
+90
+]
+},
+"vremea in tenerife": {
+"vol": 6600,
+"cpc": 0.58,
+"comp": "LOW",
+"luni": [
+8100,
+6600,
+3600,
+2400,
+2400,
+2900,
+2900,
+5400,
+9900,
+9900,
+14800,
+12100
+]
+},
+"bilete tenerife": {
+"vol": 210,
+"cpc": 0.25,
+"comp": "HIGH",
+"luni": [
+170,
+140,
+170,
+170,
+140,
+140,
+170,
+170,
+210,
+260,
+320,
+260
+]
+},
+"sejur tenerife": {
+"vol": 480,
+"cpc": 0.46,
+"comp": "HIGH",
+"luni": [
+320,
+260,
+390,
+480,
+590,
+590,
+390,
+390,
+480,
+590,
+720,
+390
+]
+},
+"zboruri tenerife": {
+"vol": 1000,
+"cpc": 0.27,
+"comp": "HIGH",
+"luni": [
+880,
+720,
+880,
+1000,
+1000,
+880,
+720,
+880,
+1000,
+1300,
+1900,
+1000
+]
+},
+"city break tenerife": {
+"vol": 50,
+"cpc": 0.27,
+"comp": "HIGH",
+"luni": [
+40,
+50,
+50,
+50,
+40,
+50,
+40,
+50,
+70,
+70,
+110,
+70
+]
+},
+"tenerife atractii": {
+"vol": 20,
+"cpc": 0.56,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+10,
+10,
+10,
+20,
+10,
+30,
+20
+]
+},
+"ce sa faci in lefkada": {
+"vol": 20,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+0,
+10,
+30,
+30,
+30,
+30,
+20,
+10,
+10,
+10,
+10
+]
+},
+"unde sa stai in lefkada": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+10,
+20,
+20,
+20,
+10,
+10,
+10,
+10,
+0
+]
+},
+"lefkada itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"lefkada in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"lefkada plaje": {
+"vol": 480,
+"cpc": 0.73,
+"comp": "LOW",
+"luni": [
+110,
+70,
+260,
+880,
+1000,
+1000,
+720,
+320,
+260,
+390,
+390,
+110
+]
+},
+"cele mai frumoase plaje din lefkada": {
+"vol": 70,
+"cpc": 0.57,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+40,
+140,
+140,
+170,
+50,
+50,
+50,
+90,
+90,
+30
+]
+},
+"transfer aeroport lefkada": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini lefkada": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii lefkada": {
+"vol": 20,
+"cpc": 0.7,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+20,
+40,
+50,
+40,
+10,
+10,
+20,
+10,
+0
+]
+},
+"vacanta lefkada": {
+"vol": 140,
+"cpc": 0.29,
+"comp": "HIGH",
+"luni": [
+20,
+30,
+30,
+140,
+170,
+260,
+170,
+140,
+110,
+170,
+210,
+50
+]
+},
+"lefkada pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in lefkada": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in lefkada": {
+"vol": 260,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+30,
+140,
+720,
+480,
+590,
+480,
+210,
+110,
+40,
+50,
+70,
+40
+]
+},
+"bilete lefkada": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+30,
+30,
+20,
+20,
+10,
+10,
+10,
+10
+]
+},
+"sejur lefkada": {
+"vol": 90,
+"cpc": 0.33,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+30,
+110,
+170,
+210,
+140,
+110,
+70,
+90,
+110,
+20
+]
+},
+"zboruri lefkada": {
+"vol": 210,
+"cpc": 0.15,
+"comp": "MEDIUM",
+"luni": [
+40,
+20,
+90,
+260,
+390,
+590,
+320,
+210,
+210,
+210,
+320,
+70
+]
+},
+"city break lefkada": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"lefkada atractii": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0
+]
+},
+"ce sa faci in corfu": {
+"vol": 30,
+"cpc": 0.09,
+"comp": "LOW",
+"luni": [
+10,
+10,
+20,
+70,
+50,
+70,
+40,
+40,
+20,
+20,
+20,
+10
+]
+},
+"unde sa stai in corfu": {
+"vol": 30,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+20,
+40,
+40,
+40,
+20,
+50,
+70,
+40,
+10
+]
+},
+"corfu itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"corfu in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"corfu plaje": {
+"vol": 390,
+"cpc": 0.12,
+"comp": "LOW",
+"luni": [
+70,
+70,
+170,
+590,
+880,
+880,
+590,
+320,
+320,
+390,
+390,
+90
+]
+},
+"cele mai frumoase plaje din corfu": {
+"vol": 110,
+"cpc": 0.15,
+"comp": "MEDIUM",
+"luni": [
+30,
+20,
+50,
+170,
+210,
+260,
+110,
+90,
+90,
+90,
+140,
+30
+]
+},
+"transfer aeroport corfu": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+0,
+10,
+10
+]
+},
+"inchirieri masini corfu": {
+"vol": 40,
+"cpc": 1.67,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+50,
+70,
+110,
+40,
+40,
+30,
+30,
+30,
+10
+]
+},
+"excursii corfu": {
+"vol": 30,
+"cpc": 0.74,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+70,
+70,
+90,
+40,
+30,
+20,
+20,
+30,
+10
+]
+},
+"vacanta corfu": {
+"vol": 140,
+"cpc": 0.52,
+"comp": "HIGH",
+"luni": [
+30,
+30,
+40,
+210,
+260,
+320,
+210,
+170,
+90,
+170,
+140,
+30
+]
+},
+"corfu pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in corfu": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+20,
+20,
+10
+]
+},
+"vremea in corfu": {
+"vol": 320,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+110,
+260,
+720,
+590,
+590,
+480,
+260,
+210,
+110,
+90,
+90,
+140
+]
+},
+"bilete corfu": {
+"vol": 30,
+"cpc": 0.34,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+50,
+90,
+110,
+50,
+30,
+30,
+10,
+30,
+10
+]
+},
+"sejur corfu": {
+"vol": 110,
+"cpc": 0.34,
+"comp": "HIGH",
+"luni": [
+30,
+10,
+30,
+140,
+260,
+320,
+170,
+90,
+90,
+140,
+110,
+30
+]
+},
+"zboruri corfu": {
+"vol": 90,
+"cpc": 0.2,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+50,
+170,
+260,
+260,
+140,
+70,
+70,
+90,
+70,
+30
+]
+},
+"city break corfu": {
+"vol": 20,
+"cpc": 0.21,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+30,
+50,
+70,
+30,
+20,
+10,
+10,
+20,
+10
+]
+},
+"corfu atractii": {
+"vol": 10,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+0,
+10,
+10,
+20,
+20,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"ce sa faci in creta": {
+"vol": 30,
+"cpc": 0.27,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+20,
+30,
+50,
+70,
+40,
+20,
+30,
+30,
+20,
+10
+]
+},
+"unde sa stai in creta": {
+"vol": 20,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+20,
+30,
+10,
+30,
+10,
+30,
+10
+]
+},
+"creta itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"creta in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"creta plaje": {
+"vol": 210,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+30,
+40,
+140,
+320,
+390,
+480,
+260,
+260,
+170,
+260,
+320,
+90
+]
+},
+"cele mai frumoase plaje din creta": {
+"vol": 110,
+"cpc": 0.65,
+"comp": "MEDIUM",
+"luni": [
+50,
+20,
+50,
+170,
+260,
+260,
+140,
+110,
+90,
+170,
+140,
+40
+]
+},
+"transfer aeroport creta": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini creta": {
+"vol": 40,
+"cpc": 3.76,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+40,
+70,
+110,
+90,
+50,
+30,
+30,
+30,
+40,
+10
+]
+},
+"excursii creta": {
+"vol": 90,
+"cpc": 0.25,
+"comp": "MEDIUM",
+"luni": [
+20,
+20,
+70,
+140,
+140,
+140,
+90,
+70,
+50,
+90,
+110,
+20
+]
+},
+"vacanta creta": {
+"vol": 260,
+"cpc": 0.49,
+"comp": "HIGH",
+"luni": [
+70,
+50,
+110,
+320,
+480,
+720,
+390,
+260,
+260,
+320,
+390,
+110
+]
+},
+"creta pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in creta": {
+"vol": 20,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+10,
+10,
+20,
+10,
+40,
+50,
+10
+]
+},
+"vremea in creta": {
+"vol": 590,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+170,
+720,
+1300,
+880,
+880,
+1000,
+720,
+590,
+260,
+260,
+390,
+320
+]
+},
+"bilete creta": {
+"vol": 30,
+"cpc": 0.24,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+50,
+70,
+70,
+40,
+20,
+30,
+30,
+40,
+20
+]
+},
+"sejur creta": {
+"vol": 260,
+"cpc": 0.47,
+"comp": "HIGH",
+"luni": [
+70,
+40,
+140,
+320,
+590,
+480,
+320,
+170,
+140,
+260,
+260,
+70
+]
+},
+"zboruri creta": {
+"vol": 390,
+"cpc": 0.2,
+"comp": "HIGH",
+"luni": [
+70,
+90,
+260,
+590,
+720,
+880,
+480,
+320,
+320,
+390,
+390,
+110
+]
+},
+"city break creta": {
+"vol": 30,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+30,
+40,
+40,
+40,
+30,
+30,
+30,
+40,
+10
+]
+},
+"creta atractii": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"ce sa faci in zakynthos": {
+"vol": 30,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+30,
+50,
+70,
+70,
+30,
+10,
+10,
+20,
+30,
+10
+]
+},
+"unde sa stai in zakynthos": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+20,
+20,
+20,
+10,
+10,
+10,
+20,
+10
+]
+},
+"zakynthos itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"zakynthos in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"zakynthos plaje": {
+"vol": 390,
+"cpc": 0.36,
+"comp": "LOW",
+"luni": [
+110,
+110,
+210,
+720,
+880,
+880,
+480,
+320,
+260,
+320,
+390,
+90
+]
+},
+"cele mai frumoase plaje din zakynthos": {
+"vol": 50,
+"cpc": 0.21,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+30,
+70,
+70,
+110,
+50,
+40,
+30,
+50,
+70,
+30
+]
+},
+"transfer aeroport zakynthos": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0
+]
+},
+"inchirieri masini zakynthos": {
+"vol": 30,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+20,
+50,
+70,
+70,
+20,
+20,
+20,
+20,
+30,
+10
+]
+},
+"excursii zakynthos": {
+"vol": 40,
+"cpc": 0.31,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+30,
+90,
+90,
+90,
+40,
+40,
+20,
+30,
+50,
+10
+]
+},
+"vacanta zakynthos": {
+"vol": 210,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+40,
+20,
+50,
+210,
+390,
+480,
+390,
+260,
+260,
+210,
+170,
+70
+]
+},
+"zakynthos pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in zakynthos": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"vremea in zakynthos": {
+"vol": 260,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+50,
+140,
+480,
+590,
+480,
+590,
+170,
+70,
+50,
+70,
+90,
+50
+]
+},
+"bilete zakynthos": {
+"vol": 40,
+"cpc": 0.18,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+50,
+70,
+90,
+50,
+30,
+30,
+40,
+40,
+10
+]
+},
+"sejur zakynthos": {
+"vol": 210,
+"cpc": 0.56,
+"comp": "HIGH",
+"luni": [
+50,
+20,
+50,
+260,
+390,
+390,
+260,
+110,
+110,
+260,
+320,
+40
+]
+},
+"zboruri zakynthos": {
+"vol": 140,
+"cpc": 0.16,
+"comp": "HIGH",
+"luni": [
+20,
+10,
+50,
+260,
+260,
+390,
+170,
+140,
+140,
+140,
+170,
+30
+]
+},
+"city break zakynthos": {
+"vol": 10,
+"cpc": 0.2,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+30,
+30,
+30,
+10,
+10,
+10,
+10,
+10
+]
+},
+"zakynthos atractii": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"ce sa faci in kefalonia": {
+"vol": 20,
+"cpc": 0.13,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+50,
+40,
+30,
+20,
+10,
+10,
+20,
+20,
+10
+]
+},
+"unde sa stai in kefalonia": {
+"vol": 20,
+"cpc": 0.61,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+30,
+20,
+20,
+10,
+20,
+30,
+10
+]
+},
+"kefalonia itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"kefalonia in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"kefalonia plaje": {
+"vol": 720,
+"cpc": 0.29,
+"comp": "LOW",
+"luni": [
+170,
+170,
+390,
+1300,
+1600,
+1300,
+720,
+480,
+390,
+720,
+880,
+260
+]
+},
+"cele mai frumoase plaje din kefalonia": {
+"vol": 50,
+"cpc": 0.48,
+"comp": "LOW",
+"luni": [
+40,
+10,
+30,
+90,
+110,
+110,
+40,
+20,
+30,
+70,
+70,
+20
+]
+},
+"transfer aeroport kefalonia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini kefalonia": {
+"vol": 10,
+"cpc": 0.84,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+30,
+50,
+70,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"excursii kefalonia": {
+"vol": 10,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+40,
+30,
+30,
+20,
+10,
+10,
+10,
+10,
+10
+]
+},
+"vacanta kefalonia": {
+"vol": 170,
+"cpc": 0.44,
+"comp": "HIGH",
+"luni": [
+50,
+40,
+50,
+210,
+320,
+390,
+260,
+170,
+170,
+170,
+260,
+90
+]
+},
+"kefalonia pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in kefalonia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in kefalonia": {
+"vol": 140,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+50,
+110,
+390,
+320,
+210,
+260,
+140,
+70,
+50,
+70,
+50,
+50
+]
+},
+"bilete kefalonia": {
+"vol": 10,
+"cpc": 0.11,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+40,
+30,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"sejur kefalonia": {
+"vol": 110,
+"cpc": 0.37,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+50,
+140,
+260,
+320,
+140,
+110,
+90,
+110,
+110,
+50
+]
+},
+"zboruri kefalonia": {
+"vol": 210,
+"cpc": 0.28,
+"comp": "HIGH",
+"luni": [
+50,
+50,
+110,
+320,
+480,
+480,
+260,
+170,
+140,
+210,
+320,
+70
+]
+},
+"city break kefalonia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"kefalonia atractii": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"ce sa faci in antalya": {
+"vol": 10,
+"cpc": 0.61,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+20,
+10,
+20,
+20,
+10,
+10,
+10,
+10,
+10
+]
+},
+"unde sa stai in antalya": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"antalya itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"antalya in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"antalya plaje": {
+"vol": 110,
+"cpc": 0.17,
+"comp": "LOW",
+"luni": [
+70,
+30,
+110,
+140,
+210,
+170,
+140,
+50,
+40,
+140,
+170,
+40
+]
+},
+"cele mai frumoase plaje din antalya": {
+"vol": 10,
+"cpc": 0.35,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+30,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"transfer aeroport antalya": {
+"vol": 140,
+"cpc": 1.25,
+"comp": "HIGH",
+"luni": [
+20,
+70,
+210,
+260,
+260,
+320,
+170,
+140,
+90,
+90,
+90,
+30
+]
+},
+"inchirieri masini antalya": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii antalya": {
+"vol": 50,
+"cpc": 0.64,
+"comp": "HIGH",
+"luni": [
+30,
+20,
+50,
+70,
+90,
+110,
+70,
+40,
+30,
+40,
+50,
+20
+]
+},
+"vacanta antalya": {
+"vol": 260,
+"cpc": 0.6,
+"comp": "HIGH",
+"luni": [
+90,
+70,
+210,
+390,
+480,
+720,
+390,
+210,
+140,
+260,
+320,
+140
+]
+},
+"antalya pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in antalya": {
+"vol": 20,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+20,
+20,
+10,
+10,
+30,
+40,
+10
+]
+},
+"vremea in antalya": {
+"vol": 1000,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+590,
+1600,
+1600,
+1300,
+1300,
+1600,
+1600,
+1300,
+590,
+590,
+1000,
+880
+]
+},
+"bilete antalya": {
+"vol": 50,
+"cpc": 0.33,
+"comp": "HIGH",
+"luni": [
+30,
+30,
+30,
+90,
+90,
+140,
+90,
+40,
+20,
+40,
+50,
+10
+]
+},
+"sejur antalya": {
+"vol": 260,
+"cpc": 0.99,
+"comp": "HIGH",
+"luni": [
+90,
+70,
+170,
+390,
+590,
+480,
+320,
+170,
+170,
+260,
+390,
+110
+]
+},
+"zboruri antalya": {
+"vol": 320,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+140,
+210,
+260,
+480,
+590,
+720,
+320,
+210,
+170,
+260,
+320,
+110
+]
+},
+"city break antalya": {
+"vol": 40,
+"cpc": 0.26,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+20,
+50,
+50,
+90,
+70,
+30,
+30,
+70,
+50,
+10
+]
+},
+"antalya atractii": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"ce sa faci in santorini": {
+"vol": 20,
+"cpc": 0.75,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+30,
+50,
+70,
+30,
+20,
+10,
+10,
+10,
+10
+]
+},
+"unde sa stai in santorini": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+20,
+30,
+30,
+30,
+20,
+10,
+10,
+10,
+10
+]
+},
+"santorini itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"santorini in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"santorini plaje": {
+"vol": 320,
+"cpc": 0.09,
+"comp": "LOW",
+"luni": [
+70,
+70,
+210,
+590,
+720,
+590,
+390,
+260,
+210,
+260,
+320,
+90
+]
+},
+"cele mai frumoase plaje din santorini": {
+"vol": 10,
+"cpc": 0.02,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+30,
+30,
+20,
+10,
+10,
+10,
+10,
+0
+]
+},
+"transfer aeroport santorini": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini santorini": {
+"vol": 10,
+"cpc": 1.51,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+30,
+40,
+40,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"excursii santorini": {
+"vol": 50,
+"cpc": 0.22,
+"comp": "HIGH",
+"luni": [
+20,
+10,
+40,
+110,
+90,
+110,
+50,
+20,
+30,
+40,
+50,
+10
+]
+},
+"vacanta santorini": {
+"vol": 590,
+"cpc": 0.39,
+"comp": "HIGH",
+"luni": [
+210,
+140,
+320,
+1000,
+1300,
+1300,
+590,
+480,
+320,
+480,
+480,
+170
+]
+},
+"santorini pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in santorini": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"vremea in santorini": {
+"vol": 720,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+260,
+590,
+1000,
+1300,
+1600,
+1600,
+590,
+480,
+260,
+320,
+320,
+210
+]
+},
+"bilete santorini": {
+"vol": 50,
+"cpc": 0.13,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+40,
+90,
+170,
+110,
+70,
+30,
+40,
+20,
+50,
+20
+]
+},
+"sejur santorini": {
+"vol": 140,
+"cpc": 0.24,
+"comp": "HIGH",
+"luni": [
+50,
+20,
+110,
+260,
+260,
+260,
+170,
+140,
+90,
+170,
+210,
+70
+]
+},
+"zboruri santorini": {
+"vol": 210,
+"cpc": 0.11,
+"comp": "HIGH",
+"luni": [
+40,
+40,
+140,
+390,
+480,
+480,
+210,
+170,
+170,
+170,
+210,
+50
+]
+},
+"city break santorini": {
+"vol": 70,
+"cpc": 0.26,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+50,
+90,
+140,
+140,
+70,
+70,
+50,
+90,
+70,
+20
+]
+},
+"santorini atractii": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0
+]
+},
+"ce sa faci in turcia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"unde sa stai in turcia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"turcia itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"turcia in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"turcia plaje": {
+"vol": 110,
+"cpc": 0.48,
+"comp": "LOW",
+"luni": [
+30,
+30,
+40,
+170,
+210,
+260,
+170,
+90,
+70,
+140,
+170,
+70
+]
+},
+"cele mai frumoase plaje din turcia": {
+"vol": 50,
+"cpc": 0.43,
+"comp": "MEDIUM",
+"luni": [
+20,
+20,
+20,
+70,
+90,
+90,
+50,
+20,
+30,
+70,
+90,
+30
+]
+},
+"transfer aeroport turcia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini turcia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii turcia": {
+"vol": 320,
+"cpc": 0.48,
+"comp": "HIGH",
+"luni": [
+210,
+210,
+260,
+480,
+480,
+480,
+320,
+260,
+260,
+390,
+480,
+260
+]
+},
+"vacanta turcia": {
+"vol": 1300,
+"cpc": 0.59,
+"comp": "HIGH",
+"luni": [
+590,
+480,
+590,
+1600,
+2400,
+2400,
+1600,
+880,
+880,
+1300,
+1900,
+720
+]
+},
+"turcia pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in turcia": {
+"vol": 10,
+"cpc": 0.77,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"vremea in turcia": {
+"vol": 390,
+"cpc": 0.39,
+"comp": "LOW",
+"luni": [
+320,
+480,
+320,
+320,
+390,
+390,
+390,
+320,
+320,
+390,
+590,
+320
+]
+},
+"bilete turcia": {
+"vol": 260,
+"cpc": 0.27,
+"comp": "HIGH",
+"luni": [
+320,
+260,
+260,
+320,
+260,
+260,
+210,
+210,
+210,
+320,
+320,
+210
+]
+},
+"sejur turcia": {
+"vol": 590,
+"cpc": 0.48,
+"comp": "HIGH",
+"luni": [
+260,
+210,
+320,
+880,
+1000,
+1000,
+720,
+390,
+320,
+590,
+720,
+260
+]
+},
+"zboruri turcia": {
+"vol": 260,
+"cpc": 0.33,
+"comp": "HIGH",
+"luni": [
+210,
+210,
+210,
+260,
+320,
+320,
+210,
+210,
+390,
+320,
+390,
+210
+]
+},
+"city break turcia": {
+"vol": 140,
+"cpc": 0.34,
+"comp": "HIGH",
+"luni": [
+90,
+140,
+140,
+170,
+210,
+170,
+140,
+90,
+90,
+170,
+260,
+90
+]
+},
+"turcia atractii": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"ce sa faci in egipt": {
+"vol": 10,
+"cpc": 0.14,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+20,
+10
+]
+},
+"unde sa stai in egipt": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"egipt itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"egipt in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"egipt plaje": {
+"vol": 10,
+"cpc": 0.21,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+20,
+30,
+20,
+10,
+10,
+10,
+20,
+30,
+10
+]
+},
+"cele mai frumoase plaje din egipt": {
+"vol": 10,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+20,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"transfer aeroport egipt": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini egipt": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii egipt": {
+"vol": 720,
+"cpc": 0.37,
+"comp": "HIGH",
+"luni": [
+480,
+590,
+590,
+590,
+590,
+590,
+590,
+590,
+480,
+1000,
+1300,
+880
+]
+},
+"vacanta egipt": {
+"vol": 2400,
+"cpc": 0.42,
+"comp": "HIGH",
+"luni": [
+1900,
+1900,
+2400,
+2900,
+2400,
+2400,
+1600,
+1300,
+1300,
+2900,
+3600,
+2400
+]
+},
+"egipt pe cont propriu": {
+"vol": 10,
+"cpc": 0.23,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20
+]
+},
+"cand sa mergi in egipt": {
+"vol": 50,
+"cpc": 0.18,
+"comp": "LOW",
+"luni": [
+50,
+30,
+30,
+30,
+50,
+40,
+20,
+10,
+30,
+70,
+170,
+70
+]
+},
+"vremea in egipt": {
+"vol": 590,
+"cpc": 0.24,
+"comp": "LOW",
+"luni": [
+590,
+720,
+390,
+390,
+480,
+480,
+320,
+480,
+480,
+720,
+1300,
+1000
+]
+},
+"bilete egipt": {
+"vol": 110,
+"cpc": 0.21,
+"comp": "HIGH",
+"luni": [
+90,
+110,
+90,
+140,
+90,
+110,
+70,
+70,
+70,
+140,
+210,
+170
+]
+},
+"sejur egipt": {
+"vol": 1000,
+"cpc": 0.43,
+"comp": "HIGH",
+"luni": [
+880,
+880,
+1000,
+1300,
+1300,
+880,
+720,
+720,
+590,
+1300,
+1900,
+1000
+]
+},
+"zboruri egipt": {
+"vol": 390,
+"cpc": 0.19,
+"comp": "HIGH",
+"luni": [
+260,
+260,
+320,
+320,
+320,
+260,
+210,
+210,
+880,
+480,
+480,
+390
+]
+},
+"city break egipt": {
+"vol": 90,
+"cpc": 0.32,
+"comp": "HIGH",
+"luni": [
+70,
+90,
+70,
+70,
+50,
+40,
+40,
+50,
+50,
+140,
+210,
+110
+]
+},
+"egipt atractii": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"ce sa faci in cipru": {
+"vol": 30,
+"cpc": 0.24,
+"comp": "MEDIUM",
+"luni": [
+10,
+20,
+30,
+30,
+30,
+30,
+20,
+30,
+20,
+50,
+70,
+30
+]
+},
+"unde sa stai in cipru": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+10
+]
+},
+"cipru itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cipru in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cipru plaje": {
+"vol": 210,
+"cpc": 0.16,
+"comp": "LOW",
+"luni": [
+70,
+90,
+140,
+260,
+320,
+320,
+260,
+110,
+110,
+260,
+320,
+110
+]
+},
+"cele mai frumoase plaje din cipru": {
+"vol": 70,
+"cpc": 0.42,
+"comp": "LOW",
+"luni": [
+20,
+40,
+70,
+90,
+90,
+110,
+70,
+40,
+20,
+140,
+110,
+40
+]
+},
+"transfer aeroport cipru": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"inchirieri masini cipru": {
+"vol": 20,
+"cpc": 0.9,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+20,
+20,
+20,
+20,
+10,
+30,
+10,
+20,
+20,
+20
+]
+},
+"excursii cipru": {
+"vol": 90,
+"cpc": 0.45,
+"comp": "HIGH",
+"luni": [
+50,
+90,
+70,
+110,
+90,
+90,
+70,
+70,
+40,
+90,
+140,
+70
+]
+},
+"vacanta cipru": {
+"vol": 720,
+"cpc": 0.48,
+"comp": "HIGH",
+"luni": [
+260,
+320,
+480,
+880,
+880,
+1000,
+720,
+390,
+320,
+880,
+1000,
+480
+]
+},
+"cipru pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in cipru": {
+"vol": 30,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+20,
+20,
+20,
+30,
+20,
+10,
+10,
+10,
+10,
+70,
+90,
+50
+]
+},
+"vremea in cipru": {
+"vol": 880,
+"cpc": 0.21,
+"comp": "LOW",
+"luni": [
+720,
+1300,
+880,
+480,
+480,
+590,
+590,
+880,
+880,
+1300,
+1600,
+1300
+]
+},
+"bilete cipru": {
+"vol": 140,
+"cpc": 0.22,
+"comp": "HIGH",
+"luni": [
+70,
+90,
+90,
+170,
+170,
+210,
+140,
+140,
+90,
+170,
+210,
+110
+]
+},
+"sejur cipru": {
+"vol": 320,
+"cpc": 0.46,
+"comp": "HIGH",
+"luni": [
+140,
+170,
+320,
+480,
+590,
+590,
+320,
+170,
+140,
+390,
+480,
+170
+]
+},
+"zboruri cipru": {
+"vol": 480,
+"cpc": 0.22,
+"comp": "HIGH",
+"luni": [
+210,
+320,
+390,
+480,
+590,
+590,
+390,
+320,
+720,
+480,
+590,
+260
+]
+},
+"city break cipru": {
+"vol": 110,
+"cpc": 0.33,
+"comp": "HIGH",
+"luni": [
+70,
+110,
+110,
+110,
+90,
+90,
+90,
+90,
+70,
+140,
+210,
+90
+]
+},
+"cipru atractii": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10
+]
+},
+"ce sa faci in napoli": {
+"vol": 70,
+"cpc": 0.36,
+"comp": "MEDIUM",
+"luni": [
+10,
+20,
+50,
+40,
+50,
+50,
+70,
+90,
+110,
+70,
+110,
+50
+]
+},
+"unde sa stai in napoli": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"napoli itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"napoli in 3 zile": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"napoli plaje": {
+"vol": 70,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+50,
+110,
+170,
+170,
+70,
+50,
+70,
+50,
+10
+]
+},
+"cele mai frumoase plaje din napoli": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport napoli": {
+"vol": 20,
+"cpc": 0.74,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+10,
+20,
+30,
+40,
+30,
+40,
+30,
+10
+]
+},
+"inchirieri masini napoli": {
+"vol": 40,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+20,
+20,
+50,
+70,
+50,
+50,
+70,
+50,
+50,
+20
+]
+},
+"excursii napoli": {
+"vol": 20,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+20,
+10,
+10,
+20,
+30,
+10,
+30,
+20,
+10,
+10
+]
+},
+"vacanta napoli": {
+"vol": 40,
+"cpc": 0.36,
+"comp": "MEDIUM",
+"luni": [
+20,
+20,
+20,
+30,
+30,
+70,
+50,
+50,
+50,
+70,
+50,
+20
+]
+},
+"napoli pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in napoli": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in napoli": {
+"vol": 4400,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+1300,
+4400,
+4400,
+2900,
+2400,
+2900,
+5400,
+6600,
+6600,
+5400,
+4400,
+3600
+]
+},
+"bilete napoli": {
+"vol": 90,
+"cpc": 0.37,
+"comp": "HIGH",
+"luni": [
+50,
+50,
+40,
+90,
+70,
+110,
+90,
+110,
+110,
+110,
+90,
+40
+]
+},
+"sejur napoli": {
+"vol": 20,
+"cpc": 0.86,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+30,
+20,
+30,
+30,
+10,
+30,
+30,
+10
+]
+},
+"zboruri napoli": {
+"vol": 260,
+"cpc": 0.2,
+"comp": "HIGH",
+"luni": [
+140,
+170,
+210,
+320,
+320,
+390,
+320,
+390,
+320,
+260,
+260,
+140
+]
+},
+"city break napoli": {
+"vol": 210,
+"cpc": 0.4,
+"comp": "HIGH",
+"luni": [
+50,
+90,
+140,
+210,
+170,
+210,
+210,
+260,
+260,
+260,
+320,
+110
+]
+},
+"napoli atractii": {
+"vol": 10,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+20,
+30,
+40,
+10
+]
+},
+"ce sa faci in atena": {
+"vol": 40,
+"cpc": 0.17,
+"comp": "MEDIUM",
+"luni": [
+10,
+20,
+30,
+40,
+50,
+40,
+50,
+50,
+50,
+70,
+50,
+40
+]
+},
+"unde sa stai in atena": {
+"vol": 10,
+"cpc": 1.31,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+10
+]
+},
+"atena itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"atena in 3 zile": {
+"vol": 10,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"atena plaje": {
+"vol": 320,
+"cpc": 0.56,
+"comp": "LOW",
+"luni": [
+70,
+70,
+170,
+480,
+590,
+720,
+480,
+260,
+260,
+210,
+210,
+90
+]
+},
+"cele mai frumoase plaje din atena": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+20,
+20,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"transfer aeroport atena": {
+"vol": 20,
+"cpc": 6.13,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+10,
+10,
+20,
+10,
+20,
+20,
+30,
+10
+]
+},
+"inchirieri masini atena": {
+"vol": 20,
+"cpc": 9.36,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+40,
+20,
+10,
+20,
+20,
+10,
+10
+]
+},
+"excursii atena": {
+"vol": 40,
+"cpc": 0.55,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+30,
+40,
+30,
+40,
+40,
+40,
+40,
+50,
+70,
+30
+]
+},
+"vacanta atena": {
+"vol": 40,
+"cpc": 1.02,
+"comp": "HIGH",
+"luni": [
+20,
+10,
+40,
+30,
+30,
+70,
+40,
+50,
+50,
+50,
+40,
+20
+]
+},
+"atena pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in atena": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in atena": {
+"vol": 590,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+590,
+720,
+480,
+260,
+390,
+390,
+590,
+880,
+880,
+720,
+880,
+880
+]
+},
+"bilete atena": {
+"vol": 50,
+"cpc": 0.27,
+"comp": "HIGH",
+"luni": [
+30,
+30,
+40,
+70,
+50,
+50,
+70,
+70,
+70,
+70,
+50,
+50
+]
+},
+"sejur atena": {
+"vol": 20,
+"cpc": 0.24,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+30,
+20,
+30,
+30,
+10,
+20,
+20,
+20,
+10
+]
+},
+"zboruri atena": {
+"vol": 320,
+"cpc": 0.35,
+"comp": "HIGH",
+"luni": [
+210,
+260,
+320,
+390,
+390,
+390,
+320,
+390,
+390,
+390,
+390,
+210
+]
+},
+"city break atena": {
+"vol": 210,
+"cpc": 0.59,
+"comp": "HIGH",
+"luni": [
+110,
+140,
+260,
+260,
+260,
+170,
+210,
+210,
+260,
+320,
+390,
+210
+]
+},
+"atena atractii": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+20,
+10,
+10,
+20,
+10
+]
+},
+"ce sa faci in amsterdam": {
+"vol": 30,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+30,
+20,
+30,
+20,
+40,
+40,
+40,
+20,
+30,
+30
+]
+},
+"unde sa stai in amsterdam": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"amsterdam itinerar": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"amsterdam in 3 zile": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"amsterdam plaje": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cele mai frumoase plaje din amsterdam": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transfer aeroport amsterdam": {
+"vol": 10,
+"cpc": 7.62,
+"comp": "HIGH",
+"luni": [
+20,
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10
+]
+},
+"inchirieri masini amsterdam": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"excursii amsterdam": {
+"vol": 10,
+"cpc": 0.24,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"vacanta amsterdam": {
+"vol": 50,
+"cpc": 0.29,
+"comp": "HIGH",
+"luni": [
+30,
+40,
+50,
+40,
+50,
+40,
+50,
+50,
+70,
+70,
+90,
+50
+]
+},
+"amsterdam pe cont propriu": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"cand sa mergi in amsterdam": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"vremea in amsterdam": {
+"vol": 4400,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+3600,
+4400,
+3600,
+3600,
+3600,
+4400,
+4400,
+5400,
+4400,
+3600,
+6600,
+1900
+]
+},
+"bilete amsterdam": {
+"vol": 110,
+"cpc": 0.4,
+"comp": "HIGH",
+"luni": [
+70,
+110,
+110,
+90,
+110,
+70,
+90,
+110,
+140,
+140,
+260,
+110
+]
+},
+"sejur amsterdam": {
+"vol": 20,
+"cpc": 0.39,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+20,
+10,
+20,
+10,
+10,
+20,
+10,
+20,
+40,
+10
+]
+},
+"zboruri amsterdam": {
+"vol": 320,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+210,
+260,
+320,
+320,
+320,
+260,
+260,
+260,
+390,
+390,
+590,
+260
+]
+},
+"city break amsterdam": {
+"vol": 320,
+"cpc": 0.32,
+"comp": "HIGH",
+"luni": [
+170,
+260,
+320,
+260,
+210,
+210,
+260,
+260,
+390,
+390,
+480,
+260
+]
+},
+"amsterdam atractii": {
+"vol": 30,
+"cpc": 0.31,
+"comp": "HIGH",
+"luni": [
+20,
+30,
+30,
+20,
+40,
+30,
+30,
+40,
+40,
+30,
+40,
+30
+]
+},
+"unde sa merg in vacanta": {
+"vol": 40,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+70,
+90,
+90,
+40,
+30,
+40,
+30,
+40,
+20
+]
+},
+"city break": {
+"vol": 18100,
+"cpc": 0.32,
+"comp": "HIGH",
+"luni": [
+12100,
+18100,
+18100,
+22200,
+18100,
+18100,
+18100,
+18100,
+18100,
+27100,
+27100,
+14800
+]
+},
+"vacanta in grecia": {
+"vol": 480,
+"cpc": 0.4,
+"comp": "HIGH",
+"luni": [
+170,
+140,
+210,
+590,
+1000,
+1300,
+720,
+480,
+390,
+480,
+590,
+210
+]
+},
+"cazare grecia": {
+"vol": 3600,
+"cpc": 0.35,
+"comp": "MEDIUM",
+"luni": [
+880,
+590,
+1000,
+4400,
+8100,
+9900,
+5400,
+2900,
+2900,
+4400,
+5400,
+1300
+]
+},
+"last minute grecia": {
+"vol": 2900,
+"cpc": 0.73,
+"comp": "MEDIUM",
+"luni": [
+140,
+320,
+1900,
+12100,
+14800,
+8100,
+1300,
+320,
+210,
+170,
+140,
+90
+]
+},
+"oferte vacante": {
+"vol": 590,
+"cpc": 0.47,
+"comp": "HIGH",
+"luni": [
+480,
+320,
+320,
+590,
+880,
+1000,
+720,
+320,
+390,
+590,
+590,
+320
+]
+},
+"vacanta all inclusive": {
+"vol": 2900,
+"cpc": 0.58,
+"comp": "LOW",
+"luni": [
+14800,
+6600,
+1000,
+1600,
+1900,
+1900,
+1300,
+880,
+720,
+1300,
+1600,
+590
+]
+},
+"bilete avion ieftine": {
+"vol": 27100,
+"cpc": 0.49,
+"comp": "HIGH",
+"luni": [
+22200,
+27100,
+27100,
+33100,
+27100,
+27100,
+27100,
+27100,
+27100,
+33100,
+40500,
+22200
+]
+},
+"zboruri ieftine": {
+"vol": 14800,
+"cpc": 0.46,
+"comp": "HIGH",
+"luni": [
+12100,
+14800,
+14800,
+18100,
+14800,
+14800,
+14800,
+14800,
+14800,
+18100,
+18100,
+12100
+]
+},
+"bilete de avion": {
+"vol": 27100,
+"cpc": 0.61,
+"comp": "HIGH",
+"luni": [
+22200,
+27100,
+27100,
+33100,
+27100,
+27100,
+27100,
+27100,
+27100,
+27100,
+33100,
+22200
+]
+},
+"rent a car": {
+"vol": 8100,
+"cpc": 2.32,
+"comp": "MEDIUM",
+"luni": [
+4400,
+5400,
+8100,
+9900,
+12100,
+12100,
+9900,
+8100,
+8100,
+6600,
+8100,
+5400
+]
+},
+"inchirieri auto": {
+"vol": 3600,
+"cpc": 1.57,
+"comp": "MEDIUM",
+"luni": [
+2400,
+2400,
+2900,
+5400,
+5400,
+4400,
+3600,
+3600,
+3600,
+3600,
+2900,
+3600
+]
+},
+"asigurare de calatorie": {
+"vol": 3600,
+"cpc": 2.7,
+"comp": "HIGH",
+"luni": [
+1900,
+2400,
+3600,
+6600,
+6600,
+6600,
+3600,
+3600,
+2900,
+2900,
+2400,
+2400
+]
+},
+"vacante exotice": {
+"vol": 590,
+"cpc": 0.42,
+"comp": "HIGH",
+"luni": [
+590,
+480,
+480,
+590,
+590,
+480,
+480,
+480,
+590,
+720,
+1000,
+880
+]
+},
+"city break europa": {
+"vol": 170,
+"cpc": 0.33,
+"comp": "MEDIUM",
+"luni": [
+90,
+140,
+170,
+210,
+140,
+170,
+170,
+110,
+210,
+260,
+260,
+110
+]
+},
+"unde sa mergi in city break": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"cele mai frumoase insule din grecia": {
+"vol": 480,
+"cpc": 0.27,
+"comp": "LOW",
+"luni": [
+170,
+110,
+210,
+590,
+720,
+720,
+480,
+320,
+390,
+480,
+720,
+260
+]
+},
+"cea mai buna insula din grecia": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"unde sa mergi in grecia": {
+"vol": 110,
+"cpc": 1.21,
+"comp": "MEDIUM",
+"luni": [
+20,
+20,
+30,
+90,
+170,
+210,
+170,
+90,
+110,
+110,
+170,
+50
+]
+},
+"destinatii vacanta": {
+"vol": 50,
+"cpc": 0.28,
+"comp": "MEDIUM",
+"luni": [
+30,
+30,
+30,
+50,
+70,
+110,
+70,
+50,
+50,
+50,
+90,
+50
+]
+},
+"vacanta cu copiii": {
+"vol": 30,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+30,
+40,
+40,
+50,
+30,
+30,
+40,
+40,
+20
+]
+},
+"vacanta ieftina": {
+"vol": 880,
+"cpc": 0.41,
+"comp": "HIGH",
+"luni": [
+390,
+480,
+590,
+1000,
+1300,
+1600,
+880,
+720,
+720,
+880,
+1000,
+590
+]
+},
+"vacanta la mare": {
+"vol": 320,
+"cpc": 0.63,
+"comp": "MEDIUM",
+"luni": [
+110,
+90,
+110,
+390,
+590,
+720,
+390,
+320,
+260,
+480,
+390,
+170
+]
+},
+"circuit": {
+"vol": 1000,
+"cpc": 0.84,
+"comp": "LOW",
+"luni": [
+1000,
+1000,
+1000,
+1000,
+1000,
+1000,
+1600,
+1300,
+1300,
+1300,
+1300,
+1000
+]
+},
+"circuite europa": {
+"vol": 50,
+"cpc": 0.6,
+"comp": "HIGH",
+"luni": [
+30,
+30,
+40,
+70,
+70,
+70,
+70,
+50,
+50,
+90,
+70,
+30
+]
+},
+"bilete muzeu vatican": {
+"vol": 110,
+"cpc": 1.34,
+"comp": "HIGH",
+"luni": [
+70,
+140,
+170,
+90,
+50,
+70,
+110,
+170,
+170,
+90,
+90,
+40
+]
+},
+"bilete colosseum": {
+"vol": 880,
+"cpc": 1.24,
+"comp": "HIGH",
+"luni": [
+480,
+1300,
+1300,
+880,
+590,
+720,
+1000,
+1000,
+1300,
+880,
+880,
+390
+]
+},
+"bilete sagrada familia": {
+"vol": 590,
+"cpc": 1.32,
+"comp": "HIGH",
+"luni": [
+320,
+590,
+720,
+880,
+590,
+480,
+480,
+880,
+720,
+880,
+480,
+320
+]
+},
+"bilete turnul eiffel": {
+"vol": 260,
+"cpc": 0.87,
+"comp": "HIGH",
+"luni": [
+110,
+210,
+260,
+210,
+260,
+260,
+320,
+390,
+390,
+320,
+260,
+110
+]
+},
+"disneyland paris": {
+"vol": 18100,
+"cpc": 0.36,
+"comp": "HIGH",
+"luni": [
+9900,
+14800,
+18100,
+18100,
+14800,
+14800,
+18100,
+18100,
+22200,
+18100,
+22200,
+14800
+]
+},
+"parcul gardaland": {
+"vol": 70,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+30,
+50,
+70,
+110,
+110,
+110,
+110,
+110,
+110,
+30,
+70,
+30
+]
+},
+"bilete louvre": {
+"vol": 90,
+"cpc": 1.45,
+"comp": "HIGH",
+"luni": [
+70,
+70,
+90,
+70,
+90,
+70,
+90,
+90,
+140,
+140,
+110,
+70
+]
+},
+"tur istanbul": {
+"vol": 20,
+"cpc": 0.25,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+10,
+20,
+20,
+20,
+20,
+20,
+30,
+40,
+40,
+20
+]
+},
+"croaziera bosfor": {
+"vol": 170,
+"cpc": 1.21,
+"comp": "MEDIUM",
+"luni": [
+70,
+170,
+140,
+210,
+140,
+140,
+140,
+170,
+140,
+210,
+210,
+170
+]
+},
+"excursie santorini din creta": {
+"vol": 20,
+"cpc": 0.47,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+30,
+40,
+40,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"excursie cappadocia": {
+"vol": 260,
+"cpc": 0.78,
+"comp": "HIGH",
+"luni": [
+170,
+260,
+390,
+480,
+320,
+260,
+210,
+170,
+170,
+170,
+320,
+170
+]
+},
+"balon cappadocia": {
+"vol": 50,
+"cpc": 1.02,
+"comp": "MEDIUM",
+"luni": [
+40,
+50,
+40,
+90,
+50,
+40,
+70,
+50,
+40,
+50,
+50,
+40
+]
+},
+"safari dubai": {
+"vol": 210,
+"cpc": 2.36,
+"comp": "MEDIUM",
+"luni": [
+90,
+70,
+70,
+50,
+50,
+40,
+50,
+40,
+110,
+720,
+720,
+480
+]
+},
+"burj khalifa bilete": {
+"vol": 20,
+"cpc": 1.91,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+50,
+50,
+40
+]
+},
+"esim": {
+"vol": 5400,
+"cpc": 2.86,
+"comp": "HIGH",
+"luni": [
+5400,
+5400,
+5400,
+6600,
+6600,
+5400,
+5400,
+5400,
+5400,
+5400,
+5400,
+5400
+]
+},
+"card revolut calatorie": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+}
+}

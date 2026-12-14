@@ -1,0 +1,63 @@
+{
+"tipuri": [
+"ai_overview",
+"hotels_pack",
+"organic"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "hotels_pack",
+"rank": 1,
+"site": "",
+"titlu": "Hoteluri | Thasos"
+},
+{
+"tip": "hotels_pack",
+"rank": 2,
+"site": "",
+"titlu": "Site-uri web ale hotelurilor"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://thasosstays.com",
+"titlu": "Cele mai bune cazări în Thasos — potrivite de AI pentru tine"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.hotelsandrooms.gr",
+"titlu": "Fără titlu."
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.premiotravel.ro",
+"titlu": "Oferte vacanta in Thasos, Grecia"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.booking.com",
+"titlu": "Cele mai bune hoteluri ieftine din Thasos, Grecia"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.altours.ro",
+"titlu": "Vacante in Thasos, Grecia"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.vacante-online.ro",
+"titlu": "Oferte vacanta in Thasos, Grecia"
+}
+]
+}

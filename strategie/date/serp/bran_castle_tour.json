@@ -1,0 +1,103 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"people_also_ask",
+"knowledge_graph",
+"google_reviews",
+"images",
+"people_also_search"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://worldfreetours.com",
+"titlu": "Bran and Peleș Tour from Brașov | Dracula Castle"
+},
+{
+"tip": "people_also_ask",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "knowledge_graph",
+"rank": 1,
+"site": "",
+"titlu": "Bran Castle"
+},
+{
+"tip": "google_reviews",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "knowledge_graph",
+"rank": 2,
+"site": "",
+"titlu": "Bran Castle"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://travelwalktours.com",
+"titlu": "Things to Do in Bran: The Castle, the Villages and Piatra Craiului"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.viator.com",
+"titlu": "Private Tour: Transylvanian Castles and Brasov's Medieval Old Town"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.tripadvisor.com",
+"titlu": "Historical & Heritage Tours in Bran"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://exploretransylvania.eu",
+"titlu": "Bran Castle guide: history, tickets and getting there - Explore Transylvania"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.booking.com",
+"titlu": "Dracula's Castle, Peles Castle and Brasov Day Trip from Bucharest"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.getyourguide.com",
+"titlu": "The best Bran Night tours - 2026 (Verified Reviews)"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Images"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.tripadvisor.co.uk",
+"titlu": "8h Dracula's Castle Private Tour from Bucharest - Fast Tour"
+},
+{
+"tip": "people_also_search",
+"rank": 1,
+"site": "",
+"titlu": "People also search for"
+}
+]
+}

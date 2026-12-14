@@ -1,0 +1,96 @@
+{
+"tipuri": [
+"ai_overview",
+"people_also_ask",
+"organic",
+"carousel",
+"people_also_search",
+"discussions_and_forums"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "people_also_ask",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.getyourguide.com",
+"titlu": "Day trips from Bucharest"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://juliasomething.com",
+"titlu": "The Best Day Trips From Bucharest, Romania (Tips From A Local)"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.tripadvisor.co.uk",
+"titlu": "THE 10 BEST Day Trips from Bucharest (2026) - with Reviews"
+},
+{
+"tip": "carousel",
+"rank": 1,
+"site": "",
+"titlu": "Activities and tours"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://curiouswanderlust.com",
+"titlu": "Bucharest To Transylvania Day Trip: What To See & Do"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://onesmallbag.com",
+"titlu": "Best Day Trips from Bucharest: Castles, Coast & Mountains"
+},
+{
+"tip": "people_also_search",
+"rank": 1,
+"site": "",
+"titlu": "People also search for"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.viator.com",
+"titlu": "THE TOP 10 Bucharest Day Trips (w/Prices)"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.daytripromania.com",
+"titlu": "DayTrip Romania: Romania Private Tours & Day Trips"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://welltraveledbackpack.com",
+"titlu": "Bears, Bran and Bikes: 3 of Romania's Best Day Trips -"
+},
+{
+"tip": "discussions_and_forums",
+"rank": 1,
+"site": "",
+"titlu": "Discussions and forums"
+},
+{
+"tip": "people_also_search",
+"rank": 2,
+"site": "",
+"titlu": "People also search for"
+}
+]
+}

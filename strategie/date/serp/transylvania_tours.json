@@ -1,0 +1,102 @@
+{
+"tipuri": [
+"organic",
+"people_also_ask",
+"find_results_on",
+"local_pack",
+"ai_overview",
+"carousel"
+],
+"rezultate": [
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.viator.com",
+"titlu": "The Best of Transylvania: three day tour from Bucharest"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.top10adventures.com",
+"titlu": "Top Transylvania Tours, Tickets & Activities - Top10Adventures"
+},
+{
+"tip": "people_also_ask",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.tripadvisor.co.uk",
+"titlu": "THE 10 BEST Transylvania Walking Tours (with Prices)"
+},
+{
+"tip": "find_results_on",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "romanian-holidays.ie",
+"titlu": "Transylvania Live Ireland"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "visit-transylvania.co.uk",
+"titlu": "Transylvania Live UK"
+},
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://dracula-tours.co.uk",
+"titlu": "Dracula tours of Transylvania - Awarded Tours in Transylvania"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.tripadvisor.in",
+"titlu": "THE 10 BEST Transylvania Multi-Day Tour Packages (with Prices)"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://visit-transylvania.co.uk",
+"titlu": "Transylvania holidays"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.viator.com",
+"titlu": "Transylvania 2 days Tour Small Group"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://dracula-tour.com",
+"titlu": "Transylvania short breaks - Dracula Tours"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.viator.com",
+"titlu": "Explore Transylvania Tour 4 days- Choose your own accommodation"
+},
+{
+"tip": "carousel",
+"rank": 1,
+"site": "",
+"titlu": "Activities and tours"
+}
+]
+}

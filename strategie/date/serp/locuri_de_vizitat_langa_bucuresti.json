@@ -1,0 +1,113 @@
+{
+"tipuri": [
+"ai_overview",
+"local_pack",
+"compare_sites",
+"organic",
+"images"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "www.google.com",
+"titlu": "Therme București"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "www.google.com",
+"titlu": "Mănăstirea Cernica"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "www.google.com",
+"titlu": "Edenland Park"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "www.google.com",
+"titlu": "Parcul Natural Comana"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://vervtrip.com",
+"titlu": "Back to destination"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://bestmarkets.ro",
+"titlu": "Los Destinos de un Día más Hermosos Cerca de Bucarest"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.partner.viator.com",
+"titlu": "https://www.partner.viator.com/en/18499/Bucharest/..."
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://adevarul.ro",
+"titlu": "Escapadă de o zi în jurul Bucureștiului. Descoperă bijuteriile ascunse"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.campcruisers.com",
+"titlu": "Application error: a client-side exception has occurred (see the ..."
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://evz.ro",
+"titlu": "Escapada perfectă de weekend lângă București. Plaje sălbatice, păduri și ..."
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://ro.scribd.com",
+"titlu": "9 Locuri de Vizitat in Apropierea Bucurestiului - Amintiri de Departe"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://stirileprotv.ro",
+"titlu": "Oaze de liniște la doi pași de București. Care sunt atracțiile și cât ..."
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://bestmarkets.ro",
+"titlu": "The Most Beautiful Day Trip Destinations Near Bucharest"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.wowbiz.ro",
+"titlu": "Destinații de vis aproape de București. Unde te relaxezi vara"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+}
+]
+}

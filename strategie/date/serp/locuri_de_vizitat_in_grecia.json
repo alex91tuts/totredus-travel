@@ -1,0 +1,68 @@
+{
+"tipuri": [
+"ai_overview",
+"organic"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://paralia.gr",
+"titlu": "Sightseeing - Paralia Hotels Olympus Riviera Accommodation"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.visitgreece.gr",
+"titlu": "138"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://qa.trip.com",
+"titlu": "Fără titlu."
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "http://www.travel.gr",
+"titlu": "http://www.travel.gr/index.php?SCREEN=tilephona"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.pexels.com",
+"titlu": "https://www.pexels.com/search/greece%20places%20to..."
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.passionegrecia.com",
+"titlu": "Grecia Centrale"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.allovergreece.com",
+"titlu": "Crete Attractions"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.allovergreece.com",
+"titlu": "Attractions"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "http://vacante.hi2.ro",
+"titlu": "Obiective turistice: Grecia"
+}
+]
+}

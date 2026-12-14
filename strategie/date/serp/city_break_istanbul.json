@@ -1,0 +1,69 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"video"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://cmbtravel.ro",
+"titlu": "CityBreak in Istanbul, Turcia"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.travel4you.ro",
+"titlu": "City break Istanbul - Anadolu Hotel, cu plecare din Bucuresti"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.infoturism.ro",
+"titlu": "Sejur City Break Turcia 2026 - 2027, sejururi si vacante ..."
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.turistulvesel.ro",
+"titlu": "Vacanta Turcia all inclusive sau City Break in Istanbul - HP Turistul Vesel"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.tamicristours.ro",
+"titlu": "City break Istanbul - Eresin Hotels Topkapi, cu plecare din Bucuresti"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.alltur.ro",
+"titlu": "City break Istanbul - Anadolu Hotel, cu plecare din Bucuresti"
+},
+{
+"tip": "video",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.nemotour.ro",
+"titlu": "City break Istanbul - Megaron Hotel, cu plecare din Bucuresti"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.paralela45sm.ro",
+"titlu": "City Break Istanbul (5 zile), Toate locatiile, Turcia - din Bucuresti"
+}
+]
+}

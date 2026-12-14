@@ -1,0 +1,94 @@
+{
+"tipuri": [
+"knowledge_graph",
+"organic",
+"people_also_ask",
+"people_also_search"
+],
+"rezultate": [
+{
+"tip": "knowledge_graph",
+"rank": 1,
+"site": "",
+"titlu": "Bran Castle"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://bran-castle.com",
+"titlu": "Tickets"
+},
+{
+"tip": "people_also_ask",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://bran-castle.com",
+"titlu": "Visit Bran Castle"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://bran-castle.com",
+"titlu": "Our Events"
+},
+{
+"tip": "people_also_search",
+"rank": 1,
+"site": "",
+"titlu": "People also search for"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://bran-castle.com",
+"titlu": "Plan your visit"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://dracula-castle.ro",
+"titlu": "Dracula's Castle"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.tuimusement.com",
+"titlu": "Bran Castle tickets and tours"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.tripadvisor.co.uk",
+"titlu": "Bran Castle Entry Tickets"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.civitatis.com",
+"titlu": "Bran Castle Tickets"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.ticketory.com",
+"titlu": "Bran Castle Entry Tickets"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://brancastletickets.com",
+"titlu": "Bran Castle Tickets & Tours | Compare Prices & Book [2026]"
+},
+{
+"tip": "people_also_search",
+"rank": 2,
+"site": "",
+"titlu": "People also search for"
+}
+]
+}

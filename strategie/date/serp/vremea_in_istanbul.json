@@ -1,0 +1,88 @@
+{
+"tipuri": [
+"knowledge_graph",
+"compare_sites",
+"organic",
+"people_also_search"
+],
+"rezultate": [
+{
+"tip": "knowledge_graph",
+"rank": 1,
+"site": "",
+"titlu": "Meteo"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.accuweather.com",
+"titlu": "Vremea zilnică Istanbul, Instanbul, Turcia"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.meteoblue.com",
+"titlu": "Vremea pe 10 zile Istanbul"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://rainbow.ai",
+"titlu": "Vremea în Istanbul — pe ore și 7 zile"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.vremea.com",
+"titlu": "Vremea in Istanbul / Ataturk"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://weather.com",
+"titlu": "Prognoză meteo pe 10 zile pentru Istanbul ..."
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.meteoradar.ro",
+"titlu": "Vremea actuală pentru Istanbul"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.getyourguide.com",
+"titlu": "Când e cel mai bine să vizitezi Istanbulul? Un ghid lunar"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.ventusky.com",
+"titlu": "İstanbul - Vremea"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.dertour.ro",
+"titlu": "Temperaturi Istanbul"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.bbc.com",
+"titlu": "BBC Weather - Istanbul"
+},
+{
+"tip": "people_also_search",
+"rank": 1,
+"site": "",
+"titlu": "Alții caută și"
+}
+]
+}

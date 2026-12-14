@@ -1,0 +1,89 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"people_also_ask",
+"top_sights",
+"people_also_search"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://eatsleepbreathetravel.com",
+"titlu": "The Best of Romania in 1 Week"
+},
+{
+"tip": "people_also_ask",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://bea-adventurous.com",
+"titlu": "Romania 10 Day Itinerary (2026): The Perfect First-Time Road Trip"
+},
+{
+"tip": "top_sights",
+"rank": 1,
+"site": "",
+"titlu": "Top sights in Romania"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://romaniatourism.com",
+"titlu": "ROMANIA – Tours and Itineraries, - Travel and Tourism Information"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.trvbox.com",
+"titlu": "Our amazing itinerary of 10 days in Romania"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "30+",
+"titlu": "Rate my Romania Itinerary : r/travel"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.missadventure.co",
+"titlu": "Road Trip Itinerary: Transylvania, Romania - Miss Adventure"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.roughguides.com",
+"titlu": "Romania itinerary: 7 days in Romania"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://cassiethehag.com",
+"titlu": "Transylvania Guide! One-week Romania Itinerary & Advice For Your ..."
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://eatwalklearn.com",
+"titlu": "14-Day Fascinating Romanian Road Trip In Romania Itinerary"
+},
+{
+"tip": "people_also_search",
+"rank": 1,
+"site": "",
+"titlu": "People also search for"
+}
+]
+}

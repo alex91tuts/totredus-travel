@@ -1,0 +1,192 @@
+{
+"tipuri": [
+"ai_overview",
+"local_pack",
+"compare_sites",
+"organic",
+"images",
+"map"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "google.com",
+"titlu": "Casa Batlló"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "google.com",
+"titlu": "Casa Milà - La Pedrera"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "google.com",
+"titlu": "Park Güell"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "google.com",
+"titlu": "Spotify Camp Nou & FC Barcelona Museum"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "www.google.com",
+"titlu": "Sagrada Família"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "www.google.com",
+"titlu": "Casa Batlló"
+},
+{
+"tip": "local_pack",
+"rank": 7,
+"site": "www.google.com",
+"titlu": "Casa Milà"
+},
+{
+"tip": "local_pack",
+"rank": 8,
+"site": "www.google.com",
+"titlu": "Parcul Güell"
+},
+{
+"tip": "local_pack",
+"rank": 9,
+"site": "google.com",
+"titlu": "Basilica of the Sagrada Familia"
+},
+{
+"tip": "local_pack",
+"rank": 10,
+"site": "google.com",
+"titlu": "La Pedrera - Casa Milà"
+},
+{
+"tip": "local_pack",
+"rank": 11,
+"site": "google.com",
+"titlu": "Park Güell"
+},
+{
+"tip": "local_pack",
+"rank": 12,
+"site": "google.com",
+"titlu": "Spotify Camp Nou"
+},
+{
+"tip": "local_pack",
+"rank": 13,
+"site": "google.com",
+"titlu": "Casa Batlló"
+},
+{
+"tip": "local_pack",
+"rank": 14,
+"site": "google.com",
+"titlu": "Casa Mila"
+},
+{
+"tip": "local_pack",
+"rank": 15,
+"site": "google.com",
+"titlu": "Parcul Güell"
+},
+{
+"tip": "local_pack",
+"rank": 16,
+"site": "google.com",
+"titlu": "Spotify Camp Nou"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://zumi.ro",
+"titlu": "20 de locuri ascunse in Barcelona de care nu ai auzit! - Zumi"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.cuddlynest.com",
+"titlu": "Blog Post"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.air24.ro",
+"titlu": "AIR24"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.getyourguide.com",
+"titlu": "https://www.getyourguide.com/es-es/explorer/barcel..."
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://amfostacolo.ro",
+"titlu": "CATALUNIA / SPANIA — atracţii turistice; excursii opţionale"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.andreearaicu.ro",
+"titlu": "14 locuri de vizitat in Barcelona. Sau cum sa surprinzi frumusetea ..."
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.instagram.com",
+"titlu": "Barcelona Obiective Turistice"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.getyourguide.com",
+"titlu": "Prezentare generală a activităților turistice din Piața Cataloniei, Spania"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://prietenulvacantelor.ro",
+"titlu": "Barcelona - Prietenul Vacanțelor — Blog de călătorii Inter-Tour"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.excursionmania.com",
+"titlu": "Ce ar trebui să văd în Barcelona pentru prima dată?"
+},
+{
+"tip": "map",
+"rank": 1,
+"site": "",
+"titlu": "Explorează Barcelona"
+}
+]
+}

@@ -1,0 +1,5256 @@
+{
+"things to do in bucharest": {
+"vol": 12100,
+"cpc": 0.61,
+"comp": "HIGH",
+"luni": [
+8100,
+9900,
+12100,
+12100,
+9900,
+9900,
+12100,
+12100,
+14800,
+14800,
+18100,
+14800
+]
+},
+"bucharest attractions": {
+"vol": 12100,
+"cpc": 0.61,
+"comp": "HIGH",
+"luni": [
+8100,
+9900,
+12100,
+12100,
+9900,
+9900,
+12100,
+12100,
+14800,
+14800,
+18100,
+14800
+]
+},
+"what to see in bucharest": {
+"vol": 6600,
+"cpc": 0.49,
+"comp": "HIGH",
+"luni": [
+4400,
+5400,
+6600,
+5400,
+5400,
+5400,
+6600,
+6600,
+6600,
+6600,
+8100,
+5400
+]
+},
+"bucharest hotels": {
+"vol": 14800,
+"cpc": 1.1,
+"comp": "HIGH",
+"luni": [
+9900,
+12100,
+14800,
+14800,
+12100,
+14800,
+18100,
+14800,
+14800,
+18100,
+18100,
+18100
+]
+},
+"where to stay in bucharest": {
+"vol": 720,
+"cpc": 1.3,
+"comp": "MEDIUM",
+"luni": [
+590,
+590,
+720,
+720,
+590,
+590,
+720,
+590,
+880,
+1000,
+1000,
+720
+]
+},
+"bucharest tours": {
+"vol": 1900,
+"cpc": 2.13,
+"comp": "HIGH",
+"luni": [
+720,
+1600,
+2400,
+2900,
+2900,
+2900,
+2900,
+1600,
+1300,
+1000,
+1300,
+1000
+]
+},
+"day trip from bucharest": {
+"vol": 1300,
+"cpc": 1.31,
+"comp": "HIGH",
+"luni": [
+880,
+1000,
+1000,
+1300,
+1000,
+1300,
+1600,
+1300,
+1600,
+1300,
+1600,
+1000
+]
+},
+"bucharest travel guide": {
+"vol": 390,
+"cpc": 1.11,
+"comp": "HIGH",
+"luni": [
+210,
+260,
+210,
+260,
+1300,
+590,
+390,
+210,
+320,
+260,
+320,
+210
+]
+},
+"bucharest itinerary": {
+"vol": 110,
+"cpc": 0.53,
+"comp": "HIGH",
+"luni": [
+90,
+110,
+90,
+110,
+90,
+90,
+140,
+110,
+140,
+140,
+170,
+140
+]
+},
+"best hotels in bucharest": {
+"vol": 1300,
+"cpc": 1.47,
+"comp": "HIGH",
+"luni": [
+1000,
+1300,
+1300,
+1600,
+1000,
+1000,
+1300,
+1300,
+1300,
+1600,
+1600,
+1300
+]
+},
+"things to do in brasov": {
+"vol": 1900,
+"cpc": 0.76,
+"comp": "HIGH",
+"luni": [
+1600,
+2400,
+2400,
+2400,
+2400,
+2400,
+2400,
+1900,
+1900,
+1600,
+1900,
+1900
+]
+},
+"brasov attractions": {
+"vol": 1900,
+"cpc": 0.76,
+"comp": "HIGH",
+"luni": [
+1600,
+2400,
+2400,
+2400,
+2400,
+2400,
+2400,
+1900,
+1900,
+1600,
+1900,
+1900
+]
+},
+"what to see in brasov": {
+"vol": 1300,
+"cpc": 0.9,
+"comp": "HIGH",
+"luni": [
+1000,
+1300,
+1300,
+1600,
+1600,
+1300,
+1600,
+1300,
+1300,
+1000,
+1000,
+1000
+]
+},
+"brasov hotels": {
+"vol": 6600,
+"cpc": 0.92,
+"comp": "HIGH",
+"luni": [
+5400,
+5400,
+5400,
+8100,
+6600,
+5400,
+6600,
+5400,
+6600,
+6600,
+8100,
+8100
+]
+},
+"where to stay in brasov": {
+"vol": 170,
+"cpc": 1.86,
+"comp": "MEDIUM",
+"luni": [
+210,
+170,
+210,
+210,
+170,
+170,
+170,
+170,
+170,
+140,
+140,
+70
+]
+},
+"brasov tours": {
+"vol": 260,
+"cpc": 1.53,
+"comp": "HIGH",
+"luni": [
+170,
+210,
+260,
+260,
+260,
+260,
+320,
+260,
+320,
+210,
+260,
+210
+]
+},
+"day trip from brasov": {
+"vol": 320,
+"cpc": 1.26,
+"comp": "HIGH",
+"luni": [
+210,
+260,
+320,
+320,
+320,
+320,
+390,
+260,
+320,
+260,
+260,
+260
+]
+},
+"brasov travel guide": {
+"vol": 20,
+"cpc": 0.76,
+"comp": "HIGH",
+"luni": [
+30,
+30,
+20,
+20,
+20,
+20,
+20,
+30,
+10,
+20,
+30,
+20
+]
+},
+"brasov itinerary": {
+"vol": 40,
+"cpc": 0.51,
+"comp": "HIGH",
+"luni": [
+40,
+30,
+30,
+40,
+40,
+30,
+40,
+40,
+50,
+40,
+40,
+30
+]
+},
+"best hotels in brasov": {
+"vol": 320,
+"cpc": 1.33,
+"comp": "HIGH",
+"luni": [
+260,
+260,
+320,
+320,
+320,
+260,
+320,
+260,
+320,
+260,
+390,
+260
+]
+},
+"things to do in sibiu": {
+"vol": 1000,
+"cpc": 0.34,
+"comp": "HIGH",
+"luni": [
+590,
+880,
+880,
+1300,
+1300,
+1000,
+1000,
+880,
+880,
+880,
+1000,
+1000
+]
+},
+"sibiu attractions": {
+"vol": 90,
+"cpc": 0.2,
+"comp": "HIGH",
+"luni": [
+70,
+110,
+110,
+90,
+110,
+110,
+110,
+50,
+70,
+50,
+70,
+70
+]
+},
+"what to see in sibiu": {
+"vol": 480,
+"cpc": 0.49,
+"comp": "HIGH",
+"luni": [
+390,
+590,
+590,
+720,
+720,
+590,
+590,
+480,
+390,
+320,
+320,
+390
+]
+},
+"sibiu hotels": {
+"vol": 1900,
+"cpc": 0.83,
+"comp": "HIGH",
+"luni": [
+1600,
+1600,
+1900,
+2900,
+2400,
+1900,
+1900,
+1900,
+1900,
+1900,
+2400,
+1900
+]
+},
+"where to stay in sibiu": {
+"vol": 40,
+"cpc": 0.73,
+"comp": "LOW",
+"luni": [
+140,
+50,
+40,
+30,
+40,
+40,
+20,
+30,
+10,
+20,
+30,
+10
+]
+},
+"sibiu tours": {
+"vol": 590,
+"cpc": 0.74,
+"comp": "HIGH",
+"luni": [
+70,
+110,
+140,
+390,
+4400,
+720,
+260,
+170,
+90,
+90,
+90,
+70
+]
+},
+"day trip from sibiu": {
+"vol": 140,
+"cpc": 1.07,
+"comp": "MEDIUM",
+"luni": [
+110,
+140,
+140,
+320,
+140,
+110,
+170,
+140,
+110,
+90,
+110,
+140
+]
+},
+"sibiu travel guide": {
+"vol": 10,
+"cpc": 0.51,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+10,
+10,
+10,
+20,
+10,
+10,
+10
+]
+},
+"sibiu itinerary": {
+"vol": 10,
+"cpc": 0.12,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+20,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+20,
+20
+]
+},
+"best hotels in sibiu": {
+"vol": 70,
+"cpc": 1.47,
+"comp": "HIGH",
+"luni": [
+70,
+70,
+70,
+90,
+70,
+50,
+90,
+90,
+70,
+70,
+70,
+40
+]
+},
+"things to do in cluj napoca": {
+"vol": 1300,
+"cpc": 0.58,
+"comp": "HIGH",
+"luni": [
+880,
+1000,
+1300,
+1600,
+1600,
+1300,
+1600,
+1300,
+1000,
+1600,
+1600,
+1300
+]
+},
+"cluj napoca attractions": {
+"vol": 1300,
+"cpc": 0.58,
+"comp": "HIGH",
+"luni": [
+880,
+1000,
+1300,
+1600,
+1600,
+1300,
+1600,
+1300,
+1000,
+1600,
+1600,
+1300
+]
+},
+"what to see in cluj napoca": {
+"vol": 590,
+"cpc": 0.43,
+"comp": "HIGH",
+"luni": [
+480,
+720,
+590,
+880,
+880,
+720,
+720,
+590,
+590,
+480,
+480,
+390
+]
+},
+"cluj napoca hotels": {
+"vol": 4400,
+"cpc": 1.01,
+"comp": "HIGH",
+"luni": [
+2900,
+3600,
+3600,
+5400,
+5400,
+5400,
+5400,
+4400,
+5400,
+5400,
+5400,
+4400
+]
+},
+"where to stay in cluj napoca": {
+"vol": 40,
+"cpc": 6.58,
+"comp": "LOW",
+"luni": [
+110,
+40,
+30,
+50,
+40,
+40,
+40,
+70,
+40,
+20,
+30,
+10
+]
+},
+"cluj napoca tours": {
+"vol": 50,
+"cpc": 1.05,
+"comp": "HIGH",
+"luni": [
+20,
+50,
+40,
+70,
+40,
+70,
+50,
+50,
+50,
+40,
+40,
+110
+]
+},
+"day trip from cluj napoca": {
+"vol": 140,
+"cpc": 1.38,
+"comp": "HIGH",
+"luni": [
+90,
+140,
+140,
+170,
+170,
+140,
+170,
+210,
+140,
+170,
+140,
+140
+]
+},
+"cluj napoca travel guide": {
+"vol": 20,
+"cpc": 0.72,
+"comp": "LOW",
+"luni": [
+10,
+20,
+10,
+30,
+20,
+30,
+20,
+20,
+20,
+20,
+30,
+20
+]
+},
+"cluj napoca itinerary": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"best hotels in cluj napoca": {
+"vol": 140,
+"cpc": 1.44,
+"comp": "HIGH",
+"luni": [
+110,
+110,
+140,
+170,
+140,
+170,
+210,
+210,
+170,
+170,
+170,
+90
+]
+},
+"things to do in sighisoara": {
+"vol": 480,
+"cpc": 0.59,
+"comp": "HIGH",
+"luni": [
+390,
+590,
+590,
+720,
+590,
+480,
+480,
+480,
+390,
+320,
+480,
+390
+]
+},
+"sighisoara attractions": {
+"vol": 50,
+"cpc": 0.44,
+"comp": "MEDIUM",
+"luni": [
+40,
+40,
+40,
+70,
+70,
+50,
+50,
+40,
+30,
+50,
+30,
+50
+]
+},
+"what to see in sighisoara": {
+"vol": 210,
+"cpc": 1.92,
+"comp": "HIGH",
+"luni": [
+110,
+260,
+260,
+320,
+320,
+210,
+320,
+210,
+140,
+110,
+110,
+110
+]
+},
+"sighisoara hotels": {
+"vol": 2900,
+"cpc": 0.67,
+"comp": "HIGH",
+"luni": [
+1600,
+2400,
+2400,
+4400,
+4400,
+2900,
+3600,
+2900,
+2400,
+2400,
+2400,
+1900
+]
+},
+"where to stay in sighisoara": {
+"vol": 20,
+"cpc": 0.63,
+"comp": "MEDIUM",
+"luni": [
+10,
+20,
+30,
+20,
+20,
+20,
+10,
+20,
+10,
+20,
+20,
+10
+]
+},
+"sighisoara tours": {
+"vol": 70,
+"cpc": 0.78,
+"comp": "HIGH",
+"luni": [
+40,
+50,
+90,
+90,
+90,
+70,
+70,
+70,
+40,
+50,
+50,
+50
+]
+},
+"day trip from sighisoara": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"sighisoara travel guide": {
+"vol": 10,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0
+]
+},
+"sighisoara itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in sighisoara": {
+"vol": 20,
+"cpc": 0.48,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+30,
+40,
+30,
+20,
+10,
+10
+]
+},
+"things to do in timisoara": {
+"vol": 590,
+"cpc": 0.55,
+"comp": "HIGH",
+"luni": [
+480,
+590,
+590,
+720,
+720,
+590,
+590,
+590,
+590,
+480,
+480,
+720
+]
+},
+"timisoara attractions": {
+"vol": 90,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+70,
+110,
+90,
+110,
+90,
+90,
+110,
+110,
+90,
+90,
+90,
+110
+]
+},
+"what to see in timisoara": {
+"vol": 590,
+"cpc": 0.49,
+"comp": "HIGH",
+"luni": [
+590,
+480,
+480,
+590,
+590,
+480,
+590,
+590,
+480,
+480,
+390,
+720
+]
+},
+"timisoara hotels": {
+"vol": 14800,
+"cpc": 0.73,
+"comp": "MEDIUM",
+"luni": [
+14800,
+18100,
+14800,
+14800,
+14800,
+14800,
+18100,
+14800,
+14800,
+14800,
+12100,
+18100
+]
+},
+"where to stay in timisoara": {
+"vol": 20,
+"cpc": 2.17,
+"comp": "LOW",
+"luni": [
+90,
+30,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"timisoara tours": {
+"vol": 1600,
+"cpc": 0.77,
+"comp": "LOW",
+"luni": [
+1300,
+1600,
+1600,
+1900,
+1600,
+1600,
+1600,
+1600,
+1600,
+1300,
+1600,
+1600
+]
+},
+"day trip from timisoara": {
+"vol": 50,
+"cpc": 0.67,
+"comp": "HIGH",
+"luni": [
+40,
+50,
+50,
+50,
+50,
+50,
+70,
+70,
+70,
+50,
+70,
+40
+]
+},
+"timisoara travel guide": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+20,
+10,
+20
+]
+},
+"timisoara itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in timisoara": {
+"vol": 70,
+"cpc": 1.04,
+"comp": "HIGH",
+"luni": [
+50,
+70,
+70,
+70,
+90,
+50,
+90,
+70,
+70,
+70,
+90,
+90
+]
+},
+"things to do in constanta": {
+"vol": 320,
+"cpc": 0.33,
+"comp": "HIGH",
+"luni": [
+170,
+320,
+320,
+590,
+590,
+480,
+480,
+320,
+320,
+260,
+260,
+210
+]
+},
+"constanta attractions": {
+"vol": 40,
+"cpc": 0.19,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+50,
+70,
+50,
+40,
+40,
+40,
+40,
+20,
+20,
+10
+]
+},
+"what to see in constanta": {
+"vol": 170,
+"cpc": 0.55,
+"comp": "HIGH",
+"luni": [
+70,
+110,
+210,
+390,
+390,
+260,
+210,
+170,
+170,
+110,
+90,
+90
+]
+},
+"constanta hotels": {
+"vol": 1900,
+"cpc": 1,
+"comp": "HIGH",
+"luni": [
+880,
+880,
+1300,
+2900,
+2900,
+2900,
+2400,
+1600,
+1300,
+1300,
+1300,
+1000
+]
+},
+"where to stay in constanta": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+10,
+10,
+20,
+10,
+30,
+10,
+10,
+10
+]
+},
+"constanta tours": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+20,
+20,
+10,
+10,
+10,
+10,
+10
+]
+},
+"day trip from constanta": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"constanta travel guide": {
+"vol": 10,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"constanta itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in constanta": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in iasi": {
+"vol": 320,
+"cpc": 0.84,
+"comp": "HIGH",
+"luni": [
+210,
+260,
+260,
+320,
+390,
+260,
+320,
+320,
+320,
+320,
+390,
+320
+]
+},
+"iasi attractions": {
+"vol": 30,
+"cpc": 0.69,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+20,
+20,
+90,
+20,
+40,
+20,
+20,
+10,
+30
+]
+},
+"what to see in iasi": {
+"vol": 40,
+"cpc": 1.53,
+"comp": "HIGH",
+"luni": [
+40,
+30,
+30,
+40,
+40,
+40,
+50,
+50,
+40,
+40,
+40,
+20
+]
+},
+"iasi hotels": {
+"vol": 480,
+"cpc": 0.73,
+"comp": "HIGH",
+"luni": [
+390,
+590,
+480,
+390,
+480,
+480,
+480,
+590,
+590,
+480,
+590,
+590
+]
+},
+"where to stay in iasi": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"iasi tours": {
+"vol": 10,
+"cpc": 0.93,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"day trip from iasi": {
+"vol": 40,
+"cpc": 0.91,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+20,
+20,
+40,
+40,
+30,
+50,
+40,
+70,
+50,
+70
+]
+},
+"iasi travel guide": {
+"vol": 10,
+"cpc": 0.18,
+"comp": "LOW",
+"luni": [
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"iasi itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in iasi": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in oradea": {
+"vol": 320,
+"cpc": 0.33,
+"comp": "HIGH",
+"luni": [
+210,
+260,
+260,
+390,
+390,
+320,
+320,
+320,
+260,
+260,
+390,
+390
+]
+},
+"oradea attractions": {
+"vol": 320,
+"cpc": 0.33,
+"comp": "HIGH",
+"luni": [
+210,
+260,
+260,
+390,
+390,
+320,
+320,
+320,
+260,
+260,
+390,
+390
+]
+},
+"what to see in oradea": {
+"vol": 50,
+"cpc": 0.58,
+"comp": "HIGH",
+"luni": [
+40,
+70,
+70,
+90,
+90,
+70,
+70,
+40,
+50,
+20,
+30,
+70
+]
+},
+"oradea hotels": {
+"vol": 720,
+"cpc": 0.81,
+"comp": "HIGH",
+"luni": [
+480,
+590,
+720,
+1000,
+880,
+720,
+590,
+720,
+590,
+590,
+590,
+720
+]
+},
+"where to stay in oradea": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"oradea tours": {
+"vol": 50,
+"cpc": 1.71,
+"comp": "MEDIUM",
+"luni": [
+40,
+30,
+70,
+170,
+90,
+40,
+20,
+30,
+30,
+10,
+50,
+30
+]
+},
+"day trip from oradea": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"oradea travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"oradea itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in oradea": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in sinaia": {
+"vol": 320,
+"cpc": 0.47,
+"comp": "HIGH",
+"luni": [
+210,
+320,
+320,
+390,
+320,
+320,
+320,
+260,
+260,
+320,
+390,
+390
+]
+},
+"sinaia attractions": {
+"vol": 40,
+"cpc": 0.26,
+"comp": "HIGH",
+"luni": [
+20,
+40,
+70,
+50,
+50,
+40,
+70,
+30,
+20,
+50,
+50,
+30
+]
+},
+"what to see in sinaia": {
+"vol": 170,
+"cpc": 0.25,
+"comp": "HIGH",
+"luni": [
+140,
+210,
+170,
+260,
+260,
+210,
+210,
+170,
+140,
+140,
+140,
+140
+]
+},
+"sinaia hotels": {
+"vol": 1000,
+"cpc": 0.73,
+"comp": "HIGH",
+"luni": [
+880,
+880,
+1000,
+1300,
+1000,
+880,
+880,
+880,
+880,
+1300,
+1900,
+1300
+]
+},
+"where to stay in sinaia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"sinaia tours": {
+"vol": 10,
+"cpc": 1.62,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+20,
+10,
+20,
+10,
+10,
+10,
+20,
+10
+]
+},
+"day trip from sinaia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"sinaia travel guide": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+0,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10
+]
+},
+"sinaia itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in sinaia": {
+"vol": 10,
+"cpc": 3.78,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+20
+]
+},
+"things to do in bran": {
+"vol": 110,
+"cpc": 0.5,
+"comp": "HIGH",
+"luni": [
+90,
+140,
+140,
+140,
+170,
+140,
+110,
+110,
+70,
+90,
+110,
+90
+]
+},
+"bran attractions": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"what to see in bran": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"bran hotels": {
+"vol": 260,
+"cpc": 0.69,
+"comp": "MEDIUM",
+"luni": [
+170,
+210,
+260,
+390,
+260,
+210,
+170,
+170,
+170,
+210,
+260,
+260
+]
+},
+"where to stay in bran": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"bran tours": {
+"vol": 20,
+"cpc": 0.64,
+"comp": "MEDIUM",
+"luni": [
+10,
+20,
+20,
+20,
+30,
+20,
+10,
+20,
+10,
+10,
+10,
+10
+]
+},
+"day trip from bran": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"bran travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"bran itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in bran": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in transylvania": {
+"vol": 880,
+"cpc": 0.68,
+"comp": "HIGH",
+"luni": [
+590,
+880,
+720,
+720,
+720,
+590,
+720,
+720,
+720,
+1300,
+1900,
+1600
+]
+},
+"transylvania attractions": {
+"vol": 40,
+"cpc": 0.56,
+"comp": "LOW",
+"luni": [
+90,
+40,
+20,
+30,
+70,
+30,
+50,
+40,
+50,
+30,
+40,
+40
+]
+},
+"what to see in transylvania": {
+"vol": 110,
+"cpc": 0.17,
+"comp": "HIGH",
+"luni": [
+110,
+140,
+110,
+140,
+110,
+110,
+110,
+110,
+110,
+110,
+110,
+90
+]
+},
+"transylvania hotels": {
+"vol": 6600,
+"cpc": 0.8,
+"comp": "LOW",
+"luni": [
+6600,
+12100,
+6600,
+6600,
+6600,
+5400,
+6600,
+5400,
+5400,
+6600,
+6600,
+6600
+]
+},
+"where to stay in transylvania": {
+"vol": 110,
+"cpc": 1.67,
+"comp": "HIGH",
+"luni": [
+90,
+110,
+140,
+170,
+90,
+70,
+70,
+70,
+90,
+170,
+170,
+90
+]
+},
+"transylvania tours": {
+"vol": 720,
+"cpc": 4.05,
+"comp": "HIGH",
+"luni": [
+720,
+590,
+590,
+480,
+590,
+880,
+880,
+590,
+720,
+720,
+720,
+880
+]
+},
+"day trip from transylvania": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"transylvania travel guide": {
+"vol": 50,
+"cpc": 1.17,
+"comp": "HIGH",
+"luni": [
+50,
+90,
+50,
+40,
+50,
+50,
+30,
+40,
+40,
+30,
+50,
+40
+]
+},
+"transylvania itinerary": {
+"vol": 70,
+"cpc": 1.4,
+"comp": "HIGH",
+"luni": [
+70,
+70,
+40,
+70,
+50,
+50,
+50,
+70,
+90,
+70,
+70,
+50
+]
+},
+"best hotels in transylvania": {
+"vol": 90,
+"cpc": 1.49,
+"comp": "MEDIUM",
+"luni": [
+110,
+170,
+90,
+90,
+70,
+90,
+70,
+70,
+70,
+70,
+110,
+70
+]
+},
+"things to do in romania": {
+"vol": 4400,
+"cpc": 0.55,
+"comp": "HIGH",
+"luni": [
+2900,
+3600,
+3600,
+3600,
+3600,
+3600,
+4400,
+4400,
+4400,
+5400,
+8100,
+6600
+]
+},
+"romania attractions": {
+"vol": 1900,
+"cpc": 0.48,
+"comp": "HIGH",
+"luni": [
+1900,
+1600,
+1600,
+1600,
+1600,
+1600,
+1900,
+1900,
+1900,
+2400,
+2400,
+1900
+]
+},
+"what to see in romania": {
+"vol": 1900,
+"cpc": 0.62,
+"comp": "HIGH",
+"luni": [
+1300,
+1600,
+1600,
+1900,
+1900,
+1900,
+1900,
+1900,
+1900,
+1900,
+2400,
+1600
+]
+},
+"romania hotels": {
+"vol": 1300,
+"cpc": 0.93,
+"comp": "MEDIUM",
+"luni": [
+1300,
+1300,
+1300,
+1300,
+1300,
+1600,
+1600,
+1300,
+1600,
+1600,
+1600,
+1600
+]
+},
+"where to stay in romania": {
+"vol": 90,
+"cpc": 0.84,
+"comp": "MEDIUM",
+"luni": [
+90,
+90,
+70,
+70,
+90,
+70,
+90,
+50,
+70,
+90,
+110,
+70
+]
+},
+"romania tours": {
+"vol": 1300,
+"cpc": 4.72,
+"comp": "HIGH",
+"luni": [
+1300,
+1300,
+1300,
+1300,
+1600,
+1300,
+1600,
+1300,
+1600,
+1600,
+1600,
+1300
+]
+},
+"day trip from romania": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"romania travel guide": {
+"vol": 480,
+"cpc": 1.09,
+"comp": "HIGH",
+"luni": [
+320,
+320,
+260,
+320,
+590,
+880,
+880,
+320,
+320,
+320,
+390,
+390
+]
+},
+"romania itinerary": {
+"vol": 390,
+"cpc": 1.62,
+"comp": "HIGH",
+"luni": [
+320,
+320,
+320,
+390,
+480,
+480,
+480,
+390,
+390,
+390,
+590,
+390
+]
+},
+"best hotels in romania": {
+"vol": 320,
+"cpc": 0.99,
+"comp": "HIGH",
+"luni": [
+210,
+260,
+210,
+320,
+320,
+260,
+260,
+320,
+320,
+320,
+390,
+320
+]
+},
+"things to do in maramures": {
+"vol": 20,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+10,
+30,
+30,
+20,
+20,
+20,
+10,
+20,
+20,
+30
+]
+},
+"maramures attractions": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"what to see in maramures": {
+"vol": 10,
+"cpc": 0.11,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+30,
+10,
+20,
+10,
+10,
+10,
+10,
+10
+]
+},
+"maramures hotels": {
+"vol": 480,
+"cpc": 0.38,
+"comp": "HIGH",
+"luni": [
+390,
+390,
+320,
+590,
+590,
+390,
+390,
+390,
+390,
+390,
+590,
+590
+]
+},
+"where to stay in maramures": {
+"vol": 10,
+"cpc": 0.21,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"maramures tours": {
+"vol": 90,
+"cpc": 1.46,
+"comp": "HIGH",
+"luni": [
+50,
+90,
+70,
+170,
+110,
+140,
+110,
+70,
+50,
+70,
+90,
+110
+]
+},
+"day trip from maramures": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"maramures travel guide": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+0,
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+0
+]
+},
+"maramures itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in maramures": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in danube delta": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+10
+]
+},
+"danube delta attractions": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"what to see in danube delta": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+0,
+0,
+10
+]
+},
+"danube delta hotels": {
+"vol": 20,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+20,
+20,
+30,
+30,
+30,
+20,
+20,
+10,
+20,
+10
+]
+},
+"where to stay in danube delta": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"danube delta tours": {
+"vol": 390,
+"cpc": 1.61,
+"comp": "LOW",
+"luni": [
+110,
+140,
+210,
+480,
+590,
+480,
+590,
+480,
+260,
+320,
+320,
+390
+]
+},
+"day trip from danube delta": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"danube delta travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"danube delta itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in danube delta": {
+"vol": 10,
+"cpc": 0.62,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+0,
+10,
+10,
+10,
+0,
+10,
+10,
+0,
+0,
+0
+]
+},
+"things to do in mamaia": {
+"vol": 40,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+30,
+90,
+90,
+70,
+30,
+20,
+20,
+20,
+40,
+10
+]
+},
+"mamaia attractions": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+0
+]
+},
+"what to see in mamaia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"mamaia hotels": {
+"vol": 720,
+"cpc": 0.63,
+"comp": "MEDIUM",
+"luni": [
+210,
+210,
+390,
+1600,
+1900,
+1600,
+880,
+590,
+480,
+590,
+590,
+320
+]
+},
+"where to stay in mamaia": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+0,
+0
+]
+},
+"mamaia tours": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+0,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10,
+10
+]
+},
+"day trip from mamaia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"mamaia travel guide": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+0,
+0,
+10,
+0,
+0,
+0,
+0,
+0,
+10,
+0
+]
+},
+"mamaia itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in mamaia": {
+"vol": 70,
+"cpc": 0.56,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+30,
+90,
+110,
+140,
+110,
+90,
+30,
+40,
+50,
+20
+]
+},
+"things to do in bucovina": {
+"vol": 10,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+20,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"bucovina attractions": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"what to see in bucovina": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"bucovina hotels": {
+"vol": 90,
+"cpc": 0.66,
+"comp": "MEDIUM",
+"luni": [
+70,
+90,
+70,
+140,
+110,
+90,
+90,
+70,
+70,
+90,
+110,
+90
+]
+},
+"where to stay in bucovina": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"bucovina tours": {
+"vol": 30,
+"cpc": 0.62,
+"comp": "LOW",
+"luni": [
+30,
+10,
+70,
+70,
+20,
+20,
+20,
+20,
+40,
+20,
+20,
+20
+]
+},
+"day trip from bucovina": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"bucovina travel guide": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+]
+},
+"bucovina itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in bucovina": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in alba iulia": {
+"vol": 90,
+"cpc": 0.48,
+"comp": "HIGH",
+"luni": [
+50,
+70,
+110,
+140,
+140,
+90,
+110,
+140,
+70,
+70,
+90,
+140
+]
+},
+"alba iulia attractions": {
+"vol": 90,
+"cpc": 0.48,
+"comp": "HIGH",
+"luni": [
+50,
+70,
+110,
+140,
+140,
+90,
+110,
+140,
+70,
+70,
+90,
+140
+]
+},
+"what to see in alba iulia": {
+"vol": 20,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+20,
+10,
+30,
+30,
+40,
+20,
+30,
+20,
+10,
+10,
+10,
+10
+]
+},
+"alba iulia hotels": {
+"vol": 1600,
+"cpc": 0.55,
+"comp": "MEDIUM",
+"luni": [
+1000,
+1000,
+1300,
+1900,
+1600,
+1300,
+1600,
+1300,
+1300,
+1600,
+1600,
+1600
+]
+},
+"where to stay in alba iulia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"alba iulia tours": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"day trip from alba iulia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"alba iulia travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"alba iulia itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in alba iulia": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in baia mare": {
+"vol": 40,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+30,
+30,
+70,
+50,
+40,
+40,
+50,
+30,
+50,
+70,
+40
+]
+},
+"baia mare attractions": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"what to see in baia mare": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"baia mare hotels": {
+"vol": 30,
+"cpc": 1.08,
+"comp": "HIGH",
+"luni": [
+20,
+30,
+30,
+50,
+40,
+30,
+40,
+30,
+40,
+20,
+30,
+10
+]
+},
+"where to stay in baia mare": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"baia mare tours": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"day trip from baia mare": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"baia mare travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"baia mare itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in baia mare": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in targu mures": {
+"vol": 70,
+"cpc": 0.74,
+"comp": "MEDIUM",
+"luni": [
+30,
+70,
+70,
+70,
+90,
+70,
+90,
+70,
+50,
+40,
+50,
+40
+]
+},
+"targu mures attractions": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"what to see in targu mures": {
+"vol": 20,
+"cpc": null,
+"comp": "HIGH",
+"luni": [
+10,
+10,
+10,
+20,
+20,
+20,
+20,
+20,
+20,
+10,
+20,
+10
+]
+},
+"targu mures hotels": {
+"vol": 260,
+"cpc": 0.77,
+"comp": "MEDIUM",
+"luni": [
+210,
+210,
+210,
+260,
+260,
+210,
+260,
+320,
+320,
+210,
+260,
+210
+]
+},
+"where to stay in targu mures": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"targu mures tours": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"day trip from targu mures": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"targu mures travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"targu mures itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in targu mures": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in suceava": {
+"vol": 140,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+40,
+70,
+70,
+140,
+140,
+90,
+110,
+90,
+110,
+210,
+260,
+170
+]
+},
+"suceava attractions": {
+"vol": 10,
+"cpc": 1.26,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+20,
+10,
+10,
+10,
+10,
+20,
+10,
+10
+]
+},
+"what to see in suceava": {
+"vol": 10,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+10,
+10,
+10,
+10,
+10,
+30,
+10,
+20,
+10,
+10,
+10
+]
+},
+"suceava hotels": {
+"vol": 320,
+"cpc": 0.63,
+"comp": "MEDIUM",
+"luni": [
+210,
+260,
+260,
+390,
+320,
+260,
+260,
+320,
+320,
+320,
+320,
+260
+]
+},
+"where to stay in suceava": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"suceava tours": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"day trip from suceava": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"suceava travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"suceava itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in suceava": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in hunedoara": {
+"vol": 40,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+10,
+30,
+40,
+50,
+40,
+30,
+50,
+50,
+50,
+40,
+40,
+50
+]
+},
+"hunedoara attractions": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"what to see in hunedoara": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"hunedoara hotels": {
+"vol": 880,
+"cpc": 0.53,
+"comp": "MEDIUM",
+"luni": [
+590,
+590,
+590,
+1300,
+880,
+880,
+1000,
+880,
+1000,
+880,
+1000,
+880
+]
+},
+"where to stay in hunedoara": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"hunedoara tours": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"day trip from hunedoara": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"hunedoara travel guide": {
+"vol": 10,
+"cpc": null,
+"comp": null,
+"luni": [
+0,
+0,
+10,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"hunedoara itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in hunedoara": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in craiova": {
+"vol": 260,
+"cpc": 0.58,
+"comp": "MEDIUM",
+"luni": [
+260,
+140,
+140,
+170,
+140,
+140,
+170,
+210,
+170,
+210,
+320,
+880
+]
+},
+"craiova attractions": {
+"vol": 20,
+"cpc": 1.36,
+"comp": "MEDIUM",
+"luni": [
+20,
+10,
+20,
+20,
+20,
+10,
+10,
+10,
+20,
+10,
+10,
+30
+]
+},
+"what to see in craiova": {
+"vol": 50,
+"cpc": 0.35,
+"comp": "MEDIUM",
+"luni": [
+90,
+40,
+30,
+30,
+30,
+30,
+50,
+50,
+20,
+20,
+50,
+170
+]
+},
+"craiova hotels": {
+"vol": 4400,
+"cpc": 0.53,
+"comp": "HIGH",
+"luni": [
+9900,
+3600,
+3600,
+3600,
+3600,
+2900,
+2900,
+2900,
+3600,
+2900,
+3600,
+9900
+]
+},
+"where to stay in craiova": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"craiova tours": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"day trip from craiova": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"craiova travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"craiova itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in craiova": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in predeal": {
+"vol": 30,
+"cpc": 1.37,
+"comp": "HIGH",
+"luni": [
+20,
+20,
+10,
+40,
+30,
+20,
+20,
+10,
+10,
+30,
+70,
+40
+]
+},
+"predeal attractions": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"what to see in predeal": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"predeal hotels": {
+"vol": 1600,
+"cpc": 1.37,
+"comp": "MEDIUM",
+"luni": [
+1600,
+1300,
+1000,
+1300,
+1000,
+880,
+880,
+880,
+880,
+1900,
+5400,
+2900
+]
+},
+"where to stay in predeal": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"predeal tours": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"day trip from predeal": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"predeal travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"predeal itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in predeal": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in busteni": {
+"vol": 30,
+"cpc": 0.4,
+"comp": "HIGH",
+"luni": [
+20,
+40,
+30,
+50,
+50,
+40,
+20,
+30,
+30,
+40,
+30,
+20
+]
+},
+"busteni attractions": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"what to see in busteni": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"busteni hotels": {
+"vol": 1000,
+"cpc": 0.29,
+"comp": "MEDIUM",
+"luni": [
+880,
+880,
+880,
+1000,
+1000,
+880,
+880,
+590,
+590,
+1000,
+1600,
+1000
+]
+},
+"where to stay in busteni": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"busteni tours": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"day trip from busteni": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"busteni travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"busteni itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in busteni": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"things to do in poiana brasov": {
+"vol": 40,
+"cpc": 0.19,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+40,
+50,
+40,
+30,
+40,
+30,
+10,
+40,
+40,
+50
+]
+},
+"poiana brasov attractions": {
+"vol": 40,
+"cpc": 0.19,
+"comp": "HIGH",
+"luni": [
+10,
+20,
+40,
+50,
+40,
+30,
+40,
+30,
+10,
+40,
+40,
+50
+]
+},
+"what to see in poiana brasov": {
+"vol": 10,
+"cpc": null,
+"comp": "MEDIUM",
+"luni": [
+10,
+0,
+10,
+10,
+10,
+10,
+10,
+0,
+10,
+10,
+10,
+10
+]
+},
+"poiana brasov hotels": {
+"vol": 480,
+"cpc": 0.85,
+"comp": "HIGH",
+"luni": [
+590,
+390,
+320,
+390,
+260,
+210,
+260,
+210,
+210,
+590,
+1000,
+880
+]
+},
+"where to stay in poiana brasov": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"poiana brasov tours": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"day trip from poiana brasov": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"poiana brasov travel guide": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"poiana brasov itinerary": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": []
+},
+"best hotels in poiana brasov": {
+"vol": 30,
+"cpc": 1.08,
+"comp": "HIGH",
+"luni": [
+40,
+30,
+30,
+20,
+30,
+20,
+10,
+20,
+20,
+30,
+90,
+50
+]
+},
+"bran castle": {
+"vol": 135000,
+"cpc": 1.11,
+"comp": "MEDIUM",
+"luni": [
+110000,
+201000,
+135000,
+165000,
+135000,
+135000,
+135000,
+110000,
+110000,
+110000,
+110000,
+135000
+]
+},
+"bran castle tickets": {
+"vol": 8100,
+"cpc": 1.27,
+"comp": "HIGH",
+"luni": [
+2900,
+6600,
+5400,
+8100,
+14800,
+14800,
+9900,
+5400,
+4400,
+3600,
+5400,
+12100
+]
+},
+"bran castle tour": {
+"vol": 2400,
+"cpc": 2.1,
+"comp": "HIGH",
+"luni": [
+720,
+1300,
+880,
+1300,
+2400,
+2400,
+2400,
+1900,
+2400,
+2900,
+2900,
+9900
+]
+},
+"dracula castle": {
+"vol": 60500,
+"cpc": 0.68,
+"comp": "HIGH",
+"luni": [
+49500,
+90500,
+49500,
+49500,
+49500,
+49500,
+60500,
+60500,
+60500,
+60500,
+60500,
+90500
+]
+},
+"dracula castle romania": {
+"vol": 135000,
+"cpc": 1.11,
+"comp": "MEDIUM",
+"luni": [
+110000,
+201000,
+135000,
+165000,
+135000,
+135000,
+135000,
+110000,
+110000,
+110000,
+110000,
+135000
+]
+},
+"dracula castle tour": {
+"vol": 590,
+"cpc": 2.72,
+"comp": "HIGH",
+"luni": [
+390,
+880,
+480,
+390,
+390,
+390,
+720,
+390,
+480,
+720,
+590,
+590
+]
+},
+"peles castle": {
+"vol": 110000,
+"cpc": 0.55,
+"comp": "MEDIUM",
+"luni": [
+74000,
+135000,
+135000,
+201000,
+165000,
+110000,
+135000,
+110000,
+90500,
+74000,
+90500,
+90500
+]
+},
+"peles castle tickets": {
+"vol": 3600,
+"cpc": 0.84,
+"comp": "HIGH",
+"luni": [
+1600,
+4400,
+5400,
+5400,
+5400,
+4400,
+4400,
+4400,
+3600,
+2900,
+2400,
+2900
+]
+},
+"corvin castle": {
+"vol": 27100,
+"cpc": 0.83,
+"comp": "LOW",
+"luni": [
+27100,
+74000,
+22200,
+33100,
+27100,
+27100,
+22200,
+22200,
+18100,
+18100,
+18100,
+22200
+]
+},
+"transfagarasan": {
+"vol": 90500,
+"cpc": 1.25,
+"comp": "LOW",
+"luni": [
+49500,
+90500,
+165000,
+246000,
+165000,
+135000,
+90500,
+60500,
+60500,
+49500,
+49500,
+49500
+]
+},
+"transfagarasan road": {
+"vol": 22200,
+"cpc": 1.62,
+"comp": "LOW",
+"luni": [
+12100,
+18100,
+27100,
+33100,
+27100,
+27100,
+22200,
+18100,
+18100,
+14800,
+14800,
+14800
+]
+},
+"transalpina": {
+"vol": 60500,
+"cpc": 0.73,
+"comp": "LOW",
+"luni": [
+27100,
+33100,
+74000,
+165000,
+135000,
+110000,
+49500,
+33100,
+27100,
+27100,
+33100,
+33100
+]
+},
+"salina turda": {
+"vol": 110000,
+"cpc": 0.89,
+"comp": "MEDIUM",
+"luni": [
+60500,
+90500,
+90500,
+165000,
+135000,
+110000,
+110000,
+90500,
+90500,
+74000,
+74000,
+90500
+]
+},
+"turda salt mine": {
+"vol": 6600,
+"cpc": 1.15,
+"comp": "HIGH",
+"luni": [
+3600,
+4400,
+5400,
+8100,
+8100,
+6600,
+6600,
+5400,
+6600,
+6600,
+6600,
+8100
+]
+},
+"praid salt mine": {
+"vol": 320,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+210,
+170,
+210,
+390,
+390,
+390,
+480,
+260,
+320,
+260,
+260,
+210
+]
+},
+"bigar waterfall": {
+"vol": 590,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+320,
+390,
+480,
+590,
+720,
+590,
+720,
+720,
+720,
+390,
+480,
+590
+]
+},
+"scarisoara ice cave": {
+"vol": 260,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+70,
+90,
+140,
+260,
+320,
+260,
+210,
+210,
+260,
+720,
+140,
+110
+]
+},
+"bear sanctuary romania": {
+"vol": 1000,
+"cpc": 3.04,
+"comp": "LOW",
+"luni": [
+1000,
+1300,
+1300,
+1300,
+1300,
+1000,
+1300,
+1000,
+1000,
+880,
+1000,
+880
+]
+},
+"libearty bear sanctuary": {
+"vol": 1900,
+"cpc": 1.89,
+"comp": "LOW",
+"luni": [
+2400,
+1900,
+2400,
+2900,
+2900,
+1900,
+2400,
+1900,
+1600,
+1300,
+1600,
+1600
+]
+},
+"danube delta tour": {
+"vol": 390,
+"cpc": 1.61,
+"comp": "LOW",
+"luni": [
+110,
+140,
+210,
+480,
+590,
+480,
+590,
+480,
+260,
+320,
+320,
+390
+]
+},
+"painted monasteries": {
+"vol": 110,
+"cpc": null,
+"comp": "LOW",
+"luni": [
+70,
+70,
+90,
+140,
+90,
+210,
+170,
+110,
+140,
+110,
+90,
+90
+]
+},
+"merry cemetery": {
+"vol": 2900,
+"cpc": 0.55,
+"comp": "LOW",
+"luni": [
+4400,
+2400,
+2400,
+2900,
+2900,
+2400,
+2900,
+2400,
+2400,
+1900,
+2900,
+1900
+]
+},
+"sapanta": {
+"vol": 3600,
+"cpc": 0.38,
+"comp": "LOW",
+"luni": [
+2400,
+2900,
+3600,
+6600,
+5400,
+3600,
+3600,
+3600,
+2400,
+1900,
+2400,
+2400
+]
+},
+"palace of the parliament": {
+"vol": 60500,
+"cpc": 0.69,
+"comp": "LOW",
+"luni": [
+49500,
+60500,
+60500,
+60500,
+60500,
+60500,
+74000,
+60500,
+60500,
+49500,
+49500,
+60500
+]
+},
+"palace of parliament tour": {
+"vol": 70,
+"cpc": 1.46,
+"comp": "HIGH",
+"luni": [
+30,
+40,
+70,
+70,
+50,
+70,
+90,
+50,
+70,
+70,
+70,
+50
+]
+},
+"palace of parliament tickets": {
+"vol": 1300,
+"cpc": 1.55,
+"comp": "HIGH",
+"luni": [
+720,
+1000,
+1300,
+1300,
+1300,
+1600,
+1900,
+1900,
+1600,
+1300,
+1300,
+1600
+]
+},
+"romanian athenaeum": {
+"vol": 5400,
+"cpc": 1.01,
+"comp": "HIGH",
+"luni": [
+4400,
+5400,
+5400,
+5400,
+5400,
+5400,
+6600,
+5400,
+5400,
+4400,
+3600,
+3600
+]
+},
+"therme bucharest": {
+"vol": 165000,
+"cpc": 0.72,
+"comp": "HIGH",
+"luni": [
+135000,
+165000,
+135000,
+165000,
+135000,
+135000,
+165000,
+135000,
+165000,
+165000,
+201000,
+165000
+]
+},
+"old town bucharest": {
+"vol": 9900,
+"cpc": 0.94,
+"comp": "LOW",
+"luni": [
+6600,
+9900,
+9900,
+9900,
+9900,
+9900,
+12100,
+9900,
+9900,
+8100,
+6600,
+9900
+]
+},
+"bucharest free walking tour": {
+"vol": 1600,
+"cpc": 1.42,
+"comp": "HIGH",
+"luni": [
+1000,
+1600,
+1900,
+1600,
+1600,
+1600,
+2400,
+1600,
+2400,
+1600,
+1300,
+1300
+]
+},
+"bucharest food tour": {
+"vol": 110,
+"cpc": 2.85,
+"comp": "HIGH",
+"luni": [
+70,
+90,
+110,
+90,
+110,
+140,
+140,
+170,
+140,
+140,
+170,
+90
+]
+},
+"bucharest nightlife": {
+"vol": 5400,
+"cpc": 0.5,
+"comp": "LOW",
+"luni": [
+4400,
+4400,
+4400,
+4400,
+4400,
+5400,
+5400,
+5400,
+5400,
+5400,
+6600,
+6600
+]
+},
+"bucharest airport": {
+"vol": 33100,
+"cpc": 1.83,
+"comp": "LOW",
+"luni": [
+22200,
+27100,
+33100,
+33100,
+33100,
+33100,
+33100,
+33100,
+33100,
+40500,
+33100,
+27100
+]
+},
+"bucharest airport transfer": {
+"vol": 320,
+"cpc": 4.57,
+"comp": "MEDIUM",
+"luni": [
+210,
+320,
+260,
+320,
+390,
+480,
+480,
+320,
+390,
+320,
+320,
+320
+]
+},
+"otopeni airport": {
+"vol": 201000,
+"cpc": 1.51,
+"comp": "LOW",
+"luni": [
+201000,
+201000,
+201000,
+201000,
+201000,
+201000,
+201000,
+201000,
+165000,
+165000,
+165000,
+201000
+]
+},
+"bucharest to brasov": {
+"vol": 2900,
+"cpc": 0.94,
+"comp": "MEDIUM",
+"luni": [
+1900,
+2400,
+2900,
+2900,
+2900,
+2900,
+2900,
+2900,
+2900,
+2900,
+3600,
+2900
+]
+},
+"bucharest to brasov train": {
+"vol": 4400,
+"cpc": 0.94,
+"comp": "MEDIUM",
+"luni": [
+2900,
+4400,
+4400,
+4400,
+4400,
+4400,
+4400,
+4400,
+4400,
+4400,
+5400,
+4400
+]
+},
+"bucharest to sibiu": {
+"vol": 480,
+"cpc": 0.58,
+"comp": "LOW",
+"luni": [
+390,
+390,
+480,
+590,
+590,
+590,
+590,
+590,
+590,
+480,
+590,
+480
+]
+},
+"brasov to sibiu": {
+"vol": 480,
+"cpc": 0.78,
+"comp": "LOW",
+"luni": [
+390,
+390,
+480,
+590,
+480,
+480,
+590,
+480,
+480,
+390,
+390,
+390
+]
+},
+"is romania safe": {
+"vol": 5400,
+"cpc": 0.05,
+"comp": "LOW",
+"luni": [
+4400,
+4400,
+4400,
+4400,
+4400,
+4400,
+5400,
+5400,
+6600,
+5400,
+6600,
+5400
+]
+},
+"is bucharest safe": {
+"vol": 2900,
+"cpc": 0.82,
+"comp": "LOW",
+"luni": [
+2400,
+2900,
+2900,
+2400,
+2400,
+2400,
+2400,
+2400,
+2900,
+3600,
+3600,
+2900
+]
+},
+"best time to visit romania": {
+"vol": 720,
+"cpc": 1.3,
+"comp": "LOW",
+"luni": [
+720,
+720,
+720,
+720,
+590,
+590,
+590,
+480,
+590,
+720,
+1000,
+880
+]
+},
+"romania road trip": {
+"vol": 590,
+"cpc": 1.18,
+"comp": "LOW",
+"luni": [
+320,
+480,
+480,
+590,
+590,
+590,
+720,
+590,
+590,
+590,
+590,
+390
+]
+},
+"romania itinerary 7 days": {
+"vol": 50,
+"cpc": 1.36,
+"comp": "MEDIUM",
+"luni": [
+30,
+30,
+40,
+40,
+50,
+50,
+50,
+50,
+50,
+110,
+90,
+50
+]
+},
+"romania itinerary 10 days": {
+"vol": 90,
+"cpc": 3.74,
+"comp": "MEDIUM",
+"luni": [
+50,
+40,
+70,
+110,
+90,
+110,
+90,
+140,
+110,
+90,
+110,
+140
+]
+},
+"romania in winter": {
+"vol": 1600,
+"cpc": 0.67,
+"comp": "LOW",
+"luni": [
+2400,
+1900,
+1900,
+1600,
+1300,
+1000,
+880,
+880,
+880,
+1300,
+1900,
+2400
+]
+},
+"romania ski resorts": {
+"vol": 1600,
+"cpc": 1.15,
+"comp": "LOW",
+"luni": [
+1600,
+1300,
+1000,
+880,
+590,
+590,
+590,
+880,
+1000,
+2900,
+4400,
+3600
+]
+},
+"poiana brasov ski": {
+"vol": 2400,
+"cpc": 0.96,
+"comp": "MEDIUM",
+"luni": [
+2400,
+1300,
+880,
+720,
+590,
+480,
+590,
+880,
+1900,
+5400,
+9900,
+6600
+]
+},
+"romania travel": {
+"vol": 3600,
+"cpc": 3.22,
+"comp": "MEDIUM",
+"luni": [
+2900,
+2900,
+2900,
+2900,
+4400,
+4400,
+4400,
+2900,
+3600,
+3600,
+3600,
+2900
+]
+},
+"travel to romania": {
+"vol": 3600,
+"cpc": 3.22,
+"comp": "MEDIUM",
+"luni": [
+2900,
+2900,
+2900,
+2900,
+4400,
+4400,
+4400,
+2900,
+3600,
+3600,
+3600,
+2900
+]
+},
+"visit romania": {
+"vol": 1600,
+"cpc": 2.14,
+"comp": "HIGH",
+"luni": [
+1300,
+1300,
+1300,
+1600,
+1600,
+1600,
+1600,
+1600,
+1600,
+1600,
+1900,
+1600
+]
+},
+"romania tourism": {
+"vol": 2400,
+"cpc": 1.43,
+"comp": "HIGH",
+"luni": [
+1600,
+1600,
+1600,
+1600,
+5400,
+8100,
+2400,
+1600,
+1600,
+1600,
+1900,
+1900
+]
+},
+"dracula tour": {
+"vol": 390,
+"cpc": 1.5,
+"comp": "MEDIUM",
+"luni": [
+320,
+320,
+320,
+320,
+320,
+320,
+260,
+390,
+390,
+590,
+590,
+390
+]
+},
+"dracula tour romania": {
+"vol": 210,
+"cpc": 2.69,
+"comp": "HIGH",
+"luni": [
+140,
+170,
+170,
+170,
+170,
+170,
+170,
+170,
+210,
+170,
+260,
+320
+]
+},
+"bucharest day trips": {
+"vol": 720,
+"cpc": 1.67,
+"comp": "HIGH",
+"luni": [
+480,
+590,
+590,
+590,
+720,
+590,
+720,
+720,
+880,
+880,
+880,
+590
+]
+},
+"bucharest to bran castle": {
+"vol": 1600,
+"cpc": 1.46,
+"comp": "MEDIUM",
+"luni": [
+1000,
+1600,
+1600,
+1600,
+1600,
+1300,
+1900,
+1600,
+1900,
+1900,
+2400,
+1900
+]
+},
+"bran castle from bucharest": {
+"vol": 1600,
+"cpc": 1.46,
+"comp": "MEDIUM",
+"luni": [
+1000,
+1600,
+1600,
+1600,
+1600,
+1300,
+1900,
+1600,
+1900,
+1900,
+2400,
+1900
+]
+},
+"romania car rental": {
+"vol": 3600,
+"cpc": 3.12,
+"comp": "HIGH",
+"luni": [
+1900,
+2400,
+2900,
+4400,
+5400,
+4400,
+4400,
+4400,
+4400,
+3600,
+3600,
+2900
+]
+},
+"car rental bucharest": {
+"vol": 12100,
+"cpc": 3.89,
+"comp": "HIGH",
+"luni": [
+8100,
+9900,
+9900,
+14800,
+14800,
+12100,
+12100,
+12100,
+12100,
+9900,
+9900,
+12100
+]
+},
+"bucharest rent a car": {
+"vol": 12100,
+"cpc": 3.89,
+"comp": "HIGH",
+"luni": [
+8100,
+9900,
+9900,
+14800,
+14800,
+12100,
+12100,
+12100,
+12100,
+9900,
+9900,
+12100
+]
+},
+"romania esim": {
+"vol": 390,
+"cpc": 3.68,
+"comp": "HIGH",
+"luni": [
+260,
+320,
+390,
+480,
+480,
+390,
+480,
+390,
+480,
+320,
+390,
+480
+]
+},
+"romania currency": {
+"vol": 165000,
+"cpc": 1.19,
+"comp": "LOW",
+"luni": [
+135000,
+135000,
+135000,
+165000,
+165000,
+165000,
+165000,
+165000,
+135000,
+135000,
+165000,
+135000
+]
+},
+"romanian food": {
+"vol": 40500,
+"cpc": 0.34,
+"comp": "LOW",
+"luni": [
+49500,
+49500,
+40500,
+33100,
+33100,
+40500,
+40500,
+40500,
+40500,
+40500,
+40500,
+40500
+]
+},
+"romanian christmas market": {
+"vol": 210,
+"cpc": 0.62,
+"comp": "LOW",
+"luni": [
+590,
+260,
+210,
+140,
+90,
+90,
+90,
+70,
+30,
+50,
+90,
+880
+]
+},
+"sibiu christmas market": {
+"vol": 720,
+"cpc": 2.09,
+"comp": "LOW",
+"luni": [
+2400,
+1000,
+720,
+590,
+390,
+260,
+260,
+140,
+140,
+170,
+260,
+2400
+]
+},
+"brasov christmas market": {
+"vol": 590,
+"cpc": 1.52,
+"comp": "LOW",
+"luni": [
+1600,
+880,
+590,
+480,
+260,
+170,
+140,
+170,
+110,
+140,
+260,
+1900
+]
+},
+"bucharest christmas market": {
+"vol": 5400,
+"cpc": 1.06,
+"comp": "LOW",
+"luni": [
+18100,
+5400,
+4400,
+2900,
+1600,
+1000,
+880,
+480,
+590,
+590,
+1300,
+22200
+]
+},
+"romania hiking": {
+"vol": 1600,
+"cpc": 1.86,
+"comp": "MEDIUM",
+"luni": [
+1000,
+1300,
+1300,
+1600,
+1600,
+1600,
+1900,
+1600,
+1600,
+1600,
+1600,
+1300
+]
+},
+"carpathian mountains": {
+"vol": 74000,
+"cpc": 1.16,
+"comp": "LOW",
+"luni": [
+165000,
+74000,
+90500,
+60500,
+49500,
+49500,
+60500,
+60500,
+60500,
+60500,
+60500,
+60500
+]
+},
+"black church brasov": {
+"vol": 4400,
+"cpc": 1.28,
+"comp": "HIGH",
+"luni": [
+2900,
+4400,
+4400,
+4400,
+5400,
+4400,
+4400,
+3600,
+3600,
+3600,
+2900,
+3600
+]
+},
+"rasnov fortress": {
+"vol": 9900,
+"cpc": 1.22,
+"comp": "LOW",
+"luni": [
+5400,
+9900,
+12100,
+18100,
+14800,
+12100,
+12100,
+9900,
+8100,
+5400,
+5400,
+6600
+]
+},
+"sighisoara citadel": {
+"vol": 4400,
+"cpc": 0.02,
+"comp": "LOW",
+"luni": [
+2400,
+4400,
+5400,
+8100,
+6600,
+4400,
+5400,
+3600,
+2900,
+2400,
+2400,
+2400
+]
+},
+"hotels bucharest old town": {
+"vol": 880,
+"cpc": 2.06,
+"comp": "HIGH",
+"luni": [
+480,
+590,
+720,
+880,
+480,
+720,
+880,
+1000,
+1000,
+1300,
+1600,
+1000
+]
+},
+"bucharest apartments": {
+"vol": 390,
+"cpc": 1.36,
+"comp": "MEDIUM",
+"luni": [
+390,
+390,
+390,
+390,
+390,
+390,
+390,
+390,
+480,
+480,
+480,
+390
+]
+},
+"airbnb bucharest": {
+"vol": 2900,
+"cpc": 0.78,
+"comp": "MEDIUM",
+"luni": [
+2400,
+2900,
+2900,
+2900,
+2900,
+2900,
+3600,
+2900,
+3600,
+3600,
+4400,
+3600
+]
+},
+"cheap flights to bucharest": {
+"vol": 1900,
+"cpc": 0.82,
+"comp": "HIGH",
+"luni": [
+1600,
+1900,
+1900,
+1900,
+1900,
+1900,
+1900,
+1900,
+2400,
+2400,
+2400,
+1600
+]
+},
+"flights to bucharest": {
+"vol": 22200,
+"cpc": 0.64,
+"comp": "MEDIUM",
+"luni": [
+18100,
+22200,
+22200,
+22200,
+22200,
+18100,
+22200,
+18100,
+22200,
+27100,
+27100,
+22200
+]
+},
+"flights to romania": {
+"vol": 12100,
+"cpc": 0.55,
+"comp": "MEDIUM",
+"luni": [
+9900,
+9900,
+9900,
+9900,
+12100,
+12100,
+12100,
+12100,
+12100,
+12100,
+12100,
+12100
+]
+},
+"wizz air bucharest": {
+"vol": 390,
+"cpc": 0.73,
+"comp": "LOW",
+"luni": [
+260,
+320,
+390,
+390,
+390,
+390,
+320,
+320,
+320,
+390,
+390,
+320
+]
+},
+"romania visa": {
+"vol": 5400,
+"cpc": 1.58,
+"comp": "LOW",
+"luni": [
+4400,
+4400,
+5400,
+5400,
+5400,
+5400,
+5400,
+5400,
+5400,
+4400,
+5400,
+4400
+]
+},
+"romania beaches": {
+"vol": 4400,
+"cpc": 1.45,
+"comp": "LOW",
+"luni": [
+2900,
+2900,
+3600,
+5400,
+6600,
+6600,
+5400,
+5400,
+4400,
+4400,
+4400,
+3600
+]
+},
+"vama veche": {
+"vol": 27100,
+"cpc": 0.63,
+"comp": "LOW",
+"luni": [
+8100,
+9900,
+22200,
+90500,
+74000,
+49500,
+33100,
+27100,
+14800,
+9900,
+12100,
+9900
+]
+},
+"cluj things to do": {
+"vol": 390,
+"cpc": 0.69,
+"comp": "HIGH",
+"luni": [
+320,
+390,
+390,
+480,
+390,
+320,
+480,
+390,
+480,
+390,
+320,
+320
+]
+},
+"untold festival": {
+"vol": 18100,
+"cpc": 0.38,
+"comp": "LOW",
+"luni": [
+12100,
+6600,
+8100,
+60500,
+33100,
+14800,
+12100,
+12100,
+12100,
+14800,
+9900,
+8100
+]
+},
+"electric castle": {
+"vol": 33100,
+"cpc": 0.08,
+"comp": "LOW",
+"luni": [
+40500,
+9900,
+5400,
+12100,
+165000,
+49500,
+33100,
+33100,
+40500,
+14800,
+14800,
+12100
+]
+},
+"romania weather": {
+"vol": 27100,
+"cpc": 0.34,
+"comp": "LOW",
+"luni": [
+22200,
+18100,
+18100,
+22200,
+33100,
+33100,
+27100,
+22200,
+22200,
+27100,
+40500,
+27100
+]
+},
+"bucharest weather": {
+"vol": 301000,
+"cpc": 0.13,
+"comp": "LOW",
+"luni": [
+368000,
+301000,
+246000,
+246000,
+301000,
+368000,
+368000,
+301000,
+301000,
+368000,
+368000,
+246000
+]
+}
+}

@@ -1,0 +1,137 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"local_pack",
+"compare_sites",
+"images"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://ce-sa-vizitezi.ro",
+"titlu": "Budapesta City Break de neuitat: Atracții turistice și sfaturi Utile"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://triply.ro",
+"titlu": "5 locuri mai puțin cunoscute din Budapesta"
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "www.google.com",
+"titlu": "Parlamentul Ungar"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "www.google.com",
+"titlu": "Podul cu lanțuri din Budapesta"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "www.google.com",
+"titlu": "Bazilica Sfântul Ștefan din Budapesta"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "www.google.com",
+"titlu": "Castelul Buda"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "google.com",
+"titlu": "Clădirea Parlamentului Ungar"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "google.com",
+"titlu": "Podul cu Lanțuri"
+},
+{
+"tip": "local_pack",
+"rank": 7,
+"site": "google.com",
+"titlu": "Bazilica Sfântul Ștefan"
+},
+{
+"tip": "local_pack",
+"rank": 8,
+"site": "google.com",
+"titlu": "Castelul Buda"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://de.pinterest.com",
+"titlu": "17 BEST Things to Do in Budapest in 2026 (+What to Skip)"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.tripadvisor.com.tr",
+"titlu": "Budapeşte'da gezilecek EN İYİ 10 yer (2026)"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://catalinagal.ro",
+"titlu": "City Break Budapest: 10 Must Do Activities and Sights and objectives"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://conbilletedevuelta.com",
+"titlu": "https://conbilletedevuelta.com/20-cosas-que-ver-en..."
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://triply.ro",
+"titlu": "Ce poți vizita la Budapesta dacă ai la dispoziție doar 48 de ore - Triply"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.hellotravel.com",
+"titlu": "Budapest"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.infotour.ro",
+"titlu": "Obiective si atractii turistice din Budapesta, Ungaria - Pagina 2"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "http://prietenulvacantelor.ro",
+"titlu": "Budapesta - Prietenul Vacanțelor — Blog de călătorii Inter-Tour"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+}
+]
+}
