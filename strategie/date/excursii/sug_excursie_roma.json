@@ -1,0 +1,20 @@
+{
+"excursie la roma din timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"excursie roma din tg mures": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"excursie roma din cluj": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}
