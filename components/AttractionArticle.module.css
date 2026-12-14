@@ -537,6 +537,8 @@
   .prose table { font-size: .8rem; }
   .prose :where(th, td) { padding: .45rem .5rem; }
 }
-.heroFlights { margin-inline-start: .5rem; background: linear-gradient(135deg, #ffd814 0%, #ffb81c 55%, #ffa41c 100%); color: #0f1111; box-shadow: 0 2px 6px rgba(255, 164, 28, 0.35); }
+.heroFlights { margin-inline-end: .5rem; background: linear-gradient(135deg, #ffd814 0%, #ffb81c 55%, #ffa41c 100%); color: #0f1111; box-shadow: 0 2px 6px rgba(255, 164, 28, 0.35); }
 .heroFlights:hover { background: linear-gradient(135deg, #ffd814 0%, #ffb81c 55%, #ffa41c 100%); box-shadow: 0 4px 12px rgba(255, 164, 28, 0.45); }
 .prose :global(.tl-flights) { scroll-margin-top: 1rem; }
+.byline { font-weight: 700; color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: .2em; }
+.byline:hover { text-decoration-color: currentColor; }

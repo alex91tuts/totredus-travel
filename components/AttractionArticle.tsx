@@ -1,3 +1,4 @@
+import { authorName } from '@/lib/author'
 import LazyWidgets from './LazyWidgets'
 import PhotoContribution from './PhotoContribution'
 import OutboundEvents from './OutboundEvents'
@@ -9,7 +10,7 @@ import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowDown, ArrowRight, BookOpen, ChevronDown, MapPin, Plane } from 'lucide-react'
+import { ArrowRight, BookOpen, ChevronDown, MapPin, Plane } from 'lucide-react'
 import AuthorBox from '@/components/AuthorBox'
 import Breadcrumb from '@/components/Breadcrumb'
 import { getCategoryName } from '@/lib/categoryMap'
@@ -65,6 +66,7 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
   const { frontmatter, tableOfContents, attractionContacts } = post
   const t = getTranslations(locale)
   const ro = locale === 'ro'
+  const author = authorName(frontmatter.author)
   const prefix = ro ? '' : '/en'
   const country = getPlace(frontmatter.tara || frontmatter.country)
   const city = getPlace(ro
@@ -93,7 +95,6 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
   const headline = hasSubtitle ? frontmatter.title.slice(0, split) : frontmatter.title
   const subtitle = hasSubtitle ? frontmatter.title.slice(split + 2) : ''
   const contentsLabel = ro ? 'Cuprins' : 'Contents'
-  const firstSection = guide ? 'ghid' : attractionContacts ? 'informatii-vizita' : tableOfContents[0]?.id
   const hasSidebar = Boolean(attractionContacts || tableOfContents.length)
 
   const contentsLinks = tableOfContents.length > 0 && (
@@ -129,9 +130,9 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
             </h1>
             {frontmatter.excerpt && <p className={styles.deck}>{frontmatter.excerpt}</p>}
 
-            {(frontmatter.author || date || showUpdate || pricesChecked) && (
+            {(author || date || showUpdate || pricesChecked) && (
               <div className={styles.meta}>
-                {frontmatter.author && <span>{frontmatter.author}</span>}
+                {author && <a className={styles.byline} href={ro ? '/about' : '/en/about'} rel="author">{author}</a>}
                 {showUpdate ? (
                   <time dateTime={updated.iso}>{ro ? 'Actualizat la' : 'Updated'} {updated.label}</time>
                 ) : date && <time dateTime={date.iso}>{date.label}</time>}
@@ -143,12 +144,6 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
               </div>
             )}
 
-            {firstSection && (
-              <a className={styles.heroAction} href={`#${firstSection}`}>
-                {guide ? (ro ? 'Citește ghidul' : 'Read guide') : (ro ? 'Planifică vizita' : 'Plan your visit')}
-                <ArrowDown size={16} aria-hidden="true" />
-              </a>
-            )}
             {post.htmlContent.includes('id="zboruri"') && (
               <a className={`${styles.heroAction} ${styles.heroFlights}`} href="#zboruri">
                 <Plane size={16} aria-hidden="true" />
@@ -218,7 +213,7 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
                 {Array.from(new Set(frontmatter.tags)).map(tag => <li key={tag}>{tag}</li>)}
               </ul>
             )}
-            {frontmatter.author && <AuthorBox author={frontmatter.author} locale={locale} />}
+            <AuthorBox author={author} locale={locale} />
           </div>
         </div>
 

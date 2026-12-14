@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { faqFromMarkdown } from './commercial-includes'
 import type { Post } from './posts'
 import { getTranslations, type Locale } from './translations'
+import { AUTHOR_YOUTUBE, authorName, isMainAuthor } from './author'
 import { absoluteUrl, localizedPath, SITE_NAME, type LocalizedPaths } from './localizedPaths'
 
 export function languageAlternates(paths: LocalizedPaths) {
@@ -70,7 +71,7 @@ function articleDetails(post: Post, locale: Locale, slug: string) {
     title: frontmatter.title,
     description: pickDescription(frontmatter.description, frontmatter.excerpt, frontmatter.descriere),
     image: absoluteUrl(frontmatter.featuredImage || '/images/posts/default.jpg'),
-    author: frontmatter.author || SITE_NAME,
+    author: authorName(frontmatter.author),
     publishedTime,
     modifiedTime: parseContentDate(frontmatter['date-modified'])?.toISOString() || publishedTime,
     keywords: frontmatter.tags?.join(', ') || frontmatter.keyword || '',
@@ -134,7 +135,9 @@ export function postStructuredData(post: Post, locale: Locale, slug: string) {
     image,
     datePublished: publishedTime,
     dateModified: modifiedTime,
-    author: { '@type': 'Person', name: author },
+    author: isMainAuthor(author)
+      ? { '@type': 'Organization', name: author, url: absoluteUrl(locale === 'ro' ? '/about' : '/en/about'), sameAs: [AUTHOR_YOUTUBE] }
+      : { '@type': 'Person', name: author },
     publisher: {
       '@type': 'Organization',
       name: SITE_NAME,

@@ -5,6 +5,7 @@ import AboutHero from '@/components/AboutHero'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getTranslations, type Locale, locales } from '@/lib/translations'
+import { AUTHOR_YOUTUBE } from '@/lib/author'
 import {
   CheckCircle2,
   Globe2,
@@ -210,6 +211,9 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                 <p className="text-xl text-muted-foreground leading-relaxed border-l-4 border-primary/20 pl-6">
                   {t.about.team.content}
                 </p>
+                <a href={AUTHOR_YOUTUBE} target="_blank" rel="noopener me" className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-semibold text-primary-foreground">
+                  {locale === 'ro' ? 'Canalul nostru de YouTube' : 'Our YouTube channel'}
+                </a>
               </div>
 
               <div className="grid gap-6 sm:grid-cols-2">

@@ -3,6 +3,7 @@ import Footer from '@/components/Footer'
 import AboutHero from '@/components/AboutHero'
 import Link from 'next/link'
 import Image from 'next/image'
+import { AUTHOR_YOUTUBE } from '@/lib/author'
 import { getTranslations, type Locale } from '@/lib/translations'
 import {
     CheckCircle2,
@@ -221,6 +222,9 @@ export default function AboutPage() {
                                 <p className="text-xl text-muted-foreground leading-relaxed border-l-4 border-primary/20 pl-6">
                                     {t.about.team.content}
                                 </p>
+                                <a href={AUTHOR_YOUTUBE} target="_blank" rel="noopener me" className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-semibold text-primary-foreground">
+                                  Canalul nostru de YouTube
+                                </a>
                             </div>
 
                             <div className="grid gap-6 sm:grid-cols-2">

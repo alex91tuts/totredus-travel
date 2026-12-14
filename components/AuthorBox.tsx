@@ -1,5 +1,6 @@
 import { type Locale, getTranslations } from '@/lib/translations'
 import { User, MapPin } from 'lucide-react'
+import { AUTHOR_NAME, AUTHOR_YOUTUBE, isMainAuthor } from '@/lib/author'
 
 interface AuthorBoxProps {
   author: string
@@ -12,6 +13,16 @@ export default function AuthorBox({ author, locale }: AuthorBoxProps) {
   // Helper to get author details based on the name
   // In a real app, this might come from a CMS or a separate config
   const getAuthorDetails = (name: string) => {
+    if (isMainAuthor(name)) {
+      return {
+        name: AUTHOR_NAME,
+        role: locale === 'ro' ? 'Damian și Simina' : 'Damian and Simina',
+        bio: locale === 'ro'
+          ? 'Suntem Damian și Simina. Scriem ghidurile de pe TopLocuri și filmăm călătoriile noastre pe canalul de YouTube Fabrica de amintiri.'
+          : 'We are Damian and Simina. We write the guides on TopLocuri and film our trips for the Fabrica de amintiri YouTube channel.',
+        youtube: AUTHOR_YOUTUBE,
+      }
+    }
     // Try to match with team members from translations
     const teamMembers = t.about.team?.members ?? []
     const member = teamMembers.find(m => m.name.toLowerCase().includes(name.toLowerCase()) || name.toLowerCase().includes(m.name.toLowerCase()))
@@ -57,6 +68,16 @@ export default function AuthorBox({ author, locale }: AuthorBoxProps) {
           <p className="text-muted-foreground leading-relaxed">
             {details.bio}
           </p>
+          {'youtube' in details && details.youtube && (
+            <p className="mt-3 flex flex-wrap justify-center sm:justify-start gap-x-4 gap-y-1 text-sm font-semibold">
+              <a className="text-primary underline underline-offset-4" href={details.youtube} target="_blank" rel="noopener me">
+                {locale === 'ro' ? 'Canalul de YouTube' : 'YouTube channel'}
+              </a>
+              <a className="text-primary underline underline-offset-4" href={locale === 'ro' ? '/about' : '/en/about'}>
+                {locale === 'ro' ? 'Despre noi' : 'About us'}
+              </a>
+            </p>
+          )}
         </div>
       </div>
     </div>
