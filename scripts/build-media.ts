@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import sharp from 'sharp'
-import { getAllPosts } from '../lib/posts'
+import { getAllPosts, isAttraction } from '../lib/posts'
 import { mediaPath } from '../lib/media'
 import { getTravelPhotos } from '../lib/travelPhotos'
 
@@ -16,7 +16,11 @@ async function buildMedia() {
         for (const photo of getTravelPhotos(post)) sources.add(decodeURIComponent(photo.src))
       }
       if (f.featuredImage.startsWith('/')) sources.add(f.featuredImage)
-      return [f.slug, f.title, (locale === 'ro' ? f.oras : f.city) || f.oras || f.city || '', f.tara || f.country || '']
+      // [slug, title, city, country, excerpt, thumbnail, kind]; the first four stay in place for the export checks.
+      const excerpt = (f.excerpt || '').replace(/\s+/g, ' ').trim()
+      return [f.slug, f.title, (locale === 'ro' ? f.oras : f.city) || f.oras || f.city || '', f.tara || f.country || '',
+        excerpt.length > 160 ? excerpt.slice(0, 157).replace(/\s+\S*$/, '') + '…' : excerpt,
+        f.featuredImage ? mediaPath(f.featuredImage, 480) : '', isAttraction(f) ? 'a' : 'g']
     })
     fs.writeFileSync(path.join(dir, locale + '.json'), JSON.stringify(index))
   }

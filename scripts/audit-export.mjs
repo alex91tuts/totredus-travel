@@ -51,7 +51,7 @@ for(const url of urls) {
   }
   for(const [,href] of html.matchAll(/<a\b[^>]*?href="(\/[^"]*)"/g)){
     const target=route(href)
-    if(!urls.includes(target) && !files.has(target)) issue('Missing internal link',url+' → '+target)
+    if(!urls.includes(target) && !files.has(target) && !files.has(target+".html")) issue('Missing internal link',url+' → '+target)
   }
   for(const [,src] of html.matchAll(/<img\b[^>]*?src="(\/[^"]+)"/g)){
     if(!files.has(route(src))) issue('Missing image',url+' → '+src)

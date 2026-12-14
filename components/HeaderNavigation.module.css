@@ -63,6 +63,11 @@
     box-shadow: 0 -4px 24px #10231f16;
   }
 
+  .bar[data-hidden] {
+    transform: translateY(calc(100% + .5rem));
+    box-shadow: none;
+  }
+
   .tab {
     position: relative;
     display: flex;
@@ -312,6 +317,11 @@ button.menuRow:active,
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .bar {
+    transition: transform 320ms cubic-bezier(.32, .72, 0, 1), box-shadow 320ms ease;
+    will-change: transform;
+  }
+
   .tabIcon {
     transition: transform 110ms ease-out;
   }

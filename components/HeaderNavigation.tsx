@@ -60,6 +60,7 @@ export default function HeaderNavigation({ locale, children }: { locale: Locale;
   const pathname = usePathname()
   const { list, toggle } = useSaved()
   const [panel, setPanel] = useState<Panel | null>(null)
+  const [barHidden, setBarHidden] = useState(false)
   const dialog = useRef<HTMLDialogElement>(null)
   const id = useId()
   const ro = locale === 'ro'
@@ -91,7 +92,30 @@ export default function HeaderNavigation({ locale, children }: { locale: Locale;
 
   useEffect(() => {
     dialog.current?.close()
+    setBarHidden(false)
   }, [pathname])
+
+  // Hide the bottom bar while reading downwards, bring it back on any upward scroll.
+  useEffect(() => {
+    let last = window.scrollY
+    let frame = 0
+    const update = () => {
+      frame = 0
+      const y = window.scrollY
+      const delta = y - last
+      const atBottom = window.innerHeight + y >= document.documentElement.scrollHeight - 8
+      if (y < 64 || atBottom) setBarHidden(false)
+      else if (delta > 6) setBarHidden(true)
+      else if (delta < -6) setBarHidden(false)
+      if (Math.abs(delta) > 6 || y < 64) last = y
+    }
+    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update) }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      if (frame) cancelAnimationFrame(frame)
+    }
+  }, [])
 
   useEffect(() => {
     const breakpoint = window.matchMedia(mobileWidth)
@@ -146,7 +170,8 @@ export default function HeaderNavigation({ locale, children }: { locale: Locale;
         </nav>
       </header>
 
-      <nav className={s.bar} aria-label={ro ? 'Navigare rapidă' : 'Quick navigation'}>
+      <nav className={s.bar} data-hidden={barHidden && !panel ? '' : undefined}
+        onFocusCapture={() => setBarHidden(false)} aria-label={ro ? 'Navigare rapidă' : 'Quick navigation'}>
         <Link className={s.tab} href={home} prefetch={false} aria-current={currentPath === home ? 'page' : undefined}>
           <span className={s.tabIcon}><House size={20} aria-hidden="true"/></span>{nav.home}
         </Link>
