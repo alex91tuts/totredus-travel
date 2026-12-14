@@ -148,27 +148,27 @@ export default function HeaderNavigation({ locale, children }: { locale: Locale;
 
       <nav className={s.bar} aria-label={ro ? 'Navigare rapidă' : 'Quick navigation'}>
         <Link className={s.tab} href={home} prefetch={false} aria-current={currentPath === home ? 'page' : undefined}>
-          <span className={s.tabIcon}><House size={22} aria-hidden="true"/></span>{nav.home}
+          <span className={s.tabIcon}><House size={20} aria-hidden="true"/></span>{nav.home}
         </Link>
         <Link className={s.tab} href={destinations} prefetch={false} aria-current={currentPath === destinations ? 'page' : undefined}>
-          <span className={s.tabIcon}><Compass size={22} aria-hidden="true"/></span>{nav.destinations}
+          <span className={s.tabIcon}><Compass size={20} aria-hidden="true"/></span>{nav.destinations}
         </Link>
         <button type="button" className={`${s.tab} ${s.searchTab}`} aria-haspopup="dialog" aria-controls={id}
           aria-expanded={panel?.name === 'search'} onClick={event => openPanel(event, 'search', true)}>
-          <span className={s.tabIcon}><span className={s.searchButton}><Search size={23} strokeWidth={2.2} aria-hidden="true"/></span></span>
+          <span className={s.tabIcon}><span className={s.searchButton}><Search size={20} strokeWidth={2.2} aria-hidden="true"/></span></span>
           {searchLabel}
         </button>
         <button type="button" className={s.tab} aria-haspopup="dialog" aria-controls={id}
           aria-label={list.length ? `${savedLabel}, ${list.length}` : undefined}
           aria-expanded={panel?.mobile === true && panel.name === 'saved'} onClick={event => openPanel(event, 'saved', true)}>
           <span className={s.tabIcon}>
-            <Heart size={22} aria-hidden="true"/>
+            <Heart size={20} aria-hidden="true"/>
             {list.length > 0 && <span className={s.badge} aria-hidden="true">{list.length > 99 ? '99+' : list.length}</span>}
           </span>{savedLabel}
         </button>
         <button type="button" className={s.tab} aria-haspopup="dialog" aria-controls={id}
           aria-expanded={panel?.name === 'menu'} onClick={event => openPanel(event, 'menu', true)}>
-          <span className={s.tabIcon}><Menu size={22} aria-hidden="true"/></span>{menuLabel}
+          <span className={s.tabIcon}><Menu size={20} aria-hidden="true"/></span>{menuLabel}
         </button>
       </nav>
 
