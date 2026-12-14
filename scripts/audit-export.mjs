@@ -57,6 +57,17 @@ for(const url of urls) {
     if(!files.has(route(src))) issue('Missing image',url+' → '+src)
   }
 }
+// Translation pairs must lead back to the source even with different slugs.
+for (const [url,html] of pages) {
+  for (const [,language,href] of html.matchAll(/<link rel="alternate" hrefLang="(ro|en)" href="([^"]+)"/gi)) {
+    const target = route(href)
+    const targetLang = target === '/en' || target.startsWith('/en/') ? 'en' : 'ro'
+    if (targetLang !== language) issue('Wrong hreflang locale', url + ' → ' + target)
+    if (url === target || !pages.has(target)) continue
+    const links = pages.get(target).matchAll(/<link rel="alternate" hrefLang="(?:ro|en)" href="([^"]+)"/gi)
+    if (!Array.from(links).some(([,back]) => route(back) === url)) issue('Missing return hreflang', url + ' → ' + target)
+  }
+}
 for(const locale of ['ro','en']) {
   for(const [slug] of JSON.parse(read('media/'+locale+'.json'))) {
     if(!pages.has((locale==='ro'?'/':'/en/')+slug))issue('Unpublished article',slug)

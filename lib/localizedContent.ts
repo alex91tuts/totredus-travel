@@ -80,16 +80,32 @@ export function resolveLocalizedContent(locale: Locale, routeParam: string) {
   }
 }
 
-export function getPostPaths(slug: string): LocalizedPaths {
-  const paths: LocalizedPaths = {}
+// English translations may use their own slug. Keep older, same-slug pairs working.
+let postPaths: Map<string, LocalizedPaths> | undefined
 
-  for (const locale of ['ro', 'en'] as const) {
-    if (postSlugsFor(locale).has(slug) && !locationsFor(locale).has(slug)) {
-      paths[locale] = localizedPath(locale, slug)
-    }
+function indexPostPaths() {
+  const index = new Map<string, LocalizedPaths>()
+  for (const slug of getPostPageSlugs('ro')) {
+    index.set(slug, { ro: localizedPath('ro', slug) })
   }
+  for (const { frontmatter } of getAllPosts('en')) {
+    const { slug, romanianSlug } = frontmatter
+    if (!postSlugsFor('en').has(slug) || locationsFor('en').has(slug)) continue
+    const paths = index.get(romanianSlug ?? slug)
+    if (romanianSlug && !paths?.ro) throw new Error('Missing Romanian original for ' + slug)
+    if (paths?.en || (romanianSlug && romanianSlug !== slug && index.has(slug))) {
+      throw new Error('Ambiguous article translation for ' + slug)
+    }
+    const pair = { ...paths, en: localizedPath('en', slug) }
+    index.set(slug, pair)
+    if (romanianSlug) index.set(romanianSlug, pair)
+  }
+  return index
+}
 
-  return paths
+export function getPostPaths(slug: string): LocalizedPaths {
+  postPaths ??= indexPostPaths()
+  return postPaths.get(slug) ?? {}
 }
 
 function romanianLocationFor(englishLocation: LocationPage): LocationPage | undefined {
