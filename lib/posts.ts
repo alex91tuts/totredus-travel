@@ -651,7 +651,7 @@ export function getAllPostSlugs(locale: Locale): string[] {
     })
 }
 
-export function getRelatedPostsByCity(city: string, currentSlug: string, locale: Locale, limit: number = 7): Post[] {
+export function getRelatedPostsByCity(city: string, currentSlug: string, locale: Locale, limit: number = 7, country?: string): Post[] {
   if (!city) return []
 
   const allPosts = getAllPosts(locale)
@@ -665,6 +665,28 @@ export function getRelatedPostsByCity(city: string, currentSlug: string, locale:
         post.frontmatter.slug !== currentSlug
     })
     .slice(0, limit)
+
+  // Puține articole în același oraș (ex. Roma): completăm caruselul cu alte articole din aceeași țară, care au poză.
+  if (country && relatedPosts.length < 8) {
+    const taken = new Set([currentSlug, ...relatedPosts.map(post => post.frontmatter.slug)])
+    const sameCountry = allPosts.filter(post => {
+      const postCountry = post.frontmatter.tara || post.frontmatter.country
+      return typeof postCountry === 'string' && postCountry.toLowerCase() === country.toLowerCase() &&
+        !taken.has(post.frontmatter.slug) && post.frontmatter.featuredImage
+    })
+    relatedPosts.push(...sameCountry.slice(0, limit - relatedPosts.length))
+
+    // Tot puține: alte destinații din străinătate pentru articolele din străinătate, altfel din România.
+    if (relatedPosts.length < 8) {
+      const isForeign = (value: unknown) => typeof value === 'string' && value.trim() !== '' && !/^rom[aâ]nia$/i.test(value.trim())
+      const foreign = isForeign(country)
+      for (const post of relatedPosts) taken.add(post.frontmatter.slug)
+      const nearby = allPosts.filter(post =>
+        !taken.has(post.frontmatter.slug) && post.frontmatter.featuredImage &&
+        isForeign(post.frontmatter.tara || post.frontmatter.country) === foreign)
+      relatedPosts.push(...nearby.slice(0, 8 - relatedPosts.length))
+    }
+  }
 
   return relatedPosts
 }

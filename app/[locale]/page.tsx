@@ -108,7 +108,7 @@ export default async function CombinedPage({ params }: PageProps) {
   if (!post) notFound()
 
   const city = post.frontmatter.oras || post.frontmatter.city
-  const relatedPosts = city ? getRelatedPostsByCity(city, post.frontmatter.slug, postLocale) : []
+  const relatedPosts = city ? getRelatedPostsByCity(city, post.frontmatter.slug, postLocale, 12, post.frontmatter.tara || post.frontmatter.country) : []
   const jsonLd = postStructuredData(post, postLocale, slug)
 
   return (

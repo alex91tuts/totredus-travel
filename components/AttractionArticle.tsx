@@ -1,5 +1,6 @@
 import { authorName } from '@/lib/author'
 import LazyWidgets from './LazyWidgets'
+import RelatedRail from './RelatedRail'
 import PhotoContribution from './PhotoContribution'
 import OutboundEvents from './OutboundEvents'
 import TravelGallery from './TravelGallery'
@@ -225,23 +226,23 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
                 <Link href={cityHref}>{city.name}<ArrowRight size={17} aria-hidden="true" /></Link>
               )}
             </div>
-            <ul className={styles.relatedGrid}>
-              {relatedPosts.slice(0, 3).map(({ frontmatter: item }) => {
+            <RelatedRail labels={ro ? { prev: 'Înapoi', next: 'Mai multe' } : { prev: 'Previous', next: 'More' }}>
+              {relatedPosts.slice(0, 12).map(({ frontmatter: item }) => {
                 const image = getImage(item.featuredImage)
+                const place = [item.oras || item.city, item.tara || item.country].filter(Boolean).map(v => String(v).toLowerCase().replace(/(^|[\s-])\p{L}/gu, m => m.toUpperCase()))[0]
                 return (
                   <li key={item.slug}>
                     <Link href={`${prefix}/${item.slug}`} className={styles.relatedCard}>
-                      {image && (
-                        <div className={styles.relatedPhoto}>
-                          <Image src={mediaPath(image, 480)} alt="" fill sizes="(max-width: 639px) 100vw, (max-width: 959px) 50vw, 400px" />
-                        </div>
-                      )}
-                      <span>{item.title}<ArrowRight size={18} aria-hidden="true" /></span>
+                      <div className={styles.relatedPhoto}>
+                        {image && <Image src={mediaPath(image, 480)} alt="" fill sizes="13rem" />}
+                      </div>
+                      <span className={styles.relatedTitle}>{item.title}</span>
+                      {place && <span className={styles.relatedPlace}><MapPin size={12} aria-hidden="true" />{place}</span>}
                     </Link>
                   </li>
                 )
               })}
-            </ul>
+            </RelatedRail>
           </section>
         )}
       </div>

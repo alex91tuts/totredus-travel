@@ -85,7 +85,7 @@ export default async function PostPage({ params }: PageProps) {
   if (!post) notFound()
 
   const city = post.frontmatter.oras || post.frontmatter.city
-  const relatedPosts = city ? getRelatedPostsByCity(city, post.frontmatter.slug, locale) : []
+  const relatedPosts = city ? getRelatedPostsByCity(city, post.frontmatter.slug, locale, 12, post.frontmatter.tara || post.frontmatter.country) : []
   const jsonLd = postStructuredData(post, locale, slug)
 
   return (
