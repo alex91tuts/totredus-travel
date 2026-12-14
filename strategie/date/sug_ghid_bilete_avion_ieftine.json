@@ -1,0 +1,1202 @@
+{
+"bilete avion ieftine": {
+"vol": 27100,
+"cpc": 0.49,
+"kd": 55,
+"intent": "commercial"
+},
+"bilete de avion ieftine": {
+"vol": 22200,
+"cpc": 0.5,
+"kd": 55,
+"intent": "commercial"
+},
+"bilete ieftine avion": {
+"vol": 4400,
+"cpc": 0.57,
+"kd": 55,
+"intent": "commercial"
+},
+"bilete ieftine de avion": {
+"vol": 1600,
+"cpc": 0.51,
+"kd": 55,
+"intent": "commercial"
+},
+"cele mai ieftine bilete de avion": {
+"vol": 1300,
+"cpc": 0.46,
+"kd": 55,
+"intent": "commercial"
+},
+"bilete de avion ieftine zbor direct": {
+"vol": 1300,
+"cpc": 0.44,
+"kd": 55,
+"intent": "transactional"
+},
+"bilete de avion ieftine ryanair": {
+"vol": 880,
+"cpc": 0.32,
+"kd": 21,
+"intent": "commercial"
+},
+"bilete de avion ieftine wizz air": {
+"vol": 590,
+"cpc": 0.24,
+"kd": 28,
+"intent": "commercial"
+},
+"momondo bilete avion ieftine": {
+"vol": 390,
+"cpc": 0.16,
+"kd": 24,
+"intent": "informational"
+},
+"bilete avion ieftine wizz": {
+"vol": 390,
+"cpc": 0.29,
+"kd": 27,
+"intent": "commercial"
+},
+"esky bilete avion ieftine": {
+"vol": 390,
+"cpc": 0.94,
+"kd": 28,
+"intent": "informational"
+},
+"bilete avion ieftine ryanair": {
+"vol": 390,
+"cpc": 0.31,
+"kd": 20,
+"intent": "commercial"
+},
+"vola bilete avion ieftine": {
+"vol": 320,
+"cpc": 0.24,
+"kd": 33,
+"intent": "transactional"
+},
+"trucuri bilete avion ieftine": {
+"vol": 210,
+"cpc": 0.66,
+"kd": 15,
+"intent": "commercial"
+},
+"cand sunt cele mai ieftine bilete de avion": {
+"vol": 210,
+"cpc": 0.55,
+"kd": 2,
+"intent": "commercial"
+},
+"bilete avion ieftine wizz air": {
+"vol": 210,
+"cpc": 0.29,
+"kd": 24,
+"intent": "commercial"
+},
+"bilete avion ieftine italia": {
+"vol": 210,
+"cpc": 0.24,
+"kd": 0,
+"intent": "commercial"
+},
+"vola bilete de avion ieftine": {
+"vol": 210,
+"cpc": 0.12,
+"kd": 16,
+"intent": "transactional"
+},
+"bilete avion romania italia ieftine": {
+"vol": 170,
+"cpc": 0.35,
+"kd": 0,
+"intent": "commercial"
+},
+"cele mai ieftine bilete de avion forum": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 27,
+"intent": "commercial"
+},
+"bilete avion ieftine din bucuresti": {
+"vol": 170,
+"cpc": 0.53,
+"kd": 35,
+"intent": "informational"
+},
+"bilete avion istanbul ieftine": {
+"vol": 140,
+"cpc": 0.47,
+"kd": 10,
+"intent": "commercial"
+},
+"bilete ieftine avion italia": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion ieftine spania": {
+"vol": 140,
+"cpc": 0.23,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete de avion ieftine italia": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion ieftine kiwi": {
+"vol": 110,
+"cpc": 0.23,
+"kd": 29,
+"intent": "commercial"
+},
+"bilete ieftine avion spania": {
+"vol": 110,
+"cpc": 0.29,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion bucuresti cluj ieftine": {
+"vol": 110,
+"cpc": 0.55,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete ieftine de avion din bucuresti": {
+"vol": 110,
+"cpc": 0.48,
+"kd": 23,
+"intent": "informational"
+},
+"bilete de avion ieftine skyscanner": {
+"vol": 90,
+"cpc": 0.38,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bucuresti madrid ieftine": {
+"vol": 90,
+"cpc": 0.5,
+"kd": 4,
+"intent": "transactional"
+},
+"bilete de avion ieftine low cost": {
+"vol": 90,
+"cpc": 0.62,
+"kd": 78,
+"intent": "commercial"
+},
+"bilete avion italia ieftine": {
+"vol": 90,
+"cpc": 0.18,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion ieftine bucurești": {
+"vol": 70,
+"cpc": 0.45,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine spania": {
+"vol": 70,
+"cpc": 0.25,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion grecia ieftine": {
+"vol": 70,
+"cpc": 0.21,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion bucuresti bologna ieftine": {
+"vol": 70,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion bucuresti roma ieftine": {
+"vol": 70,
+"cpc": 0.57,
+"kd": 2,
+"intent": "transactional"
+},
+"bilete avion bucuresti luton ieftine": {
+"vol": 70,
+"cpc": 0.32,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete avion ieftine google": {
+"vol": 70,
+"cpc": 1.22,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bucuresti ieftine": {
+"vol": 70,
+"cpc": 0.39,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion bucuresti timisoara ieftine": {
+"vol": 70,
+"cpc": 0.77,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete avion cluj barcelona ieftine": {
+"vol": 70,
+"cpc": 0.29,
+"kd": null,
+"intent": "transactional"
+},
+"oferte bilete avion ieftine": {
+"vol": 70,
+"cpc": 0.36,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine europa": {
+"vol": 70,
+"cpc": 0.37,
+"kd": null,
+"intent": "commercial"
+},
+"cand sa cumperi bilete de avion ieftine": {
+"vol": 70,
+"cpc": 0.57,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion paris ieftine": {
+"vol": 70,
+"cpc": 0.61,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion cluj madrid ieftine": {
+"vol": 50,
+"cpc": 0.24,
+"kd": 5,
+"intent": "transactional"
+},
+"bilete avion dubai ieftine": {
+"vol": 50,
+"cpc": 0.31,
+"kd": 10,
+"intent": "commercial"
+},
+"bilete avion barcelona ieftine": {
+"vol": 50,
+"cpc": 0.34,
+"kd": 3,
+"intent": "transactional"
+},
+"bilete avion bucuresti dublin ieftine": {
+"vol": 50,
+"cpc": 0.5,
+"kd": null,
+"intent": "transactional"
+},
+"unde gasesc cele mai ieftine bilete de avion": {
+"vol": 50,
+"cpc": 0.82,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bali ieftine": {
+"vol": 50,
+"cpc": 0.23,
+"kd": 3,
+"intent": "commercial"
+},
+"bucuresti bergamo bilete avion ieftine": {
+"vol": 50,
+"cpc": 0.39,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion cluj roma ieftine": {
+"vol": 50,
+"cpc": 0.22,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion cluj bucuresti ieftine": {
+"vol": 50,
+"cpc": 0.6,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete avion bucuresti atena ieftine": {
+"vol": 50,
+"cpc": 0.4,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine iasi": {
+"vol": 50,
+"cpc": 0.15,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion roma ieftine": {
+"vol": 50,
+"cpc": 0.21,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion iași torino ieftine": {
+"vol": 50,
+"cpc": 0.18,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine barcelona": {
+"vol": 50,
+"cpc": 0.27,
+"kd": 3,
+"intent": "informational"
+},
+"bilete avion malta ieftine": {
+"vol": 50,
+"cpc": 0.36,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion ieftine roma": {
+"vol": 50,
+"cpc": 0.28,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion romania anglia ieftine": {
+"vol": 50,
+"cpc": 0.37,
+"kd": 7,
+"intent": "commercial"
+},
+"bilete avion ieftine istanbul": {
+"vol": 50,
+"cpc": 0.84,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine google": {
+"vol": 50,
+"cpc": 0.65,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bucuresti istanbul ieftine": {
+"vol": 50,
+"cpc": 0.6,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine bucurești": {
+"vol": 50,
+"cpc": 0.66,
+"kd": null,
+"intent": "commercial"
+},
+"oferte bilete de avion ieftine": {
+"vol": 50,
+"cpc": 0.18,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine kiwi": {
+"vol": 50,
+"cpc": 0.16,
+"kd": 29,
+"intent": "commercial"
+},
+"bilete avion ieftine bucuresti eindhoven": {
+"vol": 40,
+"cpc": 0.48,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion bucuresti munchen ieftine": {
+"vol": 40,
+"cpc": 0.78,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine wizz air italia romania": {
+"vol": 40,
+"cpc": 0.13,
+"kd": 5,
+"intent": "commercial"
+},
+"bilete avion germania ieftine": {
+"vol": 40,
+"cpc": 0.19,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti valencia bilete avion ieftine": {
+"vol": 40,
+"cpc": 0.35,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion timisoara bucuresti ieftine": {
+"vol": 40,
+"cpc": 0.46,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete avion turcia ieftine": {
+"vol": 40,
+"cpc": 0.32,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bucuresti salonic ieftine": {
+"vol": 40,
+"cpc": 0.56,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion bucuresti barcelona ieftine": {
+"vol": 40,
+"cpc": 0.25,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine paris": {
+"vol": 40,
+"cpc": 0.43,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine bucuresti sevilia": {
+"vol": 40,
+"cpc": 0.37,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion suceava luton ieftine": {
+"vol": 40,
+"cpc": 0.14,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine din cluj": {
+"vol": 40,
+"cpc": 0.33,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion bucuresti praga ieftine": {
+"vol": 40,
+"cpc": 0.58,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion wizz air ieftine": {
+"vol": 40,
+"cpc": 0.24,
+"kd": 34,
+"intent": "commercial"
+},
+"bilete de avion cluj paris ieftine": {
+"vol": 40,
+"cpc": 0.24,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion iasi ieftine": {
+"vol": 40,
+"cpc": 0.25,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete de avion bucuresti madrid ieftine": {
+"vol": 40,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+"bilete de avion ieftine bucuresti-sevilia": {
+"vol": 40,
+"cpc": 0.37,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine italia dus intors": {
+"vol": 30,
+"cpc": 0.15,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete avion ieftine grecia": {
+"vol": 30,
+"cpc": 0.19,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete de avion grecia romania ieftine": {
+"vol": 30,
+"cpc": 0.2,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine londra": {
+"vol": 30,
+"cpc": 0.37,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bucuresti larnaca ieftine": {
+"vol": 30,
+"cpc": 0.39,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine spania romania fara escala": {
+"vol": 30,
+"cpc": 0.55,
+"kd": null,
+"intent": "transactional"
+},
+"aplicatie bilete avion ieftine": {
+"vol": 30,
+"cpc": 1.04,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion cluj ieftine": {
+"vol": 30,
+"cpc": 0.33,
+"kd": 12,
+"intent": "commercial"
+},
+"bilete ieftine de avion wizz air": {
+"vol": 30,
+"cpc": 0.26,
+"kd": 34,
+"intent": "commercial"
+},
+"bilete avion ieftine bucuresti barcelona": {
+"vol": 30,
+"cpc": 0.6,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine din timisoara": {
+"vol": 30,
+"cpc": 0.17,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bucuresti paris ieftine": {
+"vol": 30,
+"cpc": 0.5,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion cluj londra ieftine": {
+"vol": 30,
+"cpc": 0.9,
+"kd": null,
+"intent": "transactional"
+},
+"bilete ieftine avion din iasi": {
+"vol": 30,
+"cpc": 0.23,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion bacau luton ieftine": {
+"vol": 30,
+"cpc": 0.16,
+"kd": null,
+"intent": "transactional"
+},
+"bilete ieftine avion timisoara": {
+"vol": 30,
+"cpc": 0.51,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine italia dus-intors": {
+"vol": 30,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete avion ieftine madrid": {
+"vol": 30,
+"cpc": 0.33,
+"kd": null,
+"intent": "transactional"
+},
+"bilete ieftine de avion italia": {
+"vol": 30,
+"cpc": 0.63,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine din timisoara": {
+"vol": 30,
+"cpc": 0.46,
+"kd": null,
+"intent": "commercial"
+},
+"caut bilete de avion ieftine": {
+"vol": 30,
+"cpc": 0.47,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bucuresti iasi cele mai ieftine": {
+"vol": 30,
+"cpc": 0.3,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete de avion bucuresti istanbul ieftine": {
+"vol": 30,
+"cpc": 0.61,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine bucuresti londra": {
+"vol": 30,
+"cpc": 0.55,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine iasi": {
+"vol": 30,
+"cpc": 0.27,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion thailanda ieftine": {
+"vol": 30,
+"cpc": 1.86,
+"kd": null,
+"intent": "commercial"
+},
+"bilete ieftine avion istanbul": {
+"vol": 30,
+"cpc": 0.64,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine edreams": {
+"vol": 20,
+"cpc": 0.4,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine suceava": {
+"vol": 20,
+"cpc": 0.23,
+"kd": 12,
+"intent": "commercial"
+},
+"bilete avion anglia romania ieftine": {
+"vol": 20,
+"cpc": 0.27,
+"kd": 7,
+"intent": "commercial"
+},
+"bilete de avion ieftine cluj-napoca": {
+"vol": 20,
+"cpc": 0.66,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine craiova": {
+"vol": 20,
+"cpc": 0.3,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion londra ieftine": {
+"vol": 20,
+"cpc": 0.34,
+"kd": null,
+"intent": "commercial"
+},
+"site-uri bilete de avion ieftine": {
+"vol": 20,
+"cpc": 0.79,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine cluj-napoca": {
+"vol": 20,
+"cpc": 0.21,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine blue air": {
+"vol": 20,
+"cpc": null,
+"kd": 51,
+"intent": "commercial"
+},
+"bilete avion ieftine esky": {
+"vol": 20,
+"cpc": 0.79,
+"kd": 28,
+"intent": "commercial"
+},
+"bilete de avion ieftine bucuresti birmingham": {
+"vol": 20,
+"cpc": 0.14,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion dubai ieftine": {
+"vol": 20,
+"cpc": 0.44,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bucuresti tel aviv ieftine": {
+"vol": 20,
+"cpc": 0.51,
+"kd": null,
+"intent": "transactional"
+},
+"bilete ieftine avion roma": {
+"vol": 20,
+"cpc": 0.29,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion mai ieftine": {
+"vol": 20,
+"cpc": 0.44,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine dus intors": {
+"vol": 20,
+"cpc": 0.16,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion maldive ieftine": {
+"vol": 20,
+"cpc": 0.38,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine dus-intors": {
+"vol": 20,
+"cpc": 0.16,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion bucuresti londra ieftine": {
+"vol": 20,
+"cpc": 0.48,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine cluj": {
+"vol": 20,
+"cpc": 0.24,
+"kd": 12,
+"intent": "commercial"
+},
+"bilete de avion ieftine tarom": {
+"vol": 20,
+"cpc": 0.43,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine dubai": {
+"vol": 20,
+"cpc": 0.56,
+"kd": null,
+"intent": "informational"
+},
+"bilete de avion timisoara bucuresti ieftine": {
+"vol": 20,
+"cpc": 0.73,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete de avion ieftine bucuresti": {
+"vol": 20,
+"cpc": 0.65,
+"kd": 36,
+"intent": "commercial"
+},
+"bilete avion atena ieftine": {
+"vol": 20,
+"cpc": 0.19,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion iasi bucuresti ieftine": {
+"vol": 20,
+"cpc": 0.41,
+"kd": null,
+"intent": "transactional"
+},
+"site uri bilete de avion ieftine": {
+"vol": 20,
+"cpc": 0.89,
+"kd": null,
+"intent": "commercial"
+},
+"bilete ieftine avion wizz air": {
+"vol": 20,
+"cpc": 0.22,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion portugalia ieftine": {
+"vol": 20,
+"cpc": 0.26,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine bucuresti": {
+"vol": 20,
+"cpc": 0.44,
+"kd": 36,
+"intent": "commercial"
+},
+"bilete ieftine avion paris": {
+"vol": 20,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+"in ce zi sunt cele mai ieftine bilete de avion": {
+"vol": 20,
+"cpc": 1.03,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion ieftine aprilie 2026": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine cluj": {
+"vol": 20,
+"cpc": 0.73,
+"kd": 12,
+"intent": "commercial"
+},
+"bilete avion madrid bucuresti ieftine": {
+"vol": 20,
+"cpc": 0.22,
+"kd": 17,
+"intent": "transactional"
+},
+"bilete avion spania ieftine": {
+"vol": 20,
+"cpc": 0.27,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete de avion ieftine wizz air zaragoza cluj napoca": {
+"vol": 20,
+"cpc": 0.1,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion foarte ieftine": {
+"vol": 20,
+"cpc": 0.4,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion bucuresti viena ieftine": {
+"vol": 20,
+"cpc": 0.39,
+"kd": null,
+"intent": "informational"
+},
+"bilete ieftine de avion spania": {
+"vol": 20,
+"cpc": 0.18,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion bucuresti dubai ieftine": {
+"vol": 20,
+"cpc": 0.49,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti paris bilete avion ieftine": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine iasi paris": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "transactional"
+},
+"cele mai ieftine bilete de avion iasi atena": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine londra stansted": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion cluj valencia ieftine": {
+"vol": 10,
+"cpc": 0.12,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion cluj bari ieftine": {
+"vol": 10,
+"cpc": 0.23,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine timisoara paris": {
+"vol": 10,
+"cpc": 0.12,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine larnaca": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion america ieftine": {
+"vol": 10,
+"cpc": 0.22,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine craiova roma": {
+"vol": 10,
+"cpc": 0.11,
+"kd": null,
+"intent": "transactional"
+},
+"bilete ieftine de avion md": {
+"vol": 10,
+"cpc": 1.3,
+"kd": null,
+"intent": "commercial"
+},
+"care sunt cele mai ieftine bilete de avion": {
+"vol": 10,
+"cpc": 0.68,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion cluj memmingen ieftine": {
+"vol": 10,
+"cpc": 0.33,
+"kd": null,
+"intent": "informational"
+},
+"bilete ieftine avion milano": {
+"vol": 10,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+"bilete de avion ieftine uk": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion iasi torino ieftine": {
+"vol": 10,
+"cpc": 0.55,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine bucuresti palma de mallorca": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine bucuresti olanda": {
+"vol": 10,
+"cpc": 0.59,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion super ieftine": {
+"vol": 10,
+"cpc": 0.69,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion sibiu nurnberg ieftine": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion ieftine bucuresti-stuttgart germania": {
+"vol": 10,
+"cpc": 0.43,
+"kd": null,
+"intent": "transactional"
+},
+"bilet avion iasi munchen bilete ieftine zbor direct": {
+"vol": 10,
+"cpc": 0.25,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine malaga": {
+"vol": 10,
+"cpc": 0.12,
+"kd": null,
+"intent": "transactional"
+},
+"blue air bilete avion ieftine": {
+"vol": 10,
+"cpc": 0.29,
+"kd": 51,
+"intent": "commercial"
+},
+"esky bilete de avion ieftine": {
+"vol": 10,
+"cpc": 0.65,
+"kd": 37,
+"intent": "commercial"
+},
+"bilete avion roma bucuresti ieftine": {
+"vol": 10,
+"cpc": 0.27,
+"kd": 2,
+"intent": "transactional"
+},
+"bilete ieftine avion cluj-alicante": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"unde sunt cele mai ieftine bilete de avion": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion wizz air spania romania ieftine": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine lisabona bucuresti": {
+"vol": 10,
+"cpc": 0.18,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine bucurești torino": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion ieftine spania romania": {
+"vol": 10,
+"cpc": 0.24,
+"kd": null,
+"intent": "commercial"
+},
+"bilete avion ieftine februarie": {
+"vol": 10,
+"cpc": 0.33,
+"kd": null,
+"intent": "commercial"
+},
+"wizz air bilete de avion ieftine": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine luna septembrie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine germania": {
+"vol": 10,
+"cpc": 0.19,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion ieftine luton iasi": {
+"vol": 10,
+"cpc": 0.3,
+"kd": null,
+"intent": "transactional"
+},
+"bilete de avion ieftine bucuresti billund": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cele mai ieftine bilete de avion wizz air": {
+"vol": 10,
+"cpc": 0.03,
+"kd": null,
+"intent": "commercial"
+},
+"bilete ieftine la avion": {
+"vol": 10,
+"cpc": 0.45,
+"kd": 55,
+"intent": "commercial"
+},
+"bilete ieftine avion barcelona": {
+"vol": 10,
+"cpc": 0.21,
+"kd": 3,
+"intent": "transactional"
+},
+"bilete avion ieftine septembrie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"bilete de avion bucuresti dubai ieftine": {
+"vol": 10,
+"cpc": 0.6,
+"kd": null,
+"intent": "informational"
+}
+}

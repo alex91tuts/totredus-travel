@@ -7,7 +7,7 @@ import FilteredPostsGrid from '@/components/FilteredPostsGrid'
 import AttractionArticle from '@/components/AttractionArticle'
 import GuideArticle from '@/components/GuideArticle'
 import { LanguageRouteProvider } from '@/components/LanguageSwitcher'
-import { getPostBySlug, getRelatedPostsByCity, isAttraction } from '@/lib/posts'
+import { getPostBySlug, getRelatedPostsByCity, getRelatedPostsGeneral, isAttraction } from '@/lib/posts'
 import { getLocationPages, getLocationPaths, getPostPageSlugs, getPostPaths, resolveLocalizedContent } from '@/lib/localizedContent'
 import { getTranslations, type Locale } from '@/lib/translations'
 import Hero from '@/components/Hero'
@@ -108,7 +108,7 @@ export default async function CombinedPage({ params }: PageProps) {
   if (!post) notFound()
 
   const city = post.frontmatter.oras || post.frontmatter.city
-  const relatedPosts = city ? getRelatedPostsByCity(city, post.frontmatter.slug, postLocale, 12, post.frontmatter.tara || post.frontmatter.country) : []
+  const relatedPosts = city ? getRelatedPostsByCity(city, post.frontmatter.slug, postLocale, 12, post.frontmatter.tara || post.frontmatter.country) : getRelatedPostsGeneral(post.frontmatter.slug, postLocale, 12, post.frontmatter.categorie, post.frontmatter.tara || post.frontmatter.country)
   const jsonLd = postStructuredData(post, postLocale, slug)
 
   return (

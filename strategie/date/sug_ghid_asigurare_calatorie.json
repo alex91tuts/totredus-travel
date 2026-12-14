@@ -1,0 +1,1202 @@
+{
+"asigurare calatorie": {
+"vol": 9900,
+"cpc": 3.31,
+"kd": 4,
+"intent": "commercial"
+},
+"asigurare de calatorie": {
+"vol": 3600,
+"cpc": 2.66,
+"kd": 4,
+"intent": "commercial"
+},
+"asigurare calatorie online": {
+"vol": 1600,
+"cpc": 4.06,
+"kd": 15,
+"intent": "commercial"
+},
+"asigurare medicala de calatorie": {
+"vol": 1600,
+"cpc": 2.31,
+"kd": 8,
+"intent": "commercial"
+},
+"asigurare de calatorie online": {
+"vol": 1000,
+"cpc": 3.92,
+"kd": 15,
+"intent": "commercial"
+},
+"groupama asigurare calatorie": {
+"vol": 1000,
+"cpc": 0.98,
+"kd": 8,
+"intent": "commercial"
+},
+"asigurare medicala calatorie": {
+"vol": 880,
+"cpc": 3.03,
+"kd": 4,
+"intent": "commercial"
+},
+"allianz asigurare calatorie": {
+"vol": 720,
+"cpc": 1.87,
+"kd": 2,
+"intent": "commercial"
+},
+"asigurare calatorie allianz": {
+"vol": 720,
+"cpc": 1.81,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare sanatate calatorie": {
+"vol": 590,
+"cpc": 2.99,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare storno calatorie": {
+"vol": 590,
+"cpc": 1.33,
+"kd": 0,
+"intent": "commercial"
+},
+"pret asigurare medicala de calatorie": {
+"vol": 590,
+"cpc": 0.88,
+"kd": 7,
+"intent": "commercial"
+},
+"allianz tiriac asigurare calatorie": {
+"vol": 590,
+"cpc": 2.04,
+"kd": 0,
+"intent": "commercial"
+},
+"emag asigurare calatorie": {
+"vol": 390,
+"cpc": 0.86,
+"kd": 3,
+"intent": "commercial"
+},
+"asigurare calatorie groupama": {
+"vol": 390,
+"cpc": 1.08,
+"kd": 8,
+"intent": "commercial"
+},
+"asigurare de sanatate calatorie": {
+"vol": 320,
+"cpc": 2.31,
+"kd": 7,
+"intent": "commercial"
+},
+"generali asigurare calatorie": {
+"vol": 320,
+"cpc": 0.81,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie emag": {
+"vol": 320,
+"cpc": 0.92,
+"kd": 0,
+"intent": "commercial"
+},
+"axa asigurare calatorie": {
+"vol": 320,
+"cpc": 1.86,
+"kd": 4,
+"intent": "commercial"
+},
+"cea mai ieftina asigurare de calatorie": {
+"vol": 210,
+"cpc": 1.28,
+"kd": 22,
+"intent": "commercial"
+},
+"asigurare auto calatorie": {
+"vol": 210,
+"cpc": 0.53,
+"kd": 23,
+"intent": "commercial"
+},
+"asigurare de calatorie groupama": {
+"vol": 170,
+"cpc": 0.92,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie turcia": {
+"vol": 170,
+"cpc": 2.79,
+"kd": 0,
+"intent": "commercial"
+},
+"tiriac asigurare calatorie": {
+"vol": 170,
+"cpc": 2.18,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare de calatorie allianz": {
+"vol": 170,
+"cpc": 1.81,
+"kd": 0,
+"intent": "commercial"
+},
+"mondial asigurare calatorie": {
+"vol": 140,
+"cpc": 1.1,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie auto": {
+"vol": 140,
+"cpc": 0.89,
+"kd": 23,
+"intent": "commercial"
+},
+"asigurare calatorie generali": {
+"vol": 140,
+"cpc": 0.98,
+"kd": 2,
+"intent": "commercial"
+},
+"asigurare de calatorie pret": {
+"vol": 140,
+"cpc": 1.71,
+"kd": 16,
+"intent": "commercial"
+},
+"asigurare calatorie allianz tiriac": {
+"vol": 140,
+"cpc": 2.29,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie preturi": {
+"vol": 110,
+"cpc": 0.85,
+"kd": 17,
+"intent": "commercial"
+},
+"asigurare calatorie bt": {
+"vol": 110,
+"cpc": 1.83,
+"kd": 0,
+"intent": "commercial"
+},
+"cat costa o asigurare de calatorie": {
+"vol": 110,
+"cpc": 0.71,
+"kd": 11,
+"intent": "commercial"
+},
+"asigurare auto de calatorie": {
+"vol": 110,
+"cpc": 0.47,
+"kd": 33,
+"intent": "commercial"
+},
+"asirom asigurare calatorie": {
+"vol": 110,
+"cpc": 1.45,
+"kd": 0,
+"intent": "commercial"
+},
+"omniasig asigurare calatorie": {
+"vol": 110,
+"cpc": 1.4,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie banca transilvania": {
+"vol": 110,
+"cpc": 2.56,
+"kd": 0,
+"intent": "commercial"
+},
+"cea mai buna asigurare de calatorie": {
+"vol": 110,
+"cpc": 2.47,
+"kd": 13,
+"intent": "commercial"
+},
+"unde fac asigurare medicala de calatorie": {
+"vol": 110,
+"cpc": 0.62,
+"kd": 15,
+"intent": "commercial"
+},
+"asigurare medicala calatorie online": {
+"vol": 110,
+"cpc": 3.22,
+"kd": 16,
+"intent": "commercial"
+},
+"asigurare calatorie tiriac": {
+"vol": 110,
+"cpc": 2.14,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie pret": {
+"vol": 110,
+"cpc": 0.97,
+"kd": 16,
+"intent": "commercial"
+},
+"asigurare medicala de calatorie online": {
+"vol": 110,
+"cpc": 3.36,
+"kd": 4,
+"intent": "commercial"
+},
+"uniqa asigurare calatorie": {
+"vol": 90,
+"cpc": 2.03,
+"kd": 1,
+"intent": "commercial"
+},
+"asigurare calatorie ieftina": {
+"vol": 90,
+"cpc": 2.77,
+"kd": 41,
+"intent": "commercial"
+},
+"cea mai buna asigurare de calatorie forum": {
+"vol": 90,
+"cpc": 0.64,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie axa": {
+"vol": 90,
+"cpc": 2.1,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie emag": {
+"vol": 90,
+"cpc": 1.47,
+"kd": 3,
+"intent": "commercial"
+},
+"calculator asigurare calatorie": {
+"vol": 90,
+"cpc": 1.07,
+"kd": 9,
+"intent": "informational"
+},
+"eurolife asigurare calatorie": {
+"vol": 90,
+"cpc": 1.56,
+"kd": 2,
+"intent": "commercial"
+},
+"asigurare calatorie masina": {
+"vol": 90,
+"cpc": 0.96,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare storno de calatorie": {
+"vol": 90,
+"cpc": 1.34,
+"kd": 0,
+"intent": "commercial"
+},
+"calcul asigurare calatorie": {
+"vol": 90,
+"cpc": 1.07,
+"kd": 9,
+"intent": "informational"
+},
+"asigurare calatorie storno": {
+"vol": 70,
+"cpc": 1.95,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie grecia": {
+"vol": 70,
+"cpc": 7.72,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie allianz tiriac": {
+"vol": 70,
+"cpc": 1.83,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare de calatorie in strainatate": {
+"vol": 70,
+"cpc": 1.83,
+"kd": 15,
+"intent": "commercial"
+},
+"asigurare auto calatorie strainatate": {
+"vol": 70,
+"cpc": 0.3,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie egipt": {
+"vol": 70,
+"cpc": 2.78,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare medicala de calatorie pret": {
+"vol": 70,
+"cpc": 0.67,
+"kd": 7,
+"intent": "commercial"
+},
+"pret asigurare storno calatorie": {
+"vol": 70,
+"cpc": 1.07,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie sua": {
+"vol": 70,
+"cpc": 3.32,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie ing": {
+"vol": 70,
+"cpc": 2.55,
+"kd": null,
+"intent": "commercial"
+},
+"groupama asigurare calatorie online": {
+"vol": 50,
+"cpc": 1.5,
+"kd": null,
+"intent": "transactional"
+},
+"ing asigurare calatorie": {
+"vol": 50,
+"cpc": 3.14,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie raiffeisen": {
+"vol": 50,
+"cpc": 2.11,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie auto a24": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"allianz tiriac asigurare calatorie pret": {
+"vol": 50,
+"cpc": 1.07,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie mondial": {
+"vol": 50,
+"cpc": 0.85,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie generali": {
+"vol": 50,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie omniasig": {
+"vol": 50,
+"cpc": 1.15,
+"kd": 0,
+"intent": "commercial"
+},
+"card gold brd asigurare calatorie": {
+"vol": 50,
+"cpc": 0.61,
+"kd": null,
+"intent": "commercial"
+},
+"emag asigurare de calatorie": {
+"vol": 50,
+"cpc": 1.82,
+"kd": null,
+"intent": "informational"
+},
+"asigurare de sanatate de calatorie": {
+"vol": 40,
+"cpc": 2.86,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare storno si medicala de calatorie": {
+"vol": 40,
+"cpc": 2.76,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie asirom": {
+"vol": 40,
+"cpc": 1.39,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare medicala calatorie preturi": {
+"vol": 40,
+"cpc": 1.14,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie ieftina": {
+"vol": 40,
+"cpc": 1.87,
+"kd": 41,
+"intent": "commercial"
+},
+"asigurare storno calatorie ce inseamna": {
+"vol": 40,
+"cpc": 0.83,
+"kd": null,
+"intent": "informational"
+},
+"asigurare de calatorie tiriac": {
+"vol": 40,
+"cpc": 2.46,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie familie": {
+"vol": 40,
+"cpc": 6.65,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie thailanda": {
+"vol": 40,
+"cpc": 3.94,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie bcr": {
+"vol": 40,
+"cpc": 0.35,
+"kd": null,
+"intent": "commercial"
+},
+"pret asigurare calatorie": {
+"vol": 40,
+"cpc": 0.59,
+"kd": 16,
+"intent": "commercial"
+},
+"asigurare calatorie europa": {
+"vol": 40,
+"cpc": 3.35,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie copii": {
+"vol": 40,
+"cpc": 2.62,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie auto": {
+"vol": 40,
+"cpc": 0.67,
+"kd": 23,
+"intent": "commercial"
+},
+"asigurare calatorie online allianz": {
+"vol": 40,
+"cpc": 2.53,
+"kd": null,
+"intent": "navigational"
+},
+"asigurare storno calatorie pret": {
+"vol": 40,
+"cpc": 2.14,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie allianz online": {
+"vol": 40,
+"cpc": 2.53,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie bt": {
+"vol": 40,
+"cpc": 0.95,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare de calatorie storno": {
+"vol": 40,
+"cpc": 4.64,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie copil": {
+"vol": 40,
+"cpc": 2.82,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie revolut": {
+"vol": 40,
+"cpc": 1.74,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie bulgaria": {
+"vol": 40,
+"cpc": 2.34,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare allianz calatorie": {
+"vol": 40,
+"cpc": 2.86,
+"kd": 2,
+"intent": "commercial"
+},
+"asigurare calatorie groupama pareri": {
+"vol": 40,
+"cpc": 2.65,
+"kd": null,
+"intent": "commercial"
+},
+"ing gold asigurare calatorie": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare medicala calatorie pret": {
+"vol": 40,
+"cpc": 1.14,
+"kd": 7,
+"intent": "commercial"
+},
+"asigurare calatorie uniqa": {
+"vol": 40,
+"cpc": 1.55,
+"kd": 1,
+"intent": "commercial"
+},
+"asigurare de calatorie axa": {
+"vol": 30,
+"cpc": 2.16,
+"kd": null,
+"intent": "commercial"
+},
+"mondial assistance asigurare calatorie": {
+"vol": 30,
+"cpc": 1.29,
+"kd": null,
+"intent": "navigational"
+},
+"nn asigurare calatorie": {
+"vol": 30,
+"cpc": 1.88,
+"kd": null,
+"intent": "commercial"
+},
+"heymondo asigurare calatorie": {
+"vol": 30,
+"cpc": 1.23,
+"kd": null,
+"intent": "informational"
+},
+"asigurare calatorie japonia": {
+"vol": 30,
+"cpc": 4.26,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie dubai": {
+"vol": 30,
+"cpc": 1.11,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie 1 an": {
+"vol": 30,
+"cpc": 1.22,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare groupama calatorie": {
+"vol": 30,
+"cpc": 0.65,
+"kd": 8,
+"intent": "commercial"
+},
+"revolut asigurare calatorie": {
+"vol": 30,
+"cpc": 1.62,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie cu asistenta rutiera": {
+"vol": 30,
+"cpc": 2.24,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie raiffeisen premium": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cat costa o asigurare storno de calatorie": {
+"vol": 30,
+"cpc": 0.82,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie ing gold": {
+"vol": 30,
+"cpc": 0.52,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie gravide": {
+"vol": 30,
+"cpc": 1.81,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie cu asistenta rutiera": {
+"vol": 30,
+"cpc": 2.57,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare auto pentru calatorie in strainatate": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie ce acopera": {
+"vol": 30,
+"cpc": 0.96,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie china": {
+"vol": 30,
+"cpc": 4.73,
+"kd": null,
+"intent": "informational"
+},
+"asigurare calatorie eurolife": {
+"vol": 30,
+"cpc": 3.59,
+"kd": 2,
+"intent": "commercial"
+},
+"asigurare de calatorie raiffeisen": {
+"vol": 30,
+"cpc": 1.61,
+"kd": null,
+"intent": "commercial"
+},
+"ce inseamna raspundere civila la asigurare calatorie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bcr asigurare calatorie": {
+"vol": 30,
+"cpc": 0.16,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie turcia": {
+"vol": 30,
+"cpc": 3.54,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie anuala": {
+"vol": 30,
+"cpc": 1.35,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie bt gold": {
+"vol": 30,
+"cpc": 0.44,
+"kd": null,
+"intent": "commercial"
+},
+"salt bank asigurare calatorie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie ski": {
+"vol": 30,
+"cpc": 6.02,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare tiriac calatorie": {
+"vol": 30,
+"cpc": 2.24,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare online calatorie": {
+"vol": 30,
+"cpc": 4.29,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie sanatate": {
+"vol": 30,
+"cpc": 4.93,
+"kd": 0,
+"intent": "commercial"
+},
+"cea mai buna asigurare de calatorie reviews": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"asigurare medicala calatorie copil": {
+"vol": 20,
+"cpc": 3.01,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie anulare zbor": {
+"vol": 20,
+"cpc": 0.82,
+"kd": null,
+"intent": "transactional"
+},
+"asigurare calatorie bt pret": {
+"vol": 20,
+"cpc": 0.7,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie serbia": {
+"vol": 20,
+"cpc": 1.88,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie sarcina": {
+"vol": 20,
+"cpc": 0.28,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie turcia pret": {
+"vol": 20,
+"cpc": 1.19,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie nn": {
+"vol": 20,
+"cpc": 1.46,
+"kd": null,
+"intent": "commercial"
+},
+"raiffeisen premium asigurare calatorie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie salt bank fondator": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"asigurare de calatorie ing": {
+"vol": 20,
+"cpc": 1.41,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie turcia forum": {
+"vol": 20,
+"cpc": 1.03,
+"kd": null,
+"intent": "informational"
+},
+"axa asigurare calatorie pareri": {
+"vol": 20,
+"cpc": 3.29,
+"kd": null,
+"intent": "informational"
+},
+"asigurare calatorie spania": {
+"vol": 20,
+"cpc": 3.34,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie revolut": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie bcr platinum": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare auto calatorie grecia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie generali online": {
+"vol": 20,
+"cpc": 1.01,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie sporturi de iarna": {
+"vol": 20,
+"cpc": 0.23,
+"kd": null,
+"intent": "commercial"
+},
+"allianz tiriac asigurare calatorie online": {
+"vol": 20,
+"cpc": 2.05,
+"kd": null,
+"intent": "navigational"
+},
+"asigurare calatorie bebelusi": {
+"vol": 20,
+"cpc": 2.33,
+"kd": null,
+"intent": "commercial"
+},
+"raspundere civila asigurare calatorie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie bcr gold": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare medicala de calatorie turcia": {
+"vol": 20,
+"cpc": 1.86,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie salt bank": {
+"vol": 20,
+"cpc": 3.42,
+"kd": null,
+"intent": "navigational"
+},
+"asigurare de calatorie brd": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"polita asigurare calatorie": {
+"vol": 20,
+"cpc": 3.42,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie omniasig": {
+"vol": 20,
+"cpc": 1.64,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare de calatorie cu decontare directa": {
+"vol": 20,
+"cpc": 2.24,
+"kd": null,
+"intent": "transactional"
+},
+"asigurare anulare calatorie": {
+"vol": 20,
+"cpc": 2.86,
+"kd": null,
+"intent": "commercial"
+},
+"signal iduna asigurare calatorie": {
+"vol": 20,
+"cpc": 1.24,
+"kd": null,
+"intent": "informational"
+},
+"asigurare calatorie decontare directa": {
+"vol": 20,
+"cpc": 3.85,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie unicredit": {
+"vol": 20,
+"cpc": 1.09,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie egipt pret": {
+"vol": 20,
+"cpc": 1.05,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie albania": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare medicala calatorie sua": {
+"vol": 20,
+"cpc": 2.12,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare medicala de calatorie allianz tiriac": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cristi si ralu asigurare calatorie": {
+"vol": 20,
+"cpc": 1.49,
+"kd": null,
+"intent": "commercial"
+},
+"cat costa o asigurare medicala de calatorie": {
+"vol": 20,
+"cpc": 0.52,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie grecia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"george platinum asigurare calatorie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"unicredit asigurare calatorie": {
+"vol": 20,
+"cpc": 0.27,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie si asistenta rutiera": {
+"vol": 20,
+"cpc": 2.39,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie online ieftina": {
+"vol": 20,
+"cpc": 2.34,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie card gold brd": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare pentru calatorie in strainatate": {
+"vol": 20,
+"cpc": 3.2,
+"kd": 15,
+"intent": "commercial"
+},
+"asigurare de calatorie egipt": {
+"vol": 20,
+"cpc": 1.33,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie raiffeisen platinum": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie storno si medicala": {
+"vol": 20,
+"cpc": 1.86,
+"kd": null,
+"intent": "commercial"
+},
+"generali asigurare calatorie online": {
+"vol": 20,
+"cpc": 0.74,
+"kd": null,
+"intent": "informational"
+},
+"asigurare de calatorie definitie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"asigurare sanatate calatorie allianz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie asirom": {
+"vol": 10,
+"cpc": 2.11,
+"kd": 0,
+"intent": "commercial"
+},
+"asigurare calatorie euroins": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare generali calatorie": {
+"vol": 10,
+"cpc": 0.79,
+"kd": 0,
+"intent": "commercial"
+},
+"bcr visa platinum asigurare calatorie": {
+"vol": 10,
+"cpc": 1.51,
+"kd": null,
+"intent": "commercial"
+},
+"ing asigurare de calatorie": {
+"vol": 10,
+"cpc": 10,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare medicala de calatorie canada": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"city insurance asigurare calatorie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare medicala calatorie sarcina": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie sporturi extreme": {
+"vol": 10,
+"cpc": 1.22,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare calatorie canada": {
+"vol": 10,
+"cpc": 1.87,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare storno calatorie christian tour": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie ski": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare medicala de calatorie allianz": {
+"vol": 10,
+"cpc": 2.69,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie uniqa": {
+"vol": 10,
+"cpc": 2.58,
+"kd": null,
+"intent": "commercial"
+},
+"cat costa o asigurare medicala de calatorie in strainatate": {
+"vol": 10,
+"cpc": 0.82,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare medicala calatorie dubai": {
+"vol": 10,
+"cpc": 2.22,
+"kd": null,
+"intent": "informational"
+},
+"asigurare calatorie mexic": {
+"vol": 10,
+"cpc": 2.85,
+"kd": null,
+"intent": "commercial"
+},
+"asigurare de calatorie card gold brd": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}

@@ -691,6 +691,27 @@ export function getRelatedPostsByCity(city: string, currentSlug: string, locale:
   return relatedPosts
 }
 
+// Articole fără oraș (ghiduri practice, cazări inedite): întâi aceeași categorie (`categorie`),
+// apoi aceeași țară, apoi articole recente cu poză, ca să existe mereu un carusel.
+export function getRelatedPostsGeneral(currentSlug: string, locale: Locale, limit: number = 12, category?: string, country?: string): Post[] {
+  const allPosts = getAllPosts(locale).filter(post => post.frontmatter.slug !== currentSlug)
+  const picked: Post[] = []
+  const taken = new Set<string>()
+  const add = (posts: Post[]) => {
+    for (const post of posts) {
+      if (picked.length >= limit) return
+      if (taken.has(post.frontmatter.slug)) continue
+      taken.add(post.frontmatter.slug)
+      picked.push(post)
+    }
+  }
+  const same = (value: unknown, wanted?: string) => typeof value === 'string' && !!wanted && value.toLowerCase() === wanted.toLowerCase()
+  if (category) add(allPosts.filter(post => same(post.frontmatter.categorie, category)))
+  if (country) add(allPosts.filter(post => same(post.frontmatter.tara || post.frontmatter.country, country) && post.frontmatter.featuredImage))
+  add(allPosts.filter(post => post.frontmatter.featuredImage))
+  return picked
+}
+
 // Normalize location (same as in extract-locations.ts)
 function normalizeLocation(value: string): string {
   if (!value || typeof value !== 'string') return ''
