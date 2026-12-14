@@ -28,6 +28,21 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 17 | ☐ | cazare (nou) | Cazare Lisabona | cazare lisabona (720) | cazare-lisabona | |
 | 18 | ☐ | obiective (rescriere) | Lisabona: obiective turistice | obiective turistice lisabona (260) | lisabona-obiective-turistice | |
 
+## Etapa 1b: cazări inedite pe tip și pe zonă (decis cu Alex, 14.12.2026)
+
+Rețeta inedite.md (model `content/posts/ro/cazari-inedite-romania.mdx`, fără secțiunea „Cum am ales”). Fiecare articol leagă spre pagina principală `/cazari-inedite-romania` și primește link înapoi din secțiunea de tip corespunzătoare din ea. Cele pe zonă leagă și spre articolul de cazare/ghidul zonei. Volumele: `strategie/date/inedite_vol.json`, `strategie/date/inedite_local_vol.json`. 10–15 locuri pe articol, prag Google ≥ 4,6 sau Booking ≥ 9,0; locurile care nu sunt pe Booking pot apărea doar în „Alte locuri”.
+
+| # | Stare | Tip | Articol | Interogare (vol/lună) | Fișier / slug | Note |
+|---|---|---|---|---|---|---|
+| 40 | ☐ | inedite (nou) | Cabane cu ciubăr în România | cabana cu ciubar (1.600), cazare cu ciubar (720), cabane de inchiriat la munte (1.600) | cabane-cu-ciubar | pe regiuni (Brașov, Bucovina, Maramureș, Apuseni, Sibiu); explică ciubăr inclus vs. plătit la oră |
+| 41 | ☐ | inedite (nou) | Cazare cu jacuzzi în cameră | cazare cu jacuzzi in camera (1.000), cazare cu jacuzzi brasov (110) | cazare-cu-jacuzzi-in-camera | doar unități cu jacuzzi/cadă spa în cameră (verificat în descrierea Booking), nu spa comun |
+| 42 | ☐ | inedite (nou) | Glamping în România | glamping romania (590), glamping brasov (170), glamping buzau (140) | glamping-romania | corturi/cupole; sezon (mai–oct) clar la fiecare |
+| 43 | ☐ | inedite (nou) | Cabane A-frame în România | cazare a frame (590), cabane a frame romania (210) | cabane-a-frame | multe sunt doar pe Airbnb: pe carduri doar ce e pe Booking |
+| 44 | ☐ | inedite (nou, zonă) | Cabane cu ciubăr în Brașov, Bran și Moeciu | cabane cu ciubar brasov (320), cazare cu ciubar brasov (170), cazare cu ciubar moeciu (140), cazare cu ciubar bran (50) | cabane-cu-ciubar-brasov | link din unde-te-cazezi-in-rasnov și din ghidurile Brașov/Bran |
+| 45 | ☐ | inedite (nou, zonă) | Cabane A-frame lângă Brașov | cabane a frame brasov (210), cabane a frame bran (30) | cabane-a-frame-brasov | |
+| 46 | ☐ | inedite (nou, zonă) | Glamping în Bucovina | glamping bucovina (320), cabane a frame bucovina (170) | glamping-bucovina | poate include și A-frame-urile din Bucovina |
+| 47 | ☐ | inedite (nou, zonă) | Cabane cu ciubăr în Bucovina și Maramureș | cabane cu ciubar bucovina (110), cabane cu ciubar maramures (110), cazare cu ciubar bucovina (70) | cabane-cu-ciubar-bucovina-maramures | |
+
 ## Etapa 2: restul ghidurilor, rescriere completă cu cazare și experiențe
 
 Rețeta obiective.md; la fiecare: carduri de tur/bilet unde există, 2–3 carduri de cazare sau link spre articolul de cazare al zonei, FAQ. În ordinea traficului din GSC (mai 2026).
