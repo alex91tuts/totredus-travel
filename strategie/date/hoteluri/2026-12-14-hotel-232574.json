@@ -1,0 +1,90 @@
+{
+ "Casa Pe Vale Rasnov": [
+  {
+   "nume": "Casa \"Pe Vale\"",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 53,
+   "pret_noapte": 92,
+   "lat": 45.5895823,
+   "lng": 25.4653378
+  }
+ ],
+ "Pensiunea Cristina Rasnov": [
+  {
+   "nume": "Cristina",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 210,
+   "pret_noapte": 55,
+   "lat": 45.588887199999995,
+   "lng": 25.464074
+  }
+ ],
+ "Edelweiss Ilinca Zarnesti": [
+  {
+   "nume": "Edelweiss Ilinca",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 27,
+   "pret_noapte": 45,
+   "lat": 45.5549502,
+   "lng": 25.3096671
+  }
+ ],
+ "Nomad by Hora cu Brazi Zarnesti": [
+  {
+   "nume": "Hora cu Brazi",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1263,
+   "pret_noapte": 59,
+   "lat": 45.5521925,
+   "lng": 25.306425899999997
+  }
+ ],
+ "AristoCat Hotels Rasnov": [
+  {
+   "nume": "AristoCat Hotels",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 159,
+   "pret_noapte": 47,
+   "lat": 45.605145799999995,
+   "lng": 25.471399800000004
+  }
+ ],
+ "Conacul Ambient": [
+  {
+   "nume": "Conacul Ambient",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1131,
+   "pret_noapte": 106,
+   "lat": 45.6239856,
+   "lng": 25.4763271
+  }
+ ],
+ "Pensiunea Valea Cetatii Rasnov": [
+  {
+   "nume": "Pensiunea Valea Cetatii",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1387,
+   "pret_noapte": 50,
+   "lat": 45.588967800000006,
+   "lng": 25.4719437
+  }
+ ],
+ "Casa Carpati Zarnesti": [
+  {
+   "nume": "Popasul Ursului Zărnești",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 52,
+   "pret_noapte": 66,
+   "lat": 45.577312400000004,
+   "lng": 25.3810325
+  }
+ ]
+}

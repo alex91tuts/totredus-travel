@@ -1,0 +1,184 @@
+{
+ "hotels in Rasnov Romania": [
+  {
+   "nume": "Divine Luxury Rasnov",
+   "stele": 0,
+   "nota": 4.95,
+   "recenzii": 37,
+   "pret_noapte": 53,
+   "lat": 45.60707092285156,
+   "lng": 25.467681884765625
+  },
+  {
+   "nume": "Radsor",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1057,
+   "pret_noapte": 58,
+   "lat": 45.591155300000004,
+   "lng": 25.4641462
+  },
+  {
+   "nume": "Hobbit House in marvelous Râșnov with Lake view",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 85,
+   "lat": 45.571102142333984,
+   "lng": 25.431734085083008
+  },
+  {
+   "nume": "Hanul Poiana Râșnoavei",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1503,
+   "pret_noapte": 49,
+   "lat": 45.5530009,
+   "lng": 25.486808699999997
+  },
+  {
+   "nume": "MAX International Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1129,
+   "pret_noapte": 47,
+   "lat": 45.6015758,
+   "lng": 25.466494599999997
+  },
+  {
+   "nume": "AristoCat Hotels",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 159,
+   "pret_noapte": 47,
+   "lat": 45.605145799999995,
+   "lng": 25.471399800000004
+  },
+  {
+   "nume": "Casa Contelui",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 234,
+   "pret_noapte": 42,
+   "lat": 45.593518,
+   "lng": 25.4708279
+  },
+  {
+   "nume": "Das Fort Boutique",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 202,
+   "pret_noapte": 115,
+   "lat": 45.58968,
+   "lng": 25.464769
+  },
+  {
+   "nume": "Apartament AMNA Rasnov - Two-Bedroom Apartment",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 57,
+   "lat": 45.601768493652344,
+   "lng": 25.464019775390625
+  },
+  {
+   "nume": "Green Residence Rasnov",
+   "stele": 0,
+   "nota": 4.95,
+   "recenzii": 43,
+   "pret_noapte": 58,
+   "lat": 45.60536575317383,
+   "lng": 25.467004776000977
+  },
+  {
+   "nume": "Villa Fabian Rașnov",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 57,
+   "pret_noapte": 53,
+   "lat": 45.5802901,
+   "lng": 25.446749200000003
+  },
+  {
+   "nume": "Pensiunea Valea Cetatii",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1387,
+   "pret_noapte": 45,
+   "lat": 45.588967800000006,
+   "lng": 25.4719437
+  },
+  {
+   "nume": "Pensiune Rasnov Casa Dacică",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 76,
+   "pret_noapte": 46,
+   "lat": 45.595084199999995,
+   "lng": 25.471467399999998
+  },
+  {
+   "nume": "Atelier ReCreation Village",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 219,
+   "pret_noapte": 79,
+   "lat": 45.5709289,
+   "lng": 25.431691999999998
+  },
+  {
+   "nume": "Apartament AMNA Rasnov",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 87,
+   "pret_noapte": 56,
+   "lat": 45.60176467895508,
+   "lng": 25.46401596069336
+  },
+  {
+   "nume": "La poalele Bucegilor",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 67,
+   "pret_noapte": 43,
+   "lat": 45.529665,
+   "lng": 25.4430992
+  },
+  {
+   "nume": "Cedar Crest",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 104,
+   "pret_noapte": 87,
+   "lat": 45.532830499999996,
+   "lng": 25.440983
+  },
+  {
+   "nume": "Boutique Vila",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 76,
+   "pret_noapte": 93,
+   "lat": 45.6226559,
+   "lng": 25.4702064
+  },
+  {
+   "nume": "StudioRasnov",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 44,
+   "pret_noapte": 38,
+   "lat": 45.593068099999996,
+   "lng": 25.4623861
+  },
+  {
+   "nume": "Casa Muntelui",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 61,
+   "pret_noapte": 50,
+   "lat": 45.5216875,
+   "lng": 25.444187499999998
+  }
+ ]
+}

@@ -1,0 +1,578 @@
+{
+"cazare rasnov": {
+"vol": 2900,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"rasnov cazare": {
+"vol": 260,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare rasnov cu piscina": {
+"vol": 210,
+"cpc": 0.26,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare rasnov turist info": {
+"vol": 140,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"cazare rasnov pensiune": {
+"vol": 110,
+"cpc": 0.42,
+"kd": 1,
+"intent": "navigational"
+},
+"cazare rasnov pensiuni": {
+"vol": 110,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"dino parc rasnov cazare": {
+"vol": 70,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare rasnov cu tichete de vacanta": {
+"vol": 70,
+"cpc": 0.57,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare rasnov cu piscina interioara": {
+"vol": 70,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare dino parc rasnov": {
+"vol": 50,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare rasnov apartament": {
+"vol": 40,
+"cpc": 0.5,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov booking": {
+"vol": 40,
+"cpc": 0.2,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare cu piscina rasnov": {
+"vol": 40,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare rasnov brasov": {
+"vol": 30,
+"cpc": 0.36,
+"kd": 42,
+"intent": "navigational"
+},
+"cazare rasnov cabana": {
+"vol": 30,
+"cpc": 0.21,
+"kd": null,
+"intent": "navigational"
+},
+"rasnov cazare cu piscina": {
+"vol": 30,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare langa dino parc rasnov": {
+"vol": 30,
+"cpc": 0.4,
+"kd": 42,
+"intent": "navigational"
+},
+"cazare rasnov cu ciubar": {
+"vol": 30,
+"cpc": 0.27,
+"kd": null,
+"intent": "transactional"
+},
+"cazare casa csiki rasnov": {
+"vol": 30,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov cu mic dejun": {
+"vol": 20,
+"cpc": 0.18,
+"kd": 1,
+"intent": "transactional"
+},
+"cazare rasnov hotel": {
+"vol": 20,
+"cpc": 0.31,
+"kd": 45,
+"intent": "navigational"
+},
+"cazare rasnov olx": {
+"vol": 20,
+"cpc": 0.21,
+"kd": 41,
+"intent": "navigational"
+},
+"cazare ieftina rasnov": {
+"vol": 20,
+"cpc": 0.36,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov langa dino parc": {
+"vol": 20,
+"cpc": 0.46,
+"kd": 42,
+"intent": "transactional"
+},
+"cazare rasnov dino parc": {
+"vol": 20,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare rasnov travelminit": {
+"vol": 10,
+"cpc": 0.3,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov aproape de dino parc": {
+"vol": 10,
+"cpc": 0.41,
+"kd": null,
+"intent": "transactional"
+},
+"cazare hotel rasnov": {
+"vol": 10,
+"cpc": 0.43,
+"kd": 45,
+"intent": "navigational"
+},
+"cazare piscina rasnov": {
+"vol": 10,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare pensiune rasnov cu piscina": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov pensiunea cristina": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov tichete vacanta": {
+"vol": 10,
+"cpc": 0.58,
+"kd": 0,
+"intent": "transactional"
+},
+"pensiunea maggie's ranch cazare rasnov": {
+"vol": 10,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"cazare rasnov airbnb": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov cu piscina exterioara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov all inclusive": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare rasnov piscina": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare rasnov direct booking": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"rasnov cazare ieftină": {
+"vol": 10,
+"cpc": 0.11,
+"kd": null,
+"intent": "commercial"
+},
+"cazare rasnov casute": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare valea cetatii rasnov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov am fost acolo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare panicel rasnov": {
+"vol": 10,
+"cpc": 0.35,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov cu vouchere de vacanta": {
+"vol": 10,
+"cpc": 0.46,
+"kd": 42,
+"intent": "commercial"
+},
+"olx cazare rasnov": {
+"vol": 10,
+"cpc": null,
+"kd": 41,
+"intent": "navigational"
+},
+"cazare rasnov cu card de vacanta": {
+"vol": 10,
+"cpc": 0.96,
+"kd": null,
+"intent": "transactional"
+},
+"cazare pensiuni rasnov ieftine": {
+"vol": 10,
+"cpc": 0.07,
+"kd": null,
+"intent": "commercial"
+},
+"cazare revelion rasnov": {
+"vol": 10,
+"cpc": 0.37,
+"kd": null,
+"intent": "navigational"
+},
+"rasnov cazare pensiune": {
+"vol": 10,
+"cpc": 0.27,
+"kd": 1,
+"intent": "navigational"
+},
+"magic parc rasnov cazare": {
+"vol": 10,
+"cpc": 0.45,
+"kd": null,
+"intent": "informational"
+},
+"cazare rasnov revelion": {
+"vol": 10,
+"cpc": 0.45,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cu tichete de vacanta rasnov": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare hotel cu piscina rasnov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare casute rasnov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov cu tichete": {
+"vol": 10,
+"cpc": null,
+"kd": 41,
+"intent": "transactional"
+},
+"cazare rasnov vouchere de vacanta": {
+"vol": 10,
+"cpc": 0.33,
+"kd": 42,
+"intent": "commercial"
+},
+"rasnov dino parc cazare": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare doripesco rasnov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cetatea rasnov cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare vila rasnov": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cabana rasnov": {
+"vol": 10,
+"cpc": 0.36,
+"kd": null,
+"intent": "transactional"
+},
+"sub cetate rasnov cazare": {
+"vol": 10,
+"cpc": 0.36,
+"kd": null,
+"intent": "navigational"
+},
+"cazare chitara rasnov": {
+"vol": 10,
+"cpc": 0.12,
+"kd": null,
+"intent": "navigational"
+},
+"cazare apartament rasnov": {
+"vol": 10,
+"cpc": 0.39,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov cu loc de joaca": {
+"vol": 10,
+"cpc": 0.27,
+"kd": 1,
+"intent": "transactional"
+},
+"cazare rasnov valea cetatii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov tichete de vacanta": {
+"vol": 10,
+"cpc": 0.72,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare rasnov glajerie": {
+"vol": 10,
+"cpc": 0.18,
+"kd": 43,
+"intent": "navigational"
+},
+"rasnov brasov cazare": {
+"vol": 10,
+"cpc": 0.49,
+"kd": 42,
+"intent": "navigational"
+},
+"cazare rasnov chitara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare glajerie rasnov": {
+"vol": 10,
+"cpc": 0.41,
+"kd": 43,
+"intent": "navigational"
+},
+"cazare rasnov cu restaurant": {
+"vol": 10,
+"cpc": 0.33,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov cu vouchere": {
+"vol": 10,
+"cpc": null,
+"kd": 41,
+"intent": "commercial"
+},
+"cazare langa cetatea rasnov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"casa georgescu cazare rasnov": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov revelion 2020": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare aproape de cetatea rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"das fort boutique rasnov cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare pensiunea verde crud rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov carta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov infoturist": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov cu animale": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cheisoara rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare garsoniera rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rasnov cu demipensiune": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare copii rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov 4 stele": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare sergiana rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare casa margo rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rems rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"promenada rasnov cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare pensiune rasnov cetatea craiului râșnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare muncitori rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rasnov 5 stele": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare rasnov pensiune completa": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare verde crud rasnov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}

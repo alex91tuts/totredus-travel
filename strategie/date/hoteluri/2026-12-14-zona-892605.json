@@ -1,0 +1,184 @@
+{
+ "hotels in Zarnesti Romania": [
+  {
+   "nume": "Iulia și Alex",
+   "stele": 0,
+   "nota": 4.85,
+   "recenzii": 71,
+   "pret_noapte": 47,
+   "lat": 45.569984436035156,
+   "lng": 25.338552474975586
+  },
+  {
+   "nume": "Popasul Piatra Craiului",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 42,
+   "pret_noapte": 65,
+   "lat": 45.5550834,
+   "lng": 25.317366699999997
+  },
+  {
+   "nume": "Deny Inn. Resort&Spa",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 383,
+   "pret_noapte": 79,
+   "lat": 45.538478999999995,
+   "lng": 25.3769889
+  },
+  {
+   "nume": "Popasul Ursului Zărnești",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 52,
+   "pret_noapte": 66,
+   "lat": 45.577312400000004,
+   "lng": 25.3810325
+  },
+  {
+   "nume": "Emire",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 373,
+   "pret_noapte": 91,
+   "lat": 45.536072499999996,
+   "lng": 25.3393375
+  },
+  {
+   "nume": "Poiana Viselor",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 413,
+   "pret_noapte": 82,
+   "lat": 45.5843238,
+   "lng": 25.2953567
+  },
+  {
+   "nume": "Hora cu Brazi",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1263,
+   "pret_noapte": 59,
+   "lat": 45.552202199999996,
+   "lng": 25.306400000000004
+  },
+  {
+   "nume": "Casa Ioana",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 53,
+   "pret_noapte": 40,
+   "lat": 45.560170799999995,
+   "lng": 25.3128717
+  },
+  {
+   "nume": "Pensiunea Tohanu Vechi",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 97,
+   "pret_noapte": 76,
+   "lat": 45.5750655,
+   "lng": 25.365506399999997
+  },
+  {
+   "nume": "Scandinave Chalet Bran",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 4,
+   "pret_noapte": 164,
+   "lat": 45.56064987182617,
+   "lng": 25.322019577026367
+  },
+  {
+   "nume": "Casa Carpaţi",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 165,
+   "pret_noapte": 34,
+   "lat": 45.5742383,
+   "lng": 25.34224
+  },
+  {
+   "nume": "Crai Stone House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 26,
+   "pret_noapte": 90,
+   "lat": 45.5420115,
+   "lng": 25.3398711
+  },
+  {
+   "nume": "Restaurant Transilvania",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 971,
+   "pret_noapte": 0,
+   "lat": 45.572557499999995,
+   "lng": 25.3460088
+  },
+  {
+   "nume": "Pensiunea Monady",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 33,
+   "pret_noapte": 47,
+   "lat": 45.5762892,
+   "lng": 25.363207799999998
+  },
+  {
+   "nume": "Pensiunea Kyfana",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 344,
+   "pret_noapte": 53,
+   "lat": 45.5570331,
+   "lng": 25.3108033
+  },
+  {
+   "nume": "Pensiunea 3 Brazi Zarnesti",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 274,
+   "pret_noapte": 75,
+   "lat": 45.5493703,
+   "lng": 25.304986399999997
+  },
+  {
+   "nume": "Scandinave Chalet Bran",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 49,
+   "pret_noapte": 162,
+   "lat": 45.5427071,
+   "lng": 25.345592099999998
+  },
+  {
+   "nume": "Joy Resort Bran",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 22,
+   "pret_noapte": 330,
+   "lat": 45.539739399999995,
+   "lng": 25.381857999999998
+  },
+  {
+   "nume": "Wolf 2",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 1159,
+   "pret_noapte": 0,
+   "lat": 45.533125399999996,
+   "lng": 25.371033399999998
+  },
+  {
+   "nume": "Cabana Plai-din-Bran Transilvania",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 54,
+   "pret_noapte": 86,
+   "lat": 45.5360515,
+   "lng": 25.3620147
+  }
+ ]
+}
