@@ -22,12 +22,12 @@ Volume (Google România, DataForSEO, 14.12.2026): `strategie/date/ghiduri_vol.js
 | 7 | ✅ 15.12 | Zbor întârziat sau anulat: ce despăgubiri primești | airhelp (1.600), despagubire zbor intarziat (390), despagubire zbor anulat (260), zbor anulat (260) | zbor-intarziat-despagubire |
 | 8 | ✅ 15.12 | Bagaj de mână: dimensiuni și reguli la Wizz Air, Ryanair, Tarom | bagaj de mână (1.300), bagaj cală (320) | bagaj-de-mana |
 | 9 | ✅ 15.12 | Pașaportul: programare, acte necesare, cât costă, cât durează | programare pasaport (14.800), acte necesare pasaport (6.600), pasaport (4.400), pasaport copil (2.400), cat costa pasaportul (480), pasaport temporar (320) | pasaport |
-| 10 | ☐ | Cum găsești cazare ieftină | cazare ieftina (590) | cazare-ieftina |
-| 11 | ☐ | City break ieftin: cum îl organizezi | city break (18.100), city break ieftin (1.000) | city-break-ieftin |
-| 12 | ☐ | Jet lag: cum îl reduci | jet lag (1.000) | jet-lag |
-| 13 | ☐ | Plata cu cardul în străinătate: comisioane și conversie | (volum mic; util pentru hub) | plata-cu-cardul-in-strainatate |
-| 14 | ☐ | Ce este un hostel și când merită | hostel (5.400), ce este un hostel (70) | ce-este-un-hostel |
-| 15 | ☐ | Lista de bagaje pentru vacanță | lista bagaj vacanta (110) | lista-bagaje-vacanta |
+| 10 | ✅ 15.12 | Cum găsești cazare ieftină | cazare ieftina (590) | cazare-ieftina |
+| 11 | ✅ 15.12 | City break ieftin: cum îl organizezi | city break (18.100), city break ieftin (1.000) | city-break-ieftin |
+| 12 | ✅ 15.12 | Jet lag: cum îl reduci | jet lag (1.000) | jet-lag |
+| 13 | ✅ 15.12 | Plata cu cardul în străinătate: comisioane și conversie | (volum mic; util pentru hub) | plata-cu-cardul-in-strainatate |
+| 14 | ✅ 15.12 | Ce este un hostel și când merită | hostel (5.400), ce este un hostel (70) | ce-este-un-hostel |
+| 15 | ✅ 15.12 | Lista de bagaje pentru vacanță | lista bagaj vacanta (110) | lista-bagaje-vacanta |
 | 16 | ✅ 15.12 | Vigneta în Europa: Ungaria, Austria, Cehia, Slovenia, Elveția (cu mașina din România) | vigneta austria (4.400), rovinieta ungaria (1.000), vigneta elvetia (140) | vigneta-europa |
 
 Volume suplimentare: `strategie/date/ghiduri_vol2.json`.
