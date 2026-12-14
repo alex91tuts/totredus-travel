@@ -1,0 +1,39 @@
+{
+ "Europa Royale Bucharest hotel Strada Franceza": [
+  {
+   "nume": "Europa Royale Bucharest Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2048,
+   "pret_noapte": 0,
+   "lat": 44.429361,
+   "lng": 26.1014537
+  }
+ ],
+ "The Mansion Boutique Hotel Bucuresti": [],
+ "InterContinental Athenee Palace Bucharest by IHG": [
+  {
+   "nume": "InterContinental AthéNéE Palace Bucharest by IHG",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1387,
+   "pret_noapte": 137,
+   "lat": 44.4410854,
+   "lng": 26.0959725
+  }
+ ],
+ "Radisson Blu Bucharest Calea Victoriei": [
+  {
+   "nume": "Radisson Blu Hotel Bucharest",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 16038,
+   "pret_noapte": 180,
+   "lat": 44.441334,
+   "lng": 26.0943887
+  }
+ ],
+ "Hello Hotels Bucuresti Gara de Nord": [],
+ "Concorde Old Bucharest": [],
+ "Rosetti Hotel Bucuresti": []
+}

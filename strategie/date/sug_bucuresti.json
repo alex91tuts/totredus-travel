@@ -1,0 +1,1202 @@
+{
+"cazare bucuresti": {
+"vol": 9900,
+"cpc": 0.47,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare rin grand hotel bucuresti": {
+"vol": 6600,
+"cpc": 0.6,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca bucuresti cu cazare": {
+"vol": 1000,
+"cpc": 0.05,
+"kd": 0,
+"intent": "navigational"
+},
+"loc de munca cu cazare bucuresti": {
+"vol": 880,
+"cpc": 0.05,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca cu cazare bucuresti": {
+"vol": 880,
+"cpc": 0.05,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bucuresti sector 1": {
+"vol": 720,
+"cpc": 0.7,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare ieftina bucuresti": {
+"vol": 720,
+"cpc": 0.72,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare therme bucuresti": {
+"vol": 590,
+"cpc": 0.49,
+"kd": 1,
+"intent": "commercial"
+},
+"publi24 bucuresti locuri de munca cu cazare": {
+"vol": 480,
+"cpc": 0.05,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bucuresti sector 3": {
+"vol": 320,
+"cpc": 0.56,
+"kd": 0,
+"intent": "transactional"
+},
+"locuri de munca cu cazare bucuresti necalificati": {
+"vol": 320,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bucuresti sector 2": {
+"vol": 320,
+"cpc": 0.83,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti sector 6": {
+"vol": 320,
+"cpc": 0.61,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare gara de nord bucuresti": {
+"vol": 260,
+"cpc": 0.46,
+"kd": 3,
+"intent": "transactional"
+},
+"locuri de munca constructii bucuresti cu cazare": {
+"vol": 260,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca bucuresti cu cazare anuntul telefonic": {
+"vol": 260,
+"cpc": 0.03,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare regim hotelier bucuresti": {
+"vol": 260,
+"cpc": 1.02,
+"kd": 3,
+"intent": "transactional"
+},
+"cazare sector 1 bucuresti": {
+"vol": 260,
+"cpc": 0.63,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti centru": {
+"vol": 260,
+"cpc": 0.67,
+"kd": 0,
+"intent": "commercial"
+},
+"bucuresti cazare": {
+"vol": 260,
+"cpc": 0.44,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare hotel bucuresti 50 ron": {
+"vol": 210,
+"cpc": 0.51,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti sector 4": {
+"vol": 210,
+"cpc": 0.61,
+"kd": 5,
+"intent": "transactional"
+},
+"cazare langa bucuresti": {
+"vol": 210,
+"cpc": 0.68,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare in bucuresti": {
+"vol": 210,
+"cpc": 0.75,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare bucuresti ieftina": {
+"vol": 210,
+"cpc": 0.59,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare bucuresti gara de nord": {
+"vol": 210,
+"cpc": 0.47,
+"kd": 3,
+"intent": "transactional"
+},
+"olx locuri de munca bucuresti cu cazare": {
+"vol": 170,
+"cpc": 0.14,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare sector 2 bucuresti": {
+"vol": 170,
+"cpc": 0.57,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare hotel bucuresti": {
+"vol": 170,
+"cpc": 0.87,
+"kd": 0,
+"intent": "transactional"
+},
+"locuri de munca bucuresti constructii necalificati cu cazare": {
+"vol": 170,
+"cpc": 0.07,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare sector 3 bucuresti": {
+"vol": 140,
+"cpc": 0.49,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare muncitori bucuresti": {
+"vol": 140,
+"cpc": 1.42,
+"kd": 0,
+"intent": "transactional"
+},
+"locuri de munca in bucuresti cu cazare": {
+"vol": 140,
+"cpc": 0.05,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bucuresti sector 5": {
+"vol": 140,
+"cpc": 0.63,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare caini bucuresti": {
+"vol": 140,
+"cpc": 0.6,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare langa therme bucuresti": {
+"vol": 140,
+"cpc": 0.6,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare sector 5 bucuresti": {
+"vol": 110,
+"cpc": 0.54,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti centru vechi": {
+"vol": 110,
+"cpc": 0.62,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare sector 6 bucuresti": {
+"vol": 110,
+"cpc": 0.62,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare centru vechi bucuresti": {
+"vol": 110,
+"cpc": 0.88,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare studenti bucuresti": {
+"vol": 110,
+"cpc": 0.48,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare baneasa bucuresti": {
+"vol": 110,
+"cpc": 0.76,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare ieftina bucuresti gara de nord": {
+"vol": 110,
+"cpc": 0.41,
+"kd": 3,
+"intent": "transactional"
+},
+"cazare bucuresti cu card de vacanta": {
+"vol": 110,
+"cpc": 1.53,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare sector 4 bucuresti": {
+"vol": 110,
+"cpc": 0.64,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare marriott bucuresti": {
+"vol": 90,
+"cpc": 0.42,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cu piscina langa bucuresti": {
+"vol": 90,
+"cpc": 0.65,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare pipera bucuresti": {
+"vol": 90,
+"cpc": 1.78,
+"kd": null,
+"intent": "commercial"
+},
+"cazare romantica langa bucuresti": {
+"vol": 90,
+"cpc": 0.51,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare militari bucuresti": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare langa romexpo bucuresti": {
+"vol": 90,
+"cpc": 0.5,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bucuresti airbnb": {
+"vol": 90,
+"cpc": 0.97,
+"kd": 42,
+"intent": "transactional"
+},
+"cazare apartamente bucuresti": {
+"vol": 90,
+"cpc": 1.2,
+"kd": 16,
+"intent": "commercial"
+},
+"cazare aproape de bucuresti": {
+"vol": 90,
+"cpc": 1.12,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare bucuresti langa arena nationala": {
+"vol": 90,
+"cpc": 0.47,
+"kd": 0,
+"intent": "transactional"
+},
+"balta cu cazare langa bucuresti": {
+"vol": 90,
+"cpc": null,
+"kd": 35,
+"intent": "commercial"
+},
+"balti cu cazare langa bucuresti": {
+"vol": 90,
+"cpc": null,
+"kd": 35,
+"intent": "commercial"
+},
+"locuri de munca cu muncitori necalificati cu cazare in bucuresti": {
+"vol": 90,
+"cpc": 0.04,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti arena nationala": {
+"vol": 90,
+"cpc": 0.63,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare langa bucuresti cu piscina": {
+"vol": 90,
+"cpc": 0.53,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare romexpo bucuresti": {
+"vol": 90,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare langa gara de nord bucuresti": {
+"vol": 90,
+"cpc": 0.36,
+"kd": 6,
+"intent": "transactional"
+},
+"angajari bucuresti cu cazare": {
+"vol": 90,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de muncă cu cazare gratuita bucuresti": {
+"vol": 70,
+"cpc": 0.13,
+"kd": null,
+"intent": "commercial"
+},
+"cazare bucuresti apartament": {
+"vol": 70,
+"cpc": 1.1,
+"kd": 16,
+"intent": "transactional"
+},
+"cazare bucuresti booking": {
+"vol": 70,
+"cpc": 1.27,
+"kd": 17,
+"intent": "transactional"
+},
+"cazare bucuresti apartamente": {
+"vol": 70,
+"cpc": 1.1,
+"kd": 16,
+"intent": "transactional"
+},
+"cazare frumoasa langa bucuresti": {
+"vol": 70,
+"cpc": 0.75,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare bucuresti sector 6 ieftin": {
+"vol": 70,
+"cpc": 0.47,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti ieftine": {
+"vol": 70,
+"cpc": 0.69,
+"kd": 0,
+"intent": "commercial"
+},
+"booking cazare bucuresti": {
+"vol": 70,
+"cpc": 0.31,
+"kd": null,
+"intent": "transactional"
+},
+"cazare camin bucuresti": {
+"vol": 70,
+"cpc": 0.74,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti ieftina olx": {
+"vol": 70,
+"cpc": 0.61,
+"kd": null,
+"intent": "commercial"
+},
+"cazare airbnb bucuresti": {
+"vol": 70,
+"cpc": 0.65,
+"kd": 42,
+"intent": "transactional"
+},
+"cazare pantelimon bucuresti": {
+"vol": 70,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare centru bucuresti": {
+"vol": 70,
+"cpc": 0.84,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare politehnica bucuresti": {
+"vol": 70,
+"cpc": 1.15,
+"kd": 0,
+"intent": "transactional"
+},
+"ofer cazare gratis bucuresti": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare therme bucuresti all inclusive": {
+"vol": 70,
+"cpc": 0.57,
+"kd": 13,
+"intent": "commercial"
+},
+"cazare apartament bucuresti": {
+"vol": 70,
+"cpc": 0.92,
+"kd": 16,
+"intent": "transactional"
+},
+"cazare voluntari bucuresti": {
+"vol": 70,
+"cpc": 0.68,
+"kd": 2,
+"intent": "transactional"
+},
+"cazare bucuresti otopeni": {
+"vol": 70,
+"cpc": 1.46,
+"kd": 4,
+"intent": "transactional"
+},
+"cazare langa spitalul universitar bucuresti": {
+"vol": 70,
+"cpc": 0.35,
+"kd": 0,
+"intent": "transactional"
+},
+"loc munca sudor lacatus cazare diurna bucuresti": {
+"vol": 70,
+"cpc": 0.03,
+"kd": null,
+"intent": "transactional"
+},
+"pescuit cu cazare langa bucuresti": {
+"vol": 70,
+"cpc": 0.86,
+"kd": 0,
+"intent": "transactional"
+},
+"balti de pescuit cu cazare langa bucuresti": {
+"vol": 70,
+"cpc": 0.3,
+"kd": 37,
+"intent": "transactional"
+},
+"cazare camine bucuresti": {
+"vol": 70,
+"cpc": 0.74,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare ase bucuresti": {
+"vol": 70,
+"cpc": 1.3,
+"kd": null,
+"intent": "commercial"
+},
+"cazare munte aproape de bucuresti": {
+"vol": 50,
+"cpc": 0.37,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ramada bucuresti": {
+"vol": 50,
+"cpc": 0.55,
+"kd": null,
+"intent": "transactional"
+},
+"cazare centrul vechi bucuresti": {
+"vol": 50,
+"cpc": 0.62,
+"kd": 0,
+"intent": "transactional"
+},
+"paza cu cazare bucuresti": {
+"vol": 50,
+"cpc": 0.49,
+"kd": null,
+"intent": "navigational"
+},
+"cazare piata romana bucuresti": {
+"vol": 50,
+"cpc": 0.73,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti langa gara de nord": {
+"vol": 50,
+"cpc": 0.36,
+"kd": 6,
+"intent": "transactional"
+},
+"cazare bucuresti regim hotelier": {
+"vol": 50,
+"cpc": 1.19,
+"kd": 3,
+"intent": "transactional"
+},
+"cazare pe langa bucuresti": {
+"vol": 50,
+"cpc": 0.55,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare langa bucuresti cu piscina interioara": {
+"vol": 50,
+"cpc": 0.58,
+"kd": 0,
+"intent": "transactional"
+},
+"balta pescuit cu cazare langa bucuresti": {
+"vol": 50,
+"cpc": null,
+"kd": 37,
+"intent": "transactional"
+},
+"cazare bucuresti olx": {
+"vol": 50,
+"cpc": 0.69,
+"kd": 41,
+"intent": "navigational"
+},
+"cazare in regim hotelier bucuresti": {
+"vol": 50,
+"cpc": 0.75,
+"kd": 14,
+"intent": "transactional"
+},
+"cazare bucuresti aproape de arena nationala": {
+"vol": 50,
+"cpc": 0.71,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bucuresti baneasa": {
+"vol": 50,
+"cpc": 0.43,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare langa sala palatului bucuresti": {
+"vol": 50,
+"cpc": 0.55,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare pisici bucuresti": {
+"vol": 50,
+"cpc": 0.73,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare cu spa langa bucuresti": {
+"vol": 50,
+"cpc": 0.36,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa arena nationala bucuresti": {
+"vol": 50,
+"cpc": 0.64,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel zenix hotel 2 stele bucuresti cazare bucuresti fotografii": {
+"vol": 50,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"cazare bucuresti therme": {
+"vol": 50,
+"cpc": 0.44,
+"kd": 10,
+"intent": "commercial"
+},
+"cazare bucuresti cu vouchere de vacanta": {
+"vol": 50,
+"cpc": 0.83,
+"kd": null,
+"intent": "commercial"
+},
+"cazare camine politehnica bucuresti": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare calea victoriei bucuresti": {
+"vol": 50,
+"cpc": 0.81,
+"kd": null,
+"intent": "transactional"
+},
+"locuri de munca bucuresti cu cazare pentru femei": {
+"vol": 50,
+"cpc": 0.06,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca bucuresti cu cazare constructii": {
+"vol": 50,
+"cpc": 0.03,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca cupluri bucuresti cu cazare": {
+"vol": 50,
+"cpc": 0.02,
+"kd": 42,
+"intent": "navigational"
+},
+"cazare camin politehnica bucuresti": {
+"vol": 50,
+"cpc": 0.99,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti sector 1 apartament": {
+"vol": 50,
+"cpc": 0.6,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa spitalul militar bucuresti": {
+"vol": 50,
+"cpc": 0.53,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare otopeni bucuresti": {
+"vol": 50,
+"cpc": 0.91,
+"kd": 4,
+"intent": "transactional"
+},
+"cazare cu jacuzzi in camera bucuresti": {
+"vol": 40,
+"cpc": 0.34,
+"kd": 3,
+"intent": "transactional"
+},
+"cazare pensiune bucuresti": {
+"vol": 40,
+"cpc": 0.39,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare facultatea de geografie bucuresti": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare bucuresti langa therme": {
+"vol": 40,
+"cpc": 0.63,
+"kd": 0,
+"intent": "transactional"
+},
+"cerere cazare camin universitatea bucuresti": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bucuresti langa aeroport otopeni": {
+"vol": 40,
+"cpc": 1.18,
+"kd": null,
+"intent": "transactional"
+},
+"cazare berceni bucuresti": {
+"vol": 40,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"olx cazare bucuresti": {
+"vol": 40,
+"cpc": 0.8,
+"kd": 41,
+"intent": "navigational"
+},
+"cazare bucuresti aeroport otopeni": {
+"vol": 40,
+"cpc": 1.07,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cu jacuzzi bucuresti": {
+"vol": 40,
+"cpc": 0.25,
+"kd": 17,
+"intent": "transactional"
+},
+"cazare aproape de therme bucuresti": {
+"vol": 40,
+"cpc": 0.54,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti calea victoriei": {
+"vol": 40,
+"cpc": 0.72,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa academia de politie bucuresti": {
+"vol": 40,
+"cpc": 0.7,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare usamv bucuresti": {
+"vol": 40,
+"cpc": 2.13,
+"kd": null,
+"intent": "commercial"
+},
+"cazare bucuresti hotel": {
+"vol": 40,
+"cpc": 0.8,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti sector 2 ieftin": {
+"vol": 40,
+"cpc": 0.5,
+"kd": null,
+"intent": "transactional"
+},
+"cazare jacuzzi bucuresti": {
+"vol": 40,
+"cpc": 0.28,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cosmopolis bucuresti": {
+"vol": 40,
+"cpc": 0.88,
+"kd": null,
+"intent": "navigational"
+},
+"cazare colentina bucuresti": {
+"vol": 40,
+"cpc": 0.8,
+"kd": null,
+"intent": "commercial"
+},
+"locuri de munca bucuresti cu cazare sector 3": {
+"vol": 40,
+"cpc": 0.01,
+"kd": null,
+"intent": "navigational"
+},
+"crame cu cazare langa bucuresti": {
+"vol": 40,
+"cpc": 0.55,
+"kd": null,
+"intent": "transactional"
+},
+"cazare chitila bucuresti": {
+"vol": 40,
+"cpc": 0.96,
+"kd": null,
+"intent": "commercial"
+},
+"cazare langa spitalul monza bucuresti": {
+"vol": 40,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare intercontinental bucuresti": {
+"vol": 40,
+"cpc": 0.35,
+"kd": 43,
+"intent": "navigational"
+},
+"cazare bucuresti romexpo": {
+"vol": 40,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare langa ambasada sua bucuresti": {
+"vol": 40,
+"cpc": 0.78,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti militari": {
+"vol": 40,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bucuresti tichete de vacanta": {
+"vol": 40,
+"cpc": 1.38,
+"kd": 0,
+"intent": "transactional"
+},
+"locuri de munca bucuresti constructii cu cazare": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare sala palatului bucuresti": {
+"vol": 30,
+"cpc": 0.68,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa spitalul colentina bucuresti": {
+"vol": 30,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"bucuresti cazare ieftină": {
+"vol": 30,
+"cpc": 0.55,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare herastrau bucuresti": {
+"vol": 30,
+"cpc": 0.66,
+"kd": null,
+"intent": "commercial"
+},
+"locuri de munca cu cazare in bucuresti": {
+"vol": 30,
+"cpc": 0.2,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bucuresti langa romexpo": {
+"vol": 30,
+"cpc": 0.5,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bucuresti o noapte": {
+"vol": 30,
+"cpc": 0.62,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bucuresti langa sala palatului": {
+"vol": 30,
+"cpc": 0.84,
+"kd": 0,
+"intent": "transactional"
+},
+"bmh cazare muncitori bucuresti": {
+"vol": 30,
+"cpc": 4.49,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa spitalul fundeni bucuresti": {
+"vol": 30,
+"cpc": 0.41,
+"kd": null,
+"intent": "transactional"
+},
+"cazare splaiul independentei bucuresti": {
+"vol": 30,
+"cpc": 0.41,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bucuresti sector 5 ieftin": {
+"vol": 30,
+"cpc": 0.29,
+"kd": null,
+"intent": "transactional"
+},
+"manastiri cu cazare gratuita in bucuresti": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare piata alba iulia bucuresti": {
+"vol": 30,
+"cpc": 0.23,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa dragonul rosu bucuresti": {
+"vol": 30,
+"cpc": 0.47,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare regim hotelier bucuresti sector 1": {
+"vol": 30,
+"cpc": 0.41,
+"kd": null,
+"intent": "transactional"
+},
+"cazare arcul de triumf bucuresti": {
+"vol": 30,
+"cpc": 0.84,
+"kd": null,
+"intent": "informational"
+},
+"cazare piata unirii bucuresti": {
+"vol": 30,
+"cpc": 0.54,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bucuresti cu tichete de vacanta": {
+"vol": 30,
+"cpc": 1.2,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare soseaua oltenitei bucuresti": {
+"vol": 30,
+"cpc": 0.53,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare ieftina bucuresti sector 3": {
+"vol": 30,
+"cpc": 0.35,
+"kd": 43,
+"intent": "transactional"
+},
+"cazare ieftina bucuresti sector 1": {
+"vol": 30,
+"cpc": 0.53,
+"kd": 41,
+"intent": "transactional"
+},
+"cazare bucuresti apartamente in regim hotelier": {
+"vol": 30,
+"cpc": 0.6,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ibis bucuresti": {
+"vol": 30,
+"cpc": 0.31,
+"kd": 8,
+"intent": "navigational"
+},
+"cazare bucuresti card de vacanta": {
+"vol": 30,
+"cpc": 1.6,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare cu piscina bucuresti": {
+"vol": 30,
+"cpc": 0.59,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare piata victoriei bucuresti": {
+"vol": 30,
+"cpc": 0.45,
+"kd": 38,
+"intent": "navigational"
+},
+"loc de munca finisaje bucuresti cu cazare": {
+"vol": 30,
+"cpc": 0.05,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cu ciubar aproape de bucuresti": {
+"vol": 30,
+"cpc": 0.3,
+"kd": null,
+"intent": "transactional"
+},
+"cazare balotesti bucuresti": {
+"vol": 30,
+"cpc": 0.52,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bucuresti centrul vechi": {
+"vol": 30,
+"cpc": 0.8,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare centura bucuresti": {
+"vol": 30,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca bucuresti paza cu cazare olx": {
+"vol": 30,
+"cpc": 0.01,
+"kd": null,
+"intent": "transactional"
+},
+"cazare casute langa bucuresti": {
+"vol": 30,
+"cpc": 1.09,
+"kd": 8,
+"intent": "transactional"
+},
+"cazare calea grivitei bucuresti": {
+"vol": 30,
+"cpc": 0.53,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare giulesti bucuresti": {
+"vol": 20,
+"cpc": 0.52,
+"kd": null,
+"intent": "transactional"
+},
+"cazare manastire bucuresti": {
+"vol": 20,
+"cpc": 0.96,
+"kd": null,
+"intent": "transactional"
+},
+"cazare vitan bucuresti": {
+"vol": 20,
+"cpc": 0.43,
+"kd": null,
+"intent": "commercial"
+},
+"cazare pet friendly bucuresti": {
+"vol": 20,
+"cpc": 0.47,
+"kd": null,
+"intent": "transactional"
+},
+"cazare rahova bucuresti": {
+"vol": 20,
+"cpc": 0.37,
+"kd": null,
+"intent": "commercial"
+},
+"cazare bucuresti piata victoriei": {
+"vol": 20,
+"cpc": 0.72,
+"kd": 38,
+"intent": "navigational"
+},
+"cazare ieftina bucuresti sector 2": {
+"vol": 20,
+"cpc": 0.7,
+"kd": null,
+"intent": "transactional"
+},
+"cazare hotel ibis bucuresti gara de nord": {
+"vol": 20,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"oferte de munca electricieni cu cazare bucuresti": {
+"vol": 20,
+"cpc": 0.05,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare bucuresti jacuzzi": {
+"vol": 20,
+"cpc": 0.49,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bragadiru bucuresti": {
+"vol": 20,
+"cpc": 0.3,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cotroceni bucuresti": {
+"vol": 20,
+"cpc": 0.3,
+"kd": null,
+"intent": "transactional"
+},
+"cazare hotel marriott bucuresti": {
+"vol": 20,
+"cpc": 0.35,
+"kd": 14,
+"intent": "transactional"
+},
+"cazare bucuresti pensiune": {
+"vol": 20,
+"cpc": 0.93,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bucuresti sector 3 ieftin": {
+"vol": 20,
+"cpc": 0.53,
+"kd": 43,
+"intent": "transactional"
+},
+"cazare bulevardul basarabia bucuresti": {
+"vol": 20,
+"cpc": 0.43,
+"kd": null,
+"intent": "transactional"
+},
+"cazare muncitori bucuresti sector 6": {
+"vol": 20,
+"cpc": 0.54,
+"kd": null,
+"intent": "transactional"
+},
+"cazare afumati bucuresti": {
+"vol": 20,
+"cpc": 0.71,
+"kd": null,
+"intent": "navigational"
+}
+}
