@@ -41,7 +41,7 @@ Rețeta inedite.md (model `content/posts/ro/cazari-inedite-romania.mdx`, fără 
 | 44 | ✅ 15.12 | inedite (nou, zonă) | Cabane cu ciubăr în Brașov, Bran și Moeciu | cabane cu ciubar brasov (320), cazare cu ciubar brasov (170), cazare cu ciubar moeciu (140), cazare cu ciubar bran (50) | cabane-cu-ciubar-brasov | link din unde-te-cazezi-in-rasnov și din ghidurile Brașov/Bran |
 | 45 | ✅ 15.12 | inedite (nou, zonă) | Cabane A-frame lângă Brașov | cabane a frame brasov (210), cabane a frame bran (30) | cabane-a-frame-brasov | |
 | 46 | ✅ 15.12 | inedite (nou, zonă) | Glamping în Bucovina | glamping bucovina (320), cabane a frame bucovina (170) | glamping-bucovina | poate include și A-frame-urile din Bucovina |
-| 47 | ☐ | inedite (nou, zonă) | Cabane cu ciubăr în Bucovina și Maramureș | cabane cu ciubar bucovina (110), cabane cu ciubar maramures (110), cazare cu ciubar bucovina (70) | cabane-cu-ciubar-bucovina-maramures | |
+| 47 | ✅ 15.12.2026 | inedite (nou, zonă) | Cabane cu ciubăr în Bucovina și Maramureș | cabane cu ciubar bucovina (110), cabane cu ciubar maramures (110), cazare cu ciubar bucovina (70) | cabane-cu-ciubar-bucovina-maramures | |
 
 ## Etapa 1c: oportunități din 15.12.2026 (decis cu Alex; analiza în `strategie/OPORTUNITATI_DEC.md`)
 
@@ -49,7 +49,7 @@ SERP verificat pe google.ro în 15.12: la interogările informaționale de mai j
 
 | # | Stare | Tip | Articol | Interogare (vol/lună) | Fișier / slug | Note |
 |---|---|---|---|---|---|---|
-| 30 | ☐ | obiective (rescriere) | Ce să faci în București cu copiii | activitati pentru copii bucuresti, activitati copii bucuresti, atractii copii bucuresti, unde sa mergi cu copii in bucuresti | ce-sa-faci-in-bucuresti-cu-copiii | mutat din Etapa 2 (Alex, 15.12): 5.567 de expuneri în 3 luni, 41 de clicuri, poziția 28,7. Activități pe vârste și pe vreme (în casă / afară), prețuri oficiale datate, bilete Tiqets/GYG unde există, cazare familie prin link spre cazare-bucuresti. Nu canibaliza ce-sa-faci-in-bucuresti |
+| 30 | ✅ 15.12.2026 | obiective (rescriere) | Ce să faci în București cu copiii | activitati pentru copii bucuresti, activitati copii bucuresti, atractii copii bucuresti, unde sa mergi cu copii in bucuresti | ce-sa-faci-in-bucuresti-cu-copiii | mutat din Etapa 2 (Alex, 15.12): 5.567 de expuneri în 3 luni, 41 de clicuri, poziția 28,7. Activități pe vârste și pe vreme (în casă / afară), prețuri oficiale datate, bilete Tiqets/GYG unde există, cazare familie prin link spre cazare-bucuresti. Nu canibaliza ce-sa-faci-in-bucuresti |
 | 48 | ☐ | transfer (nou) | Cum ajungi de la aeroport în Roma (Fiumicino și Ciampino) | aeroport roma fco (1.900), aeroport roma (1.300), fiumicino roma (1.300), roma ciampino airport (1.000), termini roma (1.600) | cum-ajungi-din-aeroport-in-roma | Leonardo Express, trenul FL1, autobuzele (Terravision, SIT, COTRAL etc.), taxi cu tarif fix, transfer privat; tabel cu durata și prețul; din ce terminal pleci. Link din cazare-roma, obiective-turistice-roma, excursii-de-o-zi-din-roma |
 | 49 | ☐ | obiective (nou) | Obiective turistice Budapesta | obiective turistice budapesta (590), city break budapesta (480), ce sa vizitezi in budapesta | obiective-turistice-budapesta | model obiective-turistice-roma; bilete oficiale (Parlament, băi termale), tururi GYG/Viator, croazieră pe Dunăre |
 | 50 | ☐ | cazare (nou) | Unde să stai în Budapesta | cazare budapesta (6.600), hoteluri budapesta (260), unde sa stai in budapesta | cazare-budapesta | model cazare-roma; zone: District V, VI, VII, Buda (Castelul), lângă băi |

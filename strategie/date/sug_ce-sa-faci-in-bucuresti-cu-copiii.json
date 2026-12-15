@@ -1,0 +1,1202 @@
+{
+"teatru copii bucuresti": {
+"vol": 1300,
+"cpc": 0.5,
+"kd": 11,
+"intent": "informational"
+},
+"activitati copii bucuresti": {
+"vol": 1000,
+"cpc": 0.8,
+"kd": 1,
+"intent": "informational"
+},
+"activități copii bucuresti": {
+"vol": 1000,
+"cpc": 0.8,
+"kd": 1,
+"intent": "informational"
+},
+"spitale de copii bucuresti": {
+"vol": 720,
+"cpc": 0.37,
+"kd": 10,
+"intent": "navigational"
+},
+"spital de copii bucuresti": {
+"vol": 720,
+"cpc": 0.37,
+"kd": 8,
+"intent": "navigational"
+},
+"spitalul de copii bucuresti": {
+"vol": 720,
+"cpc": 0.37,
+"kd": 8,
+"intent": "navigational"
+},
+"teatrul pentru copii bucuresti": {
+"vol": 590,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"siguranta auto copii bucuresti": {
+"vol": 590,
+"cpc": 1.17,
+"kd": 3,
+"intent": "navigational"
+},
+"teatre pentru copii bucuresti": {
+"vol": 590,
+"cpc": 0.72,
+"kd": 4,
+"intent": "informational"
+},
+"spitale copii bucuresti": {
+"vol": 590,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"teatru pentru copii bucuresti": {
+"vol": 590,
+"cpc": 0.72,
+"kd": 4,
+"intent": "informational"
+},
+"locuri de joaca copii bucuresti": {
+"vol": 390,
+"cpc": 0.65,
+"kd": 26,
+"intent": "navigational"
+},
+"escape room bucuresti copii": {
+"vol": 390,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"eveniment copii bucuresti": {
+"vol": 390,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"muzee copii bucuresti": {
+"vol": 390,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"evenimente copii bucuresti": {
+"vol": 390,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"spectacole copii bucuresti": {
+"vol": 390,
+"cpc": 0.72,
+"kd": 7,
+"intent": "informational"
+},
+"loc de joaca copii bucuresti": {
+"vol": 390,
+"cpc": 0.74,
+"kd": 27,
+"intent": "navigational"
+},
+"activitati copii bucuresti azi": {
+"vol": 320,
+"cpc": 0.62,
+"kd": 0,
+"intent": "informational"
+},
+"muzee bucuresti copii": {
+"vol": 260,
+"cpc": 0.42,
+"kd": 0,
+"intent": "informational"
+},
+"petrecere copii bucuresti": {
+"vol": 260,
+"cpc": 1.25,
+"kd": 2,
+"intent": "informational"
+},
+"muzeu bucuresti copii": {
+"vol": 260,
+"cpc": 0.42,
+"kd": 0,
+"intent": "informational"
+},
+"petreceri copii bucuresti": {
+"vol": 260,
+"cpc": 1.25,
+"kd": 2,
+"intent": "informational"
+},
+"teatru de copii bucuresti": {
+"vol": 260,
+"cpc": 0.5,
+"kd": 4,
+"intent": "informational"
+},
+"muzee pentru copii bucuresti": {
+"vol": 260,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"locuri de vizitat in bucuresti pt copii": {
+"vol": 210,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"casa de copii bucuresti": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"karting copii bucuresti": {
+"vol": 210,
+"cpc": 0.4,
+"kd": 9,
+"intent": "commercial"
+},
+"evenimente copii bucuresti weekend": {
+"vol": 210,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"spectacole teatru copii bucuresti": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 4,
+"intent": "informational"
+},
+"case de copii bucuresti": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"karturi copii bucuresti": {
+"vol": 210,
+"cpc": 0.4,
+"kd": 11,
+"intent": "navigational"
+},
+"vacanta copii februarie 2026 bucuresti": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"locuri de vizitat in bucuresti pentru copii": {
+"vol": 210,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"muzee pt copii bucuresti": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"locuri de joaca pentru copii bucuresti": {
+"vol": 170,
+"cpc": 0.78,
+"kd": 26,
+"intent": "informational"
+},
+"psiholog copii bucuresti": {
+"vol": 170,
+"cpc": 1.21,
+"kd": 0,
+"intent": "informational"
+},
+"loc de joaca pentru copii bucuresti": {
+"vol": 170,
+"cpc": 0.78,
+"kd": 27,
+"intent": "navigational"
+},
+"parcuri copii bucuresti": {
+"vol": 170,
+"cpc": 0.65,
+"kd": 0,
+"intent": "informational"
+},
+"stomatolog copii bucuresti": {
+"vol": 170,
+"cpc": 3.43,
+"kd": 24,
+"intent": "informational"
+},
+"piscina copii bucuresti": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"muzeu pentru copii bucuresti": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 3,
+"intent": "informational"
+},
+"orl copii bucuresti": {
+"vol": 170,
+"cpc": 0.78,
+"kd": 0,
+"intent": "informational"
+},
+"parc copii bucuresti": {
+"vol": 170,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"piscine copii bucuresti": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"animatori petreceri copii bucuresti": {
+"vol": 170,
+"cpc": 1.4,
+"kd": 2,
+"intent": "informational"
+},
+"atelier copii bucuresti": {
+"vol": 140,
+"cpc": 1.31,
+"kd": 0,
+"intent": "informational"
+},
+"activitati pentru copii bucuresti": {
+"vol": 140,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"locuri pentru copii bucuresti": {
+"vol": 140,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"spectacole pentru copii bucuresti": {
+"vol": 140,
+"cpc": 0.62,
+"kd": 12,
+"intent": "informational"
+},
+"loc de joaca copii interior bucuresti": {
+"vol": 140,
+"cpc": 0.9,
+"kd": 14,
+"intent": "navigational"
+},
+"activitati pt copii bucuresti": {
+"vol": 140,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"copii chei bucuresti": {
+"vol": 140,
+"cpc": 0.88,
+"kd": 0,
+"intent": "informational"
+},
+"activitati cu copii in bucuresti": {
+"vol": 140,
+"cpc": 0.66,
+"kd": 8,
+"intent": "informational"
+},
+"oftalmologie copii bucuresti": {
+"vol": 140,
+"cpc": 1.55,
+"kd": 0,
+"intent": "navigational"
+},
+"oftalmolog copii bucuresti": {
+"vol": 140,
+"cpc": 1.55,
+"kd": 7,
+"intent": "navigational"
+},
+"ateliere copii bucuresti": {
+"vol": 140,
+"cpc": 1.31,
+"kd": 0,
+"intent": "informational"
+},
+"locuri de vizitat langa bucuresti cu copii": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"loc joaca copii bucuresti": {
+"vol": 110,
+"cpc": 0.69,
+"kd": 23,
+"intent": "navigational"
+},
+"psihiatrie copii bucuresti": {
+"vol": 110,
+"cpc": 1.13,
+"kd": 0,
+"intent": "informational"
+},
+"activitati copii bucuresti weekend": {
+"vol": 110,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"locuri de mers cu copii in bucuresti": {
+"vol": 110,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"muzeu copii bucuresti": {
+"vol": 110,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"evenimente pentru copii bucuresti": {
+"vol": 110,
+"cpc": 0.64,
+"kd": 0,
+"intent": "informational"
+},
+"urgente stomatologice copii bucuresti": {
+"vol": 110,
+"cpc": 3.87,
+"kd": 6,
+"intent": "navigational"
+},
+"locuri de vizitat cu copii in bucuresti": {
+"vol": 110,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"orl copii bucuresti cu trimitere": {
+"vol": 110,
+"cpc": 0.62,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de vizitat cu copii langa bucuresti": {
+"vol": 110,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"ortopedie copii bucuresti": {
+"vol": 110,
+"cpc": 1.33,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri joaca copii bucuresti": {
+"vol": 110,
+"cpc": 0.69,
+"kd": 23,
+"intent": "informational"
+},
+"bowling copii bucuresti": {
+"vol": 110,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"spital urgente copii bucuresti": {
+"vol": 90,
+"cpc": 0.27,
+"kd": 8,
+"intent": "navigational"
+},
+"rmn copii cu bilet de trimitere bucuresti": {
+"vol": 90,
+"cpc": 1.21,
+"kd": 0,
+"intent": "navigational"
+},
+"angajez sofer personal copii bucuresti": {
+"vol": 90,
+"cpc": 0.37,
+"kd": null,
+"intent": "transactional"
+},
+"psihiatru copii bucuresti": {
+"vol": 90,
+"cpc": 1.2,
+"kd": 0,
+"intent": "navigational"
+},
+"parcuri pt copii bucuresti": {
+"vol": 90,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"neurolog copii bucuresti": {
+"vol": 90,
+"cpc": 0.9,
+"kd": 0,
+"intent": "navigational"
+},
+"frizerie copii bucuresti": {
+"vol": 90,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"parc pentru copii bucuresti": {
+"vol": 90,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"dermatolog copii bucuresti": {
+"vol": 90,
+"cpc": 1.06,
+"kd": 0,
+"intent": "navigational"
+},
+"magazin carucioare copii bucuresti": {
+"vol": 90,
+"cpc": 0.35,
+"kd": 18,
+"intent": "navigational"
+},
+"stomatologie copii gratuit bucuresti": {
+"vol": 90,
+"cpc": 1.18,
+"kd": 0,
+"intent": "informational"
+},
+"dentist copii bucuresti": {
+"vol": 90,
+"cpc": 2.96,
+"kd": 26,
+"intent": "navigational"
+},
+"frizerii copii bucuresti": {
+"vol": 90,
+"cpc": 0.7,
+"kd": 0,
+"intent": "navigational"
+},
+"parcuri pentru copii bucuresti": {
+"vol": 90,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"magazine carucioare copii bucuresti": {
+"vol": 90,
+"cpc": 0.35,
+"kd": 14,
+"intent": "navigational"
+},
+"salina copii bucuresti": {
+"vol": 90,
+"cpc": 0.8,
+"kd": 1,
+"intent": "informational"
+},
+"voluntariat copii bucuresti": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"spital stomatologie copii bucuresti": {
+"vol": 90,
+"cpc": 2.43,
+"kd": 9,
+"intent": "navigational"
+},
+"urgente orl copii bucuresti": {
+"vol": 70,
+"cpc": 0.59,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de vizitat cu copii bucuresti": {
+"vol": 70,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"evenimente copii bucuresti azi": {
+"vol": 70,
+"cpc": 0.57,
+"kd": null,
+"intent": "informational"
+},
+"spital pentru copii bucuresti": {
+"vol": 70,
+"cpc": 0.78,
+"kd": 8,
+"intent": "navigational"
+},
+"spital oftalmologie copii bucuresti": {
+"vol": 70,
+"cpc": 0.74,
+"kd": 0,
+"intent": "navigational"
+},
+"petreceri copii 10 ani bucuresti": {
+"vol": 70,
+"cpc": 2.13,
+"kd": 11,
+"intent": "informational"
+},
+"escalada copii bucuresti": {
+"vol": 70,
+"cpc": 0.51,
+"kd": 8,
+"intent": "navigational"
+},
+"distractie copii bucuresti": {
+"vol": 70,
+"cpc": 0.79,
+"kd": 9,
+"intent": "informational"
+},
+"cursuri karting copii bucuresti": {
+"vol": 70,
+"cpc": 0.4,
+"kd": 0,
+"intent": "commercial"
+},
+"catarare copii bucuresti": {
+"vol": 70,
+"cpc": 1.01,
+"kd": 6,
+"intent": "informational"
+},
+"terapie comportamentala copii bucuresti gratuit": {
+"vol": 70,
+"cpc": 0.65,
+"kd": null,
+"intent": "informational"
+},
+"clinica oftalmologica copii bucuresti": {
+"vol": 70,
+"cpc": 1.02,
+"kd": 0,
+"intent": "navigational"
+},
+"piscina pentru copii bucuresti": {
+"vol": 70,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"casa de copii bucuresti sector 6": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"catarat copii bucuresti": {
+"vol": 70,
+"cpc": 1.01,
+"kd": 6,
+"intent": "informational"
+},
+"alergolog copii bucuresti": {
+"vol": 70,
+"cpc": 0.61,
+"kd": null,
+"intent": "informational"
+},
+"evenimente bucuresti copii": {
+"vol": 70,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"clinica oftalmologie copii bucuresti": {
+"vol": 70,
+"cpc": 1,
+"kd": 0,
+"intent": "navigational"
+},
+"scoala pentru copii cu nevoi speciale bucuresti": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"catarari copii bucuresti": {
+"vol": 70,
+"cpc": 1.01,
+"kd": 8,
+"intent": "informational"
+},
+"atractii copii bucuresti": {
+"vol": 70,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"biciclete copii olx bucuresti": {
+"vol": 70,
+"cpc": null,
+"kd": 41,
+"intent": "navigational"
+},
+"evenimente bucuresti azi copii": {
+"vol": 70,
+"cpc": 0.58,
+"kd": null,
+"intent": "informational"
+},
+"therme bucuresti zona copii": {
+"vol": 70,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"clinici oftalmologie copii bucuresti": {
+"vol": 70,
+"cpc": 1.02,
+"kd": 0,
+"intent": "navigational"
+},
+"de vizitat in bucuresti cu copii": {
+"vol": 70,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"distractii copii bucuresti": {
+"vol": 70,
+"cpc": 0.79,
+"kd": 9,
+"intent": "informational"
+},
+"spectacole copii bucuresti azi": {
+"vol": 70,
+"cpc": 0.5,
+"kd": 25,
+"intent": "informational"
+},
+"nutritionist copii bucuresti": {
+"vol": 70,
+"cpc": 1.71,
+"kd": 0,
+"intent": "informational"
+},
+"petrecere copii 10 ani bucuresti": {
+"vol": 70,
+"cpc": 2.13,
+"kd": 10,
+"intent": "informational"
+},
+"piscine pentru copii bucuresti": {
+"vol": 70,
+"cpc": 0.9,
+"kd": 0,
+"intent": "navigational"
+},
+"bicicleta copii olx bucuresti": {
+"vol": 70,
+"cpc": null,
+"kd": 41,
+"intent": "navigational"
+},
+"gastroenterolog copii bucuresti": {
+"vol": 70,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"teatre copii bucuresti": {
+"vol": 70,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"animatori copii bucuresti": {
+"vol": 70,
+"cpc": 1.48,
+"kd": 11,
+"intent": "informational"
+},
+"activitati bucuresti copii": {
+"vol": 70,
+"cpc": 0.63,
+"kd": 1,
+"intent": "informational"
+},
+"urgenta orl copii bucuresti": {
+"vol": 70,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"opera comica pentru copii bucuresti": {
+"vol": 70,
+"cpc": 0.36,
+"kd": null,
+"intent": "informational"
+},
+"therme bucuresti copii": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"centre de activitati copii bucuresti": {
+"vol": 50,
+"cpc": 1.11,
+"kd": 7,
+"intent": "informational"
+},
+"spital alergologie copii bucuresti": {
+"vol": 50,
+"cpc": 0.76,
+"kd": 0,
+"intent": "navigational"
+},
+"bona copii bucuresti": {
+"vol": 50,
+"cpc": 0.3,
+"kd": null,
+"intent": "informational"
+},
+"locuri petrecere copii bucuresti": {
+"vol": 50,
+"cpc": 1.34,
+"kd": 0,
+"intent": "informational"
+},
+"activitati copii 3 ani bucuresti": {
+"vol": 50,
+"cpc": 0.42,
+"kd": 37,
+"intent": "informational"
+},
+"clinica stomatologica copii bucuresti": {
+"vol": 50,
+"cpc": 3.84,
+"kd": 40,
+"intent": "navigational"
+},
+"locuri de joaca petreceri copii bucuresti": {
+"vol": 50,
+"cpc": 1.16,
+"kd": 0,
+"intent": "navigational"
+},
+"teatru bucuresti copii": {
+"vol": 50,
+"cpc": 0.45,
+"kd": 11,
+"intent": "informational"
+},
+"karting bucuresti copii": {
+"vol": 50,
+"cpc": 0.26,
+"kd": 9,
+"intent": "commercial"
+},
+"parc bucuresti copii": {
+"vol": 50,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"spital de copii bucuresti budimex": {
+"vol": 50,
+"cpc": 0.73,
+"kd": null,
+"intent": "informational"
+},
+"psihoterapeut copii bucuresti": {
+"vol": 50,
+"cpc": 1.17,
+"kd": 0,
+"intent": "navigational"
+},
+"yoga copii bucuresti": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"animatoare copii bucuresti": {
+"vol": 50,
+"cpc": 1.43,
+"kd": 11,
+"intent": "commercial"
+},
+"echitatie copii bucuresti": {
+"vol": 50,
+"cpc": 0.41,
+"kd": 42,
+"intent": "informational"
+},
+"loc de joaca petreceri copii bucuresti": {
+"vol": 50,
+"cpc": 1.16,
+"kd": 0,
+"intent": "navigational"
+},
+"spital de urgenta copii bucuresti": {
+"vol": 50,
+"cpc": 0.79,
+"kd": 8,
+"intent": "navigational"
+},
+"activitati pt copii in bucuresti": {
+"vol": 50,
+"cpc": 0.45,
+"kd": null,
+"intent": "informational"
+},
+"endocrinologie copii bucuresti": {
+"vol": 50,
+"cpc": 0.97,
+"kd": 6,
+"intent": "navigational"
+},
+"endocrinolog copii bucuresti": {
+"vol": 50,
+"cpc": 0.97,
+"kd": null,
+"intent": "navigational"
+},
+"spital de urgente copii bucuresti": {
+"vol": 50,
+"cpc": 0.32,
+"kd": 8,
+"intent": "navigational"
+},
+"locuri petreceri copii bucuresti": {
+"vol": 50,
+"cpc": 1.34,
+"kd": 5,
+"intent": "informational"
+},
+"piscina interioara copii bucuresti": {
+"vol": 50,
+"cpc": 0.91,
+"kd": null,
+"intent": "navigational"
+},
+"cardiolog copii bucuresti": {
+"vol": 50,
+"cpc": 0.61,
+"kd": null,
+"intent": "informational"
+},
+"magazin copii bucuresti": {
+"vol": 50,
+"cpc": 0.43,
+"kd": 56,
+"intent": "navigational"
+},
+"petrecere copii in aer liber bucuresti": {
+"vol": 50,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"vacante copii 2026 bucuresti": {
+"vol": 50,
+"cpc": 1.42,
+"kd": null,
+"intent": "informational"
+},
+"cardiologie copii bucuresti": {
+"vol": 50,
+"cpc": 0.97,
+"kd": 0,
+"intent": "navigational"
+},
+"urgente copii bucuresti": {
+"vol": 50,
+"cpc": 0.61,
+"kd": 0,
+"intent": "transactional"
+},
+"activitati gratuite copii bucuresti": {
+"vol": 50,
+"cpc": 0.39,
+"kd": null,
+"intent": "informational"
+},
+"locatii petreceri copii bucuresti": {
+"vol": 50,
+"cpc": 1.15,
+"kd": null,
+"intent": "informational"
+},
+"casa de copii bucuresti sector 3": {
+"vol": 50,
+"cpc": 1.02,
+"kd": null,
+"intent": "informational"
+},
+"atletism copii bucuresti mini sport": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"activitati pentru copii in bucuresti": {
+"vol": 50,
+"cpc": 0.45,
+"kd": 8,
+"intent": "informational"
+},
+"clinica stomatologie copii bucuresti": {
+"vol": 50,
+"cpc": 3.84,
+"kd": null,
+"intent": "navigational"
+},
+"animator copii bucuresti": {
+"vol": 50,
+"cpc": 1.43,
+"kd": 11,
+"intent": "informational"
+},
+"stiinta bucuresti fotbal copii": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"magazine copii bucuresti": {
+"vol": 50,
+"cpc": 0.43,
+"kd": 56,
+"intent": "navigational"
+},
+"petreceri copii in aer liber bucuresti": {
+"vol": 50,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"animatori petrecere copii bucuresti": {
+"vol": 40,
+"cpc": 2.02,
+"kd": null,
+"intent": "informational"
+},
+"casa de copii bucuresti sector 5": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"spital copii bucuresti marie curie": {
+"vol": 40,
+"cpc": 1.64,
+"kd": null,
+"intent": "informational"
+},
+"stomatologie gratuita copii bucuresti": {
+"vol": 40,
+"cpc": 1.42,
+"kd": 0,
+"intent": "informational"
+},
+"piese de teatru copii bucuresti": {
+"vol": 40,
+"cpc": 0.46,
+"kd": null,
+"intent": "informational"
+},
+"cinema copii bucuresti": {
+"vol": 40,
+"cpc": 0.09,
+"kd": null,
+"intent": "navigational"
+},
+"vacanta copii bucuresti": {
+"vol": 40,
+"cpc": 2.76,
+"kd": null,
+"intent": "informational"
+},
+"escape room pentru copii bucuresti": {
+"vol": 40,
+"cpc": 0.76,
+"kd": 0,
+"intent": "navigational"
+},
+"activitati copii 2 ani bucuresti": {
+"vol": 40,
+"cpc": 0.63,
+"kd": 0,
+"intent": "informational"
+},
+"aniversari copii bucuresti": {
+"vol": 40,
+"cpc": 1.89,
+"kd": null,
+"intent": "informational"
+},
+"rmn cu sedare copii bucuresti": {
+"vol": 40,
+"cpc": 2.05,
+"kd": null,
+"intent": "informational"
+},
+"tort copii bucuresti": {
+"vol": 40,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"piscine bucuresti copii": {
+"vol": 40,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"aniversare copii bucuresti": {
+"vol": 40,
+"cpc": 1.89,
+"kd": null,
+"intent": "informational"
+},
+"zi de nastere copii bucuresti": {
+"vol": 40,
+"cpc": 0.88,
+"kd": 0,
+"intent": "informational"
+},
+"magazin incaltaminte ortopedica copii bucuresti": {
+"vol": 40,
+"cpc": 0.18,
+"kd": 40,
+"intent": "navigational"
+},
+"sala escalada copii bucuresti": {
+"vol": 40,
+"cpc": 0.49,
+"kd": null,
+"intent": "navigational"
+},
+"ecografie abdominala copii bucuresti": {
+"vol": 40,
+"cpc": 0.95,
+"kd": 17,
+"intent": "navigational"
+},
+"magazin haine copii bucuresti": {
+"vol": 40,
+"cpc": 0.29,
+"kd": 44,
+"intent": "navigational"
+},
+"activitati weekend bucuresti copii": {
+"vol": 40,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"magazine hainute copii bucuresti": {
+"vol": 40,
+"cpc": 0.29,
+"kd": 41,
+"intent": "navigational"
+},
+"locuri de mers cu copii bucuresti": {
+"vol": 40,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"petrecere copii 12 ani bucuresti": {
+"vol": 40,
+"cpc": 1.05,
+"kd": null,
+"intent": "informational"
+},
+"magazine biciclete copii bucuresti": {
+"vol": 40,
+"cpc": 0.26,
+"kd": 54,
+"intent": "navigational"
+},
+"spital boli infectioase copii bucuresti": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"parc distractie copii bucuresti": {
+"vol": 40,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"parc distractii copii bucuresti": {
+"vol": 40,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"cursuri inot copii bucuresti": {
+"vol": 40,
+"cpc": 2.29,
+"kd": 24,
+"intent": "informational"
+},
+"animatoare petreceri copii bucuresti": {
+"vol": 40,
+"cpc": 0.66,
+"kd": null,
+"intent": "commercial"
+},
+"ateliere pentru copii bucuresti": {
+"vol": 40,
+"cpc": 0.74,
+"kd": 0,
+"intent": "informational"
+},
+"locuri de mers cu copii langa bucuresti": {
+"vol": 40,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"magazine next copii bucuresti": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"escape room copii 10 ani bucuresti": {
+"vol": 40,
+"cpc": 0.8,
+"kd": null,
+"intent": "informational"
+}
+}
