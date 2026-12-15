@@ -1,0 +1,211 @@
+{
+"tipuri": [
+"organic",
+"images",
+"ai_overview",
+"video",
+"third_party_reviews",
+"google_reviews",
+"knowledge_graph"
+],
+"rezultate": [
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.booking.com",
+"titlu": "The best lodges in Bukovina, Romania"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.tripadvisor.co.il",
+"titlu": "Bucovina Glamping - Crucea, רומניה - חוות דעת על המלון"
+},
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://glampinghub.com",
+"titlu": "Casa Gjomakaj, 11768 - Sucevița - Glamping Hub"
+},
+{
+"tip": "video",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://observatornews.ro",
+"titlu": "Glamping în Bucovina, vacanţa la cort reinventată în ..."
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.tripadvisor.com.gr",
+"titlu": "BUCOVINA GLAMPING (Crucea, Ρουμανία) - Κριτικές"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.booking.com",
+"titlu": "The best cabins in Bukovina, Romania"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "11,8 K+",
+"titlu": "#romania Rafting Bucovina comuna Crucea jud.Suceava Valea ..."
+},
+{
+"tip": "knowledge_graph",
+"rank": 1,
+"site": "",
+"titlu": "Bucovina Glamping"
+},
+{
+"tip": "third_party_reviews",
+"rank": 1,
+"site": "",
+"titlu": "Tripadvisor"
+},
+{
+"tip": "google_reviews",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.booking.com",
+"titlu": "The best cabins in Bukovina, Romania"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.tripadvisor.com.gr",
+"titlu": "BUCOVINA GLAMPING (Crucea, Ρουμανία) - Κριτικές"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.turistinfo.ro",
+"titlu": "Cazare la glamping, jud. Suceava - 1 proprietăți, preț mic"
+},
+{
+"tip": "images",
+"rank": 2,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://noclegi.pl",
+"titlu": "Bucovina Glamping Crucea"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.booking.com",
+"titlu": "The best lodges in Bukovina, Romania"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://visitromania.eu",
+"titlu": "Glamping și camping în Crucea de la 640 RON pe noapte"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "40+",
+"titlu": "Bucovina Glamping 📍 Locul perfect pentru team building! ..."
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://www.tripadvisor.com.tr",
+"titlu": "BUCOVINA GLAMPING (Crucea, Romanya) - Kamp alanı ..."
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://szallas.hu",
+"titlu": "Bucovina Glamping Crucea"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "4 K+",
+"titlu": "3 zile fără zgomot de oraș. Doar natură, apă și munte. Nu este ..."
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://cazora.ro",
+"titlu": "Bucovina Glamping · Glamping în Crucea - Cazora.ro"
+},
+{
+"tip": "images",
+"rank": 3,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://www.tripadvisor.ru",
+"titlu": "BUCOVINA GLAMPING (Crucea) - отзывы и фото"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "10+",
+"titlu": "#romania | Bucovina Glamping"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.travlocals.com",
+"titlu": "Bucovina Glamping (Accommodation & Outdoor Activities)"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://www.google.com.ng",
+"titlu": "Bucovina Glamping – Google hotels"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://www.tripadvisor.ie",
+"titlu": "Relaxing while having fun - Romanian Nature and People ..."
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "38,3 K+",
+"titlu": "Glamping Bucovina"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.bontrip.ro",
+"titlu": "Glamping în Bucovina - BonTrip"
+}
+]
+}

@@ -1,0 +1,157 @@
+{
+ "Cucu Zen Iacobeni": [
+  {
+   "nume": "Cucu Zen Pensiune Cabana Bucovina",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 143,
+   "pret_noapte": 0,
+   "lat": 47.4321875,
+   "lng": 25.298937499999997
+  }
+ ],
+ "Bucovina Glamping Crucea": [
+  {
+   "nume": "Bucovina Glamping",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 439,
+   "pret_noapte": 0,
+   "lat": 47.3558981,
+   "lng": 25.6174534
+  }
+ ],
+ "Dorna Iglu Luxury Glamping Resort": [],
+ "Arhico Cabins Satu Mare Suceava": [
+  {
+   "nume": "Arhico Cabins",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 47.8302482,
+   "lng": 26.003249
+  }
+ ],
+ "Krest relaxing heights Vatra Dornei": [
+  {
+   "nume": "KREST Relaxing Heights",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 55,
+   "pret_noapte": 212,
+   "lat": 47.342617399999995,
+   "lng": 25.344698800000003
+  }
+ ],
+ "Zago Alpin Campulung Moldovenesc": [
+  {
+   "nume": "Zago Alpin",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 47.535497,
+   "lng": 25.509112599999998
+  }
+ ],
+ "Yatak Neagra Sarului": [
+  {
+   "nume": "YATAK",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 103,
+   "pret_noapte": 146,
+   "lat": 47.2608063,
+   "lng": 25.3309236
+  }
+ ],
+ "Cozy A-Frame Cabins in Bucovina Saru Dornei": [
+  {
+   "nume": "Cozy A-Frame Cabins in Bucovina",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 67,
+   "lat": 47.2769432,
+   "lng": 25.3586234
+  }
+ ],
+ "Ambiance Aframe Campulung Moldovenesc": [
+  {
+   "nume": "Ambiance Aframe",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 70,
+   "pret_noapte": 0,
+   "lat": 47.5246991,
+   "lng": 25.5566095
+  }
+ ],
+ "BucovinaAframe Campulung Moldovenesc": [
+  {
+   "nume": "Hanul Bucovinei",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1328,
+   "pret_noapte": 88,
+   "lat": 47.5125901,
+   "lng": 25.6272186
+  }
+ ],
+ "Casa de poveste A Frame Gura Humorului": [
+  {
+   "nume": "Casa de poveste",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 0,
+   "lat": 47.566896,
+   "lng": 25.8807367
+  }
+ ],
+ "Cabana A-Frame Sesu Carlibaba": [
+  {
+   "nume": "Cucu Zen Pensiune Cabana Bucovina",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 143,
+   "pret_noapte": 0,
+   "lat": 47.4321875,
+   "lng": 25.298937499999997
+  }
+ ],
+ "White Spring Glamping Campulung Moldovenesc": [
+  {
+   "nume": "White Spring Glamping",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 4,
+   "pret_noapte": 0,
+   "lat": 47.499962499999995,
+   "lng": 25.5834175
+  }
+ ],
+ "La Casuta din Ciocanesti": [
+  {
+   "nume": "La Casuta din Ciocanesti",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 81,
+   "pret_noapte": 0,
+   "lat": 47.4807348,
+   "lng": 25.2762167
+  }
+ ],
+ "Cozy Cube tiny house Saru Dornei": [
+  {
+   "nume": "Cozy Cube - Tiny House",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 102,
+   "pret_noapte": 0,
+   "lat": 47.2796929,
+   "lng": 25.3603797
+  }
+ ]
+}
