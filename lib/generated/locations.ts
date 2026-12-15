@@ -70,6 +70,10 @@ export const locations = {
       "tara": "ROMANIA",
       "oras": "BICAZ"
     },
+    "ITALIA_MILANO": {
+      "tara": "ITALIA",
+      "oras": "MILANO"
+    },
     "ROMANIA_PIATRA NEAMT": {
       "tara": "ROMANIA",
       "oras": "PIATRA NEAMT"
@@ -101,10 +105,6 @@ export const locations = {
     "GRECIA_GRECIA": {
       "tara": "GRECIA",
       "oras": "GRECIA"
-    },
-    "ITALIA_MILANO": {
-      "tara": "ITALIA",
-      "oras": "MILANO"
     },
     "ROMANIA_PRAID": {
       "tara": "ROMANIA",

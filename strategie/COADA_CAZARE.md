@@ -20,8 +20,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 9 | ✅ 15.12 | cazare (nou) | Cazare Timișoara | cazare timisoara (5.400) | cazare-timisoara | |
 | 10 | ✅ 15.12 | obiective (rescriere) | Locuri de vizitat lângă Timișoara | locuri de vizitat langa timisoara | locuri-de-vizitat-langa-timisoara | a căzut de pe 3,8 pe 15,8 |
 | 11 | ✅ 15.12 | cazare (nou) | Cazare Istanbul | cazare istanbul (5.400), hoteluri istanbul (390) | cazare-istanbul | model Roma |
-| 12 | ☐ | obiective (rescriere) | Istanbul: obiective turistice | obiective turistice istanbul (480), excursie istanbul (720) | istanbul-in-trei-zile | model obiective-turistice-roma |
-| 13 | ☐ | cazare (nou) | Cazare Milano | cazare milano (5.400) | cazare-milano | |
+| 12 | ✅ 15.12 | obiective (rescriere) | Istanbul: obiective turistice | obiective turistice istanbul (480), excursie istanbul (720) | istanbul-in-trei-zile | model obiective-turistice-roma |
+| 13 | ✅ 15.12 | cazare (nou) | Cazare Milano | cazare milano (5.400) | cazare-milano | |
 | 14 | ☐ | obiective (rescriere) | Milano: obiective turistice | obiective turistice milano (480) | milano-city-break | |
 | 15 | ☐ | cazare (nou) | Cazare Praga | cazare praga (2.400) | cazare-praga | |
 | 16 | ☐ | obiective (rescriere) | Praga: obiective turistice | praga obiective turistice (880) | content/posts/ro/cehia/praga/agregate/locuri-de-vizitat-in-praga-atractii-obiective-turistice.mdx | |
