@@ -16,8 +16,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 5 | ✅ 15.12 | cazare (nou) | Cazare Sovata | cazare sovata (6.600), hoteluri sovata (590) | cazare-sovata | hoteluri cu tratament + pensiuni lângă Lacul Ursu; apoi 2–3 carduri de cazare + link în sovata-obiective-turistice și obiective-turistice-praid |
 | 6 | ✅ 15.12 | cazare (nou) | Cazare Durău și Ceahlău | cazare durau (4.400), cazare ceahlau (480) | cazare-durau | link din ghidul Ceahlău |
 | 7 | ✅ 15.12 | cazare (nou) | Cazare Lacul Roșu și Cheile Bicazului | cazare lacul rosu (2.400), cazare cheile bicazului (1.600), cazare bicaz (1.600) | cazare-lacul-rosu | link din ghidul Bicaz și din lacul-rosu |
-| 8 | ☐ | cazare (nou) | Cazare Piatra Neamț | cazare piatra neamt (3.600) | cazare-piatra-neamt | link din ghidul Piatra Neamț |
-| 9 | ☐ | cazare (nou) | Cazare Timișoara | cazare timisoara (5.400) | cazare-timisoara | |
+| 8 | ✅ 15.12 | cazare (nou) | Cazare Piatra Neamț | cazare piatra neamt (3.600) | cazare-piatra-neamt | link din ghidul Piatra Neamț |
+| 9 | ✅ 15.12 | cazare (nou) | Cazare Timișoara | cazare timisoara (5.400) | cazare-timisoara | |
 | 10 | ☐ | obiective (rescriere) | Locuri de vizitat lângă Timișoara | locuri de vizitat langa timisoara | locuri-de-vizitat-langa-timisoara | a căzut de pe 3,8 pe 15,8 |
 | 11 | ☐ | cazare (nou) | Cazare Istanbul | cazare istanbul (5.400), hoteluri istanbul (390) | cazare-istanbul | model Roma |
 | 12 | ☐ | obiective (rescriere) | Istanbul: obiective turistice | obiective turistice istanbul (480), excursie istanbul (720) | istanbul-in-trei-zile | model obiective-turistice-roma |

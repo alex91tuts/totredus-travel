@@ -1,0 +1,157 @@
+{
+ "hotels in Piatra Neamt": [
+  {
+   "nume": "Hotel Central Plaza",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2704,
+   "pret_noapte": 58,
+   "lat": 46.929873,
+   "lng": 26.3632331
+  },
+  {
+   "nume": "Hotel Restaurant Oscar",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 967,
+   "pret_noapte": 33,
+   "lat": 46.9416823,
+   "lng": 26.3118874
+  },
+  {
+   "nume": "Pensiunea Royal Spa",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 17,
+   "pret_noapte": 36,
+   "lat": 46.9437183,
+   "lng": 26.3078132
+  },
+  {
+   "nume": "Atlas Aparthotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1181,
+   "pret_noapte": 65,
+   "lat": 46.9339326,
+   "lng": 26.371496099999998
+  },
+  {
+   "nume": "Grand Hotel Ceahlău",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2848,
+   "pret_noapte": 0,
+   "lat": 46.932071699999995,
+   "lng": 26.3709679
+  },
+  {
+   "nume": "Valley of the twelve",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 1280,
+   "pret_noapte": 62,
+   "lat": 47.0047339,
+   "lng": 26.4067081
+  },
+  {
+   "nume": "Hotel Ayan & Spa Piscină",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 946,
+   "pret_noapte": 45,
+   "lat": 46.9406743,
+   "lng": 26.319750799999998
+  },
+  {
+   "nume": "Pensiunea Moldova",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 560,
+   "pret_noapte": 34,
+   "lat": 46.9416065,
+   "lng": 26.3204569
+  },
+  {
+   "nume": "Pensiunea Lido",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 533,
+   "pret_noapte": 37,
+   "lat": 46.9276687,
+   "lng": 26.360607800000004
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 117,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Pensiunea Lavanda, Piatra-Neamț",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 201,
+   "pret_noapte": 0,
+   "lat": 46.9401936,
+   "lng": 26.273050100000003
+  },
+  {
+   "nume": "Pensiunea ANA",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 886,
+   "pret_noapte": 32,
+   "lat": 46.9524721,
+   "lng": 26.494070699999998
+  },
+  {
+   "nume": "Cochet Accommodation",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 496,
+   "pret_noapte": 42,
+   "lat": 46.921706099999994,
+   "lng": 26.384451499999997
+  },
+  {
+   "nume": "Pensiunea Equilibrium",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 142,
+   "pret_noapte": 59,
+   "lat": 46.923845299999996,
+   "lng": 26.3589877
+  },
+  {
+   "nume": "Durau Residence",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 48,
+   "pret_noapte": 54,
+   "lat": 46.931369499999995,
+   "lng": 26.364235599999997
+  },
+  {
+   "nume": "\"La căsuțe Luxury\" Alexandru cel Bun, PIATRA-NEAMT",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 100,
+   "pret_noapte": 0,
+   "lat": 46.9439595,
+   "lng": 26.3076604
+  },
+  {
+   "nume": "Casa Drumeţului",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 413,
+   "pret_noapte": 59,
+   "lat": 46.8662357,
+   "lng": 26.460131399999998
+  }
+ ]
+}

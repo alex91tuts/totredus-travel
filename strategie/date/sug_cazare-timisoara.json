@@ -1,0 +1,1202 @@
+{
+"cazare timisoara": {
+"vol": 5400,
+"cpc": 0.52,
+"kd": 1,
+"intent": "navigational"
+},
+"cazare timisoara ieftin": {
+"vol": 590,
+"cpc": 0.58,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare timisoara ieftina": {
+"vol": 590,
+"cpc": 0.48,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare timisoara centru": {
+"vol": 320,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca timisoara cu cazare": {
+"vol": 320,
+"cpc": 0.07,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare ieftina timisoara": {
+"vol": 260,
+"cpc": 0.55,
+"kd": 0,
+"intent": "commercial"
+},
+"locuri de munca cu cazare timisoara": {
+"vol": 210,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"locuri de munca timisoara cu cazare necalificati": {
+"vol": 210,
+"cpc": 0.07,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare in timisoara": {
+"vol": 170,
+"cpc": 0.58,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca timisoara constructii cu cazare": {
+"vol": 170,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"loc de munca cu cazare timisoara": {
+"vol": 170,
+"cpc": 0.13,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare muncitori timisoara": {
+"vol": 140,
+"cpc": 1.75,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare pensiuni timisoara ieftine": {
+"vol": 110,
+"cpc": 0.5,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare amazonia timisoara": {
+"vol": 110,
+"cpc": 0.35,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare regim hotelier timisoara": {
+"vol": 110,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare timisoara apartament": {
+"vol": 110,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare ieftina timisoara centru": {
+"vol": 110,
+"cpc": 0.48,
+"kd": null,
+"intent": "commercial"
+},
+"cazare timisoara regim hotelier": {
+"vol": 110,
+"cpc": 0.69,
+"kd": 0,
+"intent": "navigational"
+},
+"amazonia timisoara cazare": {
+"vol": 110,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"cazare pensiune timisoara ieftin": {
+"vol": 110,
+"cpc": 0.36,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare hotel timisoara": {
+"vol": 90,
+"cpc": 0.51,
+"kd": 4,
+"intent": "navigational"
+},
+"cazare dumbravita timisoara": {
+"vol": 90,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare la munte aproape de timisoara": {
+"vol": 90,
+"cpc": 0.22,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare timisoara airbnb": {
+"vol": 90,
+"cpc": 0.47,
+"kd": 42,
+"intent": "navigational"
+},
+"cazare giroc timisoara": {
+"vol": 90,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca timisoara cu cazare olx": {
+"vol": 70,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"cazare timisoara pensiuni": {
+"vol": 70,
+"cpc": 0.58,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare timisoara pensiune": {
+"vol": 70,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare timisoara booking": {
+"vol": 50,
+"cpc": 0.28,
+"kd": 0,
+"intent": "transactional"
+},
+"locuri de munca timisoara cu cazare femei": {
+"vol": 50,
+"cpc": 0.1,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara cu tichete de vacanta": {
+"vol": 50,
+"cpc": 0.96,
+"kd": 0,
+"intent": "commercial"
+},
+"amazonia aquapark timisoara cazare": {
+"vol": 50,
+"cpc": 0.22,
+"kd": null,
+"intent": "transactional"
+},
+"cazare apartament timisoara": {
+"vol": 50,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare pensiune timisoara": {
+"vol": 50,
+"cpc": 0.64,
+"kd": 0,
+"intent": "commercial"
+},
+"gi group timisoara locuri de munca cu cazare": {
+"vol": 50,
+"cpc": 0.12,
+"kd": 3,
+"intent": "navigational"
+},
+"cazare pensiuni timisoara": {
+"vol": 50,
+"cpc": 0.64,
+"kd": 0,
+"intent": "commercial"
+},
+"locuri de munca timisoara fabrici cu cazare": {
+"vol": 50,
+"cpc": null,
+"kd": 12,
+"intent": "navigational"
+},
+"cazare timisoara langa amazonia": {
+"vol": 50,
+"cpc": 0.52,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa timisoara": {
+"vol": 40,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"angajari fabrica moveos timisoara cu cazare": {
+"vol": 40,
+"cpc": 0.01,
+"kd": null,
+"intent": "navigational"
+},
+"locuri de munca timisoara cu cazare publi24": {
+"vol": 40,
+"cpc": 0.01,
+"kd": null,
+"intent": "commercial"
+},
+"cazare oncohelp timisoara": {
+"vol": 40,
+"cpc": null,
+"kd": 20,
+"intent": "navigational"
+},
+"cazare timisoara olx": {
+"vol": 40,
+"cpc": 0.75,
+"kd": null,
+"intent": "navigational"
+},
+"cazare in regim hotelier timisoara": {
+"vol": 40,
+"cpc": 0.53,
+"kd": null,
+"intent": "navigational"
+},
+"olx cazare timisoara": {
+"vol": 40,
+"cpc": 0.49,
+"kd": null,
+"intent": "navigational"
+},
+"locuri de munca timisoara cazare gratuita": {
+"vol": 40,
+"cpc": 1.24,
+"kd": 12,
+"intent": "informational"
+},
+"cazare mosnita noua timisoara": {
+"vol": 30,
+"cpc": 0.22,
+"kd": null,
+"intent": "navigational"
+},
+"cazare studenti timisoara": {
+"vol": 30,
+"cpc": 0.5,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa spitalul judetean timisoara": {
+"vol": 30,
+"cpc": 0.51,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare ghiroda timisoara": {
+"vol": 30,
+"cpc": 0.37,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara cu mic dejun inclus": {
+"vol": 30,
+"cpc": 0.57,
+"kd": null,
+"intent": "transactional"
+},
+"cazare timisoara cu card de vacanta": {
+"vol": 30,
+"cpc": 1.78,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa amazonia timisoara": {
+"vol": 30,
+"cpc": 0.35,
+"kd": null,
+"intent": "navigational"
+},
+"timisoara cazare ieftina": {
+"vol": 30,
+"cpc": 0.39,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare timisoara hotel": {
+"vol": 30,
+"cpc": 1.13,
+"kd": 4,
+"intent": "navigational"
+},
+"cazare timisoara cu piscina": {
+"vol": 30,
+"cpc": 0.51,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare cu piscina timisoara": {
+"vol": 30,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare timisoara langa spitalul judetean": {
+"vol": 30,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare in timisoara ieftina": {
+"vol": 30,
+"cpc": 0.8,
+"kd": null,
+"intent": "commercial"
+},
+"cazare timisoara cu vouchere de vacanta": {
+"vol": 30,
+"cpc": 1.18,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare airbnb timisoara": {
+"vol": 20,
+"cpc": 0.5,
+"kd": 42,
+"intent": "commercial"
+},
+"cazare cu jacuzzi in camera timisoara": {
+"vol": 20,
+"cpc": 0.31,
+"kd": null,
+"intent": "transactional"
+},
+"locuri de munca timisoara cu cazare constructii": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare timisoara turist info": {
+"vol": 20,
+"cpc": 1.67,
+"kd": null,
+"intent": "informational"
+},
+"cazare politehnica timisoara": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare aeroport timisoara": {
+"vol": 20,
+"cpc": 0.49,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara calea aradului": {
+"vol": 20,
+"cpc": 0.1,
+"kd": 13,
+"intent": "navigational"
+},
+"hotel timisoara cazare": {
+"vol": 20,
+"cpc": 0.75,
+"kd": 4,
+"intent": "commercial"
+},
+"cazare cu piscina langa timisoara": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare timisoara vouchere de vacanta": {
+"vol": 20,
+"cpc": 0.96,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare timisoara langa gara de nord": {
+"vol": 20,
+"cpc": 0.4,
+"kd": null,
+"intent": "transactional"
+},
+"cazare caini timisoara": {
+"vol": 20,
+"cpc": 0.25,
+"kd": null,
+"intent": "navigational"
+},
+"locuri de munca cu cazare in timisoara": {
+"vol": 20,
+"cpc": 0.06,
+"kd": 12,
+"intent": "informational"
+},
+"angajari fabrica valeo timisoara cu cazare": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare calea sagului timisoara": {
+"vol": 20,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare cu piscina interioara langa timisoara": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"locuri de munca in timisoara cu cazare": {
+"vol": 20,
+"cpc": 0.09,
+"kd": 12,
+"intent": "informational"
+},
+"angajari fabrica asamblare timisoara cu cazare": {
+"vol": 20,
+"cpc": 0.54,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa timisoara cu piscina": {
+"vol": 20,
+"cpc": 0.16,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa spitalul padurea verde timisoara": {
+"vol": 20,
+"cpc": 0.62,
+"kd": null,
+"intent": "navigational"
+},
+"casa tineretului timisoara cazare": {
+"vol": 20,
+"cpc": 0.55,
+"kd": null,
+"intent": "informational"
+},
+"cazare timisoara langa aeroport": {
+"vol": 20,
+"cpc": 0.43,
+"kd": null,
+"intent": "navigational"
+},
+"cea mai ieftina cazare timisoara": {
+"vol": 20,
+"cpc": 0.32,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare casa tineretului timisoara": {
+"vol": 20,
+"cpc": 0.19,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara cu piscina interioara": {
+"vol": 20,
+"cpc": 0.4,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina in timisoara": {
+"vol": 20,
+"cpc": 0.38,
+"kd": null,
+"intent": "commercial"
+},
+"cazare timisoara centru vechi": {
+"vol": 20,
+"cpc": 0.53,
+"kd": null,
+"intent": "navigational"
+},
+"cazare pisici timisoara": {
+"vol": 20,
+"cpc": 1.28,
+"kd": 34,
+"intent": "navigational"
+},
+"cazare in timisoara centru": {
+"vol": 20,
+"cpc": 0.98,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara calea sagului": {
+"vol": 10,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare timisoara cu spa": {
+"vol": 10,
+"cpc": 0.27,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara garsoniera": {
+"vol": 10,
+"cpc": 0.48,
+"kd": null,
+"intent": "navigational"
+},
+"cazare camin timisoara": {
+"vol": 10,
+"cpc": 0.23,
+"kd": null,
+"intent": "navigational"
+},
+"cazare padurea verde timisoara": {
+"vol": 10,
+"cpc": 0.24,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara hostel": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare camine studentesti timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara travelminit": {
+"vol": 10,
+"cpc": 0.64,
+"kd": null,
+"intent": "navigational"
+},
+"timisoara locuri de munca necalificat masa cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare camine politehnica timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa iulius mall timisoara": {
+"vol": 10,
+"cpc": 0.51,
+"kd": null,
+"intent": "navigational"
+},
+"olx locuri de munca timisoara cu cazare": {
+"vol": 10,
+"cpc": 0.01,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare cu spa timisoara": {
+"vol": 10,
+"cpc": 0.45,
+"kd": null,
+"intent": "navigational"
+},
+"cazare facultatea de drept timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare complex studentesc timisoara": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "transactional"
+},
+"cazare camine timisoara": {
+"vol": 10,
+"cpc": 1.17,
+"kd": null,
+"intent": "navigational"
+},
+"cazare camin studentesc privat timisoara": {
+"vol": 10,
+"cpc": 0.53,
+"kd": null,
+"intent": "transactional"
+},
+"cazare timisoara langa gara": {
+"vol": 10,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"locuri de munca cupluri cu cazare timisoara": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "informational"
+},
+"cazare cu vouchere timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare timisoara aproape de amazonia": {
+"vol": 10,
+"cpc": 0.37,
+"kd": null,
+"intent": "transactional"
+},
+"locuri de munca cu cazare asigurata in timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": 40,
+"intent": "informational"
+},
+"cazare non stop timisoara": {
+"vol": 10,
+"cpc": 1.09,
+"kd": null,
+"intent": "navigational"
+},
+"cazare pe langa timisoara": {
+"vol": 10,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare timisoara langa universitatea de vest": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare camin politehnica timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara langa facultatea de medicina": {
+"vol": 10,
+"cpc": 0.61,
+"kd": null,
+"intent": "transactional"
+},
+"cazare giarmata timisoara": {
+"vol": 10,
+"cpc": 0.09,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara calea lugojului": {
+"vol": 10,
+"cpc": 0.68,
+"kd": null,
+"intent": "navigational"
+},
+"cazare hotel timisoara 4 stele": {
+"vol": 10,
+"cpc": 0.64,
+"kd": null,
+"intent": "transactional"
+},
+"cazare medicina timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara apartamente regim hotelier": {
+"vol": 10,
+"cpc": 0.43,
+"kd": null,
+"intent": "commercial"
+},
+"cazare regim hotelier timisoara publi24": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara langa autostrada": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina timisoara preturi": {
+"vol": 10,
+"cpc": 0.5,
+"kd": null,
+"intent": "commercial"
+},
+"cazare nora clasic timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"preturi cazare camine studentesti timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare muncitori timisoara ironic": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare camine private timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"locuri de munca timisoara cu cazare si masa": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare camin medicina timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare camin privat timisoara": {
+"vol": 10,
+"cpc": 0.36,
+"kd": null,
+"intent": "commercial"
+},
+"cazare calea aradului timisoara": {
+"vol": 10,
+"cpc": 0.27,
+"kd": 13,
+"intent": "navigational"
+},
+"cazare timisoara card vacanta": {
+"vol": 10,
+"cpc": 0.36,
+"kd": null,
+"intent": "transactional"
+},
+"cazare timisoara spa": {
+"vol": 10,
+"cpc": 0.51,
+"kd": null,
+"intent": "navigational"
+},
+"cazare camin studentesc timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare timisoara 50 ron": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "informational"
+},
+"cazare timisoara tichete vacanta": {
+"vol": 10,
+"cpc": 1.33,
+"kd": 0,
+"intent": "transactional"
+},
+"venue timisoara cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare camin uvt timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare pentru muncitori timisoara": {
+"vol": 10,
+"cpc": 1.35,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare complex timisoara": {
+"vol": 10,
+"cpc": 0.84,
+"kd": null,
+"intent": "navigational"
+},
+"aqua park timisoara cazare": {
+"vol": 10,
+"cpc": 0.43,
+"kd": null,
+"intent": "navigational"
+},
+"pensiuni timisoara cazare": {
+"vol": 10,
+"cpc": 0.71,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare timisoara cu vouchere": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"locuri de munca in timisoara cu cazare gratuita": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare camin feaa timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara complex studentesc": {
+"vol": 10,
+"cpc": 0.34,
+"kd": null,
+"intent": "transactional"
+},
+"locuri de munca cu cazare timisoara 2024": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare bulevardul timisoara bucuresti": {
+"vol": 10,
+"cpc": 0.92,
+"kd": null,
+"intent": "transactional"
+},
+"cazare usamvb timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"oferte cazare timisoara": {
+"vol": 10,
+"cpc": 0.32,
+"kd": null,
+"intent": "commercial"
+},
+"locuri de munca cu cazare si diurna in timisoara": {
+"vol": 10,
+"cpc": null,
+"kd": 43,
+"intent": "navigational"
+},
+"feaa timisoara cazare 2018": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare ieftina timisoara hostel": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare timisoara ieftin 50 ron": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina timisoara forum": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"locuri de munca necalificat cu cazare in timisoara": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"osut timisoara cazare": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare feaa timisoara 2020": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"locuri de munca cu cazare timisoara 2018": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare politehnica timisoara 2019": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare djst timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare munte langa timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare b dul timisoara bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"locuri de munca in fabrici timisoara cu cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"ajutor bucatar timisoara cu cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare muncitori sag timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare rezidenti timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare giarmata vii timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare strada popa sapca timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"poiana marului timisoara cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare timisoara turistinfo": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare feaa timisoara 2019": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare timisoara bulevardul eroilor de la tisa": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare 2018 2019 politehnica timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare regim hotelier timisoara olx": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare medicina timisoara 2018": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare covaci timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare hotel aurora timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"unitati de cazare timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"facultatea de mecanica timisoara cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare facultatea de arhitectura timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara zona spital judetean": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cu ora timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare timisoara gara de nord": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare in timisoara aproape de spitalul judetean": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare muncitori timisoara calea aradului": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"giroc timisoara cazare": {
+"vol": null,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca timisoara pavaj cu cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"publi24 cazare timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare politehnica timisoara 2018": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare langa timisoara pensiune": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare apartamente timisoara": {
+"vol": null,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare timisoara publi24": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"rbb cazare timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare muncitori timisoara olx": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"turist info cazare timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare timisoara lipovei": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"olx cazare muncitori timisoara": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"facultatea de agronomie timisoara cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}

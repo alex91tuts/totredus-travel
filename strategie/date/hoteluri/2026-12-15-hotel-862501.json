@@ -1,0 +1,166 @@
+{
+ "Hotel Timisoara Timisoara": [
+  {
+   "nume": "Hotel Timisoara",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 3784,
+   "pret_noapte": 88,
+   "lat": 45.754531799999995,
+   "lng": 21.2255192
+  }
+ ],
+ "Old Town Hotel Timisoara": [],
+ "Do Stil Boutique Hotel Timisoara": [
+  {
+   "nume": "Do Stil Boutique Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 539,
+   "pret_noapte": 75,
+   "lat": 45.7582151,
+   "lng": 21.2349899
+  }
+ ],
+ "Atlas Hotel Timisoara": [],
+ "Baroque Residence Timisoara": [
+  {
+   "nume": "Baroque Residence",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 45,
+   "lat": 45.757537899999996,
+   "lng": 21.2298889
+  }
+ ],
+ "Hotel Continental Timisoara": [
+  {
+   "nume": "Hotel Continental",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2624,
+   "pret_noapte": 66,
+   "lat": 45.755371,
+   "lng": 21.2347262
+  }
+ ],
+ "ibis Timisoara City Center": [
+  {
+   "nume": "ibis Timisoara City Center",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 3310,
+   "pret_noapte": 47,
+   "lat": 45.7572671,
+   "lng": 21.2199407
+  }
+ ],
+ "Mercure Timisoara": [],
+ "Carol Residence Timisoara": [
+  {
+   "nume": "Carol Residence powered by NEO",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 54,
+   "pret_noapte": 37,
+   "lat": 45.7489552,
+   "lng": 21.2193196
+  }
+ ],
+ "Hotel Del Corso Timisoara": [
+  {
+   "nume": "Del Corso",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 618,
+   "pret_noapte": 72,
+   "lat": 45.75741000000001,
+   "lng": 21.2118887
+  }
+ ],
+ "Hotel Iosefin Residence Timisoara": [],
+ "Fanea Residence Timisoara": [
+  {
+   "nume": "Fanea Residence",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 278,
+   "pret_noapte": 37,
+   "lat": 45.747854,
+   "lng": 21.2035731
+  }
+ ],
+ "Hotel La Residenza Timisoara": [
+  {
+   "nume": "La Residenza Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 290,
+   "pret_noapte": 77,
+   "lat": 45.7397065,
+   "lng": 21.2244858
+  }
+ ],
+ "Casa del Sole Timisoara": [],
+ "Hotel Tresor Le Palais Timisoara": [
+  {
+   "nume": "Tresor Le Palais Timisoara, Curio Collection by Hilton",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1833,
+   "pret_noapte": 90,
+   "lat": 45.7628108,
+   "lng": 21.2748413
+  }
+ ],
+ "Luna Residence Timisoara": [
+  {
+   "nume": "Luna Residence Villa",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 106,
+   "pret_noapte": 83,
+   "lat": 45.7621081,
+   "lng": 21.2386764
+  }
+ ],
+ "NH Timisoara": [],
+ "Savoy Hotel Timisoara": [],
+ "Hotel Rivo Timisoara": [
+  {
+   "nume": "Hotel Rivo Timișoara",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 393,
+   "pret_noapte": 62,
+   "lat": 45.754568299999995,
+   "lng": 21.242187899999998
+  }
+ ],
+ "Hotel Serenity Timisoara": [],
+ "Cosmopolita Boutique Hotel Timisoara": [
+  {
+   "nume": "Hotel Boutique Cosmopolita Timisoara",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 197,
+   "pret_noapte": 76,
+   "lat": 45.761861499999995,
+   "lng": 21.2434847
+  }
+ ],
+ "Urban Budget Hotel Timisoara": [],
+ "Best Western Plus Lido Timisoara": [
+  {
+   "nume": "Best Lido Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 950,
+   "pret_noapte": 58,
+   "lat": 45.7369894,
+   "lng": 21.2495176
+  }
+ ],
+ "Hotel Amazonia Timisoara": []
+}

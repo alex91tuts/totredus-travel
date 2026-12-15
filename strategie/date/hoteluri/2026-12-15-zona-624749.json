@@ -1,0 +1,67 @@
+{
+ "hotel with pool Piatra Neamt": [
+  {
+   "nume": "Casa Drumeţului",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 413,
+   "pret_noapte": 59,
+   "lat": 46.8662357,
+   "lng": 26.460131399999998
+  },
+  {
+   "nume": "Pensiunea Almas",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 608,
+   "pret_noapte": 0,
+   "lat": 47.012128999999995,
+   "lng": 26.323832
+  },
+  {
+   "nume": "Pensiunea Chez Marie",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 515,
+   "pret_noapte": 0,
+   "lat": 46.8056254,
+   "lng": 26.1431483
+  },
+  {
+   "nume": "Chalet by the lake",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 44,
+   "pret_noapte": 0,
+   "lat": 46.9326505,
+   "lng": 26.3247674
+  },
+  {
+   "nume": "Vila Premiere Spa & Bistro",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 8,
+   "pret_noapte": 0,
+   "lat": 46.942740099999995,
+   "lng": 26.311017999999997
+  },
+  {
+   "nume": "Nomad Izvorul Muntelui",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 43,
+   "pret_noapte": 0,
+   "lat": 47.0075571,
+   "lng": 26.086291
+  },
+  {
+   "nume": "CASA GROSU",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 50,
+   "pret_noapte": 0,
+   "lat": 46.927811999999996,
+   "lng": 26.2206503
+  }
+ ]
+}

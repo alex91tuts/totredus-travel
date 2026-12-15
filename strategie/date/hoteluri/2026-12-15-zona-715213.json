@@ -1,0 +1,166 @@
+{
+ "pensiune Piatra Neamt": [
+  {
+   "nume": "Pensiunea ANA",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 886,
+   "pret_noapte": 34,
+   "lat": 46.9524721,
+   "lng": 26.494070699999998
+  },
+  {
+   "nume": "Pensiunea Lido",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 533,
+   "pret_noapte": 43,
+   "lat": 46.9276687,
+   "lng": 26.360607800000004
+  },
+  {
+   "nume": "Pensiunea Moldova",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 560,
+   "pret_noapte": 43,
+   "lat": 46.9416065,
+   "lng": 26.3204569
+  },
+  {
+   "nume": "Pensiunea Lavanda, Piatra-Neamț",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 201,
+   "pret_noapte": 0,
+   "lat": 46.9401936,
+   "lng": 26.273050100000003
+  },
+  {
+   "nume": "Alexia",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 341,
+   "pret_noapte": 39,
+   "lat": 46.941317299999994,
+   "lng": 26.3138409
+  },
+  {
+   "nume": "Pensiunea Classic",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 288,
+   "pret_noapte": 43,
+   "lat": 46.887951,
+   "lng": 26.42965
+  },
+  {
+   "nume": "Candy Pensiune/Restaurant",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 689,
+   "pret_noapte": 56,
+   "lat": 46.8872146,
+   "lng": 26.4310379
+  },
+  {
+   "nume": "Ursulet",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 95,
+   "pret_noapte": 41,
+   "lat": 46.941108899999996,
+   "lng": 26.3200163
+  },
+  {
+   "nume": "Pensiunea Almas",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 608,
+   "pret_noapte": 0,
+   "lat": 47.012128999999995,
+   "lng": 26.323832
+  },
+  {
+   "nume": "Pensiunea Roua",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 469,
+   "pret_noapte": 0,
+   "lat": 46.942191699999995,
+   "lng": 26.30875
+  },
+  {
+   "nume": "Pensiunea Elena",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 208,
+   "pret_noapte": 47,
+   "lat": 46.9375242,
+   "lng": 26.452814399999998
+  },
+  {
+   "nume": "Casa Drumeţului",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 413,
+   "pret_noapte": 65,
+   "lat": 46.8662357,
+   "lng": 26.460131399999998
+  },
+  {
+   "nume": "Pensiunea Nora",
+   "stele": 0,
+   "nota": 3.6,
+   "recenzii": 141,
+   "pret_noapte": 0,
+   "lat": 46.940377,
+   "lng": 26.323729099999998
+  },
+  {
+   "nume": "Pensiunea Camena",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 464,
+   "pret_noapte": 0,
+   "lat": 46.9404614,
+   "lng": 26.317384
+  },
+  {
+   "nume": "Pensiunea Casa Moldoveana",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 534,
+   "pret_noapte": 0,
+   "lat": 46.9397163,
+   "lng": 26.4014797
+  },
+  {
+   "nume": "Pensiunea Smărăndița",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 182,
+   "pret_noapte": 0,
+   "lat": 46.9453354,
+   "lng": 26.277198799999997
+  },
+  {
+   "nume": "Pensiunea Agroturistica Molidu",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 37,
+   "pret_noapte": 307,
+   "lat": 47.012753700000005,
+   "lng": 26.3210685
+  },
+  {
+   "nume": "ASR Apartment",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 42,
+   "lat": 46.9359718,
+   "lng": 26.3531423
+  }
+ ]
+}

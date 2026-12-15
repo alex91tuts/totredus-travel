@@ -1,0 +1,57 @@
+{
+ "La Curtea Domneasca Piatra Neamt": [
+  {
+   "nume": "La Curtea Domnească",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1000,
+   "pret_noapte": 0,
+   "lat": 46.9341845,
+   "lng": 26.368270799999998
+  }
+ ],
+ "Petrodava ONE Piatra Neamt": [
+  {
+   "nume": "Petrodava ONE",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 66,
+   "pret_noapte": 0,
+   "lat": 46.929808,
+   "lng": 26.363153999999998
+  }
+ ],
+ "Pensiunea Royal Spa Piatra Neamt": [
+  {
+   "nume": "Pensiunea Royal Spa",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 17,
+   "pret_noapte": 0,
+   "lat": 46.9437183,
+   "lng": 26.3078132
+  }
+ ],
+ "Pensiunea Ianis Piatra Neamt": [
+  {
+   "nume": "Pensiunea Ianis",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 719,
+   "pret_noapte": 0,
+   "lat": 46.943376699999995,
+   "lng": 26.3076615
+  }
+ ],
+ "Uve Residence Spa Piatra Neamt": [
+  {
+   "nume": "Durau Residence",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 48,
+   "pret_noapte": 54,
+   "lat": 46.931369499999995,
+   "lng": 26.364235599999997
+  }
+ ]
+}

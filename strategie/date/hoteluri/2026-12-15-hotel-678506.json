@@ -1,0 +1,37 @@
+{
+ "Old Town Hotel Timișoara Romania": [
+  {
+   "nume": "Old Town Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 358,
+   "pret_noapte": 60,
+   "lat": 45.7566907,
+   "lng": 21.227302599999998
+  }
+ ],
+ "Mercure Timisoara Romania": [],
+ "Atlas Hotel Timișoara Romania": [
+  {
+   "nume": "Atlas Hotel Timisoara",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 490,
+   "pret_noapte": 131,
+   "lat": 45.7561026,
+   "lng": 21.229258599999998
+  }
+ ],
+ "Casa del Sole Hotel Timișoara": [],
+ "Hotel Savoy Timișoara Romania": [
+  {
+   "nume": "Savoy Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1286,
+   "pret_noapte": 74,
+   "lat": 45.7479176,
+   "lng": 21.2245319
+  }
+ ]
+}

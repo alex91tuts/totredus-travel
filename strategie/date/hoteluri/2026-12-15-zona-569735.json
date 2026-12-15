@@ -1,0 +1,184 @@
+{
+ "hotels near Batca Doamnei Piatra Neamt": [
+  {
+   "nume": "Hotel Restaurant Oscar",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 967,
+   "pret_noapte": 39,
+   "lat": 46.941676799999996,
+   "lng": 26.3118788
+  },
+  {
+   "nume": "Pensiunea Moldova",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 560,
+   "pret_noapte": 40,
+   "lat": 46.9416065,
+   "lng": 26.3204569
+  },
+  {
+   "nume": "\"La căsuțe Luxury\" Alexandru cel Bun, PIATRA-NEAMT",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 100,
+   "pret_noapte": 91,
+   "lat": 46.9439595,
+   "lng": 26.3076604
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 105,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Pensiunea Lavanda, Piatra-Neamț",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 201,
+   "pret_noapte": 0,
+   "lat": 46.9401936,
+   "lng": 26.273050100000003
+  },
+  {
+   "nume": "Valley of the twelve",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 1280,
+   "pret_noapte": 73,
+   "lat": 47.0047339,
+   "lng": 26.4067081
+  },
+  {
+   "nume": "Atlas Aparthotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1181,
+   "pret_noapte": 65,
+   "lat": 46.9339326,
+   "lng": 26.371496099999998
+  },
+  {
+   "nume": "Poem Rural de Piatra Neamț",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 27,
+   "pret_noapte": 94,
+   "lat": 46.9227102,
+   "lng": 26.3243269
+  },
+  {
+   "nume": "Hotel Ayan & Spa Piscină",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 946,
+   "pret_noapte": 0,
+   "lat": 46.9406743,
+   "lng": 26.319750799999998
+  },
+  {
+   "nume": "Chalet by the lake",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 44,
+   "pret_noapte": 247,
+   "lat": 46.9326505,
+   "lng": 26.3247674
+  },
+  {
+   "nume": "Hotel Central Plaza",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2704,
+   "pret_noapte": 0,
+   "lat": 46.929873,
+   "lng": 26.3632331
+  },
+  {
+   "nume": "Lory",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 187,
+   "pret_noapte": 35,
+   "lat": 46.9287903,
+   "lng": 26.2953478
+  },
+  {
+   "nume": "Pensiunea Lido",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 533,
+   "pret_noapte": 43,
+   "lat": 46.9276687,
+   "lng": 26.360607800000004
+  },
+  {
+   "nume": "Grand Hotel Ceahlău",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2848,
+   "pret_noapte": 0,
+   "lat": 46.932071699999995,
+   "lng": 26.3709679
+  },
+  {
+   "nume": "Pensiunea Equilibrium",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 142,
+   "pret_noapte": 60,
+   "lat": 46.9237743,
+   "lng": 26.3589876
+  },
+  {
+   "nume": "Art of Harmony",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 51,
+   "pret_noapte": 0,
+   "lat": 46.929812399999996,
+   "lng": 26.3185236
+  },
+  {
+   "nume": "Pensiunea Royal Spa",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 17,
+   "pret_noapte": 0,
+   "lat": 46.943711199999996,
+   "lng": 26.3078395
+  },
+  {
+   "nume": "Cochet Accommodation",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 496,
+   "pret_noapte": 47,
+   "lat": 46.9217033,
+   "lng": 26.384449
+  },
+  {
+   "nume": "Uve Residence Spa - Deluxe Double Room",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 53,
+   "lat": 46.930728912353516,
+   "lng": 26.36094093322754
+  },
+  {
+   "nume": "Scandinavia Residence",
+   "stele": 0,
+   "nota": 4.05,
+   "recenzii": 546,
+   "pret_noapte": 48,
+   "lat": 46.93122863769531,
+   "lng": 26.366872787475586
+  }
+ ]
+}

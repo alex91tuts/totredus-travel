@@ -1,0 +1,166 @@
+{
+ "hotels in Timisoara city center": [
+  {
+   "nume": "Hotel Iosefin Residence Timișoara",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 788,
+   "pret_noapte": 70,
+   "lat": 45.746735,
+   "lng": 21.215908
+  },
+  {
+   "nume": "Hotel Timisoara",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 3784,
+   "pret_noapte": 97,
+   "lat": 45.754531799999995,
+   "lng": 21.2255192
+  },
+  {
+   "nume": "ibis Timisoara City Center",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 3310,
+   "pret_noapte": 53,
+   "lat": 45.7572671,
+   "lng": 21.2199407
+  },
+  {
+   "nume": "Casa Alis",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 405,
+   "pret_noapte": 34,
+   "lat": 47.054319799999995,
+   "lng": 21.9248494
+  },
+  {
+   "nume": "Pensiunea ANA",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 886,
+   "pret_noapte": 34,
+   "lat": 46.9524721,
+   "lng": 26.494070699999998
+  },
+  {
+   "nume": "Laura Vendégház",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 37,
+   "pret_noapte": 54,
+   "lat": 46.360691599999996,
+   "lng": 25.2461698
+  },
+  {
+   "nume": "Resort EuroPark Fundata",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 2158,
+   "pret_noapte": 70,
+   "lat": 45.433255599999995,
+   "lng": 25.2978521
+  },
+  {
+   "nume": "Pensiunea La Iani",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 387,
+   "pret_noapte": 28,
+   "lat": 44.2139988,
+   "lng": 28.630205099999998
+  },
+  {
+   "nume": "HOTEL BAVARIA",
+   "stele": 0,
+   "nota": 3.2,
+   "recenzii": 46,
+   "pret_noapte": 30,
+   "lat": 47.650460599999995,
+   "lng": 26.223502
+  },
+  {
+   "nume": "Hotel Opera",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 362,
+   "pret_noapte": 92,
+   "lat": 45.7531282,
+   "lng": 21.2236849
+  },
+  {
+   "nume": "Casa Micu",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 662,
+   "pret_noapte": 30,
+   "lat": 45.7582002,
+   "lng": 24.126945499999998
+  },
+  {
+   "nume": "Pension Saphir",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 163,
+   "pret_noapte": 33,
+   "lat": 47.1457915,
+   "lng": 24.510645399999998
+  },
+  {
+   "nume": "M20 Studios",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 130,
+   "pret_noapte": 30,
+   "lat": 46.768232,
+   "lng": 23.5830387
+  },
+  {
+   "nume": "Blissful Resort",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 299,
+   "pret_noapte": 0,
+   "lat": 45.2936249,
+   "lng": 25.719154
+  },
+  {
+   "nume": "Calea Victoriei 54",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 122,
+   "pret_noapte": 27,
+   "lat": 44.4366753,
+   "lng": 26.0981268
+  },
+  {
+   "nume": "Casa Maria City Apartments",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 48,
+   "pret_noapte": 45,
+   "lat": 45.754827299999995,
+   "lng": 21.271791
+  },
+  {
+   "nume": "Millennium Hub&Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 501,
+   "pret_noapte": 84,
+   "lat": 44.1898664,
+   "lng": 28.650648099999994
+  },
+  {
+   "nume": "Roata Panoramică Praid",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 173,
+   "pret_noapte": 28,
+   "lat": 46.55151,
+   "lng": 25.127218
+  }
+ ]
+}

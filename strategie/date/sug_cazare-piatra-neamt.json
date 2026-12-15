@@ -1,0 +1,590 @@
+{
+"cazare piatra neamt": {
+"vol": 3600,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare piatra neamt ieftina": {
+"vol": 320,
+"cpc": 0.26,
+"kd": 0,
+"intent": "transactional"
+},
+"piatra neamt cazare": {
+"vol": 320,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare piatra neamt cu piscina": {
+"vol": 260,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare piatra neamt cu piscina interioara": {
+"vol": 110,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare piatra neamt cu mic dejun": {
+"vol": 110,
+"cpc": 0.29,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare ieftina piatra neamt": {
+"vol": 70,
+"cpc": 0.32,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare cu piscina piatra neamt": {
+"vol": 70,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare piatra neamt in natura": {
+"vol": 70,
+"cpc": 0.23,
+"kd": 6,
+"intent": "transactional"
+},
+"cazare piatra neamt pensiuni": {
+"vol": 40,
+"cpc": 1.04,
+"kd": 0,
+"intent": "transactional"
+},
+"piatra neamt cazare cu piscina": {
+"vol": 40,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare piatra neamt centru": {
+"vol": 40,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"cazare pensiune piatra neamt": {
+"vol": 40,
+"cpc": 0.21,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare piatra neamt pensiune": {
+"vol": 40,
+"cpc": 1.04,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare pensiuni piatra neamt": {
+"vol": 40,
+"cpc": 0.21,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare piatra neamt cu vouchere de vacanta": {
+"vol": 30,
+"cpc": 0.61,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare piatra neamt cu ciubar": {
+"vol": 30,
+"cpc": 0.19,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt turist info": {
+"vol": 30,
+"cpc": 0.38,
+"kd": 17,
+"intent": "informational"
+},
+"cazare cu spa piatra neamt": {
+"vol": 30,
+"cpc": 0.16,
+"kd": 18,
+"intent": "informational"
+},
+"cazare cu piscina interioara piatra neamt": {
+"vol": 30,
+"cpc": 0.17,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare batca doamnei piatra neamt": {
+"vol": 20,
+"cpc": 0.68,
+"kd": null,
+"intent": "navigational"
+},
+"cazare apartament piatra neamt": {
+"vol": 20,
+"cpc": 0.46,
+"kd": 41,
+"intent": "transactional"
+},
+"cazare cu ciubar piatra neamt": {
+"vol": 20,
+"cpc": 0.19,
+"kd": null,
+"intent": "transactional"
+},
+"cazare hotel piatra neamt": {
+"vol": 20,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare piatra neamt hotel": {
+"vol": 20,
+"cpc": 0.22,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare piatra neamt cu spa": {
+"vol": 20,
+"cpc": 0.19,
+"kd": 18,
+"intent": "transactional"
+},
+"cazare hotel ceahlau piatra neamt": {
+"vol": 20,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt olx": {
+"vol": 20,
+"cpc": 0.43,
+"kd": 41,
+"intent": "navigational"
+},
+"cazare piatra neamt apartament": {
+"vol": 20,
+"cpc": 0.52,
+"kd": 41,
+"intent": "transactional"
+},
+"pensiunea troian piatra neamt cazare": {
+"vol": 20,
+"cpc": 0.26,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ceahlau piatra neamt": {
+"vol": 10,
+"cpc": 0.36,
+"kd": null,
+"intent": "navigational"
+},
+"cazare casute piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare agarcia piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare piatra neamt cu card de vacanta": {
+"vol": 10,
+"cpc": 0.72,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare revelion piatra neamt": {
+"vol": 10,
+"cpc": 0.16,
+"kd": null,
+"intent": "navigational"
+},
+"cazare dumbrava rosie piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare borca piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"olx cazare piatra neamt": {
+"vol": 10,
+"cpc": 0.42,
+"kd": null,
+"intent": "navigational"
+},
+"cazare centru piatra neamt": {
+"vol": 10,
+"cpc": 0.26,
+"kd": null,
+"intent": "commercial"
+},
+"cazare cu piscina exterioara piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt casute": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt hotel ceahlau": {
+"vol": 10,
+"cpc": 0.34,
+"kd": null,
+"intent": "informational"
+},
+"cazare piatra neamt revelion": {
+"vol": 10,
+"cpc": 0.39,
+"kd": null,
+"intent": "navigational"
+},
+"piatra neamt cazare cu tichete de vacanta": {
+"vol": 10,
+"cpc": 0.53,
+"kd": null,
+"intent": "transactional"
+},
+"cazare pensiune piatra neamt lavanda fotografii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare piatra neamt langa telegondola": {
+"vol": 10,
+"cpc": 0.27,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt cu vouchere": {
+"vol": 10,
+"cpc": 0.34,
+"kd": 10,
+"intent": "transactional"
+},
+"locuri de munca piatra neamt cu cazare": {
+"vol": 10,
+"cpc": 0.07,
+"kd": null,
+"intent": "navigational"
+},
+"cazare bicaz piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare vaduri piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare piatra neamt hotel ayan": {
+"vol": 10,
+"cpc": 0.1,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare camping piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare piatra neamt pret": {
+"vol": 10,
+"cpc": 0.11,
+"kd": null,
+"intent": "transactional"
+},
+"cazare in orasul piatra neamt": {
+"vol": 10,
+"cpc": 0.35,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt vouchere de vacanta": {
+"vol": 10,
+"cpc": 0.36,
+"kd": 0,
+"intent": "transactional"
+},
+"piatra neamt cazare ieftina": {
+"vol": 10,
+"cpc": 0.28,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare piatra neamt cu piscina exterioara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"piatra neamt cazare cabana": {
+"vol": 10,
+"cpc": 0.14,
+"kd": null,
+"intent": "transactional"
+},
+"cazare strand piatra neamt": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "commercial"
+},
+"cazare casuta mea piatra neamt": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cozla piatra neamt": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "navigational"
+},
+"aqua park piatra neamt cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare piatra neamt spa": {
+"vol": 10,
+"cpc": null,
+"kd": 18,
+"intent": "transactional"
+},
+"cazare viisoara piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare piatra neamt cu tichete de vacanta": {
+"vol": 10,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt booking": {
+"vol": 10,
+"cpc": 0.13,
+"kd": 45,
+"intent": "transactional"
+},
+"ambasador piatra neamt cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"strand piatra neamt cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare tarcau piatra neamt": {
+"vol": 10,
+"cpc": 0.74,
+"kd": null,
+"intent": "transactional"
+},
+"piatra neamt cazare hotel": {
+"vol": 10,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare piscina piatra neamt": {
+"vol": 10,
+"cpc": 0.3,
+"kd": 0,
+"intent": "transactional"
+},
+"strandul tineretului piatra neamt cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare piatra neamt paste 2019": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare muncitori piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt pangarati": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare la munte piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"piatra neamt lacul rosu cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare garsoniera piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cea mai buna cazare piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"locuri de munca cu cazare piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare hotel bulevard piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt cu animale de companie": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"pret cazare pensiunea ianis piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt travelminit": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra soimului neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare revelion 2020 piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piatra neamt zona garii": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"manastiri cu cazare la piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"poiana largului piatra neamt cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cochet piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare paste piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare spa piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": 18,
+"intent": "transactional"
+},
+"cazare liceul economic piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare piatra neamt cu loc de joaca": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"recomandari cazare piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare apartamente piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": 41,
+"intent": "transactional"
+},
+"cazare alexandru cel bun piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare imprejurimi piatra neamt": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+}
+}
