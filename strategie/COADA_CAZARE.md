@@ -26,7 +26,7 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 15 | ✅ 15.12 | cazare (nou) | Cazare Praga | cazare praga (2.400) | cazare-praga | |
 | 16 | ✅ 15.12 | obiective (rescriere) | Praga: obiective turistice | praga obiective turistice (880) | content/posts/ro/cehia/praga/agregate/locuri-de-vizitat-in-praga-atractii-obiective-turistice.mdx | |
 | 17 | ✅ 15.12 | cazare (nou) | Cazare Lisabona | cazare lisabona (720) | cazare-lisabona | |
-| 18 | ☐ | obiective (rescriere) | Lisabona: obiective turistice | obiective turistice lisabona (260) | lisabona-obiective-turistice | |
+| 18 | ✅ 15.12 | obiective (rescriere) | Lisabona: obiective turistice | obiective turistice lisabona (260) | lisabona-obiective-turistice | |
 
 ## Etapa 1b: cazări inedite pe tip și pe zonă (decis cu Alex, 14.12.2026)
 
@@ -34,7 +34,7 @@ Rețeta inedite.md (model `content/posts/ro/cazari-inedite-romania.mdx`, fără 
 
 | # | Stare | Tip | Articol | Interogare (vol/lună) | Fișier / slug | Note |
 |---|---|---|---|---|---|---|
-| 40 | ☐ | inedite (nou) | Cabane cu ciubăr în România | cabana cu ciubar (1.600), cazare cu ciubar (720), cabane de inchiriat la munte (1.600) | cabane-cu-ciubar | pe regiuni (Brașov, Bucovina, Maramureș, Apuseni, Sibiu); explică ciubăr inclus vs. plătit la oră |
+| 40 | ✅ 15.12 | inedite (nou) | Cabane cu ciubăr în România | cabana cu ciubar (1.600), cazare cu ciubar (720), cabane de inchiriat la munte (1.600) | cabane-cu-ciubar | pe regiuni (Brașov, Bucovina, Maramureș, Apuseni, Sibiu); explică ciubăr inclus vs. plătit la oră |
 | 41 | ☐ | inedite (nou) | Cazare cu jacuzzi în cameră | cazare cu jacuzzi in camera (1.000), cazare cu jacuzzi brasov (110) | cazare-cu-jacuzzi-in-camera | doar unități cu jacuzzi/cadă spa în cameră (verificat în descrierea Booking), nu spa comun |
 | 42 | ☐ | inedite (nou) | Glamping în România | glamping romania (590), glamping brasov (170), glamping buzau (140) | glamping-romania | corturi/cupole; sezon (mai–oct) clar la fiecare |
 | 43 | ☐ | inedite (nou) | Cabane A-frame în România | cazare a frame (590), cabane a frame romania (210) | cabane-a-frame | multe sunt doar pe Airbnb: pe carduri doar ce e pe Booking |
