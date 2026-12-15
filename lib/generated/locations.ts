@@ -70,6 +70,10 @@ export const locations = {
       "tara": "ROMANIA",
       "oras": "BICAZ"
     },
+    "PORTUGALIA_LISABONA": {
+      "tara": "PORTUGALIA",
+      "oras": "LISABONA"
+    },
     "ITALIA_MILANO": {
       "tara": "ITALIA",
       "oras": "MILANO"
@@ -97,10 +101,6 @@ export const locations = {
     "ROMANIA_HARGHITA": {
       "tara": "ROMANIA",
       "oras": "HARGHITA"
-    },
-    "PORTUGALIA_LISABONA": {
-      "tara": "PORTUGALIA",
-      "oras": "LISABONA"
     },
     "GRECIA_GRECIA": {
       "tara": "GRECIA",

@@ -24,8 +24,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 13 | ✅ 15.12 | cazare (nou) | Cazare Milano | cazare milano (5.400) | cazare-milano | |
 | 14 | ✅ 15.12 | obiective (rescriere) | Milano: obiective turistice | obiective turistice milano (480) | milano-city-break | |
 | 15 | ✅ 15.12 | cazare (nou) | Cazare Praga | cazare praga (2.400) | cazare-praga | |
-| 16 | ☐ | obiective (rescriere) | Praga: obiective turistice | praga obiective turistice (880) | content/posts/ro/cehia/praga/agregate/locuri-de-vizitat-in-praga-atractii-obiective-turistice.mdx | |
-| 17 | ☐ | cazare (nou) | Cazare Lisabona | cazare lisabona (720) | cazare-lisabona | |
+| 16 | ✅ 15.12 | obiective (rescriere) | Praga: obiective turistice | praga obiective turistice (880) | content/posts/ro/cehia/praga/agregate/locuri-de-vizitat-in-praga-atractii-obiective-turistice.mdx | |
+| 17 | ✅ 15.12 | cazare (nou) | Cazare Lisabona | cazare lisabona (720) | cazare-lisabona | |
 | 18 | ☐ | obiective (rescriere) | Lisabona: obiective turistice | obiective turistice lisabona (260) | lisabona-obiective-turistice | |
 
 ## Etapa 1b: cazări inedite pe tip și pe zonă (decis cu Alex, 14.12.2026)

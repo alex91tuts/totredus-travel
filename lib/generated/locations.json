@@ -62,6 +62,10 @@
       "tara": "ROMANIA",
       "oras": "BICAZ"
     },
+    "PORTUGALIA_LISABONA": {
+      "tara": "PORTUGALIA",
+      "oras": "LISABONA"
+    },
     "ITALIA_MILANO": {
       "tara": "ITALIA",
       "oras": "MILANO"
@@ -89,10 +93,6 @@
     "ROMANIA_HARGHITA": {
       "tara": "ROMANIA",
       "oras": "HARGHITA"
-    },
-    "PORTUGALIA_LISABONA": {
-      "tara": "PORTUGALIA",
-      "oras": "LISABONA"
     },
     "GRECIA_GRECIA": {
       "tara": "GRECIA",
