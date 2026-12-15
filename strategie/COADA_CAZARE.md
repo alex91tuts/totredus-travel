@@ -22,8 +22,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 11 | ✅ 15.12 | cazare (nou) | Cazare Istanbul | cazare istanbul (5.400), hoteluri istanbul (390) | cazare-istanbul | model Roma |
 | 12 | ✅ 15.12 | obiective (rescriere) | Istanbul: obiective turistice | obiective turistice istanbul (480), excursie istanbul (720) | istanbul-in-trei-zile | model obiective-turistice-roma |
 | 13 | ✅ 15.12 | cazare (nou) | Cazare Milano | cazare milano (5.400) | cazare-milano | |
-| 14 | ☐ | obiective (rescriere) | Milano: obiective turistice | obiective turistice milano (480) | milano-city-break | |
-| 15 | ☐ | cazare (nou) | Cazare Praga | cazare praga (2.400) | cazare-praga | |
+| 14 | ✅ 15.12 | obiective (rescriere) | Milano: obiective turistice | obiective turistice milano (480) | milano-city-break | |
+| 15 | ✅ 15.12 | cazare (nou) | Cazare Praga | cazare praga (2.400) | cazare-praga | |
 | 16 | ☐ | obiective (rescriere) | Praga: obiective turistice | praga obiective turistice (880) | content/posts/ro/cehia/praga/agregate/locuri-de-vizitat-in-praga-atractii-obiective-turistice.mdx | |
 | 17 | ☐ | cazare (nou) | Cazare Lisabona | cazare lisabona (720) | cazare-lisabona | |
 | 18 | ☐ | obiective (rescriere) | Lisabona: obiective turistice | obiective turistice lisabona (260) | lisabona-obiective-turistice | |

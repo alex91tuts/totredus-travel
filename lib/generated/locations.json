@@ -70,6 +70,10 @@
       "tara": "ROMANIA",
       "oras": "PIATRA NEAMT"
     },
+    "CEHIA_PRAGA": {
+      "tara": "CEHIA",
+      "oras": "PRAGA"
+    },
     "ITALIA_ROMA": {
       "tara": "ITALIA",
       "oras": "ROMA"
@@ -77,10 +81,6 @@
     "CEHIA_CESKY KRUMLOV": {
       "tara": "CEHIA",
       "oras": "CESKY KRUMLOV"
-    },
-    "CEHIA_PRAGA": {
-      "tara": "CEHIA",
-      "oras": "PRAGA"
     },
     "ROMANIA_BRASOV": {
       "tara": "ROMANIA",

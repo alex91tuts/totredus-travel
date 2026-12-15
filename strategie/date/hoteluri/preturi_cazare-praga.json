@@ -1,0 +1,12 @@
+{"sursa":"Booking.com, fara Genius, EUR, 2 adulti, 10-13.03.2027, verificat 15.12.2026; nota/recenzii Google Maps 15.12.2026",
+"hoteluri":{
+"old-prague":{"min":90,"anulare":106,"google":"4.4/1038"},"residence-agnes":{"min":169,"anulare":202,"google":"5.0/1217"},
+"josef-praha-1":{"min":139,"anulare":139,"google":"4.7/1288"},"boho-prague":{"min":381,"anulare":397,"google":"4.8/1128"},
+"sax":{"min":112,"anulare":122,"google":"4.4/620"},"u-zlate-studne":{"min":167,"anulare":200,"google":"4.9/227"},
+"romantik-u-raka":{"min":283,"anulare":283,"google":"4.7/564"},"mandarin-oriental-prague":{"min":452,"anulare":452,"google":"4.8/978"},
+"dancing-house":{"min":154,"anulare":172,"google":"4.7/1671"},"mosaic-house":{"min":119,"anulare":132,"google":"4.7/4742"},
+"miss-sophie-39-s-downtown":{"min":103,"anulare":112,"google":"4.8/1108"},"lepalais":{"min":92,"anulare":123,"google":"4.5/1411"},
+"anna":{"min":75,"anulare":93,"google":"4.5/602"},"parkhotel-praha":{"min":88,"anulare":109,"google":"4.5/4042"},
+"sir-toby-s":{"min":36,"anulare":42,"google":"4.5/1436","nota":"twin baie comuna"},
+"prokop-boutique-praha-3":{"min":71,"anulare":83,"google":"4.6/521"},"carlton":{"min":76,"anulare":88,"google":"4.5/981"},
+"hotelmucha":{"min":97,"anulare":115,"google":"4.5/1165"},"alwyn":{"min":155,"anulare":166,"google":"4.5/783"}}}
