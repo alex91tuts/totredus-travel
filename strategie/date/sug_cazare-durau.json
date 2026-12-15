@@ -1,0 +1,548 @@
+{
+"cazare durau": {
+"vol": 4400,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"durau cazare": {
+"vol": 590,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"cazare durau pensiuni": {
+"vol": 390,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau cu piscina": {
+"vol": 390,
+"cpc": 0.22,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare durau turist info": {
+"vol": 260,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"cazare durau cu piscina interioara": {
+"vol": 170,
+"cpc": 0.13,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau cu ciubar": {
+"vol": 110,
+"cpc": 0.14,
+"kd": 0,
+"intent": "navigational"
+},
+"statiunea durau cazare": {
+"vol": 90,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare ceahlau durau": {
+"vol": 90,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"cazare statiunea durau": {
+"vol": 70,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau casute": {
+"vol": 70,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau cu spa": {
+"vol": 50,
+"cpc": 0.14,
+"kd": 0,
+"intent": "commercial"
+},
+"durau cazare cu piscina": {
+"vol": 50,
+"cpc": 0.14,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau hotel bradul": {
+"vol": 50,
+"cpc": 0.14,
+"kd": null,
+"intent": "navigational"
+},
+"manastirea durau cazare": {
+"vol": 50,
+"cpc": 0.2,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau langa partie": {
+"vol": 50,
+"cpc": 0.1,
+"kd": null,
+"intent": "navigational"
+},
+"cazare partia durau": {
+"vol": 50,
+"cpc": 0.21,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cu piscina durau": {
+"vol": 40,
+"cpc": 0.12,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau cabane": {
+"vol": 30,
+"cpc": 0.17,
+"kd": null,
+"intent": "navigational"
+},
+"pret cazare manastirea durau": {
+"vol": 30,
+"cpc": 0.21,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare durau ieftina": {
+"vol": 30,
+"cpc": 0.16,
+"kd": null,
+"intent": "commercial"
+},
+"durau park cazare": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cu piscina interioara durau": {
+"vol": 30,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau cabana": {
+"vol": 30,
+"cpc": 0.17,
+"kd": null,
+"intent": "transactional"
+},
+"cazare hotel durau": {
+"vol": 20,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"cazare durau hotel": {
+"vol": 20,
+"cpc": 0.21,
+"kd": null,
+"intent": "navigational"
+},
+"cazare durau cu tichete de vacanta": {
+"vol": 20,
+"cpc": 0.02,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare durau park": {
+"vol": 20,
+"cpc": 0.16,
+"kd": null,
+"intent": "navigational"
+},
+"cazare durau cu card de vacanta": {
+"vol": 20,
+"cpc": 0.17,
+"kd": 0,
+"intent": "transactional"
+},
+"durau cazare cu spa": {
+"vol": 20,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare manastirea durau": {
+"vol": 20,
+"cpc": 0.68,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare cu spa durau": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare durau cu mic dejun inclus": {
+"vol": 20,
+"cpc": 0.04,
+"kd": null,
+"intent": "commercial"
+},
+"cazare durau travelminit": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"cazare pensiunea vanatorul durau": {
+"vol": 10,
+"cpc": 0.23,
+"kd": null,
+"intent": "transactional"
+},
+"cazare camping leon durau": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"casute durau cazare": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare durau cu vouchere de vacanta": {
+"vol": 10,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare durau hotel bistrita": {
+"vol": 10,
+"cpc": 0.56,
+"kd": null,
+"intent": "navigational"
+},
+"cazare camping durau": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare durau pensiunea floare de colt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare durau revelion": {
+"vol": 10,
+"cpc": 0.24,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cu vouchere durau": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare durau craciun": {
+"vol": 10,
+"cpc": 0.21,
+"kd": null,
+"intent": "commercial"
+},
+"cazare durau cu voucher": {
+"vol": 10,
+"cpc": null,
+"kd": 40,
+"intent": "commercial"
+},
+"cazare durau pensiunea gold": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"olx cazare durau": {
+"vol": 10,
+"cpc": 0.1,
+"kd": 11,
+"intent": "navigational"
+},
+"cazare casute camping durau": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare casute durau": {
+"vol": 10,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau piscina": {
+"vol": 10,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare apartament durau": {
+"vol": 10,
+"cpc": 0.19,
+"kd": null,
+"intent": "transactional"
+},
+"cazare durau cu vouchere": {
+"vol": 10,
+"cpc": 0.66,
+"kd": null,
+"intent": "commercial"
+},
+"cazare camping ursuletul durau": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"statiunea durau cazare cu tichete de vacanta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare revelion durau": {
+"vol": 10,
+"cpc": 0.12,
+"kd": null,
+"intent": "navigational"
+},
+"cazare piscina durau": {
+"vol": 10,
+"cpc": 0.03,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau vouchere": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare durau booking": {
+"vol": 10,
+"cpc": 0.14,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare în durau": {
+"vol": 10,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare durau cu animale de companie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare durau am fost acolo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare durau pensiunea georgiana": {
+"vol": 10,
+"cpc": 0.27,
+"kd": null,
+"intent": "navigational"
+},
+"cazare durau spa": {
+"vol": 10,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare hotel bradul durau": {
+"vol": 10,
+"cpc": 0.22,
+"kd": null,
+"intent": "commercial"
+},
+"cazare cu piscina exterioara durau": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"statiunea durau cazare cu piscina": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"partia durau cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare spa durau": {
+"vol": 10,
+"cpc": 0.17,
+"kd": 0,
+"intent": "commercial"
+},
+"durau cazare camping": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare durau pensiunea vanatorul": {
+"vol": 10,
+"cpc": 0.36,
+"kd": 37,
+"intent": "transactional"
+},
+"cazare durau tichete de vacanta": {
+"vol": 10,
+"cpc": 1.19,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare durau pensiunea maria": {
+"vol": 10,
+"cpc": 0.22,
+"kd": 17,
+"intent": "navigational"
+},
+"cazare durau cu loc de joaca": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare durau olx": {
+"vol": 10,
+"cpc": 0.35,
+"kd": 11,
+"intent": "navigational"
+},
+"cazare durau piscina interioara": {
+"vol": 10,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"durau ceahlau cazare": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare durau cu piscina exterioara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare pensiunea albastrica durau": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare pensiuni durau preturi": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare durau paulo": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare la durau cu tichete de vacanta": {
+"vol": null,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare lux durau": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"izvorul muntelui durau cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pret cazare pensiunea vanatorul durau": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare pârtia durau": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare durau sauna": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare durau revelion 2019": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"recomandari cazare durau": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare durau pensiunea gabriela": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bicaz durau cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare durau romania turistica": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

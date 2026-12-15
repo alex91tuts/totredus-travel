@@ -1,0 +1,157 @@
+{
+ "hotels in Bicaz Chei Romania": [
+  {
+   "nume": "Pensiunea Bicaz Chei - Cazare si Restaurant in Bicaz Chei",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 239,
+   "pret_noapte": 0,
+   "lat": 46.8408386,
+   "lng": 25.8915567
+  },
+  {
+   "nume": "Acasă în Bicaz-Chei - Cazare Cheile Bicazului",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 150,
+   "pret_noapte": 27,
+   "lat": 46.824219,
+   "lng": 25.8646876
+  },
+  {
+   "nume": "Red Lake Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 2284,
+   "pret_noapte": 65,
+   "lat": 46.7927678,
+   "lng": 25.791147499999997
+  },
+  {
+   "nume": "Pensiunea Bucur",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 196,
+   "pret_noapte": 46,
+   "lat": 46.786153399999996,
+   "lng": 25.902776799999998
+  },
+  {
+   "nume": "Pensiunea Aurelia Lacu Rosu",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 355,
+   "pret_noapte": 0,
+   "lat": 46.841482199999994,
+   "lng": 25.892367
+  },
+  {
+   "nume": "Restaurant Pensiune la Maria",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 802,
+   "pret_noapte": 38,
+   "lat": 46.892982499999995,
+   "lng": 26.019441099999998
+  },
+  {
+   "nume": "Taverna Ceahlau",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 3099,
+   "pret_noapte": 32,
+   "lat": 46.9978737,
+   "lng": 25.919679799999997
+  },
+  {
+   "nume": "Bicaz",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 19,
+   "pret_noapte": 0,
+   "lat": 46.9460467,
+   "lng": 26.044038800000003
+  },
+  {
+   "nume": "Pensiunea Hãşmaş",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 161,
+   "pret_noapte": 37,
+   "lat": 46.7860951,
+   "lng": 25.8241265
+  },
+  {
+   "nume": "Casa Adela",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 37,
+   "pret_noapte": 31,
+   "lat": 46.8763261,
+   "lng": 25.965249699999998
+  },
+  {
+   "nume": "Pensiunea Vânătorul",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1277,
+   "pret_noapte": 0,
+   "lat": 47.002668199999995,
+   "lng": 25.914423799999998
+  },
+  {
+   "nume": "Pensiunea Alerox",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 59,
+   "pret_noapte": 40,
+   "lat": 47.0004555,
+   "lng": 25.927679599999998
+  },
+  {
+   "nume": "Grand Chalet",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 22,
+   "pret_noapte": 0,
+   "lat": 46.7946295,
+   "lng": 25.804273799999997
+  },
+  {
+   "nume": "Complex Adora",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1250,
+   "pret_noapte": 0,
+   "lat": 46.9043376,
+   "lng": 26.077799499999998
+  },
+  {
+   "nume": "Ana Maria Durau",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 117,
+   "pret_noapte": 71,
+   "lat": 47.0003548,
+   "lng": 25.927840699999997
+  },
+  {
+   "nume": "Complexul ArtEd",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 452,
+   "pret_noapte": 0,
+   "lat": 47.0019105,
+   "lng": 25.9272855
+  },
+  {
+   "nume": "Pensiunea Alpin - Durău",
+   "stele": 0,
+   "nota": 3.9,
+   "recenzii": 186,
+   "pret_noapte": 47,
+   "lat": 47.0012038,
+   "lng": 25.9246277
+  }
+ ]
+}

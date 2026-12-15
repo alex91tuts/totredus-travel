@@ -1,0 +1,548 @@
+{
+"cazare bicaz": {
+"vol": 1600,
+"cpc": 0.19,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare lacul bicaz": {
+"vol": 320,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bicaz lac": {
+"vol": 320,
+"cpc": 0.16,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare lacu bicaz": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 0,
+"intent": "commercial"
+},
+"pensiunea bicaz chei cazare si restaurant in bicaz chei": {
+"vol": 210,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bicaz cu piscina": {
+"vol": 210,
+"cpc": 0.12,
+"kd": 0,
+"intent": "transactional"
+},
+"bicaz cazare": {
+"vol": 170,
+"cpc": 0.25,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bicaz chei": {
+"vol": 140,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare lac bicaz": {
+"vol": 110,
+"cpc": 0.15,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare lacul bicaz cu piscina": {
+"vol": 90,
+"cpc": 0.38,
+"kd": 1,
+"intent": "transactional"
+},
+"cazare bicaz casute": {
+"vol": 90,
+"cpc": 0.16,
+"kd": null,
+"intent": "transactional"
+},
+"cazare baraj bicaz": {
+"vol": 70,
+"cpc": 0.13,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare port bicaz": {
+"vol": 70,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"lacul bicaz cazare": {
+"vol": 70,
+"cpc": 0.36,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare bicaz cu piscina interioara": {
+"vol": 70,
+"cpc": 0.13,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare moon lake bicaz": {
+"vol": 70,
+"cpc": 0.08,
+"kd": null,
+"intent": "transactional"
+},
+"cazare pe malul lacului bicaz": {
+"vol": 40,
+"cpc": 0.25,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bicaz turist info": {
+"vol": 40,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea bicaz chei cazare si restaurant in bicaz chei fotografii": {
+"vol": 40,
+"cpc": 1.07,
+"kd": null,
+"intent": "informational"
+},
+"cazare izvorul muntelui bicaz": {
+"vol": 40,
+"cpc": 0.23,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bicaz cu ciubar": {
+"vol": 30,
+"cpc": 0.18,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ponton bicaz": {
+"vol": 30,
+"cpc": 0.14,
+"kd": 42,
+"intent": "transactional"
+},
+"cazare in bicaz": {
+"vol": 30,
+"cpc": 0.08,
+"kd": null,
+"intent": "commercial"
+},
+"cazare pe lacul bicaz": {
+"vol": 30,
+"cpc": 0.78,
+"kd": 0,
+"intent": "transactional"
+},
+"port bicaz cazare": {
+"vol": 30,
+"cpc": 0.12,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea corola cazare tărcau cheile bicazului cazare ceahlau bicaz": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare cu piscina bicaz": {
+"vol": 30,
+"cpc": 0.25,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare bicaz cu vouchere de vacanta": {
+"vol": 20,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"cazare barajul bicaz": {
+"vol": 20,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bicaz lacul rosu": {
+"vol": 20,
+"cpc": 0.21,
+"kd": 8,
+"intent": "transactional"
+},
+"cazare lacul bicaz turist info": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bicaz chei cazare": {
+"vol": 20,
+"cpc": 0.73,
+"kd": 0,
+"intent": "navigational"
+},
+"barajul bicaz cazare": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bicaz baraj casute": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare potoci bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare hotel bicaz pirates resort": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare lacul bicaz cu tichete de vacanta": {
+"vol": 10,
+"cpc": 1.26,
+"kd": 14,
+"intent": "transactional"
+},
+"cazare cabana bicaz": {
+"vol": 10,
+"cpc": 0.2,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bicaz booking": {
+"vol": 10,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ruginesti bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare bicaz pirates resort": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare debarcader bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bicaz piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ceahlau bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": 40,
+"intent": "navigational"
+},
+"cazare bicaz spa": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare bicaz ponton": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"ponton bicaz cazare": {
+"vol": 10,
+"cpc": 0.02,
+"kd": 42,
+"intent": "transactional"
+},
+"bicaz cazare hotel": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare neamt bicaz": {
+"vol": 10,
+"cpc": 0.41,
+"kd": null,
+"intent": "navigational"
+},
+"cazare hangu bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"bicaz cazare casute": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"lacul rosu bicaz cazare": {
+"vol": 10,
+"cpc": 0.02,
+"kd": 8,
+"intent": "navigational"
+},
+"cazare oras bicaz": {
+"vol": 10,
+"cpc": 0.15,
+"kd": null,
+"intent": "commercial"
+},
+"cazare hotel bicaz mamaia": {
+"vol": 10,
+"cpc": 0.93,
+"kd": null,
+"intent": "transactional"
+},
+"cazare pensiunea corina bicaz chei ciubăr la munte": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare casa corina bicaz chei ciubăr la munte fotografii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare lacul rosu bicaz": {
+"vol": 10,
+"cpc": 0.47,
+"kd": 8,
+"intent": "navigational"
+},
+"cazare bicaz neamt": {
+"vol": 10,
+"cpc": 0.32,
+"kd": null,
+"intent": "navigational"
+},
+"baraj bicaz cazare": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare bicaz baraj": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare in zona bicaz": {
+"vol": 10,
+"cpc": 0.46,
+"kd": null,
+"intent": "commercial"
+},
+"cazare complex ancora bicaz": {
+"vol": 10,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bicaz mamaia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare bicaz olx": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare poiana largului bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bicaz cu piscina exterioara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare izvorul alb bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"locuri de pescuit cu cazare bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare casute bicaz": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "transactional"
+},
+"cazare casute lacul bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare coada lacului bicaz": {
+"vol": 10,
+"cpc": 0.05,
+"kd": 40,
+"intent": "transactional"
+},
+"cazare in bicaz chei": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare casute potoci bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare malul lacului bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bicaz cu tichete de vacanta": {
+"vol": 10,
+"cpc": null,
+"kd": 43,
+"intent": "transactional"
+},
+"cazare langa barajul bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare bicaz piscina interioara": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare tasca bicaz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bicaz hotel adora": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"poiana largului bicaz cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare apartament bicaz": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare hotel bicaz pirates resort mamaia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cu vouchere bicaz": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare bicaz mamaia nord": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare si pescuit bicaz": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare orasul bicaz": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dodeni bicaz": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"hotel bicaz mamaia pret cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bicaz hotel": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bicaz durau cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+}
+}

@@ -1,0 +1,184 @@
+{
+ "hotels in Durau Romania": [
+  {
+   "nume": "Grădinile Romane",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1153,
+   "pret_noapte": 91,
+   "lat": 47.045472,
+   "lng": 26.026452499999998
+  },
+  {
+   "nume": "Ana Maria Durau",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 117,
+   "pret_noapte": 71,
+   "lat": 47.0003548,
+   "lng": 25.927840699999997
+  },
+  {
+   "nume": "Taverna Ceahlau",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 3099,
+   "pret_noapte": 32,
+   "lat": 46.9978737,
+   "lng": 25.919679799999997
+  },
+  {
+   "nume": "Pensiunea Gold",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 522,
+   "pret_noapte": 59,
+   "lat": 46.9987743,
+   "lng": 25.9228348
+  },
+  {
+   "nume": "Pensiunea Vânătorul",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1277,
+   "pret_noapte": 0,
+   "lat": 47.002682899999996,
+   "lng": 25.914458999999997
+  },
+  {
+   "nume": "Pension lu` Movila",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 316,
+   "pret_noapte": 50,
+   "lat": 46.9993384,
+   "lng": 25.929519499999998
+  },
+  {
+   "nume": "Cabana Bistrita",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1041,
+   "pret_noapte": 0,
+   "lat": 46.9978042,
+   "lng": 25.924636200000002
+  },
+  {
+   "nume": "Pensiunea Alerox",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 59,
+   "pret_noapte": 40,
+   "lat": 47.0004555,
+   "lng": 25.927679599999998
+  },
+  {
+   "nume": "Pensiunea Alpin - Durău",
+   "stele": 0,
+   "nota": 3.9,
+   "recenzii": 186,
+   "pret_noapte": 47,
+   "lat": 47.0012038,
+   "lng": 25.9246277
+  },
+  {
+   "nume": "Pensiune Turistica ,, La Tei ''",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 31,
+   "pret_noapte": 54,
+   "lat": 47.0558848,
+   "lng": 25.9346695
+  },
+  {
+   "nume": "Casa Matei Durău",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 81,
+   "pret_noapte": 47,
+   "lat": 47.055122499999996,
+   "lng": 25.920143799999998
+  },
+  {
+   "nume": "Complexul ArtEd",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 452,
+   "pret_noapte": 0,
+   "lat": 47.0019105,
+   "lng": 25.9272855
+  },
+  {
+   "nume": "Pensiunea Alexa",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 116,
+   "pret_noapte": 34,
+   "lat": 46.998823200000004,
+   "lng": 25.921011699999998
+  },
+  {
+   "nume": "Restaurant Pensiune la Maria",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 802,
+   "pret_noapte": 38,
+   "lat": 46.892982499999995,
+   "lng": 26.019441099999998
+  },
+  {
+   "nume": "Pensiunea Panaghia-Durau",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 47,
+   "pret_noapte": 121,
+   "lat": 47.000060999999995,
+   "lng": 25.927232099999998
+  },
+  {
+   "nume": "Blue Paradise",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 91,
+   "pret_noapte": 0,
+   "lat": 47.022657699999996,
+   "lng": 26.0783648
+  },
+  {
+   "nume": "The View",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 103,
+   "pret_noapte": 91,
+   "lat": 47.0029952,
+   "lng": 26.0914115
+  },
+  {
+   "nume": "Amumi Tiny Houses",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 194,
+   "pret_noapte": 134,
+   "lat": 47.0191309,
+   "lng": 26.0734336
+  },
+  {
+   "nume": "Nomad Hill Cabins - One-Bedroom Villa",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 149,
+   "lat": 47.00624084472656,
+   "lng": 26.087600708007812
+  },
+  {
+   "nume": "Perfect view cottage with pool",
+   "stele": 0,
+   "nota": 4.95,
+   "recenzii": 113,
+   "pret_noapte": 146,
+   "lat": 47.04574966430664,
+   "lng": 26.058645248413086
+  }
+ ]
+}

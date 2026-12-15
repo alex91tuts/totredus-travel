@@ -1,0 +1,166 @@
+{
+ "hotels Izvorul Muntelui lake Bistricioara Hangu": [
+  {
+   "nume": "Grădinile Romane",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1153,
+   "pret_noapte": 91,
+   "lat": 47.045472,
+   "lng": 26.026452499999998
+  },
+  {
+   "nume": "Pensiune Turistica ,, La Tei ''",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 31,
+   "pret_noapte": 61,
+   "lat": 47.0558848,
+   "lng": 25.9346695
+  },
+  {
+   "nume": "Blue Paradise",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 91,
+   "pret_noapte": 0,
+   "lat": 47.0226222,
+   "lng": 26.0784044
+  },
+  {
+   "nume": "Mountain View Ceahlau",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 141,
+   "pret_noapte": 0,
+   "lat": 47.05042220000001,
+   "lng": 25.959919799999998
+  },
+  {
+   "nume": "Pensiunea Vânătorul",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1277,
+   "pret_noapte": 0,
+   "lat": 47.002668199999995,
+   "lng": 25.914423799999998
+  },
+  {
+   "nume": "Casa Matei Durău",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 81,
+   "pret_noapte": 47,
+   "lat": 47.05512290000001,
+   "lng": 25.920143799999998
+  },
+  {
+   "nume": "Complexul ArtEd",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 452,
+   "pret_noapte": 0,
+   "lat": 47.0019105,
+   "lng": 25.9272855
+  },
+  {
+   "nume": "Pensiunea Perla",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 224,
+   "pret_noapte": 0,
+   "lat": 47.0012367,
+   "lng": 25.9250975
+  },
+  {
+   "nume": "Moon Lake Bicaz",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 303,
+   "pret_noapte": 0,
+   "lat": 47.0179008,
+   "lng": 26.0768265
+  },
+  {
+   "nume": "The View",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 103,
+   "pret_noapte": 101,
+   "lat": 47.0029952,
+   "lng": 26.0914115
+  },
+  {
+   "nume": "Taverna Ceahlau",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 3099,
+   "pret_noapte": 39,
+   "lat": 46.9978737,
+   "lng": 25.919679799999997
+  },
+  {
+   "nume": "Pensiunea Estival",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 335,
+   "pret_noapte": 0,
+   "lat": 47.0453566,
+   "lng": 26.042929899999997
+  },
+  {
+   "nume": "Amumi Tiny Houses",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 194,
+   "pret_noapte": 134,
+   "lat": 47.0191309,
+   "lng": 26.0734336
+  },
+  {
+   "nume": "Pensiunea Sara pe deal",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 75,
+   "pret_noapte": 0,
+   "lat": 47.045327099999994,
+   "lng": 26.0504809
+  },
+  {
+   "nume": "Pension lu` Movila",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 316,
+   "pret_noapte": 50,
+   "lat": 46.9993384,
+   "lng": 25.929519499999998
+  },
+  {
+   "nume": "Pensiunea Lostrita",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 686,
+   "pret_noapte": 0,
+   "lat": 47.020979,
+   "lng": 26.068745
+  },
+  {
+   "nume": "Ana Maria Durau",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 117,
+   "pret_noapte": 71,
+   "lat": 47.0003548,
+   "lng": 25.927840699999997
+  },
+  {
+   "nume": "Cabana Fântânele",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 1902,
+   "pret_noapte": 0,
+   "lat": 46.998962999999996,
+   "lng": 25.947714899999998
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "accommodation Lacul Izvorul Muntelui Bicaz Potoci": [
+  {
+   "nume": "Casa Tucan Ceahlau",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 4,
+   "pret_noapte": 337,
+   "lat": 47.022117614746094,
+   "lng": 25.929298400878906
+  },
+  {
+   "nume": "Cozy guest house by the lake",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 973,
+   "lat": 46.928466796875,
+   "lng": 26.198040008544922
+  },
+  {
+   "nume": "Perfect view cottage with pool",
+   "stele": 0,
+   "nota": 4.95,
+   "recenzii": 113,
+   "pret_noapte": 162,
+   "lat": 47.04574966430664,
+   "lng": 26.058645248413086
+  },
+  {
+   "nume": "Cabana Forest LakeView Potoci",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 50,
+   "pret_noapte": 136,
+   "lat": 46.95869827270508,
+   "lng": 26.121644973754883
+  },
+  {
+   "nume": "Dimineți în Cerdac - Villa with Garden View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 523,
+   "lat": 46.968040466308594,
+   "lng": 26.372730255126953
+  },
+  {
+   "nume": "Nomad Izvorul Muntelui",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 43,
+   "pret_noapte": 0,
+   "lat": 47.0075729,
+   "lng": 26.086216099999998
+  },
+  {
+   "nume": "Cabana Din Deal lacul Izvorul Muntelui Bicaz",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 0,
+   "lat": 46.9514505,
+   "lng": 26.1287226
+  },
+  {
+   "nume": "Pensiunea La bunica",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1711,
+   "pret_noapte": 0,
+   "lat": 46.9921131,
+   "lng": 26.1028028
+  },
+  {
+   "nume": "Grădinile Romane",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1153,
+   "pret_noapte": 91,
+   "lat": 47.045472,
+   "lng": 26.026452499999998
+  },
+  {
+   "nume": "Hotel Plutitor Lebada",
+   "stele": 0,
+   "nota": 3.7,
+   "recenzii": 56,
+   "pret_noapte": 101,
+   "lat": 46.940976199999994,
+   "lng": 26.1118053
+  },
+  {
+   "nume": "Pensiunea Aurora - Izvorul Muntelui",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 180,
+   "pret_noapte": 47,
+   "lat": 46.9528253,
+   "lng": 26.007945499999998
+  },
+  {
+   "nume": "Moon Lake Bicaz",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 303,
+   "pret_noapte": 0,
+   "lat": 47.0179008,
+   "lng": 26.0768265
+  },
+  {
+   "nume": "Lory",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 187,
+   "pret_noapte": 35,
+   "lat": 46.9287903,
+   "lng": 26.2953478
+  },
+  {
+   "nume": "Cazare Dartu - Izvorul Muntelui Lake",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 84,
+   "pret_noapte": 0,
+   "lat": 47.0002123,
+   "lng": 26.09874
+  },
+  {
+   "nume": "Bicaz",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 19,
+   "pret_noapte": 0,
+   "lat": 46.94594310000001,
+   "lng": 26.0440564
+  },
+  {
+   "nume": "Port Bicaz",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 2360,
+   "pret_noapte": 0,
+   "lat": 46.9410123,
+   "lng": 26.112198199999998
+  },
+  {
+   "nume": "Holiday Bicaz",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 82,
+   "pret_noapte": 0,
+   "lat": 46.940478299999995,
+   "lng": 26.1154196
+  },
+  {
+   "nume": "Chalet Odette lacul Pângărați-Piatra Neamt",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 30,
+   "pret_noapte": 686,
+   "lat": 46.9261884,
+   "lng": 26.1945697
+  },
+  {
+   "nume": "Taverna Ceahlau",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 3099,
+   "pret_noapte": 39,
+   "lat": 46.9978737,
+   "lng": 25.919679799999997
+  },
+  {
+   "nume": "Pensiunea Panaghia",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 237,
+   "pret_noapte": 0,
+   "lat": 46.9385717,
+   "lng": 26.1084051
+  }
+ ]
+}

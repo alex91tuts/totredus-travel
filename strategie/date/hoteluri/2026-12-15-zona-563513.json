@@ -1,0 +1,157 @@
+{
+ "pensiuni Durau Ceahlau": [
+  {
+   "nume": "Ana Maria Durau",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 117,
+   "pret_noapte": 71,
+   "lat": 47.0003548,
+   "lng": 25.927840699999997
+  },
+  {
+   "nume": "Pensiunea Vânătorul",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1277,
+   "pret_noapte": 0,
+   "lat": 47.002668199999995,
+   "lng": 25.914423799999998
+  },
+  {
+   "nume": "Pensiunea Alexa",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 116,
+   "pret_noapte": 34,
+   "lat": 46.998823099999996,
+   "lng": 25.9210116
+  },
+  {
+   "nume": "Pensiunea Alerox",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 59,
+   "pret_noapte": 40,
+   "lat": 47.0004555,
+   "lng": 25.927679599999998
+  },
+  {
+   "nume": "Grădinile Romane",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1153,
+   "pret_noapte": 91,
+   "lat": 47.045472,
+   "lng": 26.026452499999998
+  },
+  {
+   "nume": "Taverna Ceahlau",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 3099,
+   "pret_noapte": 32,
+   "lat": 46.9978737,
+   "lng": 25.919679799999997
+  },
+  {
+   "nume": "Pension lu` Movila",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 316,
+   "pret_noapte": 50,
+   "lat": 46.9993384,
+   "lng": 25.929519499999998
+  },
+  {
+   "nume": "Cabana Fântânele",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 1902,
+   "pret_noapte": 0,
+   "lat": 46.998962999999996,
+   "lng": 25.947714899999998
+  },
+  {
+   "nume": "Pensiunea Perla",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 224,
+   "pret_noapte": 0,
+   "lat": 47.0012367,
+   "lng": 25.9250975
+  },
+  {
+   "nume": "Pensiunea Alpin - Durău",
+   "stele": 0,
+   "nota": 3.9,
+   "recenzii": 186,
+   "pret_noapte": 47,
+   "lat": 47.0012038,
+   "lng": 25.9246277
+  },
+  {
+   "nume": "Glamping Ceahlau",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 0,
+   "lat": 47.001470399999995,
+   "lng": 25.924384999999997
+  },
+  {
+   "nume": "Pensiune Turistica ,, La Tei ''",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 31,
+   "pret_noapte": 54,
+   "lat": 47.0558848,
+   "lng": 25.9346695
+  },
+  {
+   "nume": "Cabana A'Vis",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 55,
+   "pret_noapte": 174,
+   "lat": 46.8899614,
+   "lng": 26.0115698
+  },
+  {
+   "nume": "Mountain View Ceahlau",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 141,
+   "pret_noapte": 0,
+   "lat": 47.05042220000001,
+   "lng": 25.959919799999998
+  },
+  {
+   "nume": "Complexul ArtEd",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 452,
+   "pret_noapte": 0,
+   "lat": 47.0019105,
+   "lng": 25.9272855
+  },
+  {
+   "nume": "Casa Matei Durău",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 81,
+   "pret_noapte": 47,
+   "lat": 47.05512290000001,
+   "lng": 25.920143799999998
+  },
+  {
+   "nume": "Pensiunea Panaghia-Durau",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 47,
+   "pret_noapte": 121,
+   "lat": 47.000060999999995,
+   "lng": 25.927232099999998
+  }
+ ]
+}

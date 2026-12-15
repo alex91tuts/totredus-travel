@@ -1,0 +1,184 @@
+{
+ "hotels in Bicaz Neamt Romania": [
+  {
+   "nume": "Grădinile Romane",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1153,
+   "pret_noapte": 91,
+   "lat": 47.045472,
+   "lng": 26.026452499999998
+  },
+  {
+   "nume": "Pensiunea Lavanda, Piatra-Neamț",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 201,
+   "pret_noapte": 0,
+   "lat": 46.9401936,
+   "lng": 26.273050100000003
+  },
+  {
+   "nume": "Pensiunea Bucur",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 196,
+   "pret_noapte": 52,
+   "lat": 46.786153399999996,
+   "lng": 25.902776799999998
+  },
+  {
+   "nume": "Restaurant Pensiune la Maria",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 802,
+   "pret_noapte": 46,
+   "lat": 46.892982499999995,
+   "lng": 26.019441099999998
+  },
+  {
+   "nume": "Complex Adora",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1250,
+   "pret_noapte": 0,
+   "lat": 46.904285699999996,
+   "lng": 26.077773399999998
+  },
+  {
+   "nume": "Pensiunea La bunica",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1711,
+   "pret_noapte": 0,
+   "lat": 46.9921131,
+   "lng": 26.1028028
+  },
+  {
+   "nume": "Blue Paradise",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 91,
+   "pret_noapte": 0,
+   "lat": 47.022657699999996,
+   "lng": 26.0783648
+  },
+  {
+   "nume": "Port Bicaz",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 2360,
+   "pret_noapte": 0,
+   "lat": 46.9410123,
+   "lng": 26.112198199999998
+  },
+  {
+   "nume": "Taverna Ceahlau",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 3099,
+   "pret_noapte": 39,
+   "lat": 46.9978737,
+   "lng": 25.919679799999997
+  },
+  {
+   "nume": "Bicaz",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 19,
+   "pret_noapte": 0,
+   "lat": 46.94594310000001,
+   "lng": 26.0440564
+  },
+  {
+   "nume": "Moon Lake Bicaz",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 303,
+   "pret_noapte": 0,
+   "lat": 47.0179008,
+   "lng": 26.0768265
+  },
+  {
+   "nume": "Relax Apartament Bicaz",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 123,
+   "pret_noapte": 47,
+   "lat": 46.912872314453125,
+   "lng": 26.093143463134766
+  },
+  {
+   "nume": "Pensiunea Vânătorul",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1277,
+   "pret_noapte": 0,
+   "lat": 47.002682899999996,
+   "lng": 25.914458999999997
+  },
+  {
+   "nume": "Hotel Plutitor Lebada",
+   "stele": 0,
+   "nota": 3.7,
+   "recenzii": 56,
+   "pret_noapte": 101,
+   "lat": 46.940976199999994,
+   "lng": 26.1118053
+  },
+  {
+   "nume": "Chalet Odette lacul Pângărați-Piatra Neamt",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 30,
+   "pret_noapte": 686,
+   "lat": 46.9261884,
+   "lng": 26.1945697
+  },
+  {
+   "nume": "Nomad Izvorul Muntelui",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 43,
+   "pret_noapte": 0,
+   "lat": 47.0075729,
+   "lng": 26.086216099999998
+  },
+  {
+   "nume": "Holiday Bicaz",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 82,
+   "pret_noapte": 0,
+   "lat": 46.940478299999995,
+   "lng": 26.1154196
+  },
+  {
+   "nume": "Pensiunea Poiana Soarelui",
+   "stele": 0,
+   "nota": 3.8,
+   "recenzii": 164,
+   "pret_noapte": 38,
+   "lat": 46.7843073,
+   "lng": 26.1528924
+  },
+  {
+   "nume": "Motel Cristina",
+   "stele": 2,
+   "nota": 3.9,
+   "recenzii": 818,
+   "pret_noapte": 47,
+   "lat": 46.938392799999995,
+   "lng": 26.1133661
+  },
+  {
+   "nume": "BicazApart",
+   "stele": 0,
+   "nota": 4.9000006,
+   "recenzii": 109,
+   "pret_noapte": 49,
+   "lat": 46.91086196899414,
+   "lng": 26.08828353881836
+  }
+ ]
+}

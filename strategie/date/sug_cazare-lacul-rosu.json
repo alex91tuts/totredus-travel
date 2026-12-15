@@ -1,0 +1,308 @@
+{
+"cazare lacul rosu": {
+"vol": 2400,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"lacul rosu cazare": {
+"vol": 390,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare lacul rosu cu piscina": {
+"vol": 110,
+"cpc": 0.14,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare cheile bicazului lacul rosu": {
+"vol": 110,
+"cpc": 0.42,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare lacul rosu turist info": {
+"vol": 90,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"lacul rosu cazare cu piscina": {
+"vol": 70,
+"cpc": 0.15,
+"kd": 0,
+"intent": "commercial"
+},
+"casute valea tătarilor cazare lacul rosu fotografii": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare lacul rosu cu ciubar": {
+"vol": 50,
+"cpc": 0.19,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare lacul rosu cabanute": {
+"vol": 50,
+"cpc": 0.2,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare lacul rosu cu piscina interioara": {
+"vol": 40,
+"cpc": 0.17,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare hotel lacul rosu": {
+"vol": 40,
+"cpc": 0.16,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare lacul rosu cu vouchere de vacanta": {
+"vol": 30,
+"cpc": 0.6,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare casute lacul rosu": {
+"vol": 30,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare langa lacul rosu": {
+"vol": 20,
+"cpc": 0.48,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bicaz lacul rosu": {
+"vol": 20,
+"cpc": 0.21,
+"kd": 8,
+"intent": "transactional"
+},
+"cazare lacul rosu pensiunea teo": {
+"vol": 20,
+"cpc": 0.43,
+"kd": null,
+"intent": "navigational"
+},
+"cazare lacul rosu booking": {
+"vol": 10,
+"cpc": 0.14,
+"kd": null,
+"intent": "transactional"
+},
+"bob lacul rosu cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"lacul rosu cheile bicazului cazare": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare lacul rosu hotel turist": {
+"vol": 10,
+"cpc": 0.03,
+"kd": null,
+"intent": "navigational"
+},
+"cazare lacul rosu tichete de vacanta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare lacul rosu cu animale de companie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"statiunea lacul rosu cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare vouchere lacul rosu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare lacul rosu olx": {
+"vol": 10,
+"cpc": 0.66,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cu vouchere lacul rosu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare lacul rosu travelminit": {
+"vol": 10,
+"cpc": 0.45,
+"kd": null,
+"intent": "navigational"
+},
+"lacul rosu cazare cu tichete de vacanta": {
+"vol": 10,
+"cpc": 0.14,
+"kd": null,
+"intent": "transactional"
+},
+"cazare lacul rosu cu piscina exterioara": {
+"vol": 10,
+"cpc": 0.35,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bob lacul rosu": {
+"vol": 10,
+"cpc": 0.38,
+"kd": null,
+"intent": "navigational"
+},
+"lacul rosu cazare hotel": {
+"vol": 10,
+"cpc": 0.26,
+"kd": 0,
+"intent": "commercial"
+},
+"lacul rosu bicaz cazare": {
+"vol": 10,
+"cpc": 0.02,
+"kd": 8,
+"intent": "navigational"
+},
+"cazare camping lacul rosu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina lacul rosu": {
+"vol": 10,
+"cpc": 0.22,
+"kd": null,
+"intent": "commercial"
+},
+"cazare lacul rosu bicaz": {
+"vol": 10,
+"cpc": 0.47,
+"kd": 8,
+"intent": "navigational"
+},
+"cazare lacul rosu cheile bicazului": {
+"vol": 10,
+"cpc": 0.31,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare gratuita lacul rosu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare hotel turist lacul rosu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"lacul rosu cazare casute": {
+"vol": 10,
+"cpc": 0.11,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare lacul rosu casute": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare lacul rosu delta dunarii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"recomandari cazare lacul rosu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare gheorgheni lacul rosu": {
+"vol": 10,
+"cpc": 0.33,
+"kd": 43,
+"intent": "navigational"
+},
+"cazare cabanute lacul rosu": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare lacul rosu hotel": {
+"vol": 10,
+"cpc": 0.22,
+"kd": 0,
+"intent": "commercial"
+},
+"cheile bicazului lacul rosu cazare": {
+"vol": 10,
+"cpc": 0.03,
+"kd": 0,
+"intent": "transactional"
+},
+"pensiunea teo lacul rosu tarife cazare": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare revelion lacul rosu": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"piatra neamt lacul rosu cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare lacul rosu pensiunea alex": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare lacul rosu cabana paula": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}

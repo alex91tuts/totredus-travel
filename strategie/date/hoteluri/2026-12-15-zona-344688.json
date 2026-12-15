@@ -1,0 +1,157 @@
+{
+ "pensions Lacu Rosu Harghita": [
+  {
+   "nume": "Red Lake Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 2284,
+   "pret_noapte": 65,
+   "lat": 46.7927678,
+   "lng": 25.791147499999997
+  },
+  {
+   "nume": "Pensiunea Bucur",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 196,
+   "pret_noapte": 46,
+   "lat": 46.786153399999996,
+   "lng": 25.902776799999998
+  },
+  {
+   "nume": "Pensiunea Hãşmaş",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 161,
+   "pret_noapte": 37,
+   "lat": 46.7860951,
+   "lng": 25.8241265
+  },
+  {
+   "nume": "Pensiunea Lucia",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 337,
+   "pret_noapte": 56,
+   "lat": 46.7919975,
+   "lng": 25.899601999999998
+  },
+  {
+   "nume": "Pensiunea Vânătorul",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 131,
+   "pret_noapte": 68,
+   "lat": 46.794135399999995,
+   "lng": 25.937377299999998
+  },
+  {
+   "nume": "Vila Alex",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 271,
+   "pret_noapte": 0,
+   "lat": 46.7727679,
+   "lng": 25.785129599999998
+  },
+  {
+   "nume": "Pension Cerbul",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 354,
+   "pret_noapte": 0,
+   "lat": 46.773494400000004,
+   "lng": 25.7854608
+  },
+  {
+   "nume": "Casa Bicajeanului - Lacu Roșu",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 607,
+   "pret_noapte": 0,
+   "lat": 46.7955067,
+   "lng": 25.8011525
+  },
+  {
+   "nume": "Pensiunea Colț de Rai Dămuc",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 136,
+   "pret_noapte": 286,
+   "lat": 46.7189043,
+   "lng": 25.918050700000002
+  },
+  {
+   "nume": "Acasă în Bicaz-Chei - Cazare Cheile Bicazului",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 150,
+   "pret_noapte": 27,
+   "lat": 46.824219,
+   "lng": 25.8646876
+  },
+  {
+   "nume": "Vila Bradul - Lacul Rosu",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 74,
+   "pret_noapte": 0,
+   "lat": 46.7957876,
+   "lng": 25.7998378
+  },
+  {
+   "nume": "Casutele Suhardul Mic",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 370,
+   "pret_noapte": 0,
+   "lat": 46.7952906,
+   "lng": 25.8006661
+  },
+  {
+   "nume": "Pensiunea Aurelia Lacu Rosu",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 355,
+   "pret_noapte": 0,
+   "lat": 46.841482199999994,
+   "lng": 25.892367
+  },
+  {
+   "nume": "Pensiune-Camping 4",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 330,
+   "pret_noapte": 28,
+   "lat": 46.7328973,
+   "lng": 25.6509465
+  },
+  {
+   "nume": "Csángó Panoráma",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 139,
+   "pret_noapte": 56,
+   "lat": 46.656661799999995,
+   "lng": 25.9410033
+  },
+  {
+   "nume": "Valea Tătarilor",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 109,
+   "pret_noapte": 0,
+   "lat": 46.7934643,
+   "lng": 25.7990362
+  },
+  {
+   "nume": "Pensiunea Floare de Colț",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 88,
+   "pret_noapte": 41,
+   "lat": 46.626008999999996,
+   "lng": 25.718687
+  }
+ ]
+}

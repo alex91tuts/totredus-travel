@@ -1,0 +1,116 @@
+{
+ "Pensiunea Georgiana Durau": [
+  {
+   "nume": "Georgiana",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 783,
+   "pret_noapte": 0,
+   "lat": 46.9963802,
+   "lng": 25.921581099999997
+  }
+ ],
+ "Pensiunea Agnes Durau": [
+  {
+   "nume": "Pensiunea Agnes - Superior King Room",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 46.9949913,
+   "lng": 25.921340999999998
+  }
+ ],
+ "Pensiunea Novac Durau": [],
+ "Casa Cris Ceahlau": [
+  {
+   "nume": "Glamping Ceahlau",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 0,
+   "lat": 47.001470399999995,
+   "lng": 25.924384999999997
+  }
+ ],
+ "Pensiunea Madalina Durau": [
+  {
+   "nume": "Pensiunea Mădălina",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 199,
+   "pret_noapte": 0,
+   "lat": 46.9993048,
+   "lng": 25.9283447
+  }
+ ],
+ "Casa Panaghia Durau": [],
+ "Hotel Casa Pelerinul Durau": [
+  {
+   "nume": "Casa Pelerinul",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 239,
+   "pret_noapte": 0,
+   "lat": 46.998096399999994,
+   "lng": 25.922210600000003
+  }
+ ],
+ "Pensiunea Antia Durau": [
+  {
+   "nume": "Restaurant Antia",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1296,
+   "pret_noapte": 0,
+   "lat": 46.9993553,
+   "lng": 25.9159541
+  }
+ ],
+ "Hotel Bradul Durau": [],
+ "Cabana Dochia Ceahlau": [
+  {
+   "nume": "Cabana Dochia",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 3046,
+   "pret_noapte": 0,
+   "lat": 46.965129499999996,
+   "lng": 25.948615399999998
+  }
+ ],
+ "Villa Ileana Durau": [
+  {
+   "nume": "Villa Ileana",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 131,
+   "pret_noapte": 0,
+   "lat": 47.0118814,
+   "lng": 25.9163282
+  }
+ ],
+ "Gradinile Romane Ceahlau": [
+  {
+   "nume": "Grădinile Romane",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1153,
+   "pret_noapte": 91,
+   "lat": 47.045472,
+   "lng": 26.026452499999998
+  }
+ ],
+ "Restaurant Pensiune la Maria Durau": [],
+ "Mountain View Ceahlau": [
+  {
+   "nume": "Mountain View Ceahlau",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 141,
+   "pret_noapte": 0,
+   "lat": 47.05042220000001,
+   "lng": 25.959919799999998
+  }
+ ]
+}

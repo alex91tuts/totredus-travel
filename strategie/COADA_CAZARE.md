@@ -14,8 +14,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 3 | ✅ 15.12 | cazare (nou) | Unde să stai în București | cazare bucuresti (9.900), hotel bucuresti (6.600) | cazare-bucuresti | zone: Centrul Vechi, Universitate–Cișmigiu, Piața Romană–Victoriei, Floreasca–Herăstrău, Gara de Nord; transfer Otopeni |
 | 4 | ✅ 15.12 | excursii (rescriere) | Excursii de o zi din București | excursii de o zi din bucuresti (720) | excursii-zi-bucuresti | rețeta excursii.md: Peleș/Sinaia, Bran, Brașov, Snagov, Slănic, Mogoșoaia; tururi GYG |
 | 5 | ✅ 15.12 | cazare (nou) | Cazare Sovata | cazare sovata (6.600), hoteluri sovata (590) | cazare-sovata | hoteluri cu tratament + pensiuni lângă Lacul Ursu; apoi 2–3 carduri de cazare + link în sovata-obiective-turistice și obiective-turistice-praid |
-| 6 | ☐ | cazare (nou) | Cazare Durău și Ceahlău | cazare durau (4.400), cazare ceahlau (480) | cazare-durau | link din ghidul Ceahlău |
-| 7 | ☐ | cazare (nou) | Cazare Lacul Roșu și Cheile Bicazului | cazare lacul rosu (2.400), cazare cheile bicazului (1.600), cazare bicaz (1.600) | cazare-lacul-rosu | link din ghidul Bicaz și din lacul-rosu |
+| 6 | ✅ 15.12 | cazare (nou) | Cazare Durău și Ceahlău | cazare durau (4.400), cazare ceahlau (480) | cazare-durau | link din ghidul Ceahlău |
+| 7 | ✅ 15.12 | cazare (nou) | Cazare Lacul Roșu și Cheile Bicazului | cazare lacul rosu (2.400), cazare cheile bicazului (1.600), cazare bicaz (1.600) | cazare-lacul-rosu | link din ghidul Bicaz și din lacul-rosu |
 | 8 | ☐ | cazare (nou) | Cazare Piatra Neamț | cazare piatra neamt (3.600) | cazare-piatra-neamt | link din ghidul Piatra Neamț |
 | 9 | ☐ | cazare (nou) | Cazare Timișoara | cazare timisoara (5.400) | cazare-timisoara | |
 | 10 | ☐ | obiective (rescriere) | Locuri de vizitat lângă Timișoara | locuri de vizitat langa timisoara | locuri-de-vizitat-langa-timisoara | a căzut de pe 3,8 pe 15,8 |

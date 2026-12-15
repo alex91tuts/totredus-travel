@@ -15,6 +15,7 @@ export const locations = {
     "BUCURESTI",
     "CEAHLAU",
     "CESKY KRUMLOV",
+    "DURAU",
     "GRECIA",
     "HARGHITA",
     "ISTANBUL",
@@ -57,6 +58,14 @@ export const locations = {
       "tara": "ROMANIA",
       "oras": "SOVATA"
     },
+    "ROMANIA_DURAU": {
+      "tara": "ROMANIA",
+      "oras": "DURAU"
+    },
+    "ROMANIA_BICAZ": {
+      "tara": "ROMANIA",
+      "oras": "BICAZ"
+    },
     "ITALIA_ROMA": {
       "tara": "ITALIA",
       "oras": "ROMA"
@@ -68,10 +77,6 @@ export const locations = {
     "CEHIA_PRAGA": {
       "tara": "CEHIA",
       "oras": "PRAGA"
-    },
-    "ROMANIA_BICAZ": {
-      "tara": "ROMANIA",
-      "oras": "BICAZ"
     },
     "ROMANIA_BRASOV": {
       "tara": "ROMANIA",

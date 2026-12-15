@@ -1,0 +1,156 @@
+{
+ "Pensiunea Izabel Lacu Rosu": [
+  {
+   "nume": "Pensiune Izabel",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 173,
+   "pret_noapte": 47,
+   "lat": 46.7746986,
+   "lng": 25.7859277
+  }
+ ],
+ "Pensiunea Cheile Sugaului Bicaz-Chei": [
+  {
+   "nume": "Pensiunea Cheile Șugăului",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 127,
+   "pret_noapte": 0,
+   "lat": 46.822722999999996,
+   "lng": 25.849403
+  }
+ ],
+ "Hotel Bicaz-Chei": [
+  {
+   "nume": "Pensiunea Bicaz Chei - Cazare si Restaurant in Bicaz Chei",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 239,
+   "pret_noapte": 0,
+   "lat": 46.8408386,
+   "lng": 25.8915567
+  }
+ ],
+ "Complex Adora Bicaz": [
+  {
+   "nume": "Complex Adora",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1250,
+   "pret_noapte": 0,
+   "lat": 46.9043376,
+   "lng": 26.077799499999998
+  }
+ ],
+ "Pensiunea La Bunica Ruginesti": [
+  {
+   "nume": "Pensiunea La bunica",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1711,
+   "pret_noapte": 0,
+   "lat": 46.9921131,
+   "lng": 26.1028028
+  }
+ ],
+ "Amumi Tiny Houses Buhalnita": [
+  {
+   "nume": "Amumi Tiny Houses",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 194,
+   "pret_noapte": 134,
+   "lat": 47.0191309,
+   "lng": 26.0734336
+  }
+ ],
+ "Pensiunea Ioana Ruginesti": [
+  {
+   "nume": "Pensiunea Ioana",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 1121,
+   "pret_noapte": 0,
+   "lat": 47.010088,
+   "lng": 26.0861119
+  }
+ ],
+ "Complex Ancora Bicaz": [
+  {
+   "nume": "Complex Ancora",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1684,
+   "pret_noapte": 0,
+   "lat": 46.939035200000006,
+   "lng": 26.118587899999998
+  }
+ ],
+ "Pensiunea Maria Lacu Rosu Paraul Oii": [
+  {
+   "nume": "Red Lake Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 2284,
+   "pret_noapte": 65,
+   "lat": 46.7927678,
+   "lng": 25.791147499999997
+  }
+ ],
+ "Casutele Likas Lacu Rosu": [
+  {
+   "nume": "Căsuțele Likaș",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 340,
+   "pret_noapte": 0,
+   "lat": 46.7834238,
+   "lng": 25.7789598
+  }
+ ],
+ "Pensiunea Lucia Damuc": [
+  {
+   "nume": "Pensiunea Lucia",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 337,
+   "pret_noapte": 62,
+   "lat": 46.7919975,
+   "lng": 25.899601999999998
+  }
+ ],
+ "Pensiunea Vanatorul Damuc": [
+  {
+   "nume": "Pensiunea Vânătorul",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 131,
+   "pret_noapte": 68,
+   "lat": 46.794135399999995,
+   "lng": 25.937377299999998
+  }
+ ],
+ "Hotel Lacu Rosu": [
+  {
+   "nume": "Red Lake Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 2284,
+   "pret_noapte": 73,
+   "lat": 46.7927678,
+   "lng": 25.791147499999997
+  }
+ ],
+ "Pensiunea Bia Papadia Bicaz": [
+  {
+   "nume": "Cabana Bia Papadia",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 380,
+   "pret_noapte": 0,
+   "lat": 46.9537374,
+   "lng": 25.994584500000002
+  }
+ ]
+}
