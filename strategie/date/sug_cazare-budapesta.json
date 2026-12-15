@@ -1,0 +1,374 @@
+{
+"cazare budapesta": {
+"vol": 6600,
+"cpc": 0.47,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare budapesta centru": {
+"vol": 880,
+"cpc": 0.61,
+"kd": 0,
+"intent": "transactional"
+},
+"budapesta cazare": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare budapesta cu parcare": {
+"vol": 320,
+"cpc": 0.66,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare budapesta cu parcare gratuita": {
+"vol": 210,
+"cpc": 0.7,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare budapesta airbnb": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 20,
+"intent": "transactional"
+},
+"cazare ieftina budapesta": {
+"vol": 110,
+"cpc": 0.6,
+"kd": 6,
+"intent": "commercial"
+},
+"cazare aeroport budapesta": {
+"vol": 70,
+"cpc": 1.3,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta apartament": {
+"vol": 50,
+"cpc": 0.74,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare budapesta ieftin": {
+"vol": 50,
+"cpc": 0.85,
+"kd": 6,
+"intent": "commercial"
+},
+"cazare budapesta ieftina": {
+"vol": 50,
+"cpc": 0.54,
+"kd": 6,
+"intent": "commercial"
+},
+"cazare budapesta centru cu parcare": {
+"vol": 50,
+"cpc": 0.85,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare budapesta apartamente": {
+"vol": 50,
+"cpc": 0.74,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare langa budapesta": {
+"vol": 40,
+"cpc": 0.57,
+"kd": 2,
+"intent": "commercial"
+},
+"cazare ieftina budapesta apartament": {
+"vol": 40,
+"cpc": 0.79,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta cu piscina": {
+"vol": 40,
+"cpc": 0.26,
+"kd": null,
+"intent": "transactional"
+},
+"budapesta cazare centru": {
+"vol": 40,
+"cpc": 0.55,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare budapesta booking": {
+"vol": 40,
+"cpc": 0.34,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare budapesta targ de craciun": {
+"vol": 40,
+"cpc": 0.47,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare ungaria budapesta": {
+"vol": 40,
+"cpc": 0.54,
+"kd": null,
+"intent": "commercial"
+},
+"cazare in budapesta recomandari": {
+"vol": 40,
+"cpc": 0.63,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta aeroport": {
+"vol": 30,
+"cpc": 1.26,
+"kd": null,
+"intent": "transactional"
+},
+"cazare hotel budapesta": {
+"vol": 30,
+"cpc": 1.49,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta direct booking": {
+"vol": 30,
+"cpc": 0.44,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta cu spa": {
+"vol": 20,
+"cpc": 0.58,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta hotel": {
+"vol": 20,
+"cpc": 1.39,
+"kd": null,
+"intent": "transactional"
+},
+"budapesta cazare airbnb": {
+"vol": 20,
+"cpc": 0.36,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa aeroport budapesta": {
+"vol": 20,
+"cpc": 0.77,
+"kd": null,
+"intent": "transactional"
+},
+"cazare aquaworld budapesta": {
+"vol": 20,
+"cpc": 0.81,
+"kd": null,
+"intent": "navigational"
+},
+"cazare budapesta pensiuni": {
+"vol": 20,
+"cpc": 0.46,
+"kd": 17,
+"intent": "transactional"
+},
+"cazare new york cafe budapesta": {
+"vol": 10,
+"cpc": 0.67,
+"kd": null,
+"intent": "transactional"
+},
+"cazare piata vorosmarty budapesta": {
+"vol": 10,
+"cpc": 0.63,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta hostel": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina budapesta centru": {
+"vol": 10,
+"cpc": 0.35,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cu parcare budapesta": {
+"vol": 10,
+"cpc": 0.94,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare budapesta langa autostrada": {
+"vol": 10,
+"cpc": 0.63,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta cu mic dejun": {
+"vol": 10,
+"cpc": 0.74,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta revelion": {
+"vol": 10,
+"cpc": 0.47,
+"kd": null,
+"intent": "navigational"
+},
+"recomandare cazare budapesta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare budapesta centru airbnb": {
+"vol": 10,
+"cpc": 0.42,
+"kd": null,
+"intent": "transactional"
+},
+"recomandari cazare budapesta": {
+"vol": 10,
+"cpc": 0.77,
+"kd": null,
+"intent": "commercial"
+},
+"cazare targ de craciun budapesta": {
+"vol": 10,
+"cpc": 0.36,
+"kd": null,
+"intent": "transactional"
+},
+"budapesta cazare bai termale": {
+"vol": 10,
+"cpc": 0.72,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta spa": {
+"vol": 10,
+"cpc": 1.36,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ramada budapesta": {
+"vol": 10,
+"cpc": 0.27,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta langa gara keleti": {
+"vol": 10,
+"cpc": 0.48,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta cu piscina interioara": {
+"vol": 10,
+"cpc": 0.69,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta langa zoo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta aproape de targul de craciun": {
+"vol": 10,
+"cpc": 0.65,
+"kd": null,
+"intent": "commercial"
+},
+"cazare budapesta forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare budapesta am fost acolo": {
+"vol": 10,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta recomandari": {
+"vol": 10,
+"cpc": 1.24,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina budapesta forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare revelion budapesta": {
+"vol": 10,
+"cpc": 0.56,
+"kd": null,
+"intent": "navigational"
+},
+"cazare budapesta langa autostrada m5": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta pensiuni forum": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina budapesta apartamente": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta langa aquaworld": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare buna in budapesta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare insula margareta budapesta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare budapesta trivago": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare pe autostrada budapesta viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+}
+}

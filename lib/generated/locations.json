@@ -1,6 +1,7 @@
 {
   "cities": [
     "AGAPIA",
+    "BARCELONA",
     "BICAZ",
     "BRASOV",
     "BUCHAREST",
@@ -32,6 +33,7 @@
     "ITALIA",
     "PORTUGALIA",
     "ROMANIA",
+    "SPANIA",
     "TURCIA",
     "UNGARIA"
   ],
@@ -55,6 +57,10 @@
     "ROMANIA_SOVATA": {
       "tara": "ROMANIA",
       "oras": "SOVATA"
+    },
+    "UNGARIA_BUDAPESTA": {
+      "tara": "UNGARIA",
+      "oras": "BUDAPESTA"
     },
     "ROMANIA_DURAU": {
       "tara": "ROMANIA",
@@ -100,9 +106,9 @@
       "tara": "GRECIA",
       "oras": "GRECIA"
     },
-    "UNGARIA_BUDAPESTA": {
-      "tara": "UNGARIA",
-      "oras": "BUDAPESTA"
+    "SPANIA_BARCELONA": {
+      "tara": "SPANIA",
+      "oras": "BARCELONA"
     },
     "ROMANIA_PRAID": {
       "tara": "ROMANIA",

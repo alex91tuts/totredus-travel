@@ -9,6 +9,7 @@ export interface LocationEntry {
 export const locations = {
   "cities": [
     "AGAPIA",
+    "BARCELONA",
     "BICAZ",
     "BRASOV",
     "BUCHAREST",
@@ -40,6 +41,7 @@ export const locations = {
     "ITALIA",
     "PORTUGALIA",
     "ROMANIA",
+    "SPANIA",
     "TURCIA",
     "UNGARIA"
   ],
@@ -63,6 +65,10 @@ export const locations = {
     "ROMANIA_SOVATA": {
       "tara": "ROMANIA",
       "oras": "SOVATA"
+    },
+    "UNGARIA_BUDAPESTA": {
+      "tara": "UNGARIA",
+      "oras": "BUDAPESTA"
     },
     "ROMANIA_DURAU": {
       "tara": "ROMANIA",
@@ -108,9 +114,9 @@ export const locations = {
       "tara": "GRECIA",
       "oras": "GRECIA"
     },
-    "UNGARIA_BUDAPESTA": {
-      "tara": "UNGARIA",
-      "oras": "BUDAPESTA"
+    "SPANIA_BARCELONA": {
+      "tara": "SPANIA",
+      "oras": "BARCELONA"
     },
     "ROMANIA_PRAID": {
       "tara": "ROMANIA",

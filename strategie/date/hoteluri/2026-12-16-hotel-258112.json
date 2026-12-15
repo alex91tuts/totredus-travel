@@ -1,0 +1,124 @@
+{
+ "Aria Hotel Budapest": [
+  {
+   "nume": "Aria Hotel Budapest - Opera suite",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 4,
+   "pret_noapte": 0,
+   "lat": 47.499828799999996,
+   "lng": 19.0535553
+  }
+ ],
+ "Prestige Hotel Budapest": [
+  {
+   "nume": "Prestige Hotel Budapest",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 4177,
+   "pret_noapte": 155,
+   "lat": 47.5009832,
+   "lng": 19.0484919
+  }
+ ],
+ "Bohem Art Hotel Budapest": [],
+ "Hotel Moments Budapest": [
+  {
+   "nume": "Hotel Moments Budapest by Continental Group",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1980,
+   "pret_noapte": 262,
+   "lat": 47.5010548,
+   "lng": 19.056746999999998
+  }
+ ],
+ "Casati Budapest Hotel": [
+  {
+   "nume": "B&B Hotel Budapest City",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3468,
+   "pret_noapte": 68,
+   "lat": 47.4801766,
+   "lng": 19.068199699999997
+  }
+ ],
+ "Avenue Hostel Budapest": [],
+ "Roombach Hotel Budapest Center": [
+  {
+   "nume": "Calea Victoriei 54",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 122,
+   "pret_noapte": 21,
+   "lat": 44.4366753,
+   "lng": 26.0981268
+  }
+ ],
+ "Continental Hotel Budapest": [],
+ "Anantara New York Palace Budapest": [],
+ "Maverick Budapest Soho": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 106,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Onefam Budapest": [],
+ "Baltazar Boutique Hotel Budapest": [],
+ "Pest-Buda Design Hotel Budapest": [],
+ "Hotel Clark Budapest": [
+  {
+   "nume": "B&B Hotel Budapest City",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3468,
+   "pret_noapte": 61,
+   "lat": 47.4801766,
+   "lng": 19.068199699999997
+  }
+ ],
+ "Hilton Budapest": [
+  {
+   "nume": "DoubleTree by Hilton Oradea",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2909,
+   "pret_noapte": 72,
+   "lat": 47.054357499999995,
+   "lng": 21.9485963
+  }
+ ],
+ "Brody House Budapest": [],
+ "Hotel Palazzo Zichy Budapest": [],
+ "Mamaison Hotel Andrassy Budapest": [
+  {
+   "nume": "Mamaison Hotel Andrássy Budapest",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 1185,
+   "pret_noapte": 111,
+   "lat": 47.5119397,
+   "lng": 19.0745088
+  }
+ ],
+ "Ensana Grand Margaret Island Budapest": [
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3516,
+   "pret_noapte": 0,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  }
+ ],
+ "Kempinski Hotel Corvinus Budapest": [],
+ "Kozmo Hotel Suites Spa Budapest": [],
+ "Corinthia Hotel Budapest": []
+}
