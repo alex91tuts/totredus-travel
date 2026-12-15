@@ -1,0 +1,362 @@
+{
+"cazare istanbul": {
+"vol": 5400,
+"cpc": 0.7,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare istanbul aproape de bazar": {
+"vol": 480,
+"cpc": 0.51,
+"kd": 0,
+"intent": "transactional"
+},
+"istanbul cazare": {
+"vol": 390,
+"cpc": 0.54,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare turcia istanbul": {
+"vol": 260,
+"cpc": 0.5,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare istanbul centru": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare istanbul cu parcare": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare istanbul fatih": {
+"vol": 170,
+"cpc": 0.4,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare istanbul langa bazar": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare fatih istanbul": {
+"vol": 90,
+"cpc": 0.44,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare istanbul bosfor": {
+"vol": 50,
+"cpc": 0.97,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare istanbul sultanahmet": {
+"vol": 50,
+"cpc": 1,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare istanbul airbnb": {
+"vol": 40,
+"cpc": 0.28,
+"kd": null,
+"intent": "transactional"
+},
+"cazare sultanahmet istanbul": {
+"vol": 40,
+"cpc": 0.5,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare istanbul ieftina": {
+"vol": 40,
+"cpc": 0.51,
+"kd": 14,
+"intent": "commercial"
+},
+"cazare hotel istanbul": {
+"vol": 40,
+"cpc": 1.9,
+"kd": null,
+"intent": "commercial"
+},
+"cazare istanbul all inclusive": {
+"vol": 40,
+"cpc": 0.43,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina istanbul": {
+"vol": 40,
+"cpc": 0.52,
+"kd": 14,
+"intent": "commercial"
+},
+"cazare ieftina istanbul langa bazar": {
+"vol": 40,
+"cpc": 0.35,
+"kd": null,
+"intent": "transactional"
+},
+"cazare istanbul booking": {
+"vol": 30,
+"cpc": 0.73,
+"kd": 0,
+"intent": "transactional"
+},
+"recomandari cazare istanbul": {
+"vol": 30,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare taksim istanbul": {
+"vol": 30,
+"cpc": 0.51,
+"kd": null,
+"intent": "transactional"
+},
+"cazare istanbul partea asiatica": {
+"vol": 30,
+"cpc": 0.51,
+"kd": null,
+"intent": "transactional"
+},
+"cazare kadikoy istanbul": {
+"vol": 30,
+"cpc": 0.47,
+"kd": null,
+"intent": "transactional"
+},
+"cazare istanbul langa bazar cu parcare": {
+"vol": 30,
+"cpc": 0.46,
+"kd": null,
+"intent": "transactional"
+},
+"istanbul cazare si avion": {
+"vol": 30,
+"cpc": 0.72,
+"kd": null,
+"intent": "transactional"
+},
+"cazare istanbul apartament": {
+"vol": 20,
+"cpc": 0.53,
+"kd": null,
+"intent": "transactional"
+},
+"cazare turcia istanbul all inclusive": {
+"vol": 20,
+"cpc": 0.29,
+"kd": null,
+"intent": "transactional"
+},
+"cazare istanbul cu vedere la bosfor": {
+"vol": 20,
+"cpc": 0.71,
+"kd": null,
+"intent": "transactional"
+},
+"cazare istanbul taksim": {
+"vol": 20,
+"cpc": 0.92,
+"kd": null,
+"intent": "navigational"
+},
+"cazare istanbul aksaray": {
+"vol": 20,
+"cpc": 0.59,
+"kd": null,
+"intent": "transactional"
+},
+"cazare apartamente istanbul": {
+"vol": 20,
+"cpc": 0.54,
+"kd": null,
+"intent": "commercial"
+},
+"cazare istanbul apartamente": {
+"vol": 20,
+"cpc": 0.53,
+"kd": null,
+"intent": "transactional"
+},
+"cazare laleli istanbul": {
+"vol": 20,
+"cpc": 0.16,
+"kd": null,
+"intent": "commercial"
+},
+"cazare istanbul laleli": {
+"vol": 20,
+"cpc": 0.7,
+"kd": null,
+"intent": "informational"
+},
+"oferte cazare istanbul": {
+"vol": 20,
+"cpc": 0.97,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare aksaray istanbul": {
+"vol": 20,
+"cpc": 0.37,
+"kd": null,
+"intent": "informational"
+},
+"cazare istanbul grand bazaar": {
+"vol": 10,
+"cpc": 0.8,
+"kd": null,
+"intent": "navigational"
+},
+"cazare istanbul direct booking": {
+"vol": 10,
+"cpc": 0.99,
+"kd": 36,
+"intent": "transactional"
+},
+"cea mai buna zona de cazare in istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare in istanbul forum": {
+"vol": 10,
+"cpc": 0.42,
+"kd": null,
+"intent": "informational"
+},
+"cazare plaja istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare istanbul recomandari": {
+"vol": 10,
+"cpc": 3.53,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare ieftina in istanbul": {
+"vol": 10,
+"cpc": 0.71,
+"kd": null,
+"intent": "commercial"
+},
+"cazare istanbul forum": {
+"vol": 10,
+"cpc": 2.1,
+"kd": null,
+"intent": "navigational"
+},
+"cazare istanbul plaja": {
+"vol": 10,
+"cpc": 0.2,
+"kd": null,
+"intent": "informational"
+},
+"cazare istanbul la mare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare istanbul pe malul bosforului": {
+"vol": 10,
+"cpc": 0.96,
+"kd": null,
+"intent": "transactional"
+},
+"cazare istanbul centrul vechi": {
+"vol": 10,
+"cpc": 0.41,
+"kd": null,
+"intent": "transactional"
+},
+"am fost acolo istanbul cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare istanbul am fost acolo": {
+"vol": 10,
+"cpc": 1.33,
+"kd": null,
+"intent": "informational"
+},
+"cazare istanbul 2019": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare istanbul langa marele bazar forum": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare istanbul 2021": {
+"vol": 0,
+"cpc": null,
+"kd": 43,
+"intent": "commercial"
+},
+"cazare istanbul 2020": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina istanbul forum": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare istanbul 2018": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare istanbul pareri opiniii": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"recomandare cazare istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare langa istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare istanbul cu parcare gratuita": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+}
+}

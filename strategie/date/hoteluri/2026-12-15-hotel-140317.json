@@ -1,0 +1,198 @@
+{
+ "Hotel Empress Zoe Istanbul": [
+  {
+   "nume": "Hotel Empress Zoe",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 134,
+   "pret_noapte": 0,
+   "lat": 41.0063469,
+   "lng": 28.981057399999994
+  }
+ ],
+ "Sura Hagia Sophia Hotel Istanbul": [
+  {
+   "nume": "Sura Hagia Sophia Hotel İstanbul",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 7319,
+   "pret_noapte": 144,
+   "lat": 41.008743599999995,
+   "lng": 28.9762436
+  }
+ ],
+ "Hotel Turkish House Istanbul": [
+  {
+   "nume": "Royal Inci Hotel",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 1352,
+   "pret_noapte": 22,
+   "lat": 41.0011449,
+   "lng": 28.798292099999998
+  }
+ ],
+ "Hotel Amira Istanbul": [
+  {
+   "nume": "Hayriye Hanım Konağı Hotel",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 925,
+   "pret_noapte": 38,
+   "lat": 41.0191369,
+   "lng": 28.962976599999998
+  }
+ ],
+ "Four Seasons Hotel Istanbul at Sultanahmet": [
+  {
+   "nume": "Four Seasons Hotel Istanbul At Sultanahmet",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2875,
+   "pret_noapte": 615,
+   "lat": 41.0065406,
+   "lng": 28.9802234
+  }
+ ],
+ "Ajwa Sultanahmet": [
+  {
+   "nume": "RED HOUSE",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 318,
+   "pret_noapte": 33,
+   "lat": 44.7441372,
+   "lng": 22.398970499999997
+  }
+ ],
+ "Mest Hotel Istanbul Sirkeci": [
+  {
+   "nume": "Glamour Hotel",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 1532,
+   "pret_noapte": 48,
+   "lat": 41.014524699999996,
+   "lng": 28.976364600000004
+  }
+ ],
+ "Orientbank Hotel Istanbul Autograph Collection": [
+  {
+   "nume": "Orientbank Hotel Istanbul, Autograph Collection",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 580,
+   "pret_noapte": 288,
+   "lat": 41.0151366,
+   "lng": 28.972351199999995
+  }
+ ],
+ "Crowne Plaza Istanbul Old City": [],
+ "Hotel Niles Istanbul": [
+  {
+   "nume": "La Vie Suits - Avcılar Otel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 567,
+   "pret_noapte": 35,
+   "lat": 40.9914028,
+   "lng": 28.711734199999995
+  }
+ ],
+ "SuB Karakoy Istanbul": [],
+ "World House Boutique Hotel Istanbul": [
+  {
+   "nume": "Hayriye Hanım Konağı Hotel",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 925,
+   "pret_noapte": 35,
+   "lat": 41.0191369,
+   "lng": 28.962976599999998
+  }
+ ],
+ "The Peninsula Istanbul": [],
+ "Pera Palace Hotel Istanbul": [
+  {
+   "nume": "PERA ARYA HOTEL",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 442,
+   "pret_noapte": 42,
+   "lat": 41.030751599999995,
+   "lng": 28.975071699999997
+  }
+ ],
+ "Divan Istanbul": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 105,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Istanbul Life Hotel Kadikoy": [
+  {
+   "nume": "İstanbul Life Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 412,
+   "pret_noapte": 85,
+   "lat": 40.992804299999996,
+   "lng": 29.0259674
+  }
+ ],
+ "Ikiz Konak Kadikoy": [],
+ "Ciragan Palace Kempinski Istanbul": [],
+ "Petrion Hotel Balat": [
+  {
+   "nume": "Vila Silva I",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 392,
+   "pret_noapte": 32,
+   "lat": 45.6038495,
+   "lng": 22.952139
+  }
+ ],
+ "The Galata Istanbul MGallery": [],
+ "Agora Guesthouse Istanbul": [],
+ "Hotel Ibrahim Pasha Istanbul": [
+  {
+   "nume": "Star Holiday Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 601,
+   "pret_noapte": 57,
+   "lat": 41.0079637,
+   "lng": 28.977009299999995
+  }
+ ],
+ "Sirkeci Mansion Istanbul": [],
+ "Hagia Sofia Mansions Istanbul Curio": [],
+ "The Witt Istanbul Hotel": [
+  {
+   "nume": "Grand Palace Hotel",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 1282,
+   "pret_noapte": 28,
+   "lat": 40.9941879,
+   "lng": 28.839651500000002
+  }
+ ],
+ "Marist Hotel Kadikoy": [
+  {
+   "nume": "Casa Gore",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 108,
+   "pret_noapte": 33,
+   "lat": 43.953383599999995,
+   "lng": 28.6322622
+  }
+ ]
+}

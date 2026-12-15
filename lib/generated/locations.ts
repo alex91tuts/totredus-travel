@@ -62,6 +62,10 @@ export const locations = {
       "tara": "ROMANIA",
       "oras": "DURAU"
     },
+    "TURCIA_ISTANBUL": {
+      "tara": "TURCIA",
+      "oras": "ISTANBUL"
+    },
     "ROMANIA_BICAZ": {
       "tara": "ROMANIA",
       "oras": "BICAZ"
@@ -85,10 +89,6 @@ export const locations = {
     "ROMANIA_BRASOV": {
       "tara": "ROMANIA",
       "oras": "BRASOV"
-    },
-    "TURCIA_ISTANBUL": {
-      "tara": "TURCIA",
-      "oras": "ISTANBUL"
     },
     "ROMANIA_HARGHITA": {
       "tara": "ROMANIA",

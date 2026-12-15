@@ -1,0 +1,166 @@
+{
+ "hotels in Sultanahmet Istanbul": [
+  {
+   "nume": "No:12 Hotel Sultanahmet",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1638,
+   "pret_noapte": 62,
+   "lat": 41.010204,
+   "lng": 28.975990199999995
+  },
+  {
+   "nume": "Hagia Sofia Mansions Istanbul, Curio Collection by Hilton",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1196,
+   "pret_noapte": 221,
+   "lat": 41.0066949,
+   "lng": 28.979045099999997
+  },
+  {
+   "nume": "Star Holiday Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 601,
+   "pret_noapte": 57,
+   "lat": 41.0079637,
+   "lng": 28.977009299999995
+  },
+  {
+   "nume": "Sura Hagia Sophia Hotel İstanbul",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 7319,
+   "pret_noapte": 135,
+   "lat": 41.008743599999995,
+   "lng": 28.9762436
+  },
+  {
+   "nume": "World Heritage Center Hotel",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 567,
+   "pret_noapte": 84,
+   "lat": 41.0082154,
+   "lng": 28.975573
+  },
+  {
+   "nume": "Shining Star Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 325,
+   "pret_noapte": 64,
+   "lat": 41.0100793,
+   "lng": 28.977321300000003
+  },
+  {
+   "nume": "Biz Cevahir Hotel Sultanahmet",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 221,
+   "pret_noapte": 78,
+   "lat": 41.005898099999996,
+   "lng": 28.979906099999997
+  },
+  {
+   "nume": "Seven Hills Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1771,
+   "pret_noapte": 103,
+   "lat": 41.0063777,
+   "lng": 28.979638599999998
+  },
+  {
+   "nume": "Side Hotel",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 361,
+   "pret_noapte": 63,
+   "lat": 41.0062424,
+   "lng": 28.9797856
+  },
+  {
+   "nume": "Sura Design Hotel & Suites",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2136,
+   "pret_noapte": 125,
+   "lat": 41.0087003,
+   "lng": 28.976055499999998
+  },
+  {
+   "nume": "Anthemis Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 670,
+   "pret_noapte": 81,
+   "lat": 41.008720499999995,
+   "lng": 28.975196900000004
+  },
+  {
+   "nume": "Adamar Hotel Sultanahmet Istanbul",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1014,
+   "pret_noapte": 122,
+   "lat": 41.0096493,
+   "lng": 28.976401599999996
+  },
+  {
+   "nume": "Albatros Hagia Sophia Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 283,
+   "pret_noapte": 74,
+   "lat": 41.0102735,
+   "lng": 28.9758613
+  },
+  {
+   "nume": "Huzur Apart Hotel",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 60,
+   "lat": 41.009345499999995,
+   "lng": 28.9761291
+  },
+  {
+   "nume": "Sura Luxury Million & Spa Sultanahmet",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 773,
+   "pret_noapte": 153,
+   "lat": 41.008964899999995,
+   "lng": 28.977250200000004
+  },
+  {
+   "nume": "Sultanahmet Hotel Han",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 297,
+   "pret_noapte": 64,
+   "lat": 41.009236699999995,
+   "lng": 28.976927600000003
+  },
+  {
+   "nume": "Ottoman Hotel Imperial",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 657,
+   "pret_noapte": 97,
+   "lat": 41.009304,
+   "lng": 28.9790794
+  },
+  {
+   "nume": "Hotel Bon Hagia Sophia",
+   "stele": 4,
+   "nota": 3.2,
+   "recenzii": 86,
+   "pret_noapte": 57,
+   "lat": 41.01009,
+   "lng": 28.9775127
+  }
+ ]
+}

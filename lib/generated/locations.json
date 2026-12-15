@@ -54,6 +54,10 @@
       "tara": "ROMANIA",
       "oras": "DURAU"
     },
+    "TURCIA_ISTANBUL": {
+      "tara": "TURCIA",
+      "oras": "ISTANBUL"
+    },
     "ROMANIA_BICAZ": {
       "tara": "ROMANIA",
       "oras": "BICAZ"
@@ -77,10 +81,6 @@
     "ROMANIA_BRASOV": {
       "tara": "ROMANIA",
       "oras": "BRASOV"
-    },
-    "TURCIA_ISTANBUL": {
-      "tara": "TURCIA",
-      "oras": "ISTANBUL"
     },
     "ROMANIA_HARGHITA": {
       "tara": "ROMANIA",

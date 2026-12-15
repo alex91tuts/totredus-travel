@@ -1,0 +1,166 @@
+{
+ "luxury hotels Bosphorus Besiktas Istanbul": [
+  {
+   "nume": "Lotus Therm Spa&Luxury Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 3926,
+   "pret_noapte": 233,
+   "lat": 46.9896245,
+   "lng": 21.9759751
+  },
+  {
+   "nume": "Castelnor Hotel & SPA",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 750,
+   "pret_noapte": 147,
+   "lat": 45.6842744,
+   "lng": 23.9592876
+  },
+  {
+   "nume": "Razelm Luxury Resort",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 378,
+   "pret_noapte": 219,
+   "lat": 44.7350026,
+   "lng": 28.818070499999997
+  },
+  {
+   "nume": "Forest Retreat & Spa",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1724,
+   "pret_noapte": 122,
+   "lat": 44.7527176,
+   "lng": 24.013599199999998
+  },
+  {
+   "nume": "Hotel Roser House Colibita",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2258,
+   "pret_noapte": 162,
+   "lat": 47.170609999999996,
+   "lng": 24.8871705
+  },
+  {
+   "nume": "DoubleTree by Hilton Oradea",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2910,
+   "pret_noapte": 64,
+   "lat": 47.054357499999995,
+   "lng": 21.9485963
+  },
+  {
+   "nume": "Balvanyos Resort",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 3536,
+   "pret_noapte": 122,
+   "lat": 46.1166704,
+   "lng": 25.944185899999997
+  },
+  {
+   "nume": "Sky Blue Hotel & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1003,
+   "pret_noapte": 164,
+   "lat": 44.984240199999995,
+   "lng": 25.9830156
+  },
+  {
+   "nume": "Atra Doftana",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 1973,
+   "pret_noapte": 119,
+   "lat": 45.2753888,
+   "lng": 25.729022399999998
+  },
+  {
+   "nume": "Epoque Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1264,
+   "pret_noapte": 151,
+   "lat": 44.4368267,
+   "lng": 26.0868979
+  },
+  {
+   "nume": "Casa Timiş - Wellness & Spa Resort",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1898,
+   "pret_noapte": 131,
+   "lat": 44.9810648,
+   "lng": 26.1226081
+  },
+  {
+   "nume": "SunGarden",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 3907,
+   "pret_noapte": 156,
+   "lat": 46.8108691,
+   "lng": 23.4856338
+  },
+  {
+   "nume": "JW Marriott Bucharest Grand Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 12101,
+   "pret_noapte": 166,
+   "lat": 44.4256044,
+   "lng": 26.0768937
+  },
+  {
+   "nume": "Hotel Peștera - Wellness & Spa",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 3199,
+   "pret_noapte": 206,
+   "lat": 45.393325399999995,
+   "lng": 25.442959899999998
+  },
+  {
+   "nume": "ZET Hotel Timișoara",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 330,
+   "pret_noapte": 137,
+   "lat": 45.7307821,
+   "lng": 21.2490605
+  },
+  {
+   "nume": "ELANIA Resort & Spa",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 211,
+   "pret_noapte": 111,
+   "lat": 46.7258692,
+   "lng": 23.5810942
+  },
+  {
+   "nume": "Zabola Estate - Transylvania",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1532,
+   "pret_noapte": 133,
+   "lat": 45.8918174,
+   "lng": 26.199364499999998
+  },
+  {
+   "nume": "Ensana Sovata",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2760,
+   "pret_noapte": 133,
+   "lat": 46.602089799999995,
+   "lng": 25.0877666
+  }
+ ]
+}

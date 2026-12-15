@@ -1,0 +1,166 @@
+{
+ "hotels near Grand Bazaar Istanbul": [
+  {
+   "nume": "Casa Elena ( Baile Felix )",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 11,
+   "pret_noapte": 30,
+   "lat": 46.9988575,
+   "lng": 21.953478699999998
+  },
+  {
+   "nume": "Castelul Ugron din Filiaș",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 174,
+   "pret_noapte": 128,
+   "lat": 46.2694955,
+   "lng": 25.0121693
+  },
+  {
+   "nume": "River Place",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 300,
+   "pret_noapte": 61,
+   "lat": 44.8706147,
+   "lng": 24.876687399999998
+  },
+  {
+   "nume": "Monaco Grand Apartments",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 150,
+   "pret_noapte": 1739,
+   "lat": 44.37097010000001,
+   "lng": 26.1412129
+  },
+  {
+   "nume": "Millennium Hub&Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 501,
+   "pret_noapte": 80,
+   "lat": 44.1898664,
+   "lng": 28.650648099999994
+  },
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 350,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  },
+  {
+   "nume": "Farmhouse Rosehip Flower Romania Brasov Rasnov",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 217,
+   "lat": 45.524608,
+   "lng": 25.441368999999998
+  },
+  {
+   "nume": "Crowne Plaza Constanta - Mamaia Beach",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 403,
+   "pret_noapte": 108,
+   "lat": 44.2724116,
+   "lng": 28.620519599999998
+  },
+  {
+   "nume": "Gyimesi Panorama",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 7,
+   "pret_noapte": 0,
+   "lat": 46.587180100000005,
+   "lng": 26.037062199999998
+  },
+  {
+   "nume": "Thaya Rooms",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 79,
+   "pret_noapte": 49,
+   "lat": 43.8138487,
+   "lng": 28.5772864
+  },
+  {
+   "nume": "David House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 36,
+   "pret_noapte": 0,
+   "lat": 45.0888353,
+   "lng": 25.285973600000002
+  },
+  {
+   "nume": "Pensiunea Elphin",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 274,
+   "pret_noapte": 24,
+   "lat": 46.5310864,
+   "lng": 24.540512099999997
+  },
+  {
+   "nume": "MCity Hotel Arad",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 219,
+   "pret_noapte": 62,
+   "lat": 46.1776579,
+   "lng": 21.3566446
+  },
+  {
+   "nume": "Pensiune Agroturistica La Jenel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 38,
+   "pret_noapte": 31,
+   "lat": 43.917443299999995,
+   "lng": 22.9515495
+  },
+  {
+   "nume": "MNG Residence - Apartamente de închiriat/Mamaia Nord",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 9,
+   "pret_noapte": 0,
+   "lat": 44.29504540000001,
+   "lng": 28.623543599999998
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 105,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Casa Gore",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 108,
+   "pret_noapte": 29,
+   "lat": 43.953383599999995,
+   "lng": 28.6322622
+  },
+  {
+   "nume": "Anemona Boutique Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 108,
+   "pret_noapte": 171,
+   "lat": 44.3131621,
+   "lng": 23.8049498
+  }
+ ]
+}

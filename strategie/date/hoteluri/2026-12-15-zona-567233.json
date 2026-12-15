@@ -1,0 +1,166 @@
+{
+ "hotels in Kadikoy Istanbul": [
+  {
+   "nume": "The Best Kadıköy",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1320,
+   "pret_noapte": 57,
+   "lat": 40.992517299999996,
+   "lng": 29.026567799999995
+  },
+  {
+   "nume": "Nest Digital Nomad House",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 166,
+   "pret_noapte": 28,
+   "lat": 40.992644399999996,
+   "lng": 29.03023
+  },
+  {
+   "nume": "Dimora Kadıköy",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 199,
+   "pret_noapte": 49,
+   "lat": 40.9931409,
+   "lng": 29.026512399999998
+  },
+  {
+   "nume": "KADIKÖY PASHA 34 HOTEL",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 83,
+   "pret_noapte": 57,
+   "lat": 40.9913862,
+   "lng": 29.0324125
+  },
+  {
+   "nume": "Dedeman Bostancı Istanbul Hotel & Convention Center",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 7597,
+   "pret_noapte": 68,
+   "lat": 40.962326,
+   "lng": 29.1110334
+  },
+  {
+   "nume": "İkiz Konak Boutique Hotel",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 237,
+   "pret_noapte": 76,
+   "lat": 40.993975299999995,
+   "lng": 29.027936199999996
+  },
+  {
+   "nume": "Kadikoy Park Suites Hotel",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 486,
+   "pret_noapte": 66,
+   "lat": 40.992429099999995,
+   "lng": 29.0390351
+  },
+  {
+   "nume": "DUGİ HOTEL",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 338,
+   "pret_noapte": 91,
+   "lat": 40.991971799999995,
+   "lng": 29.028592200000002
+  },
+  {
+   "nume": "THE LİMA SUİTES KADIKÖY",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 205,
+   "pret_noapte": 55,
+   "lat": 40.9885101,
+   "lng": 29.027835300000003
+  },
+  {
+   "nume": "DoubleTree by Hilton Istanbul - Moda",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 6089,
+   "pret_noapte": 136,
+   "lat": 40.988423999999995,
+   "lng": 29.021075600000003
+  },
+  {
+   "nume": "Parkhouse Hotel & Spa",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 444,
+   "pret_noapte": 74,
+   "lat": 40.991853,
+   "lng": 29.026297000000003
+  },
+  {
+   "nume": "Otel Kadıköy",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 243,
+   "pret_noapte": 62,
+   "lat": 40.994856899999995,
+   "lng": 29.025973200000003
+  },
+  {
+   "nume": "Park Dedeman Bostancı",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 2034,
+   "pret_noapte": 76,
+   "lat": 40.9625504,
+   "lng": 29.1102043
+  },
+  {
+   "nume": "Mezzo hotel",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 465,
+   "pret_noapte": 59,
+   "lat": 40.9915636,
+   "lng": 29.032384999999998
+  },
+  {
+   "nume": "Sarnic Butik Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 22,
+   "pret_noapte": 66,
+   "lat": 40.988999799999995,
+   "lng": 29.0243798
+  },
+  {
+   "nume": "La Vita Suites",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 537,
+   "pret_noapte": 71,
+   "lat": 40.990618399999995,
+   "lng": 29.0269891
+  },
+  {
+   "nume": "A11 Hotel Kadikoy",
+   "stele": 2,
+   "nota": 3.4,
+   "recenzii": 410,
+   "pret_noapte": 65,
+   "lat": 40.972226,
+   "lng": 29.059652000000003
+  },
+  {
+   "nume": "İSTANBLU HOTEL ATASEHİR",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 318,
+   "pret_noapte": 52,
+   "lat": 40.967174,
+   "lng": 29.108402
+  }
+ ]
+}

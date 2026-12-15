@@ -1,0 +1,166 @@
+{
+ "hotels in Galata Beyoglu Istanbul": [
+  {
+   "nume": "Galatower Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 507,
+   "pret_noapte": 57,
+   "lat": 41.0253551,
+   "lng": 28.97293
+  },
+  {
+   "nume": "Galata West Hostel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 320,
+   "pret_noapte": 22,
+   "lat": 41.0250985,
+   "lng": 28.9739439
+  },
+  {
+   "nume": "Blue Moonrise Hotel",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 43,
+   "pret_noapte": 57,
+   "lat": 41.024369799999995,
+   "lng": 28.974912500000002
+  },
+  {
+   "nume": "MANESOL GALATA HOTEL",
+   "stele": 4,
+   "nota": 3.7,
+   "recenzii": 922,
+   "pret_noapte": 53,
+   "lat": 41.023455399999996,
+   "lng": 28.973959400000002
+  },
+  {
+   "nume": "Grand Haliç Hotel",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 2532,
+   "pret_noapte": 65,
+   "lat": 41.029097799999995,
+   "lng": 28.9721208
+  },
+  {
+   "nume": "Archeo Café and Hostel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 693,
+   "pret_noapte": 44,
+   "lat": 41.0278967,
+   "lng": 28.980017
+  },
+  {
+   "nume": "Royal Galata Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 259,
+   "pret_noapte": 61,
+   "lat": 41.0242892,
+   "lng": 28.9750993
+  },
+  {
+   "nume": "P. Galata Boutique Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 499,
+   "pret_noapte": 69,
+   "lat": 41.023331299999995,
+   "lng": 28.9758118
+  },
+  {
+   "nume": "Hotel Des Arts Galata",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 283,
+   "pret_noapte": 81,
+   "lat": 41.026364,
+   "lng": 28.973556000000002
+  },
+  {
+   "nume": "Cheers Porthouse Otel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 70,
+   "pret_noapte": 68,
+   "lat": 41.02434770000001,
+   "lng": 28.9785977
+  },
+  {
+   "nume": "Galata Calm Tale Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 71,
+   "pret_noapte": 49,
+   "lat": 41.0275571,
+   "lng": 28.9784456
+  },
+  {
+   "nume": "Louis Appartements Galata",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 217,
+   "pret_noapte": 98,
+   "lat": 41.026826799999995,
+   "lng": 28.9730999
+  },
+  {
+   "nume": "Ozkaya Apartments Galata",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 34,
+   "pret_noapte": 65,
+   "lat": 41.0255485,
+   "lng": 28.972327999999997
+  },
+  {
+   "nume": "Wings of Pera Hotels",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 33,
+   "pret_noapte": 58,
+   "lat": 41.0283496,
+   "lng": 28.9722465
+  },
+  {
+   "nume": "Nordstern Hotel Galata",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 829,
+   "pret_noapte": 110,
+   "lat": 41.0225029,
+   "lng": 28.974413100000003
+  },
+  {
+   "nume": "Galata istanbul Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 347,
+   "pret_noapte": 0,
+   "lat": 41.0286535,
+   "lng": 28.971069399999998
+  },
+  {
+   "nume": "10 Karakoy",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1243,
+   "pret_noapte": 119,
+   "lat": 41.023776999999995,
+   "lng": 28.975817199999998
+  },
+  {
+   "nume": "Meroddi Pera Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 332,
+   "pret_noapte": 92,
+   "lat": 41.0269148,
+   "lng": 28.9737272
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "hotels in Sirkeci Istanbul": [
+  {
+   "nume": "Legacy Ottoman Hotel",
+   "stele": 5,
+   "nota": 3.9,
+   "recenzii": 4722,
+   "pret_noapte": 88,
+   "lat": 41.01578,
+   "lng": 28.9739189
+  },
+  {
+   "nume": "Sirkeci Grand Esen",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 602,
+   "pret_noapte": 35,
+   "lat": 41.0146204,
+   "lng": 28.9769497
+  },
+  {
+   "nume": "Glamour Hotel",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 1532,
+   "pret_noapte": 48,
+   "lat": 41.014524699999996,
+   "lng": 28.976364600000004
+  },
+  {
+   "nume": "Best Town Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 353,
+   "pret_noapte": 44,
+   "lat": 41.014249,
+   "lng": 28.977092
+  },
+  {
+   "nume": "Diamond Royal Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 447,
+   "pret_noapte": 50,
+   "lat": 41.0141323,
+   "lng": 28.9780144
+  },
+  {
+   "nume": "Eurostar Hotel Old City",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1712,
+   "pret_noapte": 71,
+   "lat": 41.0144154,
+   "lng": 28.975416799999998
+  },
+  {
+   "nume": "Istanbul Hotel Ipek Palas",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 1443,
+   "pret_noapte": 44,
+   "lat": 41.0135621,
+   "lng": 28.9762891
+  },
+  {
+   "nume": "Hotel Black Tulip",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1093,
+   "pret_noapte": 71,
+   "lat": 41.0127271,
+   "lng": 28.9782002
+  },
+  {
+   "nume": "BEST SİRKECİ HOTEL",
+   "stele": 0,
+   "nota": 3.3,
+   "recenzii": 501,
+   "pret_noapte": 45,
+   "lat": 41.014385399999995,
+   "lng": 28.976884
+  },
+  {
+   "nume": "Downtown Sirkeci Hotel",
+   "stele": 1,
+   "nota": 4.8,
+   "recenzii": 454,
+   "pret_noapte": 69,
+   "lat": 41.013346,
+   "lng": 28.977872999999995
+  },
+  {
+   "nume": "Grand Sirkeci Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1039,
+   "pret_noapte": 89,
+   "lat": 41.0149991,
+   "lng": 28.973633200000002
+  },
+  {
+   "nume": "Orient Express & Spa by Orka Hotels",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 1168,
+   "pret_noapte": 75,
+   "lat": 41.01325670000001,
+   "lng": 28.977611999999997
+  },
+  {
+   "nume": "Seres Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1256,
+   "pret_noapte": 83,
+   "lat": 41.0137159,
+   "lng": 28.976900299999997
+  },
+  {
+   "nume": "My Dream Istanbul Hotel",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 3690,
+   "pret_noapte": 87,
+   "lat": 41.0132827,
+   "lng": 28.977334899999995
+  },
+  {
+   "nume": "MARIUS HOTEL",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 638,
+   "pret_noapte": 103,
+   "lat": 41.0136237,
+   "lng": 28.976511699999996
+  },
+  {
+   "nume": "ÇETİN PORT HOTEL",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 215,
+   "pret_noapte": 65,
+   "lat": 41.0146039,
+   "lng": 28.977356399999998
+  },
+  {
+   "nume": "Sirkeci family hotel & Spa",
+   "stele": 3,
+   "nota": 3.4,
+   "recenzii": 442,
+   "pret_noapte": 48,
+   "lat": 41.013936099999995,
+   "lng": 28.9770591
+  },
+  {
+   "nume": "Elanaz Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 239,
+   "pret_noapte": 62,
+   "lat": 41.014558099999995,
+   "lng": 28.976925200000004
+  }
+ ]
+}

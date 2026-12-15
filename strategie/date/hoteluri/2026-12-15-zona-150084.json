@@ -1,0 +1,166 @@
+{
+ "hotels in Karakoy Istanbul": [
+  {
+   "nume": "The Haze Karaköy",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 782,
+   "pret_noapte": 74,
+   "lat": 41.0236843,
+   "lng": 28.976965499999995
+  },
+  {
+   "nume": "Nabu Hotel",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 510,
+   "pret_noapte": 94,
+   "lat": 41.0253059,
+   "lng": 28.9798626
+  },
+  {
+   "nume": "P. Galata Boutique Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 499,
+   "pret_noapte": 58,
+   "lat": 41.023331299999995,
+   "lng": 28.9758118
+  },
+  {
+   "nume": "Bdino Boutique Hotel",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 85,
+   "pret_noapte": 50,
+   "lat": 41.02409,
+   "lng": 28.978064
+  },
+  {
+   "nume": "Ferman Port Hotel - Special Category",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 600,
+   "pret_noapte": 128,
+   "lat": 41.022571,
+   "lng": 28.976051399999996
+  },
+  {
+   "nume": "The Bank Hotel Istanbul, a Member of Design Hotels",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 570,
+   "pret_noapte": 184,
+   "lat": 41.0236513,
+   "lng": 28.9743875
+  },
+  {
+   "nume": "Hotel De Rêve Galata Special Class",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 349,
+   "pret_noapte": 210,
+   "lat": 41.0235281,
+   "lng": 28.9783675
+  },
+  {
+   "nume": "Pera Bosphorus Hotel",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 787,
+   "pret_noapte": 131,
+   "lat": 41.0251872,
+   "lng": 28.9817687
+  },
+  {
+   "nume": "10 Karakoy",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1243,
+   "pret_noapte": 108,
+   "lat": 41.023776999999995,
+   "lng": 28.975817199999998
+  },
+  {
+   "nume": "Porta Chiara Hotel Istanbul Karakoy, Curio Collection by Hilton",
+   "stele": 5,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 188,
+   "lat": 41.0241731,
+   "lng": 28.979472299999998
+  },
+  {
+   "nume": "Aspera Hotel Golden Horn",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 494,
+   "pret_noapte": 97,
+   "lat": 41.028137,
+   "lng": 28.971966
+  },
+  {
+   "nume": "Blue Moonrise Hotel",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 43,
+   "pret_noapte": 57,
+   "lat": 41.024369799999995,
+   "lng": 28.974912500000002
+  },
+  {
+   "nume": "Galata Fil Hotel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 161,
+   "pret_noapte": 81,
+   "lat": 41.025925699999995,
+   "lng": 28.9802397
+  },
+  {
+   "nume": "Galatower Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 507,
+   "pret_noapte": 49,
+   "lat": 41.0253551,
+   "lng": 28.97293
+  },
+  {
+   "nume": "Porto De Galata Hotel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 113,
+   "pret_noapte": 96,
+   "lat": 41.024273,
+   "lng": 28.978749
+  },
+  {
+   "nume": "Delta Hotels by Marriott Istanbul Karakoy",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 363,
+   "pret_noapte": 216,
+   "lat": 41.0248268,
+   "lng": 28.977091199999997
+  },
+  {
+   "nume": "Galata Door Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 169,
+   "pret_noapte": 65,
+   "lat": 41.027054299999996,
+   "lng": 28.9737902
+  },
+  {
+   "nume": "The Peninsula Istanbul",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1657,
+   "pret_noapte": 671,
+   "lat": 41.0230125,
+   "lng": 28.9779274
+  }
+ ]
+}
