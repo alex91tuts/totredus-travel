@@ -5,6 +5,7 @@
     "BRASOV",
     "BUCHAREST",
     "BUCURESTI",
+    "BUDAPESTA",
     "CEAHLAU",
     "CESKY KRUMLOV",
     "DURAU",
@@ -31,7 +32,8 @@
     "ITALIA",
     "PORTUGALIA",
     "ROMANIA",
-    "TURCIA"
+    "TURCIA",
+    "UNGARIA"
   ],
   "cityMap": {
     "ROMANIA_BUCURESTI": {
@@ -97,6 +99,10 @@
     "GRECIA_GRECIA": {
       "tara": "GRECIA",
       "oras": "GRECIA"
+    },
+    "UNGARIA_BUDAPESTA": {
+      "tara": "UNGARIA",
+      "oras": "BUDAPESTA"
     },
     "ROMANIA_PRAID": {
       "tara": "ROMANIA",

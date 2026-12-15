@@ -1,0 +1,368 @@
+{
+"aeroport roma fco": {
+"vol": 1900,
+"cpc": 1.84,
+"kd": 47,
+"intent": "navigational"
+},
+"aeroport roma": {
+"vol": 1000,
+"cpc": 0.92,
+"kd": 0,
+"intent": "navigational"
+},
+"aeroport roma ciampino": {
+"vol": 480,
+"cpc": 0.61,
+"kd": 3,
+"intent": "navigational"
+},
+"roma aeroport": {
+"vol": 210,
+"cpc": 0.59,
+"kd": 0,
+"intent": "navigational"
+},
+"transport aeroport fiumicino centru roma": {
+"vol": 110,
+"cpc": 0.64,
+"kd": 0,
+"intent": "navigational"
+},
+"transport aeroport roma fiumicino centru": {
+"vol": 90,
+"cpc": 0.61,
+"kd": 0,
+"intent": "navigational"
+},
+"sosiri aeroport roma fiumicino": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"aeroport roma fiumicino plecari": {
+"vol": 50,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"plecari aeroport roma ciampino": {
+"vol": 50,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"aeroport roma leonardo da vinci": {
+"vol": 40,
+"cpc": 0.94,
+"kd": null,
+"intent": "navigational"
+},
+"transport aeroport fiumicino roma": {
+"vol": 40,
+"cpc": 0.69,
+"kd": null,
+"intent": "informational"
+},
+"transfer aeroport fiumicino roma": {
+"vol": 40,
+"cpc": 0.77,
+"kd": null,
+"intent": "transactional"
+},
+"aeroport roma plecari": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport italia roma": {
+"vol": 40,
+"cpc": 0.34,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport fiumicino centru roma": {
+"vol": 40,
+"cpc": 0.54,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport ciampino centru roma": {
+"vol": 30,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"sosiri aeroport roma ciampino": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport roma italia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transfer aeroport ciampino roma": {
+"vol": 30,
+"cpc": 0.66,
+"kd": null,
+"intent": "transactional"
+},
+"aeroport fiumicino centru roma": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"transfer aeroport roma": {
+"vol": 30,
+"cpc": 0.66,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport fiumicino roma": {
+"vol": 30,
+"cpc": 0.41,
+"kd": null,
+"intent": "informational"
+},
+"aeroport roma sosiri": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"plecari aeroport roma": {
+"vol": 20,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport roma": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta aeroport ciampino centru roma": {
+"vol": 20,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"sosiri aeroport roma": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport fco roma": {
+"vol": 20,
+"cpc": 0.31,
+"kd": 24,
+"intent": "navigational"
+},
+"aeroport ciampino roma plecari": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"roma aeroport ciampino": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport roma aeroport": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta roma aeroport fiumicino": {
+"vol": 10,
+"cpc": 0.29,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport leonardo da vinci roma": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "transactional"
+},
+"aeroport ciampino centru roma": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"plecari aeroport suceava roma": {
+"vol": 10,
+"cpc": 0.06,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport roma ciampino plecari": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport roma ciampino gara termini": {
+"vol": 10,
+"cpc": 0.32,
+"kd": null,
+"intent": "informational"
+},
+"aeroport ciampino roma sosiri": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport ciampino roma": {
+"vol": 10,
+"cpc": 0.62,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport roma ciampino centru": {
+"vol": 10,
+"cpc": 0.03,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta roma aeroport ciampino": {
+"vol": 10,
+"cpc": 0.09,
+"kd": null,
+"intent": "informational"
+},
+"aeroport ciampino distanta roma": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"tren aeroport fiumicino roma termini": {
+"vol": 10,
+"cpc": 0.73,
+"kd": null,
+"intent": "transactional"
+},
+"gara termini roma aeroport ciampino": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"roma transport aeroport": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"greva aeroport roma": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport roma centru": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport ciampino roma harta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport roma ciampino harta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transfer aeroport roma ciampino": {
+"vol": 10,
+"cpc": 1.41,
+"kd": null,
+"intent": "transactional"
+},
+"distanta aeroport ciampino roma gara termini": {
+"vol": 10,
+"cpc": 0.39,
+"kd": null,
+"intent": "informational"
+},
+"aeroport roma ciampino sosiri": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"roma pass aeroport ciampino": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"metrou aeroport roma": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"taxe aeroport roma": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta roma aeroport ciampino": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport fiumicino roma 2017": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport fiumicino roma distanta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport langa roma": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport roma arrivals": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"autobuz aeroport fiumicino roma": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+}
+}

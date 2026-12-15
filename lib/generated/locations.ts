@@ -13,6 +13,7 @@ export const locations = {
     "BRASOV",
     "BUCHAREST",
     "BUCURESTI",
+    "BUDAPESTA",
     "CEAHLAU",
     "CESKY KRUMLOV",
     "DURAU",
@@ -39,7 +40,8 @@ export const locations = {
     "ITALIA",
     "PORTUGALIA",
     "ROMANIA",
-    "TURCIA"
+    "TURCIA",
+    "UNGARIA"
   ],
   "cityMap": {
     "ROMANIA_BUCURESTI": {
@@ -105,6 +107,10 @@ export const locations = {
     "GRECIA_GRECIA": {
       "tara": "GRECIA",
       "oras": "GRECIA"
+    },
+    "UNGARIA_BUDAPESTA": {
+      "tara": "UNGARIA",
+      "oras": "BUDAPESTA"
     },
     "ROMANIA_PRAID": {
       "tara": "ROMANIA",
