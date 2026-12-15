@@ -43,6 +43,26 @@ Rețeta inedite.md (model `content/posts/ro/cazari-inedite-romania.mdx`, fără 
 | 46 | ☐ | inedite (nou, zonă) | Glamping în Bucovina | glamping bucovina (320), cabane a frame bucovina (170) | glamping-bucovina | poate include și A-frame-urile din Bucovina |
 | 47 | ☐ | inedite (nou, zonă) | Cabane cu ciubăr în Bucovina și Maramureș | cabane cu ciubar bucovina (110), cabane cu ciubar maramures (110), cazare cu ciubar bucovina (70) | cabane-cu-ciubar-bucovina-maramures | |
 
+## Etapa 1c: oportunități din 15.12.2026 (decis cu Alex; analiza în `strategie/OPORTUNITATI_DEC.md`)
+
+SERP verificat pe google.ro în 15.12: la interogările informaționale de mai jos, primele 10 sunt bloguri mici, agenții, tripzaza, chatgpt.com și reddit. Clusterele noi urmează modelul Roma (`obiective-turistice-roma.mdx`, `cazare-roma.mdx`). Articolele de transfer de la aeroport: regulile comune din SKILL.md + rețeta cea mai apropiată (obiective.md pentru prețuri oficiale și datare); prețurile și orarele doar de pe site-urile operatorilor (aeroport, tren, autobuz), datate; transferul privat prin `cta.html` (Welcome Pickups / Kiwitaxi), fără prețuri ghicite. Fiecare articol de transfer primește link din cazarea și obiectivele orașului și le leagă înapoi.
+
+| # | Stare | Tip | Articol | Interogare (vol/lună) | Fișier / slug | Note |
+|---|---|---|---|---|---|---|
+| 30 | ☐ | obiective (rescriere) | Ce să faci în București cu copiii | activitati pentru copii bucuresti, activitati copii bucuresti, atractii copii bucuresti, unde sa mergi cu copii in bucuresti | ce-sa-faci-in-bucuresti-cu-copiii | mutat din Etapa 2 (Alex, 15.12): 5.567 de expuneri în 3 luni, 41 de clicuri, poziția 28,7. Activități pe vârste și pe vreme (în casă / afară), prețuri oficiale datate, bilete Tiqets/GYG unde există, cazare familie prin link spre cazare-bucuresti. Nu canibaliza ce-sa-faci-in-bucuresti |
+| 48 | ☐ | transfer (nou) | Cum ajungi de la aeroport în Roma (Fiumicino și Ciampino) | aeroport roma fco (1.900), aeroport roma (1.300), fiumicino roma (1.300), roma ciampino airport (1.000), termini roma (1.600) | cum-ajungi-din-aeroport-in-roma | Leonardo Express, trenul FL1, autobuzele (Terravision, SIT, COTRAL etc.), taxi cu tarif fix, transfer privat; tabel cu durata și prețul; din ce terminal pleci. Link din cazare-roma, obiective-turistice-roma, excursii-de-o-zi-din-roma |
+| 49 | ☐ | obiective (nou) | Obiective turistice Budapesta | obiective turistice budapesta (590), city break budapesta (480), ce sa vizitezi in budapesta | obiective-turistice-budapesta | model obiective-turistice-roma; bilete oficiale (Parlament, băi termale), tururi GYG/Viator, croazieră pe Dunăre |
+| 50 | ☐ | cazare (nou) | Unde să stai în Budapesta | cazare budapesta (6.600), hoteluri budapesta (260), unde sa stai in budapesta | cazare-budapesta | model cazare-roma; zone: District V, VI, VII, Buda (Castelul), lângă băi |
+| 51 | ☐ | obiective (nou) | Obiective turistice Barcelona | obiective turistice barcelona (590), city break barcelona (1.600), bilete barcelona (590) | obiective-turistice-barcelona | bilete oficiale Sagrada Família, Park Güell, Casa Batlló; tururi |
+| 52 | ☐ | cazare (nou) | Unde să stai în Barcelona | cazare barcelona (5.400), unde sa stai in barcelona | cazare-barcelona | zone: Eixample, Gòtic, El Born, Gràcia, Barceloneta, Poble Sec; taxa turistică 2026 |
+| 53 | ☐ | obiective (nou) | Obiective turistice Viena | obiective turistice viena (390), city break viena (480) | obiective-turistice-viena | bilete oficiale Schönbrunn, Belvedere, Hofburg; Vienna Pass/City Card |
+| 54 | ☐ | cazare (nou) | Unde să stai în Viena | cazare viena (3.600), hoteluri viena (170) | cazare-viena | zone: Innere Stadt, Leopoldstadt, Neubau, Mariahilf, lângă Westbahnhof/Hauptbahnhof |
+| 55 | ☐ | transfer (nou) | Cum ajungi de la aeroport în Milano (Malpensa, Bergamo, Linate) | volum de verificat (DataForSEO în ianuarie) | cum-ajungi-din-aeroport-in-milano | Bergamo e aeroportul zborurilor low-cost din România: tratează-l primul; Malpensa Express, autobuze, taxi. Link din cazare-milano și milano-city-break |
+| 56 | ☐ | transfer (nou) | Cum ajungi de la aeroport în Istanbul (IST și Sabiha Gökçen) | volum de verificat | cum-ajungi-din-aeroport-in-istanbul | Havaist/Havabus, metroul M11, taxi; Istanbulkart. Link din cazare-istanbul și istanbul-in-trei-zile |
+| 57 | ☐ | transfer (nou) | Cum ajungi de la aeroport în Praga | volum de verificat | cum-ajungi-din-aeroport-in-praga | autobuzele 59/119 + metrou, Airport Express, taxi. Link din cazare-praga și ghidul Praga |
+| 58 | ☐ | transfer (nou) | Cum ajungi de la aeroport în Lisabona | volum de verificat | cum-ajungi-din-aeroport-in-lisabona | metroul (linia roșie), Aerobus, taxi/Uber. Link din cazare-lisabona și lisabona-obiective-turistice |
+| 59 | ☐ | transfer (nou) | Cum ajungi de la aeroport în Budapesta | volum de verificat | cum-ajungi-din-aeroport-in-budapesta | autobuzul 100E, 200E + metrou, taxi Főtaxi. Link din cazare-budapesta și obiective-turistice-budapesta |
+
 ## Etapa 2: restul ghidurilor, rescriere completă cu cazare și experiențe
 
 Rețeta obiective.md; la fiecare: carduri de tur/bilet unde există, 2–3 carduri de cazare sau link spre articolul de cazare al zonei, FAQ. În ordinea traficului din GSC (mai 2026).
@@ -60,7 +80,6 @@ Rețeta obiective.md; la fiecare: carduri de tur/bilet unde există, 2–3 cardu
 | 27 | ☐ | Neamț: locuri-vizitat-in-ceahlau-atractii-obiective-turistice |
 | 28 | ☐ | Neamț: locuri-vizitat-in-agapia-atractii-obiective-turistice |
 | 29 | ☐ | Neamț: locuri-vizitat-in-targu-neamt-atractii-obiective-turistice |
-| 30 | ☐ | ce-sa-faci-in-bucuresti-cu-copiii |
 | 31 | ☐ | bucuresti-in-weekend |
 | 32 | ☐ | locuri-istorice-bucuresti |
 | 33 | ☐ | locuri-de-vizitat-in-cesky-krumlov-atractii-obiective-turistice |
