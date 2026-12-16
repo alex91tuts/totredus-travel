@@ -1,0 +1,200 @@
+{
+"cesky krumlov": {
+"vol": 880,
+"cpc": 1.45,
+"kd": 25,
+"intent": "informational"
+},
+"cesky krumlov castle": {
+"vol": 50,
+"cpc": 3.4,
+"kd": null,
+"intent": "navigational"
+},
+"cesky krumlov weather": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"what to see in cesky krumlov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov card": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cesky krumlov obiective turistice": {
+"vol": 10,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov how many days": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"visit cesky krumlov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov parking": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cesky krumlov night": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov things to do": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov to prague": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"things to do in cesky krumlov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov city center": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cesky krumlov free walking tour": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"what to do in cesky krumlov": {
+"vol": 10,
+"cpc": 0.36,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov castle tickets": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"visiting cesky krumlov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"castelul cesky krumlov": {
+"vol": 10,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov pronunciation": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"how far is cesky krumlov from prague": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cloak bridge cesky krumlov": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cesky krumlov hotels": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cesky krumlov winter": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov am fost acolo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov christmas market": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cesky krumlov tripadvisor": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov christmas market 2024": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"what to buy in cesky krumlov": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cesky krumlov advent": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cesky krumlov lonely planet": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice cesky krumlov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta praga cesky krumlov": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}
