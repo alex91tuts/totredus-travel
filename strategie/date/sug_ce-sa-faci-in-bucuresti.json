@@ -1,0 +1,218 @@
+{
+"ce sa faci in bucuresti": {
+"vol": 390,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"ce sa faci in bucuresti azi": {
+"vol": 170,
+"cpc": 0.56,
+"kd": 1,
+"intent": "informational"
+},
+"ce sa faci in bucuresti in weekend": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"ce sa faci in weekend in bucuresti": {
+"vol": 140,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"ce sa faci in bucuresti weekendul asta": {
+"vol": 50,
+"cpc": 0.56,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti cu copiii": {
+"vol": 20,
+"cpc": 0.42,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci duminica in bucuresti": {
+"vol": 20,
+"cpc": 1.45,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci de 1 mai in bucuresti": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci de revelion in bucuresti": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti cand ploua": {
+"vol": 20,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci cu copilul in bucuresti": {
+"vol": 20,
+"cpc": 0.52,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci de craciun in bucuresti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti seara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci sambata seara in bucuresti": {
+"vol": 10,
+"cpc": 0.4,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci noaptea in bucuresti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci de paste in bucuresti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci de ziua ta in bucuresti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci vara in bucuresti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci singur in bucuresti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci o zi in bucuresti": {
+"vol": 10,
+"cpc": 0.24,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti cand te plictisesti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti vara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti fara bani": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti iarna": {
+"vol": 10,
+"cpc": 0.18,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti in pandemie": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti pe pandemie": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci intr un weekend in bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti pe ploaie": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci de paste in bucuresti 2019": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci cand te plictisesti in bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in bucuresti noaptea": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci cu iubita in bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci cu iubitul in bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci cu prietenii in bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci de 1 mai in bucuresti 2019": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in centrul vechi bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}
