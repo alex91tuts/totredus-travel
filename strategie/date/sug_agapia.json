@@ -1,0 +1,1202 @@
+{
+"manastire agapia": {
+"vol": 4400,
+"cpc": 1.25,
+"kd": 0,
+"intent": "informational"
+},
+"mănăstirea agapia": {
+"vol": 4400,
+"cpc": 1.25,
+"kd": 0,
+"intent": "informational"
+},
+"manastiri agapia": {
+"vol": 3600,
+"cpc": 1.06,
+"kd": 0,
+"intent": "informational"
+},
+"manastirea agapia": {
+"vol": 3600,
+"cpc": 1.06,
+"kd": 0,
+"intent": "informational"
+},
+"agapia": {
+"vol": 2900,
+"cpc": 0.13,
+"kd": 8,
+"intent": "informational"
+},
+"vremea agapia": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"agapia monastery": {
+"vol": 1000,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"pensiunea eden agapia": {
+"vol": 480,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"schitul agapia veche": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"agapia manastire": {
+"vol": 390,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"meteo agapia": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiune agapia": {
+"vol": 260,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea maria agapia": {
+"vol": 260,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea agapia": {
+"vol": 260,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare agapia": {
+"vol": 260,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiuni agapia": {
+"vol": 260,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"mănăstirea agapia fotografii": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea agapia neamt": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea agapia 7 zile": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea în agapia": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"casa anca agapia": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea casa anca agapia": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "navigational"
+},
+"agapia veche": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"casa agapia": {
+"vol": 170,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"manastirea agapia veche": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare agapia neamt": {
+"vol": 140,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"mănăstirea agapia veche": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiunea padurea de smarald agapia": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea la agapia": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiune pădurea de smarald agapia": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare pensiune agapia": {
+"vol": 140,
+"cpc": 0.57,
+"kd": 0,
+"intent": "transactional"
+},
+"pensiune padurea de smarald agapia": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"primaria agapia": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare pensiuni agapia": {
+"vol": 140,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea in agapia": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"manastirea agapia program": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiunea alina agapia": {
+"vol": 110,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea agapia 15 zile": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"mănăstirea agapia neamț": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"agapia neamt": {
+"vol": 90,
+"cpc": 0.31,
+"kd": 3,
+"intent": "informational"
+},
+"manastirea agapia pictura": {
+"vol": 90,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"cazare pensiune agapia fotografii": {
+"vol": 70,
+"cpc": 0.13,
+"kd": null,
+"intent": "transactional"
+},
+"vremea agapia 10 zile": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"paraclisul maicii domnului agapia": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fotografii cu mănăstirea agapia": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea mănăstirea agapia": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiune agapia neamt": {
+"vol": 50,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"casa dintre pini agapia": {
+"vol": 50,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"biserica agapia bucuresti": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"casa ana agapia": {
+"vol": 50,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"casa la agapia": {
+"vol": 50,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"cod postal agapia": {
+"vol": 50,
+"cpc": null,
+"kd": 38,
+"intent": "informational"
+},
+"pensiunea agapia neamt": {
+"vol": 50,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"olx tractoare neamt agapia": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea pădurea de smarald agapia fotografii": {
+"vol": 50,
+"cpc": 0.21,
+"kd": null,
+"intent": "informational"
+},
+"pensiuni agapia neamt": {
+"vol": 50,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"case de vanzare agapia neamt": {
+"vol": 50,
+"cpc": 0.06,
+"kd": null,
+"intent": "transactional"
+},
+"cazare manastirea agapia": {
+"vol": 50,
+"cpc": 0.72,
+"kd": 0,
+"intent": "navigational"
+},
+"comuna agapia": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"manastirea agapia interior": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare maicute manastirea agapia": {
+"vol": 50,
+"cpc": 0.75,
+"kd": 0,
+"intent": "navigational"
+},
+"tractoare agapia": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"manastirea agapia cazare": {
+"vol": 50,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea anca agapia": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea agapia 14 zile": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"restaurant agapia": {
+"vol": 40,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"recenzii pentru mănăstirea agapia": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"restaurante agapia": {
+"vol": 40,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"padurea de smarald agapia": {
+"vol": 40,
+"cpc": 0.55,
+"kd": null,
+"intent": "informational"
+},
+"cabana iris agapia": {
+"vol": 40,
+"cpc": 0.05,
+"kd": null,
+"intent": "navigational"
+},
+"biserica agapia": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiunea denisa agapia": {
+"vol": 30,
+"cpc": 0.25,
+"kd": null,
+"intent": "navigational"
+},
+"cazare agapia turist info": {
+"vol": 30,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"restaurant onix agapia": {
+"vol": 30,
+"cpc": null,
+"kd": 38,
+"intent": "navigational"
+},
+"agapia vreme": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"manastirea agapia icoana facatoare de minuni": {
+"vol": 30,
+"cpc": 0.53,
+"kd": null,
+"intent": "informational"
+},
+"teren agapia": {
+"vol": 30,
+"cpc": 0.06,
+"kd": null,
+"intent": "informational"
+},
+"agapia varatec": {
+"vol": 30,
+"cpc": null,
+"kd": 40,
+"intent": "transactional"
+},
+"moaste la manastirea agapia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dezmembrari targu neamt agapia": {
+"vol": 30,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"vremea la agapia pe 3 zile": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"manastirea agapia adresa": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pictura agapia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"produse manastirea agapia": {
+"vol": 30,
+"cpc": 0.27,
+"kd": null,
+"intent": "navigational"
+},
+"ikabane agapia": {
+"vol": 30,
+"cpc": 0.25,
+"kd": null,
+"intent": "informational"
+},
+"manastirea agapia si varatec": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta agapia varatec": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"manastirea agapia contact": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"casa de vanzare agapia": {
+"vol": 20,
+"cpc": 0.04,
+"kd": null,
+"intent": "transactional"
+},
+"distanta piatra neamt agapia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"casa agapia uzlina": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"agapia piatra neamt": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"pensiunea agapia agapescu": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"casa ilea agapia": {
+"vol": 20,
+"cpc": 0.56,
+"kd": null,
+"intent": "navigational"
+},
+"agapia cazare": {
+"vol": 20,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare manastirea agapia neamt": {
+"vol": 20,
+"cpc": 0.47,
+"kd": null,
+"intent": "transactional"
+},
+"pensiunea daria agapia": {
+"vol": 20,
+"cpc": 0.96,
+"kd": null,
+"intent": "informational"
+},
+"iasi agapia": {
+"vol": 20,
+"cpc": null,
+"kd": 38,
+"intent": "navigational"
+},
+"distanta iasi agapia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta iasi manastirea agapia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea alex agapia": {
+"vol": 20,
+"cpc": 0.11,
+"kd": null,
+"intent": "informational"
+},
+"distanta piatra neamt manastirea agapia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"seminar agapia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"starea vremii în agapia pentru 10 zile": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare la manastirea agapia": {
+"vol": 20,
+"cpc": 0.83,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta manastirea agapia manastirea sihla": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"manastirea agapia unde se afla": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"restaurant eden agapia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"schitul agapia veche fotografii": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pensiunea nadine agapia": {
+"vol": 20,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea agapia 25 zile": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare agapia pensiunea maria": {
+"vol": 20,
+"cpc": 0.22,
+"kd": null,
+"intent": "transactional"
+},
+"agapia grigorescu": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"targu neamt agapia": {
+"vol": 20,
+"cpc": null,
+"kd": 38,
+"intent": "navigational"
+},
+"paraclisul maicii domnului manastirea agapia": {
+"vol": 20,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+"pictura manastirea agapia": {
+"vol": 20,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"picturi manastirea agapia nicolae grigorescu": {
+"vol": 20,
+"cpc": 0.06,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea casa ana agapia": {
+"vol": 20,
+"cpc": 0.23,
+"kd": 40,
+"intent": "navigational"
+},
+"prețuri pentru pensiunea agapia": {
+"vol": 10,
+"cpc": 0.16,
+"kd": null,
+"intent": "commercial"
+},
+"program manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"manastirea agapia harta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea maria agapia booking": {
+"vol": 10,
+"cpc": 0.02,
+"kd": null,
+"intent": "transactional"
+},
+"distanta bucuresti agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"gura humorului agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea agapia piatra neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"manastirea agapia stareta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta voronet agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare agapia casa dintre pini": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"pensiunea andreea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"agapia mettke": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea eden agapia am fost acolo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pensiuni tg neamt agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"program vizitare manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare agapia manastire": {
+"vol": 10,
+"cpc": 0.15,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea codrii de arama agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"teren de vanzare agapia": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "transactional"
+},
+"hotel brd agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"booking agapia": {
+"vol": 10,
+"cpc": 0.02,
+"kd": null,
+"intent": "navigational"
+},
+"varatec agapia": {
+"vol": 10,
+"cpc": null,
+"kd": 40,
+"intent": "transactional"
+},
+"pensiunea maria agapia contact": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"casa eden agapia": {
+"vol": 10,
+"cpc": 0.24,
+"kd": null,
+"intent": "navigational"
+},
+"padurea de argint agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"manastirea agapia program liturgic": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"revelion agapia": {
+"vol": 10,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"tabara agapia 2025": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"piatra neamt agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa manastirea agapia": {
+"vol": 10,
+"cpc": 0.04,
+"kd": null,
+"intent": "navigational"
+},
+"camping agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta manastirea varatec manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"colinde manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"recenzii pentru pensiunea pădurea de smarald agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tabara ditheo agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"piatra neamt agapia transport": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"manastirea agapia cazare in manastire": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"pensiunea onix agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"agapia targu neamt": {
+"vol": 10,
+"cpc": null,
+"kd": 38,
+"intent": "navigational"
+},
+"mânastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare agapia cu tichete de vacanta": {
+"vol": 10,
+"cpc": 0.06,
+"kd": 43,
+"intent": "commercial"
+},
+"pădurea de smarald agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea aurora agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"stareta manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vesminte preotesti manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta targu neamt manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pensiunea agapia sucevita": {
+"vol": 10,
+"cpc": null,
+"kd": 40,
+"intent": "navigational"
+},
+"utilaje agricole neamt agapia": {
+"vol": 10,
+"cpc": 0.2,
+"kd": 41,
+"intent": "navigational"
+},
+"tractoare fiat agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"manastirea agapia imagini": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tractoare de vanzare in targu neamt agapia fiaturi": {
+"vol": 10,
+"cpc": null,
+"kd": 41,
+"intent": "transactional"
+},
+"pensiuni agapia cu piscina": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pensiunea eden agapia meniu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"pensiune agapia piscina": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"primăria comunei agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"fotografii cu pensiunea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"manastirea agapia locatie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"covoare manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"stareta manastirii agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea varatec agapia": {
+"vol": 10,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea casa dintre pini agapia": {
+"vol": 10,
+"cpc": 0.03,
+"kd": null,
+"intent": "navigational"
+},
+"cazare tg neamt agapia": {
+"vol": 10,
+"cpc": 0.21,
+"kd": null,
+"intent": "navigational"
+},
+"manastirea agapia program vizitare": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare agapia am fost acolo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"grigorescu la agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea agapia targu neamt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pensiuni langa manastirea agapia": {
+"vol": 10,
+"cpc": 0.07,
+"kd": null,
+"intent": "navigational"
+},
+"vila agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pensiuni neamt agapia": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"filioara agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"piatra neamt manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"iasi manastirea agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"obiective turistice agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pensiunea padurea de argint agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"piatra neamt agapia distanta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"manastirea agapia poze": {
+"vol": 10,
+"cpc": null,
+"kd": 40,
+"intent": "informational"
+},
+"manastirea agapia wikipedia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"agapia obiective turistice": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"targu neamt agapia microbuz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"pensiunea eulor din agapia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare agapia cu piscina": {
+"vol": 10,
+"cpc": 0.22,
+"kd": null,
+"intent": "navigational"
+},
+"pensiuni agapia varatec": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea eulor agapia am fost acolo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}
