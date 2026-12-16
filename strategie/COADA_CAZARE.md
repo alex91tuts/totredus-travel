@@ -60,8 +60,8 @@ SERP verificat pe google.ro în 15.12: la interogările informaționale de mai j
 | 55 | ✅ 16.12.2026 | transfer (nou) | Cum ajungi de la aeroport în Milano (Malpensa, Bergamo, Linate) | volum de verificat (DataForSEO în ianuarie) | cum-ajungi-din-aeroport-in-milano | Bergamo e aeroportul zborurilor low-cost din România: tratează-l primul; Malpensa Express, autobuze, taxi. Link din cazare-milano și milano-city-break |
 | 56 | ✅ 16.12.2026 | transfer (nou) | Cum ajungi de la aeroport în Istanbul (IST și Sabiha Gökçen) | volum de verificat | cum-ajungi-din-aeroport-in-istanbul | Havaist/Havabus, metroul M11, taxi; Istanbulkart. Link din cazare-istanbul și istanbul-in-trei-zile |
 | 57 | ✅ 16.12.2026 | transfer (nou) | Cum ajungi de la aeroport în Praga | volum de verificat | cum-ajungi-din-aeroport-in-praga | autobuzele 59/119 + metrou, Airport Express, taxi. Link din cazare-praga și ghidul Praga |
-| 58 | ☐ | transfer (nou) | Cum ajungi de la aeroport în Lisabona | volum de verificat | cum-ajungi-din-aeroport-in-lisabona | metroul (linia roșie), Aerobus, taxi/Uber. Link din cazare-lisabona și lisabona-obiective-turistice |
-| 59 | ☐ | transfer (nou) | Cum ajungi de la aeroport în Budapesta | volum de verificat | cum-ajungi-din-aeroport-in-budapesta | autobuzul 100E, 200E + metrou, taxi Főtaxi. Link din cazare-budapesta și obiective-turistice-budapesta |
+| 58 | ✅ 16.12.2026 | transfer (nou) | Cum ajungi de la aeroport în Lisabona | volum de verificat | cum-ajungi-din-aeroport-in-lisabona | metroul (linia roșie), Aerobus, taxi/Uber. Link din cazare-lisabona și lisabona-obiective-turistice |
+| 59 | ✅ 16.12.2026 | transfer (nou) | Cum ajungi de la aeroport în Budapesta | volum de verificat | cum-ajungi-din-aeroport-in-budapesta | autobuzul 100E, 200E + metrou, taxi Főtaxi. Link din cazare-budapesta și obiective-turistice-budapesta |
 
 ## Etapa 2: restul ghidurilor, rescriere completă cu cazare și experiențe
 

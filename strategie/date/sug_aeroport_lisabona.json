@@ -1,0 +1,158 @@
+{
+"aeroport lisabona": {
+"vol": 260,
+"cpc": 1.69,
+"kd": 0,
+"intent": "navigational"
+},
+"aeroport lisabona sosiri": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"lisabona aeroport": {
+"vol": 50,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"aeroport lisabona plecari": {
+"vol": 50,
+"cpc": 0.09,
+"kd": null,
+"intent": "informational"
+},
+"plecari aeroport lisabona": {
+"vol": 50,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"sosiri aeroport lisabona": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport lisabona terminal 1": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport lisabona centru": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"aeroport lisabona terminal 2": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"transfer aeroport lisabona": {
+"vol": 10,
+"cpc": 1.24,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport lisabona centru": {
+"vol": 10,
+"cpc": 0.01,
+"kd": null,
+"intent": "informational"
+},
+"metrou aeroport lisabona": {
+"vol": 10,
+"cpc": 0.01,
+"kd": null,
+"intent": "navigational"
+},
+"transport aeroport lisabona centru": {
+"vol": 10,
+"cpc": 0.25,
+"kd": null,
+"intent": "informational"
+},
+"aeroport otopeni sosiri lisabona": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare lisabona aeroport": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport lisabona loc de fumat": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aterizari aeroport lisabona": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tranzit aeroport lisabona": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"orar plecari aeroport lisabona": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport portugalia lisabona": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"terminale aeroport lisabona": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport lisabona live": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"taxi lisabona aeroport": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"duty free aeroport lisabona": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transfer aeroport lisabona estoril": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"autobuz aeroport lisabona": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}
