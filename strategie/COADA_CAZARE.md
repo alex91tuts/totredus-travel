@@ -71,8 +71,8 @@ Rețeta obiective.md; la fiecare: carduri de tur/bilet unde există, 2–3 cardu
 |---|---|---|
 | 19 | ✅ 16.12.2026 | ce-sa-faci-in-bucuresti |
 | 20 | ✅ 16.12.2026 | locuri-vizitat-langa-bucuresti |
-| 21 | ☐ | locuri-de-vizitat-in-timisoara |
-| 22 | ☐ | locuri-vizitat-rasnov (doar verificare + cazare, a fost rescris în dec.) |
+| 21 | ✅ 16.12.2026 | locuri-de-vizitat-in-timisoara |
+| 22 | ✅ 16.12.2026 | locuri-vizitat-rasnov (doar verificare + cazare, a fost rescris în dec.) |
 | 23 | ☐ | sovata-obiective-turistice |
 | 24 | ☐ | obiective-turistice-praid |
 | 25 | ☐ | Neamț: locuri-vizitat-in-piatra-neamt-atractii-obiective-turistice |

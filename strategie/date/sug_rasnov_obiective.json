@@ -1,0 +1,1202 @@
+{
+"vremea rasnov": {
+"vol": 12100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rasnov": {
+"vol": 9900,
+"cpc": 0.99,
+"kd": 0,
+"intent": "informational"
+},
+"rasnov fortress": {
+"vol": 6600,
+"cpc": 0.68,
+"kd": 5,
+"intent": "informational"
+},
+"rasnov citadel": {
+"vol": 6600,
+"cpc": 0.68,
+"kd": 5,
+"intent": "informational"
+},
+"rasnov castle": {
+"vol": 6600,
+"cpc": 0.68,
+"kd": 6,
+"intent": "informational"
+},
+"cetatea rasnov": {
+"vol": 5400,
+"cpc": 2.77,
+"kd": 0,
+"intent": "informational"
+},
+"kaufland rasnov": {
+"vol": 5400,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"cetate rasnov": {
+"vol": 5400,
+"cpc": 2.77,
+"kd": 0,
+"intent": "informational"
+},
+"magic parc rasnov": {
+"vol": 3600,
+"cpc": 0.85,
+"kd": 0,
+"intent": "navigational"
+},
+"dino parc rasnov": {
+"vol": 3600,
+"cpc": 0.16,
+"kd": 11,
+"intent": "navigational"
+},
+"cazare rasnov": {
+"vol": 2900,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"cazate rasnov": {
+"vol": 2900,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"meteo rasnov": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"trambulina rasnov": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"promenada rasnov": {
+"vol": 1300,
+"cpc": 1.87,
+"kd": 2,
+"intent": "informational"
+},
+"primaria rasnov": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"elevenses rasnov": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"taxi rasnov": {
+"vol": 1300,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"trambuline rasnov": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"tren rasnov brasov": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bada bing rasnov": {
+"vol": 1000,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"lidl rasnov": {
+"vol": 1000,
+"cpc": 0.12,
+"kd": 0,
+"intent": "navigational"
+},
+"trenuri brasov rasnov": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"restaurante in rasnov": {
+"vol": 880,
+"cpc": 0.17,
+"kd": 2,
+"intent": "commercial"
+},
+"tren brasov rasnov": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rasnov restaurant": {
+"vol": 880,
+"cpc": 0.17,
+"kd": 2,
+"intent": "navigational"
+},
+"restaurant rasnov": {
+"vol": 880,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"rasnov dino parc": {
+"vol": 720,
+"cpc": 0.25,
+"kd": 4,
+"intent": "informational"
+},
+"vremea in rasnov": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea la rasnov": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sam's pizza rasnov": {
+"vol": 720,
+"cpc": 2.7,
+"kd": 0,
+"intent": "navigational"
+},
+"locuri de munca rasnov": {
+"vol": 720,
+"cpc": 0.06,
+"kd": 0,
+"intent": "informational"
+},
+"apartamente de vanzare rasnov": {
+"vol": 590,
+"cpc": 0.05,
+"kd": 0,
+"intent": "transactional"
+},
+"vremea rasnov 7 zile": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"apartament de vanzare rasnov": {
+"vol": 590,
+"cpc": 0.05,
+"kd": 0,
+"intent": "navigational"
+},
+"rasnov weather": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiune rasnov": {
+"vol": 590,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"brasov rasnov": {
+"vol": 590,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"pepco rasnov": {
+"vol": 590,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"pensiunea rasnov": {
+"vol": 590,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"weather rasnov": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiuni rasnov": {
+"vol": 590,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"cod postal rasnov": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"casa csiki rasnov": {
+"vol": 590,
+"cpc": 0.13,
+"kd": 0,
+"intent": "navigational"
+},
+"restaurante rasnov": {
+"vol": 590,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"rasnov brasov": {
+"vol": 590,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"farmacie rasnov": {
+"vol": 480,
+"cpc": 0.05,
+"kd": 0,
+"intent": "navigational"
+},
+"linia 130 rasnov brasov": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"pestera rasnov": {
+"vol": 480,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"case de vanzare rasnov": {
+"vol": 480,
+"cpc": 0.04,
+"kd": 0,
+"intent": "transactional"
+},
+"farmacii rasnov": {
+"vol": 480,
+"cpc": 0.05,
+"kd": 0,
+"intent": "navigational"
+},
+"pesteri rasnov": {
+"vol": 480,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"cuibul de lemn rasnov": {
+"vol": 390,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"casa de vanzare rasnov": {
+"vol": 390,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"cabana militara rasnov": {
+"vol": 390,
+"cpc": 0.76,
+"kd": 0,
+"intent": "navigational"
+},
+"rasnov vremea": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"verde crud rasnov": {
+"vol": 390,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"la promenada rasnov": {
+"vol": 390,
+"cpc": 3.82,
+"kd": 0,
+"intent": "informational"
+},
+"meteoblue rasnov": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rasnov medieval run 2026": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"radsor hotel rasnov": {
+"vol": 390,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"carrefour rasnov": {
+"vol": 390,
+"cpc": 0.05,
+"kd": 0,
+"intent": "navigational"
+},
+"penny rasnov": {
+"vol": 390,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"pizza rasnov": {
+"vol": 390,
+"cpc": 0.61,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel radsor rasnov": {
+"vol": 390,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"pizza bada bing rasnov": {
+"vol": 320,
+"cpc": 0.3,
+"kd": 0,
+"intent": "transactional"
+},
+"rasnov medieval run": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel rasnov romania": {
+"vol": 320,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"rasnov cetate": {
+"vol": 320,
+"cpc": 4.04,
+"kd": 0,
+"intent": "informational"
+},
+"130 rasnov brasov": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotele rasnov": {
+"vol": 320,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea rasnov 10 zile": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"terenuri de vanzare rasnov": {
+"vol": 320,
+"cpc": 0.05,
+"kd": 0,
+"intent": "transactional"
+},
+"chirie rasnov": {
+"vol": 320,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"pitstop rasnov": {
+"vol": 320,
+"cpc": 1.59,
+"kd": 0,
+"intent": "informational"
+},
+"rasnov hotel": {
+"vol": 320,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"pit stop rasnov": {
+"vol": 320,
+"cpc": 1.59,
+"kd": 0,
+"intent": "informational"
+},
+"hotel in rasnov": {
+"vol": 320,
+"cpc": 0.49,
+"kd": 3,
+"intent": "navigational"
+},
+"hotel rasnov": {
+"vol": 320,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea rasnov 14 zile": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cetatea rasnov program 2026": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"teren de vanzare rasnov": {
+"vol": 320,
+"cpc": 0.05,
+"kd": 0,
+"intent": "transactional"
+},
+"prognoza meteo rasnov": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sergiana rasnov": {
+"vol": 320,
+"cpc": 0.93,
+"kd": 0,
+"intent": "informational"
+},
+"kik rasnov": {
+"vol": 260,
+"cpc": 0.06,
+"kd": 0,
+"intent": "informational"
+},
+"complexul panicel rasnov": {
+"vol": 260,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"sams pizza rasnov": {
+"vol": 260,
+"cpc": 2.68,
+"kd": 0,
+"intent": "navigational"
+},
+"parc rasnov": {
+"vol": 260,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"complex panicel rasnov": {
+"vol": 260,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"anaf rasnov": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiunea tudor rasnov": {
+"vol": 260,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"tractari auto rasnov": {
+"vol": 260,
+"cpc": 2.01,
+"kd": 0,
+"intent": "commercial"
+},
+"panicel rasnov": {
+"vol": 260,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"program dino parc rasnov": {
+"vol": 260,
+"cpc": 0.09,
+"kd": 2,
+"intent": "informational"
+},
+"program kaufland rasnov": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiune tudor rasnov": {
+"vol": 260,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"rasnov cazare": {
+"vol": 260,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea rasnov 30 zile": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea rasnov 15 zile": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"comir villas rasnov": {
+"vol": 210,
+"cpc": 0.01,
+"kd": 0,
+"intent": "informational"
+},
+"liceul tehnologic rasnov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cap linie rasnov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cofetarii rasnov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"magic land rasnov": {
+"vol": 210,
+"cpc": 0.83,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta rasnov brasov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"radsor rasnov": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"130 rasnov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pensiunea helen rasnov": {
+"vol": 210,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"accuweather rasnov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cofetarie rasnov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"rasnov romania": {
+"vol": 210,
+"cpc": 0.88,
+"kd": 1,
+"intent": "informational"
+},
+"catena rasnov": {
+"vol": 210,
+"cpc": 0.02,
+"kd": 1,
+"intent": "informational"
+},
+"florarie rasnov": {
+"vol": 210,
+"cpc": 0.61,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta brasov rasnov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare rasnov cu piscina": {
+"vol": 210,
+"cpc": 0.26,
+"kd": 0,
+"intent": "transactional"
+},
+"pensiune helen rasnov": {
+"vol": 210,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"cabana rasnov": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 1,
+"intent": "navigational"
+},
+"program lidl rasnov": {
+"vol": 210,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"rasnov magic parc": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"taxe si impozite rasnov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cabane rasnov": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 1,
+"intent": "navigational"
+},
+"castelul rasnov": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"casa selera rasnov": {
+"vol": 210,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"autobuz brasov rasnov": {
+"vol": 170,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"pastravaria rasnov": {
+"vol": 170,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiune sub cetate rasnov": {
+"vol": 170,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"magic parc rasnov bilete": {
+"vol": 170,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"apartamente de inchiriat rasnov": {
+"vol": 170,
+"cpc": 0.24,
+"kd": 0,
+"intent": "commercial"
+},
+"taxe si impozite rasnov online": {
+"vol": 170,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"max international rasnov": {
+"vol": 170,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"banca transilvania rasnov": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"pensiunea cristina rasnov": {
+"vol": 170,
+"cpc": 0.53,
+"kd": 0,
+"intent": "navigational"
+},
+"pastravarie rasnov": {
+"vol": 170,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"autobuz rasnov brasov": {
+"vol": 170,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"joa rasnov": {
+"vol": 170,
+"cpc": 0.58,
+"kd": 2,
+"intent": "informational"
+},
+"glajerie rasnov": {
+"vol": 170,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"linia 131 rasnov brasov": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"gara rasnov": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rasnov brasov distanta": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cetatea rasnov pret bilet": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"dr max rasnov": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"conca verde rasnov": {
+"vol": 170,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"pensiunea sub cetate rasnov": {
+"vol": 170,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"apartamente rasnov": {
+"vol": 170,
+"cpc": 0.14,
+"kd": 0,
+"intent": "navigational"
+},
+"cetatea rasnov program": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"autobuze rasnov brasov": {
+"vol": 170,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"pastravaria ursu rasnov": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"restaurant promenada rasnov": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"apartament de inchiriat rasnov": {
+"vol": 170,
+"cpc": 0.1,
+"kd": 0,
+"intent": "transactional"
+},
+"autobuze brasov rasnov": {
+"vol": 170,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"centru rasnov": {
+"vol": 170,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"bioclinica rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"ratbv rasnov brasov 131": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare rasnov turist info": {
+"vol": 140,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"doripesco rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"shaorma rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"webcam rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"studio rasnov": {
+"vol": 140,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"schimb valutar rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"notar rasnov": {
+"vol": 140,
+"cpc": 1.4,
+"kd": 0,
+"intent": "informational"
+},
+"electrica furnizare rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"traseu rasnov cabana malaiesti": {
+"vol": 140,
+"cpc": 0.02,
+"kd": 0,
+"intent": "navigational"
+},
+"casuta dintre brazi rasnov": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"festival rasnov 2026": {
+"vol": 140,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"cetatea rasnov program si pret": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"primar rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"rasnov restaurante": {
+"vol": 140,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"program pepco rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"magic parc rasnov pret intrare": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"tren bucuresti rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"camping rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel max international rasnov": {
+"vol": 140,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"rasnov brasov tren": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bacania lui tomita rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"la turistul rasnov": {
+"vol": 140,
+"cpc": 3.34,
+"kd": 0,
+"intent": "navigational"
+},
+"tren rasnov zarnesti": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valea glajeriei rasnov": {
+"vol": 140,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"brasov rasnov distanta": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"linia 130 brasov rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"frizerie rasnov": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"brasov rasnov tren": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pret bilet dino parc rasnov": {
+"vol": 110,
+"cpc": 0.13,
+"kd": 0,
+"intent": "transactional"
+},
+"la cabane rasnov": {
+"vol": 110,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"impozit rasnov": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rasnov parc copii": {
+"vol": 110,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"fast food rasnov": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"camera live rasnov": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"rasnov parc": {
+"vol": 110,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"alpha center rasnov": {
+"vol": 110,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"sarituri cu schiurile rasnov 2026": {
+"vol": 110,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"rao rasnov": {
+"vol": 110,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"cazare rasnov pensiune": {
+"vol": 110,
+"cpc": 0.42,
+"kd": 1,
+"intent": "navigational"
+},
+"program 130 rasnov brasov": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea ido rasnov": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"primaria rasnov angajari": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"promenada sisi rasnov": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rosenau rasnov": {
+"vol": 110,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"dentist rasnov": {
+"vol": 110,
+"cpc": 4.75,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea rasnov meteoblue": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"casa rasnov": {
+"vol": 110,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+}
+}
