@@ -79,8 +79,8 @@ Rețeta obiective.md; la fiecare: carduri de tur/bilet unde există, 2–3 cardu
 | 26 | ✅ 16.12.2026 | Neamț: locuri-vizitat-in-bicaz-atractii-obiective-turistice |
 | 27 | ✅ 16.12.2026 | Neamț: locuri-vizitat-in-ceahlau-atractii-obiective-turistice |
 | 28 | ✅ 16.12.2026 | Neamț: locuri-vizitat-in-agapia-atractii-obiective-turistice |
-| 29 | ☐ | Neamț: locuri-vizitat-in-targu-neamt-atractii-obiective-turistice |
-| 31 | ☐ | bucuresti-in-weekend |
+| 29 | ✅ 16.12.2026 | Neamț: locuri-vizitat-in-targu-neamt-atractii-obiective-turistice |
+| 31 | ✅ 16.12.2026 | bucuresti-in-weekend |
 | 32 | ☐ | locuri-istorice-bucuresti |
 | 33 | ☐ | locuri-de-vizitat-in-cesky-krumlov-atractii-obiective-turistice |
 | 34 | ☐ | cheile-bicazului |
