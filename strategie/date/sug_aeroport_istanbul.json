@@ -1,0 +1,584 @@
+{
+"aeroport istanbul sabiha gokcen": {
+"vol": 1600,
+"cpc": 0.89,
+"kd": 2,
+"intent": "informational"
+},
+"aeroport istanbul plecari": {
+"vol": 320,
+"cpc": 0.05,
+"kd": 10,
+"intent": "informational"
+},
+"plecari aeroport istanbul azi": {
+"vol": 260,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"aeroport istanbul sosiri": {
+"vol": 170,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"sosiri aeroport istanbul": {
+"vol": 140,
+"cpc": 0.07,
+"kd": 0,
+"intent": "informational"
+},
+"plecari aeroport istanbul": {
+"vol": 140,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"aeroport istanbul sabiha": {
+"vol": 140,
+"cpc": 1.07,
+"kd": 25,
+"intent": "informational"
+},
+"aeroport international istanbul": {
+"vol": 110,
+"cpc": 1.49,
+"kd": 29,
+"intent": "informational"
+},
+"aeroport in istanbul": {
+"vol": 110,
+"cpc": 1.49,
+"kd": 29,
+"intent": "informational"
+},
+"aeroport saw istanbul": {
+"vol": 90,
+"cpc": 1.6,
+"kd": 11,
+"intent": "navigational"
+},
+"sosiri istanbul aeroport": {
+"vol": 70,
+"cpc": 0.1,
+"kd": 0,
+"intent": "informational"
+},
+"sosiri aeroport istanbul azi": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"aeroport istanbul ataturk plecari": {
+"vol": 50,
+"cpc": 0.05,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport istanbul centru": {
+"vol": 50,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"aeroport turcia istanbul": {
+"vol": 50,
+"cpc": 0.16,
+"kd": 42,
+"intent": "navigational"
+},
+"noul aeroport istanbul harta": {
+"vol": 40,
+"cpc": 0.07,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul ist": {
+"vol": 40,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"transfer aeroport istanbul hotel": {
+"vol": 30,
+"cpc": 3.2,
+"kd": null,
+"intent": "transactional"
+},
+"transport istanbul aeroport": {
+"vol": 30,
+"cpc": 0.83,
+"kd": null,
+"intent": "informational"
+},
+"distanta aeroport istanbul centru": {
+"vol": 30,
+"cpc": 0.44,
+"kd": null,
+"intent": "informational"
+},
+"taxi aeroport istanbul": {
+"vol": 30,
+"cpc": 1.35,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport istanbul ataturk sosiri": {
+"vol": 30,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"harta aeroport istanbul": {
+"vol": 30,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport istanbul": {
+"vol": 30,
+"cpc": 0.83,
+"kd": null,
+"intent": "informational"
+},
+"distanta aeroport sabiha gokcen centru istanbul": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"suprafata aeroport istanbul": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"metrou istanbul aeroport": {
+"vol": 20,
+"cpc": 0.2,
+"kd": 0,
+"intent": "navigational"
+},
+"metrou aeroport istanbul": {
+"vol": 20,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"aeroport ataturk istanbul": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transfer aeroport istanbul centru": {
+"vol": 20,
+"cpc": 2.51,
+"kd": null,
+"intent": "informational"
+},
+"parcare aeroport istanbul": {
+"vol": 20,
+"cpc": 0.38,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport istanbul harta": {
+"vol": 20,
+"cpc": 0.06,
+"kd": null,
+"intent": "informational"
+},
+"trafic aeroport istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pe ce aeroport aterizeaza wizzair in istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul suprafata": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul nou": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transfer aeroport istanbul sultanahmet": {
+"vol": 10,
+"cpc": 2.6,
+"kd": null,
+"intent": "navigational"
+},
+"transfer noul aeroport istanbul centru": {
+"vol": 10,
+"cpc": null,
+"kd": 33,
+"intent": "transactional"
+},
+"navette aeroport istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport istanbul sultanahmet": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul centru": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"noul aeroport istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": 36,
+"intent": "informational"
+},
+"duty free aeroport istanbul": {
+"vol": 10,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul ataturk": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"atentat aeroport istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul stiri": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"am fost acolo istanbul aeroport": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport international istanbul ataturk": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"istanbul aeroport sosiri": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeroport sabiha istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport istanbul aeroport centre ville": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta aeroport istanbul bazaar": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport istanbul fatih": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul new": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul gokcen": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tabel online aeroport istanbul": {
+"vol": 10,
+"cpc": 0.04,
+"kd": null,
+"intent": "navigational"
+},
+"unde se afla noul aeroport din istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul atatürk": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport sabiha gokcen istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul sultanahmet": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport istanbul map": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta aeroport istanbul fatih": {
+"vol": 10,
+"cpc": 0.21,
+"kd": null,
+"intent": "informational"
+},
+"noul aeroport din istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport atatürk istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tranzit aeroport istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport nou istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport principal istanbul": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport istanbul saw arrivee": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"metro aeroport istanbul centre ville": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport istanbul ataturk departures": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport nou istanbul": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul zapada": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport istanbul magasins": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"noul aeroport istanbul locatie": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul havalimanı": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"imagini aeroport istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul cel mai mare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul nou adresa": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"metro istanbul aeroport ataturk": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"taxa aeroport istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul tarom": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"marime aeroport istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"noul aeroport istanbul iga": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport istanbul saw plecari": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cand se deschide noul aeroport din istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport kogalniceanu istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"tarom aeroport istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cel mai mare aeroport din lume istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"noul aeroport istanbul am fost acolo": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"sa deschis noul aeroport din istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"program zboruri aeroport istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"inaugurare aeroport istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"noul aeroport istanbul sosiri": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport istanbul wikipedia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"numele noului aeroport din istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport havalimanı istanbul": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"noul aeroport istanbul forum": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}
