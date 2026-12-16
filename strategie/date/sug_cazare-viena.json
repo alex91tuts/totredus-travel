@@ -1,0 +1,572 @@
+{
+"cazare viena": {
+"vol": 3600,
+"cpc": 0.68,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare viena centru": {
+"vol": 480,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare viena ieftina": {
+"vol": 320,
+"cpc": 0.92,
+"kd": 0,
+"intent": "commercial"
+},
+"viena cazare": {
+"vol": 320,
+"cpc": 0.64,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare viena targul de craciun": {
+"vol": 140,
+"cpc": 0.67,
+"kd": 0,
+"intent": "informational"
+},
+"cazare viena targ de craciun": {
+"vol": 140,
+"cpc": 0.67,
+"kd": 0,
+"intent": "informational"
+},
+"cazare viena airbnb": {
+"vol": 110,
+"cpc": 0.57,
+"kd": 17,
+"intent": "commercial"
+},
+"cazare viena booking": {
+"vol": 90,
+"cpc": 0.62,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare viena cu parcare": {
+"vol": 90,
+"cpc": 0.88,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare ieftina viena": {
+"vol": 90,
+"cpc": 1.18,
+"kd": 1,
+"intent": "commercial"
+},
+"cazare viena apartamente": {
+"vol": 70,
+"cpc": 0.69,
+"kd": 3,
+"intent": "navigational"
+},
+"cazare viena cu parcare gratuita": {
+"vol": 50,
+"cpc": 0.96,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa viena": {
+"vol": 50,
+"cpc": 0.59,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare austria viena": {
+"vol": 50,
+"cpc": 1.43,
+"kd": 0,
+"intent": "commercial"
+},
+"locuri de munca viena cu cazare": {
+"vol": 50,
+"cpc": 0.15,
+"kd": null,
+"intent": "informational"
+},
+"cazare viena apartament": {
+"vol": 50,
+"cpc": 0.89,
+"kd": 3,
+"intent": "navigational"
+},
+"cazare ieftina viena am fost acolo": {
+"vol": 50,
+"cpc": 1.38,
+"kd": 0,
+"intent": "transactional"
+},
+"viena cazare ieftina": {
+"vol": 40,
+"cpc": 0.94,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare langa viena ieftin": {
+"vol": 30,
+"cpc": 0.7,
+"kd": null,
+"intent": "commercial"
+},
+"cazare targul de craciun viena": {
+"vol": 20,
+"cpc": 0.73,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare viena langa gara centrala": {
+"vol": 20,
+"cpc": 0.48,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena austria": {
+"vol": 20,
+"cpc": 1.37,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare viena centru cu parcare": {
+"vol": 20,
+"cpc": 1.27,
+"kd": null,
+"intent": "transactional"
+},
+"cazare pensiune viena": {
+"vol": 10,
+"cpc": 0.69,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena lucinel": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"oferte cazare viena": {
+"vol": 10,
+"cpc": 0.82,
+"kd": null,
+"intent": "commercial"
+},
+"cazare apartament viena": {
+"vol": 10,
+"cpc": 0.9,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena mariahilferstrasse": {
+"vol": 10,
+"cpc": 0.84,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena 35 euro": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina viena forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare viena trivago": {
+"vol": 10,
+"cpc": 0.23,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena pareri": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare viena apartamente airbnb": {
+"vol": 10,
+"cpc": 0.76,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina langa viena": {
+"vol": 10,
+"cpc": 0.84,
+"kd": null,
+"intent": "commercial"
+},
+"cazare viena pensiune": {
+"vol": 10,
+"cpc": 3.86,
+"kd": null,
+"intent": "transactional"
+},
+"cazare viena langa gara": {
+"vol": 10,
+"cpc": 0.41,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena hotel": {
+"vol": 10,
+"cpc": 1.54,
+"kd": null,
+"intent": "transactional"
+},
+"viena cazare airbnb": {
+"vol": 10,
+"cpc": 0.71,
+"kd": 17,
+"intent": "transactional"
+},
+"cazare viena rathausplatz": {
+"vol": 10,
+"cpc": 1.38,
+"kd": null,
+"intent": "transactional"
+},
+"cazare viena recomandari": {
+"vol": 10,
+"cpc": 1.25,
+"kd": null,
+"intent": "commercial"
+},
+"cazare apartament viena centru": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare hotel viena austria": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare viena cu copii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare viena pe termen lung": {
+"vol": 10,
+"cpc": 0.49,
+"kd": null,
+"intent": "commercial"
+},
+"cazare viena decembrie": {
+"vol": 10,
+"cpc": 1.01,
+"kd": null,
+"intent": "transactional"
+},
+"cazare buna viena": {
+"vol": 10,
+"cpc": 1.95,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena langa targul de craciun": {
+"vol": 10,
+"cpc": 1.23,
+"kd": null,
+"intent": "transactional"
+},
+"cazare viena centru airbnb": {
+"vol": 10,
+"cpc": 0.47,
+"kd": null,
+"intent": "transactional"
+},
+"cazare viena langa aeroport": {
+"vol": 10,
+"cpc": 1.82,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa viena forum": {
+"vol": 10,
+"cpc": 0.46,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ipa viena": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare scs viena": {
+"vol": 10,
+"cpc": 1.33,
+"kd": null,
+"intent": "navigational"
+},
+"cazare parndorf viena": {
+"vol": 10,
+"cpc": 0.42,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena targ craciun": {
+"vol": 10,
+"cpc": 0.8,
+"kd": 0,
+"intent": "informational"
+},
+"cazare viena schonbrunn": {
+"vol": 10,
+"cpc": 1.11,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena langa schonbrunn": {
+"vol": 10,
+"cpc": 1.04,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena pensiuni": {
+"vol": 10,
+"cpc": 3.86,
+"kd": null,
+"intent": "navigational"
+},
+"cazare hotel viena": {
+"vol": 10,
+"cpc": 2.73,
+"kd": null,
+"intent": "transactional"
+},
+"targul de craciun viena cazare": {
+"vol": 10,
+"cpc": 1.03,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare viena revelion": {
+"vol": 10,
+"cpc": 0.71,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena prater": {
+"vol": 10,
+"cpc": 1.18,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena direct booking": {
+"vol": 10,
+"cpc": 0.33,
+"kd": 37,
+"intent": "transactional"
+},
+"cazare viena am fost acolo": {
+"vol": 10,
+"cpc": 0.53,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa scs viena": {
+"vol": 10,
+"cpc": 0.94,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena ibis": {
+"vol": 10,
+"cpc": 0.48,
+"kd": null,
+"intent": "navigational"
+},
+"cazare in apropiere de viena": {
+"vol": 10,
+"cpc": 0.83,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina viena hostel": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare viena apartamente manescu": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa viena autostrada": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"viena cazare forum": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare hotel 2 stele viena": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena veltravel": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare viena si imprejurimi": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena last minute": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare apartament viena forum": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare autostrada viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena revelion 2020": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare romaneasca la viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena ianuarie": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare studenti viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare pe autostrada budapesta viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina in viena forum": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"rezervare cazare viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare viena agentie": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"recomandare cazare langa viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare accorhotel viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena 2018": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare viena revelion 2019": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare intre viena si salzburg": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare tranzit viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare pensiune viena austria": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa akh viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare viena decembrie 2019": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare viena langa akh": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}
