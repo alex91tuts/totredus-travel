@@ -1,0 +1,38 @@
+{
+"ce sa faci duminica in bucuresti": {
+"vol": 20,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"duminica in bucuresti": {
+"vol": 20,
+"cpc": 0.24,
+"kd": null,
+"intent": "informational"
+},
+"ce facem duminica in bucuresti": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "informational"
+},
+"vremea in bucuresti sambata si duminica": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea in bucuresti vineri sambata si duminica": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"unde mergem duminica in bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}
