@@ -1,0 +1,170 @@
+{
+"viena obiective turistice": {
+"vol": 480,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice viena": {
+"vol": 390,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice viena gratuite": {
+"vol": 70,
+"cpc": 0.05,
+"kd": 0,
+"intent": "informational"
+},
+"harta obiective turistice viena": {
+"vol": 70,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"harta metrou viena cu obiective turistice": {
+"vol": 20,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"viena obiective turistice preturi": {
+"vol": 20,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice in viena": {
+"vol": 20,
+"cpc": 0.18,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice viena si imprejurimi": {
+"vol": 20,
+"cpc": 0.13,
+"kd": null,
+"intent": "informational"
+},
+"viena obiective turistice iarna": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice viena forum": {
+"vol": 10,
+"cpc": null,
+"kd": 38,
+"intent": "informational"
+},
+"obiective turistice viena harta": {
+"vol": 10,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"top obiective turistice viena": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"top 10 obiective turistice viena": {
+"vol": 10,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"viena austria obiective turistice": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice viena pentru copii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice viena craciun": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta viena obiective turistice": {
+"vol": 10,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"viena obiective turistice harta": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice viena iarna": {
+"vol": 10,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"preturi obiective turistice viena": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta viena cu obiective turistice": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice viena gratis": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice austria viena": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"viena obiective turistice wikipedia": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice viena pdf": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"preturi intrare obiective turistice viena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"obiective turistice viena infotour": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"city break viena obiective turistice": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

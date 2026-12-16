@@ -1,0 +1,22 @@
+{"sursa":"Booking.com (pagina hotelului), EUR, 2 adulti, 10-13.03.2027 (3 nopti), cel mai mic tarif pentru o camera de 2 persoane; unde Booking arata 'Pret initial' + reducere platita de Booking, s-a luat pretul initial; 'Include taxe si costuri'; verificat decembrie 2026; nota/recenzii = Booking (JSON-LD), decembrie 2026. DataForSEO/Google Hotels nefolosit. min/anulare = total 3 nopti; pe_noapte = min/3.",
+"hoteluri":{
+"room-mate-pau":{"min":591,"anulare":651,"pe_noapte":197,"booking":"9.1/4244","adresa":"Fontanella 7, Eixample"},
+"praktik-essens":{"min":677,"anulare":677,"pe_noapte":226,"booking":"9.0/1295","adresa":"Passeig de Gracia 24","nota":"un singur tip de camera disponibil"},
+"casa-bonay":{"min":924,"anulare":924,"pe_noapte":308,"booking":"9.0/820","adresa":"Gran Via 700"},
+"kimpton-barcelona":{"min":895,"anulare":952,"pe_noapte":298,"booking":"8.5/535","adresa":"Carrer del Duc 15"},
+"grandhotelcentral":{"min":1033,"anulare":1139,"pe_noapte":344,"booking":"8.6/585","adresa":"Via Laietana 30"},
+"mercer-barcelona":{"min":1348,"anulare":1489,"pe_noapte":449,"booking":"8.9/243","adresa":"Carrer dels Lledo 7"},
+"k-k-picasso":{"min":715,"anulare":995,"pe_noapte":238,"booking":"9.2/1251","adresa":"Passeig de Picasso 26-30","nota":"MIIRO Borneta, fost K+K Picasso"},
+"park":{"min":442,"anulare":null,"pe_noapte":147,"booking":"8.5/2632","adresa":"Av. Marques de l'Argentera 11","nota":"fara tarif cu anulare gratuita la aceste date"},
+"ciutadella-barcelona":{"min":562,"anulare":603,"pe_noapte":187,"booking":"8.9/1527","adresa":"Av. Marques de l'Argentera 4"},
+"hotelescenterfuster":{"min":1030,"anulare":1135,"pe_noapte":343,"booking":"8.6/1551","adresa":"Passeig de Gracia 132"},
+"seventy-barcelona":{"min":901,"anulare":969,"pe_noapte":300,"booking":"9.0/2927","adresa":"Corsega 344"},
+"54-barceloneta":{"min":644,"anulare":711,"pe_noapte":215,"booking":"8.7/2328","adresa":"Passeig Joan de Borbo 54","nota":"subscor mic dejun n/a; raport calitate/pret 8.3, locatie 9.6"},
+"h10-port-vell":{"min":605,"anulare":805,"pe_noapte":202,"booking":"9.1/1727","adresa":"Pas de Sota Muralla 9"},
+"barcelona-skipper":{"min":875,"anulare":1058,"pe_noapte":292,"booking":"9.1/1211","adresa":"Av. Litoral 10"},
+"brummell":{"min":710,"anulare":710,"pe_noapte":237,"booking":"9.3/936","adresa":"Nou de la Rambla 174"},
+"parallel":{"min":436,"anulare":456,"pe_noapte":145,"booking":"8.6/3642","adresa":"Poeta Cabanyes 5"},
+"hostelone-paralel":{"min":492,"anulare":521,"pe_noapte":164,"booking":"9.5/1225","adresa":"Salva 62","nota":"camera twin cu baie comuna; pat in dormitor de 8: 127 / 3 nopti (~42/noapte)"},
+"antiga-casa-buenavista-barcelona":{"min":1011,"anulare":1011,"pe_noapte":337,"booking":"9.4/980","adresa":"Ronda de Sant Antoni 84"},
+"nefolosite":{"cotton-house":"439/noapte, doar 55 recenzii Booking","monument":456,"hotelpulitzer":231,"yurbban-ramblas":391,"bagues":324,"the-serras":441,"ohla":291,"st-christopher-s-inn":"7.8","generator":"7.6","chic-basic-born":"8.2","bestprice-gaudi":"fara disponibilitate","casa-camper":"292, 9.3/951 (Raval)","motel-one-ciutadella":"200, 8.8/10469","kabul":"140 camera dubla, 8.6/3942"}
+}}

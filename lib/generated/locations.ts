@@ -32,9 +32,11 @@ export const locations = {
     "SOVATA",
     "TARGU NEAMT",
     "TIMISOARA",
+    "VIENA",
     "ZARNESTI"
   ],
   "countries": [
+    "AUSTRIA",
     "CEHIA",
     "CROATIA",
     "GRECIA",
@@ -65,6 +67,10 @@ export const locations = {
     "ROMANIA_SOVATA": {
       "tara": "ROMANIA",
       "oras": "SOVATA"
+    },
+    "SPANIA_BARCELONA": {
+      "tara": "SPANIA",
+      "oras": "BARCELONA"
     },
     "UNGARIA_BUDAPESTA": {
       "tara": "UNGARIA",
@@ -114,13 +120,13 @@ export const locations = {
       "tara": "GRECIA",
       "oras": "GRECIA"
     },
-    "SPANIA_BARCELONA": {
-      "tara": "SPANIA",
-      "oras": "BARCELONA"
-    },
     "ROMANIA_PRAID": {
       "tara": "ROMANIA",
       "oras": "PRAID"
+    },
+    "AUSTRIA_VIENA": {
+      "tara": "AUSTRIA",
+      "oras": "VIENA"
     },
     "ROMANIA_ZARNESTI": {
       "tara": "ROMANIA",

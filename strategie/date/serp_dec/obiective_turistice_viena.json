@@ -1,0 +1,294 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"local_pack",
+"compare_sites",
+"images",
+"related_searches"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.tripadvisor.com.ph",
+"titlu": "THE 10 BEST Tourist Spots in Vienna (2026) - Tripadvisor"
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "google.com",
+"titlu": "Schönbrunn Palace"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "google.com",
+"titlu": "St. Stephen's Cathedral"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "google.com",
+"titlu": "Belvedere Palace"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "google.com",
+"titlu": "Schönbrunn Palace"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "google.com",
+"titlu": "St. Stephen's Cathedral"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "google.com",
+"titlu": "Belvedere Palace"
+},
+{
+"tip": "local_pack",
+"rank": 7,
+"site": "google.com",
+"titlu": "Palatul Schönbrunn Viena"
+},
+{
+"tip": "local_pack",
+"rank": 8,
+"site": "google.com",
+"titlu": "Catedrala Sfântul Ștefan, Viena"
+},
+{
+"tip": "local_pack",
+"rank": 9,
+"site": "google.com",
+"titlu": "Palatul Belvedere"
+},
+{
+"tip": "local_pack",
+"rank": 10,
+"site": "www.google.com",
+"titlu": "Palatul Schönbrunn"
+},
+{
+"tip": "local_pack",
+"rank": 11,
+"site": "www.google.com",
+"titlu": "Catedrala Sfântul Ștefan din Viena"
+},
+{
+"tip": "local_pack",
+"rank": 12,
+"site": "www.google.com",
+"titlu": "Palatul Belvedere"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://cars-scanner.com",
+"titlu": "Cele mai bune obiective turistice din Viena - Austria"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.viator.com",
+"titlu": "TOP 15 Things to Do in Vienna for First-Timers, Families & ..."
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.getyourguide.com",
+"titlu": "Cele mai bune lucruri de văzut și de făcut în Viena, în 2026"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.pinterest.com",
+"titlu": "Top 10 Sites and Attractions in Vienna, Austria"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://click.ro",
+"titlu": "Cele mai frumoase locuri din Viena"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://amintirilemele.ro",
+"titlu": "Viena - Amintirile Mele"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://prinparc.wordpress.com",
+"titlu": "Principalele obiective turistice ale capitalei Austriei, Viena"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.scribd.com",
+"titlu": "Viena - Ghid Romana | PDF"
+},
+{
+"tip": "related_searches",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://prinparc.wordpress.com",
+"titlu": "Principalele obiective turistice ale capitalei Austriei, Viena"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://www.getyourguide.com",
+"titlu": "Cele mai bune lucruri de văzut și de făcut în Viena, în 2026"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.scribd.com",
+"titlu": "Viena - Ghid Romana | PDF"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://ro.scribd.com",
+"titlu": "Destinatii Turistice Culturale-Viena | PDF"
+},
+{
+"tip": "images",
+"rank": 2,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://mx.trip.com",
+"titlu": "10 Top Attractions in Viena (2026)"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://click.ro",
+"titlu": "Cele mai frumoase locuri din Viena"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.youtube.com",
+"titlu": "What to Visit in the Austrian Capital (2025 Guide)"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://www.airbnb.com.ro",
+"titlu": "Lucruri de făcut în Wien | Experiențe, activități, tururi ... - Airbnb"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://amfostacolo.ro",
+"titlu": "atracţii turistice - VIENA si AUSTRIA INF [NE]"
+},
+{
+"tip": "related_searches",
+"rank": 2,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://de.scribd.com",
+"titlu": "Viena - Ghid Turistic (Română) | PDF"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://excurzilla.com",
+"titlu": "Excursii la Viena în limba română"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://tuktuk.ro",
+"titlu": "7 locuri mai puțin știute din Viena, care-ți arată fața ..."
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://denisasilaghi.blog",
+"titlu": "Viena- restrictii, obiective turistice si recomandari"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://viennaepass.com",
+"titlu": "Prima vizită în Vienna: atracții de top și puncte de interes"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.imopedia.ro",
+"titlu": "Top 10 – Atracții turistice din Viena"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.getyourguide.com",
+"titlu": "Online platform for tours, attractions, and activities"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://www.excursionmania.com",
+"titlu": "Cele mai bune lucruri de făcut în Viena Decembrie 2026, ..."
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://www.travelmood.ro",
+"titlu": "City break Viena: 12 experiențe pentru un travel mood activ"
+},
+{
+"tip": "images",
+"rank": 3,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "related_searches",
+"rank": 3,
+"site": "",
+"titlu": ""
+}
+]
+}
