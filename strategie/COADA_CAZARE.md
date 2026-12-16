@@ -83,8 +83,8 @@ Rețeta obiective.md; la fiecare: carduri de tur/bilet unde există, 2–3 cardu
 | 31 | ✅ 16.12.2026 | bucuresti-in-weekend |
 | 32 | ✅ 16.12.2026 | locuri-istorice-bucuresti |
 | 33 | ✅ 16.12.2026 | locuri-de-vizitat-in-cesky-krumlov-atractii-obiective-turistice |
-| 34 | ☐ | cheile-bicazului |
-| 35 | ☐ | locuri-relaxare-langa-bucuresti |
+| 34 | ✅ 17.12.2026 | cheile-bicazului |
+| 35 | ✅ 17.12.2026 | locuri-relaxare-langa-bucuresti |
 | 36 | ☐ | duminica-in-bucuresti |
 | 37 | ☐ | bucuresti-noaptea |
 | 38 | ☐ | locuri-de-vizitat-in-grecia |

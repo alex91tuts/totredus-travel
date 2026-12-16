@@ -1,0 +1,68 @@
+{
+"locuri relaxare langa bucuresti": {
+"vol": 170,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"locuri de relaxare langa bucuresti": {
+"vol": 50,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"relaxare langa bucuresti": {
+"vol": 40,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"zone relaxare langa bucuresti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"locatii relaxare langa bucuresti": {
+"vol": 10,
+"cpc": 0.34,
+"kd": null,
+"intent": "informational"
+},
+"oaza de relaxare langa bucuresti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"loc de relaxare langa bucuresti": {
+"vol": 10,
+"cpc": 0.13,
+"kd": null,
+"intent": "informational"
+},
+"langa bucuresti relaxare": {
+"vol": 10,
+"cpc": 0.35,
+"kd": null,
+"intent": "informational"
+},
+"zone de relaxare langa bucuresti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"relaxare spa langa bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"relaxare si spa langa bucuresti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}
