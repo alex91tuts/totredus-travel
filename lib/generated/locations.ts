@@ -17,6 +17,7 @@ export const locations = {
     "BUDAPESTA",
     "CEAHLAU",
     "CESKY KRUMLOV",
+    "CROATIA",
     "DURAU",
     "GRECIA",
     "HARGHITA",
@@ -119,6 +120,10 @@ export const locations = {
     "ROMANIA_HARGHITA": {
       "tara": "ROMANIA",
       "oras": "HARGHITA"
+    },
+    "CROATIA_CROATIA": {
+      "tara": "CROATIA",
+      "oras": "CROATIA"
     },
     "GRECIA_GRECIA": {
       "tara": "GRECIA",

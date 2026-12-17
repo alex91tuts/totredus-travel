@@ -1,0 +1,1802 @@
+{
+"kino grecia": {
+"vol": 246000,
+"cpc": 0.89,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino": {
+"vol": 246000,
+"cpc": 0.89,
+"kd": 0,
+"intent": "informational"
+},
+"grecia": {
+"vol": 74000,
+"cpc": 0.36,
+"kd": 8,
+"intent": "informational"
+},
+"loto kino grecia": {
+"vol": 33100,
+"cpc": 1.43,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia kino loto": {
+"vol": 33100,
+"cpc": 1.43,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino rezultate": {
+"vol": 22200,
+"cpc": 0.73,
+"kd": 0,
+"intent": "informational"
+},
+"kino grecia rezultate": {
+"vol": 22200,
+"cpc": 0.73,
+"kd": 0,
+"intent": "informational"
+},
+"rezultate grecia kino": {
+"vol": 22200,
+"cpc": 0.73,
+"kd": 0,
+"intent": "informational"
+},
+"kino grecia live": {
+"vol": 18100,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"live grecia kino": {
+"vol": 18100,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino live": {
+"vol": 18100,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia kino combinatii": {
+"vol": 14800,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino 20/80": {
+"vol": 8100,
+"cpc": 2.86,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino 20 80": {
+"vol": 8100,
+"cpc": 2.86,
+"kd": 0,
+"intent": "informational"
+},
+"arhiva grecia kino": {
+"vol": 8100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"thessaloniki grecia": {
+"vol": 8100,
+"cpc": 0.95,
+"kd": 39,
+"intent": "informational"
+},
+"arhiva grecia kino 20 80": {
+"vol": 6600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"chania grecia": {
+"vol": 6600,
+"cpc": 0.61,
+"kd": 13,
+"intent": "informational"
+},
+"arhiva grecia kino 20/80": {
+"vol": 6600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino 20/80 live": {
+"vol": 6600,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino 20 80 live": {
+"vol": 6600,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia combinatii": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia 20/80": {
+"vol": 4400,
+"cpc": 0.95,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia combinații": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"steag grecia": {
+"vol": 4400,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"steagul grecia": {
+"vol": 4400,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"harta grecia": {
+"vol": 4400,
+"cpc": 0.06,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia 20 80": {
+"vol": 4400,
+"cpc": 0.95,
+"kd": 0,
+"intent": "informational"
+},
+"grecia harta": {
+"vol": 3600,
+"cpc": 0.07,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kavala": {
+"vol": 3600,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"grecia creta": {
+"vol": 3600,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"cazari grecia": {
+"vol": 3600,
+"cpc": 0.35,
+"kd": 12,
+"intent": "informational"
+},
+"kavala grecia": {
+"vol": 3600,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"creta #grecia": {
+"vol": 3600,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"cazare grecia": {
+"vol": 3600,
+"cpc": 0.35,
+"kd": 23,
+"intent": "commercial"
+},
+"creta grecia": {
+"vol": 3600,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"parga grecia": {
+"vol": 3600,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia tabel": {
+"vol": 3600,
+"cpc": 0.83,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino arhiva tabel": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia santorini": {
+"vol": 2900,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino loto 20/80": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino loto 20 80": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia kino live": {
+"vol": 2900,
+"cpc": 0.1,
+"kd": 0,
+"intent": "informational"
+},
+"insula grecia": {
+"vol": 2900,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia kino 20/80": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia rezultate": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"last minute grecia": {
+"vol": 2900,
+"cpc": 0.73,
+"kd": 1,
+"intent": "commercial"
+},
+"insule grecia": {
+"vol": 2900,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"sejur grecia 2026": {
+"vol": 2900,
+"cpc": 0.46,
+"kd": 15,
+"intent": "informational"
+},
+"loto grecia kino 20 80": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"santorini grecia": {
+"vol": 2900,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino arhiva": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"last minutes grecia": {
+"vol": 2900,
+"cpc": 0.73,
+"kd": 1,
+"intent": "informational"
+},
+"halkidiki grecia": {
+"vol": 2900,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta grecia 2026": {
+"vol": 2900,
+"cpc": 0.31,
+"kd": 8,
+"intent": "informational"
+},
+"grecia last minute": {
+"vol": 2900,
+"cpc": 0.73,
+"kd": 1,
+"intent": "commercial"
+},
+"grecia 20 80": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia arhiva": {
+"vol": 2400,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+"tabel grecia kino": {
+"vol": 2400,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino anendotos": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia arhivă": {
+"vol": 2400,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+"grecia pelion": {
+"vol": 2400,
+"cpc": 0.49,
+"kd": 8,
+"intent": "informational"
+},
+"kalamata grecia": {
+"vol": 2400,
+"cpc": 1.53,
+"kd": 0,
+"intent": "informational"
+},
+"pelion grecia": {
+"vol": 2400,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"insula evia grecia": {
+"vol": 2400,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia kino live tabel": {
+"vol": 2400,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"ambasada grecia": {
+"vol": 2400,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+"salonic grecia": {
+"vol": 2400,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"corfu grecia": {
+"vol": 2400,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"combinatii grecia kino": {
+"vol": 2400,
+"cpc": 2.52,
+"kd": 0,
+"intent": "informational"
+},
+"vremea grecia": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia kino rezultate": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino tabel": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rezultate loto grecia kino": {
+"vol": 1900,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta grecia 2026 all inclusive": {
+"vol": 1900,
+"cpc": 0.36,
+"kd": 11,
+"intent": "informational"
+},
+"nidri lefkada grecia": {
+"vol": 1900,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"lefkada grecia": {
+"vol": 1900,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"ora in grecia": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"peste iepure grecia": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"lefkada grecia nidri": {
+"vol": 1900,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"rodos grecia": {
+"vol": 1900,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"insula rodos grecia": {
+"vol": 1900,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"vreme grecia": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia 20 din 80": {
+"vol": 1900,
+"cpc": 1.65,
+"kd": 0,
+"intent": "informational"
+},
+"incendii grecia": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ora grecia": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cutremur grecia": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"incendiu grecia": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"kefalonia grecia": {
+"vol": 1600,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"grecia ioannina": {
+"vol": 1600,
+"cpc": 1.09,
+"kd": 0,
+"intent": "informational"
+},
+"grecia antica": {
+"vol": 1600,
+"cpc": 0.13,
+"kd": 3,
+"intent": "informational"
+},
+"zakynthos grecia": {
+"vol": 1600,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"all inclusive grecia": {
+"vol": 1600,
+"cpc": 0.41,
+"kd": 2,
+"intent": "commercial"
+},
+"volos grecia": {
+"vol": 1600,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"meteora grecia": {
+"vol": 1600,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta grecia": {
+"vol": 1600,
+"cpc": 0.43,
+"kd": 16,
+"intent": "informational"
+},
+"grecia all inclusive": {
+"vol": 1600,
+"cpc": 0.31,
+"kd": 11,
+"intent": "commercial"
+},
+"grecia hotel all inclusive": {
+"vol": 1600,
+"cpc": 0.31,
+"kd": 11,
+"intent": "commercial"
+},
+"grecia kino superbet": {
+"vol": 1600,
+"cpc": 1.15,
+"kd": 3,
+"intent": "informational"
+},
+"grecia 20 din 80": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vacante grecia 2026": {
+"vol": 1600,
+"cpc": 0.41,
+"kd": 14,
+"intent": "transactional"
+},
+"aeroporturi grecia": {
+"vol": 1600,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"ioannina grecia": {
+"vol": 1600,
+"cpc": 1.09,
+"kd": 0,
+"intent": "informational"
+},
+"all inclusiv grecia": {
+"vol": 1600,
+"cpc": 0.41,
+"kd": 2,
+"intent": "informational"
+},
+"germania vs grecia": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia volos": {
+"vol": 1600,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"grecia zakynthos": {
+"vol": 1600,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kefalonia": {
+"vol": 1600,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"cauta combinatii grecia kino": {
+"vol": 1600,
+"cpc": 1.15,
+"kd": 0,
+"intent": "informational"
+},
+"grecia meteora": {
+"vol": 1600,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"grecia loto": {
+"vol": 1300,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino live winner": {
+"vol": 1300,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"laganas grecia": {
+"vol": 1300,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"cazari grecia halkidiki": {
+"vol": 1300,
+"cpc": 0.35,
+"kd": 4,
+"intent": "informational"
+},
+"loto grecia arhiva tabel": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sarti grecia": {
+"vol": 1300,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"combinatii loto grecia": {
+"vol": 1300,
+"cpc": 1.21,
+"kd": 0,
+"intent": "informational"
+},
+"skiathos grecia": {
+"vol": 1300,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"grecia vs olanda": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rez grecia": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"oferte grecia 2026": {
+"vol": 1300,
+"cpc": 0.47,
+"kd": 14,
+"intent": "informational"
+},
+"evia grecia": {
+"vol": 1300,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"kino grecia live ippasos": {
+"vol": 1300,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"ikaria grecia": {
+"vol": 1300,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"tinos grecia": {
+"vol": 1300,
+"cpc": 0.64,
+"kd": 0,
+"intent": "informational"
+},
+"sithonia grecia": {
+"vol": 1300,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"peloponez grecia": {
+"vol": 1300,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"cazare grecia halkidiki": {
+"vol": 1300,
+"cpc": 0.35,
+"kd": 4,
+"intent": "commercial"
+},
+"grecia laganas": {
+"vol": 1300,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"grecia thassos hotel alexandra beach": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 5,
+"intent": "navigational"
+},
+"grecia halkidiki": {
+"vol": 1300,
+"cpc": 0.33,
+"kd": 1,
+"intent": "informational"
+},
+"rethymno grecia": {
+"vol": 1300,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"rezultate grecia": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atena grecia": {
+"vol": 1300,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"insula corfu grecia": {
+"vol": 1300,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"thassos grecia": {
+"vol": 1300,
+"cpc": 0.33,
+"kd": 8,
+"intent": "informational"
+},
+"olanda vs grecia": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino 20 din 80": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"syros grecia": {
+"vol": 1000,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"campionat grecia": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"clasament grecia": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"milos grecia": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"plaje grecia": {
+"vol": 1000,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"grecia 5/35": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cauta combinatii loto grecia": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"paros grecia": {
+"vol": 1000,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"clasamente grecia": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia harta turistica": {
+"vol": 1000,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+"amorgos grecia": {
+"vol": 1000,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"grecia faliraki": {
+"vol": 1000,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"agios nikitas grecia": {
+"vol": 1000,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"plaja grecia": {
+"vol": 1000,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"grecia amorgos": {
+"vol": 1000,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"grecia 5 35": {
+"vol": 1000,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"grecia thassos": {
+"vol": 1000,
+"cpc": 0.27,
+"kd": 5,
+"intent": "informational"
+},
+"agia pelagia grecia": {
+"vol": 1000,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"lotostats grecia": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"booking grecia thassos": {
+"vol": 880,
+"cpc": 0.26,
+"kd": 1,
+"intent": "transactional"
+},
+"grecia ferry": {
+"vol": 880,
+"cpc": 0.31,
+"kd": 77,
+"intent": "navigational"
+},
+"kassandra grecia": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"navagio beach grecia": {
+"vol": 880,
+"cpc": 0.09,
+"kd": 3,
+"intent": "navigational"
+},
+"ferry grecia": {
+"vol": 880,
+"cpc": 0.31,
+"kd": 77,
+"intent": "navigational"
+},
+"superliga grecia": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia superliga": {
+"vol": 880,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"thassos grecia booking": {
+"vol": 880,
+"cpc": 0.26,
+"kd": 0,
+"intent": "transactional"
+},
+"vacante grecia": {
+"vol": 880,
+"cpc": 0.32,
+"kd": 11,
+"intent": "informational"
+},
+"glyfada grecia": {
+"vol": 880,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"cazari grecia thassos": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"cazari grecia 2026": {
+"vol": 880,
+"cpc": 0.7,
+"kd": 20,
+"intent": "informational"
+},
+"olanda grecia": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"super liga grecia": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"karpathos grecia": {
+"vol": 880,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino ippasos": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"nikiti grecia": {
+"vol": 880,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"fotbal grecia": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ferries grecia": {
+"vol": 880,
+"cpc": 0.31,
+"kd": 77,
+"intent": "commercial"
+},
+"cazare grecia thassos": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare grecia 2026": {
+"vol": 880,
+"cpc": 0.7,
+"kd": 27,
+"intent": "informational"
+},
+"prefix grecia": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia liga 1": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"direct booking grecia": {
+"vol": 720,
+"cpc": 0.21,
+"kd": 95,
+"intent": "transactional"
+},
+"hotel thassos grecia": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia mare": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"mare in grecia": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"booking grecia": {
+"vol": 720,
+"cpc": 0.22,
+"kd": 5,
+"intent": "transactional"
+},
+"grecia maps": {
+"vol": 720,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"grecia direct booking": {
+"vol": 720,
+"cpc": 0.21,
+"kd": 95,
+"intent": "transactional"
+},
+"thassos grecia hotel": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia combinatii": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia insule": {
+"vol": 720,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion grecia": {
+"vol": 720,
+"cpc": 0.13,
+"kd": 0,
+"intent": "transactional"
+},
+"giola thassos grecia": {
+"vol": 720,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"meteo grecia": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia kino superbet": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"insula milos grecia": {
+"vol": 720,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino rezultate live": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare kavala grecia": {
+"vol": 720,
+"cpc": 0.23,
+"kd": 0,
+"intent": "commercial"
+},
+"paxos grecia": {
+"vol": 720,
+"cpc": 1.27,
+"kd": 0,
+"intent": "informational"
+},
+"poseidon palace grecia": {
+"vol": 720,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"bilet avion grecia": {
+"vol": 720,
+"cpc": 0.13,
+"kd": 0,
+"intent": "transactional"
+},
+"mare grecia": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"cazare sarti grecia": {
+"vol": 720,
+"cpc": 0.32,
+"kd": 0,
+"intent": "commercial"
+},
+"grecia steag": {
+"vol": 720,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kos": {
+"vol": 720,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"sejur grecia": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 15,
+"intent": "commercial"
+},
+"grecia mykonos": {
+"vol": 720,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"grecia all inclusive 2026": {
+"vol": 720,
+"cpc": 0.11,
+"kd": 11,
+"intent": "informational"
+},
+"nikiana lefkada grecia": {
+"vol": 720,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"naxos grecia": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"statiune grecia": {
+"vol": 720,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"kos grecia": {
+"vol": 720,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in grecia": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"paralia katerini grecia": {
+"vol": 720,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"grecia meteo": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sejururi grecia": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 15,
+"intent": "commercial"
+},
+"mykonos grecia": {
+"vol": 720,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"statiuni grecia": {
+"vol": 720,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"grecia paralia katerini": {
+"vol": 720,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"grecia 2026": {
+"vol": 720,
+"cpc": 0.27,
+"kd": 23,
+"intent": "informational"
+},
+"grecia insula": {
+"vol": 720,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"hotel grecia thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia map": {
+"vol": 720,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"sejur grecia all inclusive cu avionul": {
+"vol": 720,
+"cpc": 0.35,
+"kd": 4,
+"intent": "transactional"
+},
+"grecia kino 20/80 rezultate": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia extra 5": {
+"vol": 720,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"grecia kino live draw": {
+"vol": 590,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"la cuțite: misterul din grecia": {
+"vol": 590,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"grecia kino 20 80 live draw": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"paralia grecia": {
+"vol": 590,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"alexandroupolis grecia": {
+"vol": 590,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"la cuțite misterul din grecia": {
+"vol": 590,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"oferta last minute grecia": {
+"vol": 590,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"loto grecia 5 35": {
+"vol": 590,
+"cpc": 2.58,
+"kd": 0,
+"intent": "informational"
+},
+"vourvourou grecia": {
+"vol": 590,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"stavros grecia": {
+"vol": 590,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"grecia vacanta": {
+"vol": 590,
+"cpc": 0.37,
+"kd": 16,
+"intent": "informational"
+},
+"nea vrasna grecia": {
+"vol": 590,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"produse grecia": {
+"vol": 590,
+"cpc": 0.22,
+"kd": 20,
+"intent": "informational"
+},
+"oferte last minute grecia": {
+"vol": 590,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"loto grecia 5/35": {
+"vol": 590,
+"cpc": 2.58,
+"kd": 0,
+"intent": "informational"
+},
+"case de vanzare in grecia ieftine": {
+"vol": 590,
+"cpc": 0.44,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare parga grecia": {
+"vol": 590,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"grecia italia": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta in grecia 2026": {
+"vol": 590,
+"cpc": 0.24,
+"kd": 15,
+"intent": "informational"
+},
+"grecia kino cauta combinatii": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"grecia kino live opap": {
+"vol": 590,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"harta grecia insule": {
+"vol": 590,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"grecia alexandroupolis": {
+"vol": 590,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"vouliagmeni grecia": {
+"vol": 590,
+"cpc": 0.57,
+"kd": 0,
+"intent": "informational"
+},
+"arhiva rezultate loto grecia kino": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"oferte grecia last minute": {
+"vol": 590,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"all inclusive grecia 2026": {
+"vol": 590,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"grecia cazare": {
+"vol": 590,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"vremea salonic grecia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"last minute grecia 2026": {
+"vol": 480,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"statiuni grecia aproape de romania": {
+"vol": 480,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"pelerinaje grecia 2026": {
+"vol": 480,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia extra 5 35": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri grecia": {
+"vol": 480,
+"cpc": 0.2,
+"kd": 0,
+"intent": "commercial"
+},
+"loto grecia extra 5/35": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "transactional"
+},
+"pelerinaj grecia 2026": {
+"vol": 480,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino winner": {
+"vol": 480,
+"cpc": 0.48,
+"kd": 4,
+"intent": "informational"
+},
+"loto grecia kino 20/80: rezultate live grkino com": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"insula skiathos grecia": {
+"vol": 480,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"ithaca grecia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hydra grecia": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"patras grecia": {
+"vol": 480,
+"cpc": 0.42,
+"kd": 2,
+"intent": "informational"
+},
+"vacanta in grecia": {
+"vol": 480,
+"cpc": 0.4,
+"kd": 18,
+"intent": "informational"
+},
+"grecia extra 5 35 rezultate": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"clasament grecia liga 1": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cele mai frumoase insule din grecia": {
+"vol": 480,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"grecia kino xloto": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"camping grecia thassos": {
+"vol": 480,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"vacanta all inclusive grecia": {
+"vol": 480,
+"cpc": 0.58,
+"kd": 2,
+"intent": "commercial"
+},
+"grecia vacanta all inclusive": {
+"vol": 480,
+"cpc": 0.58,
+"kd": 2,
+"intent": "commercial"
+},
+"afitos grecia": {
+"vol": 480,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"grecia extra 5/35 rezultate": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"forum grecia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia rhodos": {
+"vol": 480,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia kino 20 80 rezultate live grkino com": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"ora grecia acum": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"preocuparile referitoare la planeta pamant in grecia antica": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fanari grecia": {
+"vol": 480,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta grecia all inclusive": {
+"vol": 480,
+"cpc": 0.58,
+"kd": 2,
+"intent": "commercial"
+},
+"mytilene grecia": {
+"vol": 480,
+"cpc": 1.02,
+"kd": 0,
+"intent": "informational"
+},
+"cate insule are grecia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia liga": {
+"vol": 390,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"sejur grecia 2026 all inclusive": {
+"vol": 390,
+"cpc": 0.3,
+"kd": 11,
+"intent": "informational"
+},
+"orase grecia": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"loto grecia superbet": {
+"vol": 390,
+"cpc": 0.71,
+"kd": 0,
+"intent": "informational"
+},
+"hotel corfu grecia": {
+"vol": 390,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"cronwell platamon resort grecia": {
+"vol": 390,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"camping grecia halkidiki": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"chios grecia": {
+"vol": 390,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"katerini grecia": {
+"vol": 390,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"meteora kalambaka grecia": {
+"vol": 390,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"xloto grecia kino": {
+"vol": 390,
+"cpc": 0.61,
+"kd": 0,
+"intent": "informational"
+},
+"moneda grecia": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"akti musson hotel grecia": {
+"vol": 390,
+"cpc": 0.28,
+"kd": 0,
+"intent": "transactional"
+},
+"sani beach grecia": {
+"vol": 390,
+"cpc": 2.62,
+"kd": 0,
+"intent": "informational"
+}
+}

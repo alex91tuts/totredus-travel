@@ -87,5 +87,5 @@ Rețeta obiective.md; la fiecare: carduri de tur/bilet unde există, 2–3 cardu
 | 35 | ✅ 17.12.2026 | locuri-relaxare-langa-bucuresti |
 | 36 | ✅ 17.12.2026 | duminica-in-bucuresti |
 | 37 | ✅ 17.12.2026 | bucuresti-noaptea |
-| 38 | ☐ | locuri-de-vizitat-in-grecia |
-| 39 | ☐ | locuri-de-vizitat-croatia |
+| 38 | ✅ 17.12.2026 | locuri-de-vizitat-in-grecia |
+| 39 | ✅ 17.12.2026 | locuri-de-vizitat-croatia |

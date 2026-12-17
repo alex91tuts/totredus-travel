@@ -1,0 +1,1802 @@
+{
+"croatia vs portugal": {
+"vol": 33100,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"portugal vs croatia": {
+"vol": 33100,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"croatia": {
+"vol": 18100,
+"cpc": 0.35,
+"kd": 24,
+"intent": "informational"
+},
+"croatia portugal": {
+"vol": 18100,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"republic croatia": {
+"vol": 18100,
+"cpc": 0.35,
+"kd": 45,
+"intent": "informational"
+},
+"portugalia croatia": {
+"vol": 18100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"anglia croatia": {
+"vol": 9900,
+"cpc": 0.8,
+"kd": 0,
+"intent": "informational"
+},
+"anglia vs croatia": {
+"vol": 9900,
+"cpc": 0.59,
+"kd": 9,
+"intent": "informational"
+},
+"croatia zadar": {
+"vol": 6600,
+"cpc": 1.04,
+"kd": 4,
+"intent": "informational"
+},
+"spania croatia": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zadar croatia": {
+"vol": 6600,
+"cpc": 1.04,
+"kd": 0,
+"intent": "informational"
+},
+"england vs croatia": {
+"vol": 5400,
+"cpc": 0.64,
+"kd": 21,
+"intent": "informational"
+},
+"croatia vs ghana": {
+"vol": 4400,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"pulu croatia": {
+"vol": 4400,
+"cpc": 0.55,
+"kd": 16,
+"intent": "informational"
+},
+"croatia anglia": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia spania": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pula croatia": {
+"vol": 4400,
+"cpc": 0.55,
+"kd": 16,
+"intent": "informational"
+},
+"croatia v spain": {
+"vol": 3600,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"split croatia": {
+"vol": 3600,
+"cpc": 1.04,
+"kd": 37,
+"intent": "informational"
+},
+"croatia vs spain": {
+"vol": 3600,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"croatia split": {
+"vol": 3600,
+"cpc": 1.04,
+"kd": 37,
+"intent": "informational"
+},
+"spain vs croatia": {
+"vol": 3600,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"plitvice park croatia": {
+"vol": 2900,
+"cpc": 0.55,
+"kd": 49,
+"intent": "informational"
+},
+"croatia football": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rovinj croatia": {
+"vol": 2900,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"croatia rovinj": {
+"vol": 2900,
+"cpc": 0.77,
+"kd": 11,
+"intent": "informational"
+},
+"istria croatia": {
+"vol": 2900,
+"cpc": 0.42,
+"kd": 15,
+"intent": "informational"
+},
+"croatia fotbal": {
+"vol": 2900,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"park croatia plitvice": {
+"vol": 2900,
+"cpc": 0.55,
+"kd": 14,
+"intent": "informational"
+},
+"croatia plitvice lakes national park": {
+"vol": 2900,
+"cpc": 0.55,
+"kd": 25,
+"intent": "informational"
+},
+"croatia national football": {
+"vol": 2900,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"croatia plitvice lakes": {
+"vol": 2900,
+"cpc": 0.55,
+"kd": 17,
+"intent": "informational"
+},
+"national team of croatia": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia national park plitvice": {
+"vol": 2900,
+"cpc": 0.55,
+"kd": 25,
+"intent": "informational"
+},
+"croatia football team": {
+"vol": 2900,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"peninsula istria croatia": {
+"vol": 2900,
+"cpc": 0.42,
+"kd": 22,
+"intent": "informational"
+},
+"croatia men's soccer": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia national team": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia national": {
+"vol": 2900,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"plitvice croatia": {
+"vol": 2900,
+"cpc": 0.55,
+"kd": 25,
+"intent": "informational"
+},
+"croatia fc": {
+"vol": 2900,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+"croatia lakes plitvice": {
+"vol": 2900,
+"cpc": 0.55,
+"kd": 25,
+"intent": "informational"
+},
+"fotbal croatia": {
+"vol": 2900,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"rovinj in croatia": {
+"vol": 2900,
+"cpc": 0.77,
+"kd": 10,
+"intent": "informational"
+},
+"croatia makarska": {
+"vol": 2900,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"croatia national football team": {
+"vol": 2900,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"korenica croatia": {
+"vol": 1900,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"croatia dubrovnik": {
+"vol": 1900,
+"cpc": 0.59,
+"kd": 21,
+"intent": "informational"
+},
+"croatia vs england": {
+"vol": 1900,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"dubrovnik croatia": {
+"vol": 1900,
+"cpc": 0.59,
+"kd": 21,
+"intent": "informational"
+},
+"eng vs croatia": {
+"vol": 1900,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+"porec croatia": {
+"vol": 1600,
+"cpc": 0.57,
+"kd": 4,
+"intent": "informational"
+},
+"croatia poreč": {
+"vol": 1600,
+"cpc": 0.57,
+"kd": 4,
+"intent": "informational"
+},
+"poreč croatia": {
+"vol": 1600,
+"cpc": 0.57,
+"kd": 0,
+"intent": "informational"
+},
+"croatia porec": {
+"vol": 1600,
+"cpc": 0.57,
+"kd": 4,
+"intent": "informational"
+},
+"cetina croatia": {
+"vol": 1600,
+"cpc": 0.13,
+"kd": 3,
+"intent": "informational"
+},
+"croatia harta": {
+"vol": 1300,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"plaje croatia": {
+"vol": 1300,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"plaje in croatia": {
+"vol": 1300,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"croatia zagreb": {
+"vol": 1300,
+"cpc": 0.54,
+"kd": 23,
+"intent": "informational"
+},
+"croatia plaja": {
+"vol": 1300,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"croatia plaje": {
+"vol": 1300,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"croatia ghana": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaja croatia": {
+"vol": 1300,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"croatia zagreb city": {
+"vol": 1300,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"zagreb croatia": {
+"vol": 1300,
+"cpc": 0.54,
+"kd": 16,
+"intent": "informational"
+},
+"harta croatia": {
+"vol": 1300,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"portugal national football team vs croatia national football team lineups": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia pulla": {
+"vol": 1000,
+"cpc": 0.45,
+"kd": 11,
+"intent": "informational"
+},
+"england national football team vs croatia national football team lineups": {
+"vol": 1000,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"croatia opatija": {
+"vol": 1000,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"croatia pula": {
+"vol": 1000,
+"cpc": 0.45,
+"kd": 11,
+"intent": "informational"
+},
+"cazare dubrovnik croatia": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare croatia dubrovnik": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"croatia flag": {
+"vol": 880,
+"cpc": 0.03,
+"kd": 5,
+"intent": "informational"
+},
+"croatia lacurile plitvice": {
+"vol": 880,
+"cpc": 0.39,
+"kd": 5,
+"intent": "informational"
+},
+"croatia cehia": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"flag of croatia": {
+"vol": 880,
+"cpc": 0.03,
+"kd": 10,
+"intent": "informational"
+},
+"lacurile plitvice croatia": {
+"vol": 880,
+"cpc": 0.39,
+"kd": 5,
+"intent": "informational"
+},
+"cavtat croatia": {
+"vol": 880,
+"cpc": 0.53,
+"kd": 18,
+"intent": "informational"
+},
+"zaton holiday resort croatia": {
+"vol": 720,
+"cpc": 0.56,
+"kd": 7,
+"intent": "commercial"
+},
+"krka park croatia": {
+"vol": 720,
+"cpc": 0.83,
+"kd": 0,
+"intent": "informational"
+},
+"park krka croatia": {
+"vol": 720,
+"cpc": 0.83,
+"kd": 5,
+"intent": "informational"
+},
+"omiš croatia": {
+"vol": 720,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"croatia krka national park": {
+"vol": 720,
+"cpc": 0.83,
+"kd": 10,
+"intent": "informational"
+},
+"np krka croatia": {
+"vol": 720,
+"cpc": 0.83,
+"kd": 5,
+"intent": "informational"
+},
+"croatia national park krka": {
+"vol": 720,
+"cpc": 0.83,
+"kd": 5,
+"intent": "informational"
+},
+"croatia omis": {
+"vol": 720,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"england croatia": {
+"vol": 720,
+"cpc": 1.82,
+"kd": 25,
+"intent": "informational"
+},
+"portugal national football team vs croatia national football team stats": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"croatia hvar": {
+"vol": 720,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"hvar croatia": {
+"vol": 720,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"omis croatia": {
+"vol": 720,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"krka national park in croatia": {
+"vol": 720,
+"cpc": 0.83,
+"kd": 5,
+"intent": "informational"
+},
+"zaton resort croatia": {
+"vol": 720,
+"cpc": 0.56,
+"kd": 2,
+"intent": "commercial"
+},
+"weather croatia dubrovnik": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rastoke croatia": {
+"vol": 590,
+"cpc": 0.88,
+"kd": 1,
+"intent": "informational"
+},
+"hnl croatia": {
+"vol": 590,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"croatia krk": {
+"vol": 590,
+"cpc": 0.98,
+"kd": 1,
+"intent": "informational"
+},
+"croatia hnl": {
+"vol": 590,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"portugal national football team vs croatia national football team timeline": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"mare in croatia": {
+"vol": 590,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"cazare in croatia": {
+"vol": 590,
+"cpc": 0.28,
+"kd": 24,
+"intent": "commercial"
+},
+"dubrovnik croatia weather": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia prva liga": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia prva hnl": {
+"vol": 590,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"punta rata croatia": {
+"vol": 590,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"croatia cazare": {
+"vol": 590,
+"cpc": 0.28,
+"kd": 24,
+"intent": "informational"
+},
+"krk island croatia": {
+"vol": 590,
+"cpc": 0.98,
+"kd": 1,
+"intent": "informational"
+},
+"krk croatia": {
+"vol": 590,
+"cpc": 0.98,
+"kd": 1,
+"intent": "informational"
+},
+"cazare croatia": {
+"vol": 590,
+"cpc": 0.28,
+"kd": 24,
+"intent": "commercial"
+},
+"croatia liga": {
+"vol": 590,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"croatia beach dubrovnik": {
+"vol": 590,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"croatia mare": {
+"vol": 590,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"mare croatia": {
+"vol": 590,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"croatia 1 hnl": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia weather dubrovnik": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"krk #croatia": {
+"vol": 590,
+"cpc": 0.98,
+"kd": 1,
+"intent": "informational"
+},
+"vremea in croatia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia beaches": {
+"vol": 480,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"brazilia vs croatia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"brela croatia": {
+"vol": 480,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"beach croatia": {
+"vol": 480,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"makarska croatia": {
+"vol": 480,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"vremea croatia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"brač croatia": {
+"vol": 480,
+"cpc": 0.45,
+"kd": 1,
+"intent": "informational"
+},
+"steag croatia": {
+"vol": 480,
+"cpc": 0.07,
+"kd": 0,
+"intent": "informational"
+},
+"beaches in croatia": {
+"vol": 480,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"croatia vs brazil": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"moneda croatia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zlatni rat bol croatia": {
+"vol": 480,
+"cpc": 0.12,
+"kd": 4,
+"intent": "informational"
+},
+"croatia este in ue": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"korčula croatia": {
+"vol": 480,
+"cpc": 0.07,
+"kd": 9,
+"intent": "informational"
+},
+"korčula island croatia": {
+"vol": 480,
+"cpc": 0.07,
+"kd": 9,
+"intent": "informational"
+},
+"brac croatia": {
+"vol": 480,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"brač island croatia": {
+"vol": 480,
+"cpc": 0.45,
+"kd": 10,
+"intent": "informational"
+},
+"brac island croatia": {
+"vol": 480,
+"cpc": 0.45,
+"kd": 6,
+"intent": "informational"
+},
+"vacanta croatia": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"brazil vs croatia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vacante croatia": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"croatia brac island": {
+"vol": 480,
+"cpc": 0.45,
+"kd": 10,
+"intent": "informational"
+},
+"makarska #croatia": {
+"vol": 480,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"croatia beach": {
+"vol": 480,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"lokrum croatia": {
+"vol": 480,
+"cpc": 1.02,
+"kd": 5,
+"intent": "informational"
+},
+"croatia vacanta": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"croatia airlines": {
+"vol": 390,
+"cpc": 0.39,
+"kd": 0,
+"intent": "commercial"
+},
+"croatia maps": {
+"vol": 390,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"france vs croatia": {
+"vol": 390,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"clasament croatia": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"makarska beach croatia": {
+"vol": 390,
+"cpc": 1.47,
+"kd": 0,
+"intent": "informational"
+},
+"zadar beaches croatia": {
+"vol": 390,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"zadar croatia beaches": {
+"vol": 390,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"riviera makarska croatia": {
+"vol": 390,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"capital of croatia": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zadar croatia beach": {
+"vol": 390,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"argentina vs croatia": {
+"vol": 390,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"portugalia croatia 2026": {
+"vol": 390,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"croatia makarska riviera": {
+"vol": 390,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"cazare croatia la mare": {
+"vol": 390,
+"cpc": 0.15,
+"kd": 23,
+"intent": "commercial"
+},
+"capital city in croatia": {
+"vol": 390,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"croatia zadar beach": {
+"vol": 390,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"croatia map": {
+"vol": 390,
+"cpc": 0.04,
+"kd": 8,
+"intent": "informational"
+},
+"croatia vs france": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"makarska croatia beaches": {
+"vol": 390,
+"cpc": 1.47,
+"kd": 0,
+"intent": "informational"
+},
+"croatia capital": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"panama croatia": {
+"vol": 390,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"rijeka croatia": {
+"vol": 390,
+"cpc": 0.88,
+"kd": 3,
+"intent": "informational"
+},
+"croatia vs argentina": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"varazdin croatia": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 8,
+"intent": "informational"
+},
+"plitvice lakes national park croatia": {
+"vol": 320,
+"cpc": 0.11,
+"kd": 55,
+"intent": "informational"
+},
+"croatia argentina": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather zagreb croatia": {
+"vol": 320,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"game of thrones croatia dubrovnik": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta croatia 2026": {
+"vol": 320,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"capitala croatia": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia currency": {
+"vol": 320,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"spania croatia 2026": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia liga 1": {
+"vol": 320,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"campinguri croatia": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 11,
+"intent": "informational"
+},
+"currency croatia": {
+"vol": 320,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"zagreb croatia weather": {
+"vol": 320,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"brazil #croatia": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"nin croatia": {
+"vol": 320,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"camping in croatia": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 10,
+"intent": "informational"
+},
+"brazilia croatia": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia weather zagreb": {
+"vol": 320,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"argentina croatia": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia game of thrones dubrovnik": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"croatia vs czechia": {
+"vol": 320,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"rabac croatia": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia steag": {
+"vol": 320,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"croatia vs": {
+"vol": 320,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"croatia v": {
+"vol": 320,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"mlini croatia": {
+"vol": 320,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"banje beach croatia": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 5,
+"intent": "informational"
+},
+"camping croatia": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 3,
+"intent": "informational"
+},
+"primošten croatia": {
+"vol": 320,
+"cpc": 0.17,
+"kd": 2,
+"intent": "informational"
+},
+"parcul national plitvice croatia": {
+"vol": 320,
+"cpc": 0.11,
+"kd": 4,
+"intent": "informational"
+},
+"varaždin croatia": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 4,
+"intent": "informational"
+},
+"portugal national football team vs croatia national football team": {
+"vol": 320,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"weather croatia zagreb": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia time": {
+"vol": 260,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"croatia national football team vs spain national football team lineups": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaje cu nisip croatia": {
+"vol": 260,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"croatia national football team vs england national football team lineups": {
+"vol": 260,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"croatia hotels all inclusive": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"best beach croatia": {
+"vol": 260,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"croatia population": {
+"vol": 260,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"trogir croatia": {
+"vol": 260,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"croatia all inclusive resort": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"croatia best beaches": {
+"vol": 260,
+"cpc": 0.35,
+"kd": 7,
+"intent": "informational"
+},
+"ora croatia": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia all inclusive": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"all inclusive in croatia": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"insula brac croatia": {
+"vol": 260,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"croatia litoral": {
+"vol": 260,
+"cpc": 0.58,
+"kd": 7,
+"intent": "informational"
+},
+"best beaches in croatia": {
+"vol": 260,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"resort all inclusive croatia": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel all inclusive croatia": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"sejur croatia 2026": {
+"vol": 260,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"cazare makarska croatia": {
+"vol": 260,
+"cpc": 0.39,
+"kd": 0,
+"intent": "transactional"
+},
+"croatia all inclusive resorts": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"croatia 6/45": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"opatija croatia": {
+"vol": 260,
+"cpc": 0.71,
+"kd": 0,
+"intent": "informational"
+},
+"romania croatia": {
+"vol": 260,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"cehia croatia": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"best beaches croatia": {
+"vol": 260,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"plaja cu nisip croatia": {
+"vol": 260,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"litoral croatia": {
+"vol": 260,
+"cpc": 0.58,
+"kd": 7,
+"intent": "informational"
+},
+"split beach croatia": {
+"vol": 210,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"croatia novi vinodolski": {
+"vol": 210,
+"cpc": 0.24,
+"kd": 3,
+"intent": "informational"
+},
+"croatia beaches split": {
+"vol": 210,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"croatia transfermarkt": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"suker croatia": {
+"vol": 210,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"croatia sibenik": {
+"vol": 210,
+"cpc": 0.29,
+"kd": 6,
+"intent": "informational"
+},
+"weather croatia split": {
+"vol": 210,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"croatia vs maroc": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"baška croatia": {
+"vol": 210,
+"cpc": 1.44,
+"kd": 2,
+"intent": "informational"
+},
+"šibenik croatia": {
+"vol": 210,
+"cpc": 0.29,
+"kd": 6,
+"intent": "informational"
+},
+"pula croatia beach": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia world cup": {
+"vol": 210,
+"cpc": null,
+"kd": 16,
+"intent": "informational"
+},
+"croatia osijek": {
+"vol": 210,
+"cpc": 0.47,
+"kd": 8,
+"intent": "informational"
+},
+"loto croatia 6/45": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ce limba se vorbeste in croatia": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia plitvice": {
+"vol": 210,
+"cpc": 0.21,
+"kd": 14,
+"intent": "informational"
+},
+"vis island croatia": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"croatia capitala": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare croatia plaja nisip": {
+"vol": 210,
+"cpc": 0.31,
+"kd": 0,
+"intent": "transactional"
+},
+"zlatni rat beach croatia": {
+"vol": 210,
+"cpc": 1.6,
+"kd": 9,
+"intent": "informational"
+},
+"croatia vs belgium": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pula beach croatia": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather split croatia": {
+"vol": 210,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"split croatia cazare": {
+"vol": 210,
+"cpc": 0.35,
+"kd": 0,
+"intent": "transactional"
+},
+"croatia weather split": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bol town croatia": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare split croatia": {
+"vol": 210,
+"cpc": 0.35,
+"kd": 0,
+"intent": "commercial"
+},
+"croatia rijeka": {
+"vol": 210,
+"cpc": 0.05,
+"kd": 7,
+"intent": "informational"
+},
+"cazare zadar croatia": {
+"vol": 210,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"island vis croatia": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"pine beach croatia": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 11,
+"intent": "informational"
+},
+"baska croatia": {
+"vol": 210,
+"cpc": 1.44,
+"kd": 2,
+"intent": "informational"
+},
+"pag island croatia": {
+"vol": 210,
+"cpc": 0.94,
+"kd": 0,
+"intent": "informational"
+},
+"bol brac croatia": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pag croatia": {
+"vol": 210,
+"cpc": 0.94,
+"kd": 0,
+"intent": "informational"
+},
+"sibenik croatia": {
+"vol": 210,
+"cpc": 0.29,
+"kd": 10,
+"intent": "informational"
+},
+"insula hvar croatia": {
+"vol": 210,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"split croatia beaches": {
+"vol": 210,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"booking croatia": {
+"vol": 210,
+"cpc": 0.36,
+"kd": 20,
+"intent": "transactional"
+},
+"loto croatia 6 45": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bol croatia": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vis croatia": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"split croatia weather": {
+"vol": 210,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"croatia split weather": {
+"vol": 210,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"pag #croatia": {
+"vol": 210,
+"cpc": 0.94,
+"kd": 0,
+"intent": "informational"
+},
+"belgium vs croatia": {
+"vol": 210,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"osijek croatia": {
+"vol": 210,
+"cpc": 0.47,
+"kd": 8,
+"intent": "informational"
+},
+"split beaches croatia": {
+"vol": 210,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"croatia booking": {
+"vol": 210,
+"cpc": 0.36,
+"kd": 20,
+"intent": "transactional"
+},
+"lanterna camping croatia": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "commercial"
+},
+"is croatia in eu": {
+"vol": 170,
+"cpc": null,
+"kd": 45,
+"intent": "informational"
+},
+"nugal beach croatia": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia statiuni": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"is croatia eu": {
+"vol": 170,
+"cpc": null,
+"kd": 29,
+"intent": "informational"
+},
+"croatia on map of europe": {
+"vol": 170,
+"cpc": 0.42,
+"kd": 10,
+"intent": "informational"
+},
+"zadar croatia weather": {
+"vol": 170,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"weather croatia zadar": {
+"vol": 170,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"loto croatia 7/35": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"spain croatia": {
+"vol": 170,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"loto croatia 7 35": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rab croatia": {
+"vol": 170,
+"cpc": 0.97,
+"kd": 6,
+"intent": "informational"
+},
+"selce croatia": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"croatia wiki": {
+"vol": 170,
+"cpc": null,
+"kd": 42,
+"intent": "informational"
+},
+"croatia map europe": {
+"vol": 170,
+"cpc": 0.42,
+"kd": 10,
+"intent": "informational"
+},
+"croatia romania": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"time in croatia now": {
+"vol": 170,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+"sejur croatia 2026 all inclusive": {
+"vol": 170,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"map croatia": {
+"vol": 170,
+"cpc": 0.42,
+"kd": 2,
+"intent": "informational"
+},
+"croatia sejur": {
+"vol": 170,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"sejururi croatia": {
+"vol": 170,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"liga croatia": {
+"vol": 170,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+}
+}
