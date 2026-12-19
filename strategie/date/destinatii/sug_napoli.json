@@ -1,0 +1,2402 @@
+{
+"napoli": {
+"vol": 27100,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"ssc napoli": {
+"vol": 14800,
+"cpc": 0.76,
+"kd": 60,
+"intent": "informational"
+},
+"inter napoli": {
+"vol": 12100,
+"cpc": 0.82,
+"kd": 0,
+"intent": "informational"
+},
+"napoli inter": {
+"vol": 12100,
+"cpc": 0.82,
+"kd": 0,
+"intent": "informational"
+},
+"ac napoli": {
+"vol": 6600,
+"cpc": 0.17,
+"kd": 60,
+"intent": "informational"
+},
+"napoli fc": {
+"vol": 6600,
+"cpc": 0.17,
+"kd": 46,
+"intent": "informational"
+},
+"ssc napoli fc": {
+"vol": 6600,
+"cpc": 0.17,
+"kd": 64,
+"intent": "informational"
+},
+"fotbal napoli": {
+"vol": 6600,
+"cpc": 0.17,
+"kd": 22,
+"intent": "informational"
+},
+"napoli soccer": {
+"vol": 6600,
+"cpc": 0.17,
+"kd": 27,
+"intent": "informational"
+},
+"inter vs napoli": {
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli parma": {
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs inter": {
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inter milan vs napoli": {
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"lazio napoli": {
+"vol": 5400,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"napoli lazio": {
+"vol": 5400,
+"cpc": 0.46,
+"kd": 1,
+"intent": "informational"
+},
+"napoli milan": {
+"vol": 5400,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"lazio-napoli": {
+"vol": 5400,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs inter milan": {
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"parma napoli": {
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli centrale": {
+"vol": 5400,
+"cpc": 0.67,
+"kd": 4,
+"intent": "informational"
+},
+"vreme napoli": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli roma": {
+"vol": 4400,
+"cpc": 0.78,
+"kd": 1,
+"intent": "informational"
+},
+"vremea in napoli": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli-bologna": {
+"vol": 4400,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"pizza di napoli": {
+"vol": 4400,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea napoli": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"juve napoli": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"juventus napoli": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pizza alla napoli": {
+"vol": 2900,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli como": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli-como": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pizza napoli": {
+"vol": 2900,
+"cpc": 0.24,
+"kd": 8,
+"intent": "navigational"
+},
+"genoa napoli": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli juventus": {
+"vol": 2400,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"poziții inter milan vs ssc napoli": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fior di napoli": {
+"vol": 2400,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli vs milan": {
+"vol": 1900,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"ac milan vs napoli": {
+"vol": 1900,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"poziții ssc napoli": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"man city napoli": {
+"vol": 1900,
+"cpc": 0.93,
+"kd": 0,
+"intent": "informational"
+},
+"manchester city napoli": {
+"vol": 1900,
+"cpc": 0.93,
+"kd": 2,
+"intent": "informational"
+},
+"napoli manchester city": {
+"vol": 1900,
+"cpc": 0.93,
+"kd": 2,
+"intent": "informational"
+},
+"ac milan vs ssc napoli": {
+"vol": 1900,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"napoli verona": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli torino": {
+"vol": 1900,
+"cpc": 2.29,
+"kd": 0,
+"intent": "informational"
+},
+"milan vs napoli": {
+"vol": 1900,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"al toto napoli": {
+"vol": 1900,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli man city": {
+"vol": 1900,
+"cpc": 0.93,
+"kd": 4,
+"intent": "informational"
+},
+"napoli chelsea": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"manchester city vs napoli": {
+"vol": 1600,
+"cpc": 0.37,
+"kd": 6,
+"intent": "informational"
+},
+"man city vs ssc napoli": {
+"vol": 1600,
+"cpc": 0.37,
+"kd": 5,
+"intent": "informational"
+},
+"como-napoli": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"atalanta napoli": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli sassuolo": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"como napoli": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli fiorentina": {
+"vol": 1600,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"cremonese napoli": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare napoli": {
+"vol": 1600,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli vs city": {
+"vol": 1600,
+"cpc": 0.37,
+"kd": 6,
+"intent": "informational"
+},
+"bella napoli ristorante": {
+"vol": 1600,
+"cpc": 0.64,
+"kd": 0,
+"intent": "navigational"
+},
+"man city vs napoli": {
+"vol": 1600,
+"cpc": 0.37,
+"kd": 5,
+"intent": "informational"
+},
+"napoli vs man city": {
+"vol": 1600,
+"cpc": 0.37,
+"kd": 8,
+"intent": "informational"
+},
+"juventus vs napoli": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli-sassuolo": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli cremonese": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fior di napoli calea victoriei": {
+"vol": 1600,
+"cpc": 0.63,
+"kd": 0,
+"intent": "commercial"
+},
+"napoli vs roma": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli cagliari": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meteo napoli": {
+"vol": 1300,
+"cpc": 0.15,
+"kd": 22,
+"intent": "informational"
+},
+"genoa vs napoli": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pizzeria napoli centrale": {
+"vol": 1300,
+"cpc": 0.64,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli-cagliari": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto italia 5/90 napoli": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli lecce": {
+"vol": 1300,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"verona napoli": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs lazio": {
+"vol": 1300,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"fiorentina napoli": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto italia 5 90 napoli": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli-lecce": {
+"vol": 1300,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"napoli vs chelsea": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"chelsea vs napoli": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fc copenhaga napoli": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"italia napoli": {
+"vol": 1000,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs como": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli resita": {
+"vol": 1000,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"napoli italia": {
+"vol": 1000,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"bella napoli": {
+"vol": 1000,
+"cpc": 0.73,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli vs bologna": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"società sportiva calcio napoli": {
+"vol": 880,
+"cpc": null,
+"kd": 61,
+"intent": "informational"
+},
+"pizzerie napoli": {
+"vol": 880,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli vs juventus": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"udinese napoli": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli pizza": {
+"vol": 880,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"slice of napoli": {
+"vol": 880,
+"cpc": 2.71,
+"kd": 0,
+"intent": "navigational"
+},
+"poziții juventus vs ssc napoli": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"tutto napoli": {
+"vol": 880,
+"cpc": null,
+"kd": 22,
+"intent": "informational"
+},
+"napoli vs": {
+"vol": 880,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"napoli vs verona": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pizzeria napoli": {
+"vol": 880,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"udinese-napoli": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fiorentina vs napoli": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"benfica vs napoli": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"benfica vs ssc napoli": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste inter milan vs ssc napoli": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"parma vs napoli": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meciuri din ssc napoli": {
+"vol": 720,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"napoli football": {
+"vol": 590,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"napoli vs parma": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli clasament": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli harta": {
+"vol": 590,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti napoli": {
+"vol": 590,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"napoli centrale cluj": {
+"vol": 590,
+"cpc": 0.83,
+"kd": 0,
+"intent": "informational"
+},
+"poziții parma calcio 1913 vs ssc napoli": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"zbor bucuresti napoli": {
+"vol": 590,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"pizzeria antiqua napoli": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli italy beach": {
+"vol": 590,
+"cpc": 0.57,
+"kd": 0,
+"intent": "informational"
+},
+"como vs napoli": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"beaches in napoli": {
+"vol": 590,
+"cpc": 0.57,
+"kd": 0,
+"intent": "informational"
+},
+"sassuolo-napoli": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli italy": {
+"vol": 590,
+"cpc": 0.26,
+"kd": 69,
+"intent": "informational"
+},
+"napoli sc": {
+"vol": 590,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"pisa-napoli": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"francesco napoli": {
+"vol": 590,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"napoli beach": {
+"vol": 590,
+"cpc": 0.57,
+"kd": 0,
+"intent": "informational"
+},
+"fc napoli": {
+"vol": 590,
+"cpc": 1.47,
+"kd": 26,
+"intent": "informational"
+},
+"napoli fotbal": {
+"vol": 590,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"napoli ssc": {
+"vol": 590,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"lazio vs napoli": {
+"vol": 590,
+"cpc": 0.07,
+"kd": 0,
+"intent": "informational"
+},
+"sassuolo napoli": {
+"vol": 590,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"pizza napoli brasov": {
+"vol": 590,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"fotbal inter napoli": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"galleria umberto i napoli": {
+"vol": 480,
+"cpc": 0.02,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli italy map": {
+"vol": 480,
+"cpc": 0.23,
+"kd": 6,
+"intent": "informational"
+},
+"napoli italy maps": {
+"vol": 480,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"napoli maradona": {
+"vol": 480,
+"cpc": 0.41,
+"kd": 13,
+"intent": "informational"
+},
+"zboruri către napoli": {
+"vol": 480,
+"cpc": 0.2,
+"kd": 0,
+"intent": "commercial"
+},
+"napoli-udinese": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vremea": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"via napoli": {
+"vol": 480,
+"cpc": 1.64,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli udinese": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cutremur napoli": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli diego maradona": {
+"vol": 480,
+"cpc": 0.41,
+"kd": 15,
+"intent": "informational"
+},
+"venezia-napoli": {
+"vol": 480,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bucuresti napoli": {
+"vol": 480,
+"cpc": 0.36,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli vreme": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"maradona napoli": {
+"vol": 480,
+"cpc": 0.41,
+"kd": 13,
+"intent": "informational"
+},
+"salam napoli": {
+"vol": 480,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"diego maradona napoli": {
+"vol": 480,
+"cpc": 0.41,
+"kd": 8,
+"intent": "informational"
+},
+"atalanta vs napoli": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli maps": {
+"vol": 480,
+"cpc": 0.23,
+"kd": 6,
+"intent": "informational"
+},
+"napoli vs torino": {
+"vol": 480,
+"cpc": 1.09,
+"kd": 2,
+"intent": "informational"
+},
+"galleria umberto napoli": {
+"vol": 480,
+"cpc": 0.02,
+"kd": 0,
+"intent": "navigational"
+},
+"vecchia napoli": {
+"vol": 480,
+"cpc": 0.18,
+"kd": 10,
+"intent": "navigational"
+},
+"napoli vs fiorentina": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaja napoli": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"napoli plaja": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"via napoli buzau": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"ssc napoli matches": {
+"vol": 390,
+"cpc": 1.26,
+"kd": 18,
+"intent": "informational"
+},
+"cagliari vs napoli": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"udinese vs napoli": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli matches": {
+"vol": 390,
+"cpc": 1.26,
+"kd": 18,
+"intent": "informational"
+},
+"napoli rent a car": {
+"vol": 390,
+"cpc": 1.57,
+"kd": 0,
+"intent": "transactional"
+},
+"golfo di napoli": {
+"vol": 390,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs sassuolo": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs cremonese": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli match": {
+"vol": 390,
+"cpc": 1.26,
+"kd": 18,
+"intent": "informational"
+},
+"pizzeria vecchia napoli cuptor cu lemne": {
+"vol": 390,
+"cpc": 0.22,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli capri ferry": {
+"vol": 390,
+"cpc": 0.23,
+"kd": 0,
+"intent": "commercial"
+},
+"napoli vs frosinone": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ferry napoli to capri": {
+"vol": 390,
+"cpc": 0.23,
+"kd": 17,
+"intent": "commercial"
+},
+"bilete avion napoli": {
+"vol": 390,
+"cpc": 0.21,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli to capri ferry": {
+"vol": 390,
+"cpc": 0.23,
+"kd": 13,
+"intent": "commercial"
+},
+"verona vs napoli": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ferry napoli capri": {
+"vol": 390,
+"cpc": 0.23,
+"kd": 10,
+"intent": "navigational"
+},
+"roma napoli": {
+"vol": 390,
+"cpc": 0.23,
+"kd": 11,
+"intent": "informational"
+},
+"from napoli to capri by ferry": {
+"vol": 390,
+"cpc": 0.23,
+"kd": 9,
+"intent": "informational"
+},
+"rent a car napoli": {
+"vol": 390,
+"cpc": 1.57,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli car rental": {
+"vol": 390,
+"cpc": 1.57,
+"kd": 0,
+"intent": "transactional"
+},
+"bucuresti napoli avion": {
+"vol": 390,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs cagliari": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cremonese vs napoli": {
+"vol": 390,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"napoli vulcan": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli sotterranea": {
+"vol": 320,
+"cpc": 0.68,
+"kd": 4,
+"intent": "navigational"
+},
+"ac milan napoli": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"monza vs napoli": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"calcio napoli 24": {
+"vol": 320,
+"cpc": null,
+"kd": 60,
+"intent": "informational"
+},
+"napoli vs lecce": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste ssc napoli vs ac milan": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pizza bella napoli": {
+"vol": 320,
+"cpc": 0.6,
+"kd": 0,
+"intent": "navigational"
+},
+"venezia vs napoli": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli hunedoara": {
+"vol": 320,
+"cpc": 1.1,
+"kd": 0,
+"intent": "informational"
+},
+"jucători ssc napoli": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sansevero napoli": {
+"vol": 320,
+"cpc": 1.66,
+"kd": 13,
+"intent": "navigational"
+},
+"avion bucuresti napoli": {
+"vol": 320,
+"cpc": 0.22,
+"kd": 0,
+"intent": "transactional"
+},
+"tucs napoli": {
+"vol": 320,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"loto italia napoli": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli obiective turistice": {
+"vol": 260,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"pizza di napoli iasi": {
+"vol": 260,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"pizzeria & trattoria napoli": {
+"vol": 260,
+"cpc": 1.03,
+"kd": 0,
+"intent": "commercial"
+},
+"sos napoli": {
+"vol": 260,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"napoli 5/90": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"distanta napoli amalfi": {
+"vol": 260,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice napoli": {
+"vol": 260,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"distanta roma napoli": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"napoli pompei": {
+"vol": 260,
+"cpc": 0.54,
+"kd": 5,
+"intent": "informational"
+},
+"zbor napoli": {
+"vol": 260,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"museo archeologico nazionale di napoli": {
+"vol": 260,
+"cpc": null,
+"kd": 23,
+"intent": "informational"
+},
+"napoli 5 90": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"transfermarkt napoli": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car napoli airport": {
+"vol": 260,
+"cpc": 2.98,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli museo archeologico nazionale": {
+"vol": 260,
+"cpc": null,
+"kd": 23,
+"intent": "informational"
+},
+"italia napoli 5 90": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cronologie inter milan vs ssc napoli": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"italia napoli 5/90": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli transfermarkt": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zbor timisoara napoli": {
+"vol": 260,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"milan napoli": {
+"vol": 260,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"napoli booking": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli amalfi": {
+"vol": 260,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"napoli capri": {
+"vol": 260,
+"cpc": 0.23,
+"kd": 13,
+"intent": "informational"
+},
+"zboruri napoli": {
+"vol": 260,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"napoli calcio": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri timisoara napoli": {
+"vol": 260,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"porto di napoli": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"booking napoli": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"dani mocanu napoli": {
+"vol": 210,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"port napoli": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste ssc napoli vs bologna fc": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"alibus napoli": {
+"vol": 210,
+"cpc": 0.35,
+"kd": 6,
+"intent": "navigational"
+},
+"hamsik napoli": {
+"vol": 210,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"pizzeria napoli hunedoara": {
+"vol": 210,
+"cpc": 0.76,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli sorrento": {
+"vol": 210,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs udinese": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pizza napoli dragasani": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli pizzeria da michele": {
+"vol": 210,
+"cpc": null,
+"kd": 16,
+"intent": "navigational"
+},
+"city break napoli": {
+"vol": 210,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"liste man city vs ssc napoli": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ce sa nu faci in napoli": {
+"vol": 210,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"napoli to amalfi": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"napoli city break": {
+"vol": 210,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"zbor cluj napoli": {
+"vol": 210,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"napoli ac milan": {
+"vol": 210,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"bella napoli botosani": {
+"vol": 210,
+"cpc": 0.28,
+"kd": 0,
+"intent": "transactional"
+},
+"zbor brasov napoli": {
+"vol": 210,
+"cpc": 0.26,
+"kd": 0,
+"intent": "transactional"
+},
+"pizzeria da michele napoli": {
+"vol": 210,
+"cpc": null,
+"kd": 10,
+"intent": "navigational"
+},
+"napoli subway": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"golfo di napoli restaurant & pizzerie iasi": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"metro napoli": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"meciuri napoli": {
+"vol": 210,
+"cpc": 0.18,
+"kd": 1,
+"intent": "informational"
+},
+"sassuolo vs napoli": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto napoli": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pizzeria michele napoli": {
+"vol": 210,
+"cpc": null,
+"kd": 10,
+"intent": "navigational"
+},
+"napoli psv": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma to napoli train": {
+"vol": 170,
+"cpc": 0.41,
+"kd": 28,
+"intent": "informational"
+},
+"napoli cazare": {
+"vol": 170,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"cartierul spaniol napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"ssc napoli vs inter milan": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"tickets napoli": {
+"vol": 170,
+"cpc": 1.51,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli meci": {
+"vol": 170,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"inter napoli 2026": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inter-napoli 2026": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma napoli distanta": {
+"vol": 170,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"tricou napoli": {
+"vol": 170,
+"cpc": 0.05,
+"kd": 0,
+"intent": "transactional"
+},
+"dries mertens napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"ticket napoli": {
+"vol": 170,
+"cpc": 1.51,
+"kd": 0,
+"intent": "transactional"
+},
+"inter milan napoli": {
+"vol": 170,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"roma vs napoli": {
+"vol": 170,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"nicolò napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli ssc tickets": {
+"vol": 170,
+"cpc": 1.51,
+"kd": 0,
+"intent": "transactional"
+},
+"royal palace napoli": {
+"vol": 170,
+"cpc": 1.13,
+"kd": 8,
+"intent": "navigational"
+},
+"pizzeria vecchia napoli": {
+"vol": 170,
+"cpc": 0.25,
+"kd": 7,
+"intent": "navigational"
+},
+"antiqua napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli city": {
+"vol": 170,
+"cpc": null,
+"kd": 40,
+"intent": "informational"
+},
+"hotel napoli": {
+"vol": 170,
+"cpc": 0.71,
+"kd": 0,
+"intent": "navigational"
+},
+"psv napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"francesco napoli balla balla": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli tickets football": {
+"vol": 170,
+"cpc": 1.51,
+"kd": 0,
+"intent": "transactional"
+},
+"inter milan vs ssc napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"tren roma napoli": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 7,
+"intent": "navigational"
+},
+"plaje napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"piața plebiscitului din napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"la bella napoli mcv focsani": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli players": {
+"vol": 170,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+"hotels napoli": {
+"vol": 170,
+"cpc": 0.71,
+"kd": 2,
+"intent": "commercial"
+},
+"duomo di napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"tricouri napoli": {
+"vol": 170,
+"cpc": 0.05,
+"kd": 0,
+"intent": "informational"
+},
+"napoli fc players": {
+"vol": 170,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"street food napoli resita": {
+"vol": 170,
+"cpc": 0.5,
+"kd": 0,
+"intent": "commercial"
+},
+"zboruri bucuresti napoli": {
+"vol": 170,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"ssc napoli tickets": {
+"vol": 170,
+"cpc": 1.51,
+"kd": 9,
+"intent": "transactional"
+},
+"vremea napoli 30 zile": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli tickets": {
+"vol": 170,
+"cpc": 1.51,
+"kd": 0,
+"intent": "transactional"
+},
+"pizza napoli caracal": {
+"vol": 170,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli dragasani": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"accuweather napoli": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pizza craiova di napoli": {
+"vol": 140,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli stazione centrale": {
+"vol": 140,
+"cpc": null,
+"kd": 7,
+"intent": "navigational"
+},
+"bilete de avion bucuresti napoli": {
+"vol": 140,
+"cpc": 0.48,
+"kd": 0,
+"intent": "transactional"
+},
+"pizza napoli centrale": {
+"vol": 140,
+"cpc": 0.55,
+"kd": 0,
+"intent": "navigational"
+},
+"timisoara napoli": {
+"vol": 140,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"napoli positano": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion napoli bucuresti": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "transactional"
+},
+"liste ssc napoli vs juventus": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bilet avion napoli bucuresti": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli centrale stazione": {
+"vol": 140,
+"cpc": null,
+"kd": 8,
+"intent": "navigational"
+},
+"timisoara napoli avion": {
+"vol": 140,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"psv vs napoli": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"de vizitat in napoli": {
+"vol": 140,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"distanta napoli roma": {
+"vol": 140,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"zbor craiova napoli": {
+"vol": 140,
+"cpc": 0.18,
+"kd": 0,
+"intent": "transactional"
+},
+"sorrento napoli train": {
+"vol": 140,
+"cpc": 0.2,
+"kd": 2,
+"intent": "informational"
+},
+"fior di napoli galati": {
+"vol": 140,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"areanapoli calcio napoli 24": {
+"vol": 140,
+"cpc": null,
+"kd": 24,
+"intent": "informational"
+},
+"train napoli sorrento": {
+"vol": 140,
+"cpc": 0.2,
+"kd": 2,
+"intent": "informational"
+},
+"napoli cristo velato": {
+"vol": 140,
+"cpc": 0.91,
+"kd": 8,
+"intent": "informational"
+},
+"cazare napoli booking": {
+"vol": 140,
+"cpc": 0.5,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli de vizitat": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"napoli amalfi distanta": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"zbor napoli bucuresti": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "transactional"
+},
+"cristo velato napoli": {
+"vol": 140,
+"cpc": 0.91,
+"kd": 8,
+"intent": "informational"
+},
+"palazzo reale napoli": {
+"vol": 140,
+"cpc": 1.07,
+"kd": 14,
+"intent": "navigational"
+},
+"stadion napoli": {
+"vol": 140,
+"cpc": 0.12,
+"kd": 5,
+"intent": "informational"
+},
+"napoli coasta amalfi": {
+"vol": 140,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"ssc napoli shop": {
+"vol": 140,
+"cpc": 0.38,
+"kd": 5,
+"intent": "transactional"
+},
+"smart hotel napoli": {
+"vol": 140,
+"cpc": 0.49,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli amalfi distanza": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"di napoli iasi": {
+"vol": 140,
+"cpc": 0.21,
+"kd": 0,
+"intent": "commercial"
+},
+"palazzo reale di napoli": {
+"vol": 140,
+"cpc": 1.07,
+"kd": 15,
+"intent": "navigational"
+},
+"bucuresti napoli zbor": {
+"vol": 140,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"what to visit in napoli": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"stazione centrale napoli": {
+"vol": 140,
+"cpc": null,
+"kd": 12,
+"intent": "navigational"
+},
+"napoli to capri": {
+"vol": 140,
+"cpc": 0.34,
+"kd": 7,
+"intent": "informational"
+},
+"napoli shop": {
+"vol": 140,
+"cpc": 0.38,
+"kd": 13,
+"intent": "navigational"
+},
+"napoli store": {
+"vol": 140,
+"cpc": 0.38,
+"kd": 13,
+"intent": "navigational"
+},
+"harta napoli": {
+"vol": 110,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"cluj napoli": {
+"vol": 110,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"treno sorrento napoli": {
+"vol": 110,
+"cpc": 0.11,
+"kd": 9,
+"intent": "navigational"
+},
+"san carlo napoli": {
+"vol": 110,
+"cpc": 3.47,
+"kd": 4,
+"intent": "informational"
+},
+"bilete avion brasov napoli": {
+"vol": 110,
+"cpc": 0.23,
+"kd": 1,
+"intent": "transactional"
+},
+"tren napoli roma": {
+"vol": 110,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli as roma": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"distanta napoli sorrento": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli kits": {
+"vol": 110,
+"cpc": 0.04,
+"kd": 5,
+"intent": "transactional"
+},
+"bilete avion craiova napoli": {
+"vol": 110,
+"cpc": 0.18,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli street food": {
+"vol": 110,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"teatro san carlo napoli": {
+"vol": 110,
+"cpc": 3.47,
+"kd": 22,
+"intent": "navigational"
+},
+"provincia napoli": {
+"vol": 110,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+"airbnb napoli": {
+"vol": 110,
+"cpc": 0.53,
+"kd": 3,
+"intent": "navigational"
+},
+"aeroporto napoli": {
+"vol": 110,
+"cpc": 0.64,
+"kd": 47,
+"intent": "navigational"
+},
+"street food napoli": {
+"vol": 110,
+"cpc": 0.21,
+"kd": 0,
+"intent": "commercial"
+},
+"antrenor napoli": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli roma distanta": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"wiki napoli": {
+"vol": 110,
+"cpc": null,
+"kd": 20,
+"intent": "informational"
+},
+"napoli ischia": {
+"vol": 110,
+"cpc": 0.05,
+"kd": 0,
+"intent": "informational"
+},
+"pizza napoli meniu": {
+"vol": 110,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"treno da napoli a roma": {
+"vol": 110,
+"cpc": 0.46,
+"kd": 0,
+"intent": "transactional"
+},
+"vremea napoli 10 zile": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"kevin de bruyne napoli": {
+"vol": 110,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"meniu napoli centrale": {
+"vol": 110,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli oras": {
+"vol": 110,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"meniu pizzeria napoli": {
+"vol": 110,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"da michele napoli": {
+"vol": 110,
+"cpc": null,
+"kd": 10,
+"intent": "transactional"
+},
+"iasi napoli avion": {
+"vol": 110,
+"cpc": 0.13,
+"kd": 0,
+"intent": "transactional"
+},
+"inchiriere masina napoli": {
+"vol": 110,
+"cpc": 0.69,
+"kd": 0,
+"intent": "commercial"
+},
+"napoli vs real madrid": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"brasov napoli": {
+"vol": 110,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"kit napoli": {
+"vol": 110,
+"cpc": 0.04,
+"kd": 25,
+"intent": "transactional"
+},
+"metro napoli map": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"napoli fc wiki": {
+"vol": 110,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"cazare napoli italia": {
+"vol": 110,
+"cpc": 0.41,
+"kd": 0,
+"intent": "commercial"
+},
+"ce poti vizita in napoli": {
+"vol": 110,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+"napoli roma tren": {
+"vol": 110,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"napoli kit": {
+"vol": 110,
+"cpc": 0.04,
+"kd": 9,
+"intent": "transactional"
+},
+"ssc napoli wikipedia": {
+"vol": 110,
+"cpc": null,
+"kd": 16,
+"intent": "navigational"
+},
+"napoli fc kit": {
+"vol": 110,
+"cpc": 0.04,
+"kd": 5,
+"intent": "transactional"
+},
+"inter napoli scor": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli subway map": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"real madrid vs napoli": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli stadium": {
+"vol": 110,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"napoli wiki": {
+"vol": 110,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"provincia di napoli": {
+"vol": 110,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"cazare napoli centru": {
+"vol": 110,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"taxi napoli": {
+"vol": 110,
+"cpc": 0.36,
+"kd": null,
+"intent": "navigational"
+},
+"brasov napoli avion": {
+"vol": 110,
+"cpc": 0.16,
+"kd": 0,
+"intent": "transactional"
+},
+"napoli metro map": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"distanta bari napoli": {
+"vol": 110,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"real vs napoli": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ssc napoli wiki": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"temperatura napoli": {
+"vol": 110,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"piazza garibaldi napoli": {
+"vol": 90,
+"cpc": 0.65,
+"kd": 0,
+"intent": "navigational"
+},
+"ultime notizie su napoli calcio": {
+"vol": 90,
+"cpc": null,
+"kd": 59,
+"intent": "informational"
+},
+"bilete avion timisoara napoli": {
+"vol": 90,
+"cpc": 0.17,
+"kd": null,
+"intent": "transactional"
+},
+"napoli bucuresti": {
+"vol": 90,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"santa chiara napoli": {
+"vol": 90,
+"cpc": null,
+"kd": 11,
+"intent": "navigational"
+},
+"calcio napoli mercato": {
+"vol": 90,
+"cpc": null,
+"kd": 49,
+"intent": "informational"
+},
+"ferry napoli-positano": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"calcio mercato napoli": {
+"vol": 90,
+"cpc": null,
+"kd": 49,
+"intent": "informational"
+},
+"steaua napoli": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vecchia napoli pizza": {
+"vol": 90,
+"cpc": 0.09,
+"kd": 12,
+"intent": "navigational"
+},
+"pizzeria napoli vulcan": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+}
+}

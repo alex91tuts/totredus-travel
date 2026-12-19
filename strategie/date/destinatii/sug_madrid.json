@@ -1,0 +1,2402 @@
+{
+"real madrid": {
+"vol": 450000,
+"cpc": 0.33,
+"kd": 59,
+"intent": "informational"
+},
+"real madrid cf": {
+"vol": 165000,
+"cpc": 0.62,
+"kd": 66,
+"intent": "informational"
+},
+"real madrid c f": {
+"vol": 165000,
+"cpc": 0.62,
+"kd": 66,
+"intent": "informational"
+},
+"barcelona real madrid": {
+"vol": 74000,
+"cpc": 0.51,
+"kd": 11,
+"intent": "informational"
+},
+"barca real madrid": {
+"vol": 74000,
+"cpc": 0.51,
+"kd": 7,
+"intent": "informational"
+},
+"barça real madrid": {
+"vol": 74000,
+"cpc": 0.51,
+"kd": 11,
+"intent": "informational"
+},
+"barca vs real madrid": {
+"vol": 60500,
+"cpc": 0.52,
+"kd": 22,
+"intent": "informational"
+},
+"barça vs real madrid": {
+"vol": 60500,
+"cpc": 0.52,
+"kd": 13,
+"intent": "informational"
+},
+"barcelone vs real madrid": {
+"vol": 60500,
+"cpc": 0.52,
+"kd": 12,
+"intent": "informational"
+},
+"barcelona versus real madrid": {
+"vol": 60500,
+"cpc": 0.52,
+"kd": 22,
+"intent": "informational"
+},
+"barca versus real madrid": {
+"vol": 60500,
+"cpc": 0.52,
+"kd": 14,
+"intent": "informational"
+},
+"barcelona vs real madrid": {
+"vol": 60500,
+"cpc": 0.52,
+"kd": 22,
+"intent": "informational"
+},
+"bayern vs real madrid": {
+"vol": 49500,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"real madrid vs bayern munich": {
+"vol": 49500,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"real madrid vs bayern": {
+"vol": 49500,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"r madrid vs bayern": {
+"vol": 49500,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"bayern munich vs real madrid": {
+"vol": 49500,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"barcelona atletico madrid": {
+"vol": 40500,
+"cpc": 0.69,
+"kd": 4,
+"intent": "informational"
+},
+"barcelona atlético madrid": {
+"vol": 40500,
+"cpc": 0.69,
+"kd": 3,
+"intent": "informational"
+},
+"atlético madrid barcelona": {
+"vol": 40500,
+"cpc": 1.02,
+"kd": 1,
+"intent": "informational"
+},
+"barca atletico madrid": {
+"vol": 40500,
+"cpc": 0.69,
+"kd": 4,
+"intent": "informational"
+},
+"real madrid bayern": {
+"vol": 33100,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"atlético madrid": {
+"vol": 33100,
+"cpc": 0.59,
+"kd": 40,
+"intent": "informational"
+},
+"bayern real madrid": {
+"vol": 33100,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"benfica vs real madrid": {
+"vol": 27100,
+"cpc": 0.26,
+"kd": 2,
+"intent": "informational"
+},
+"alaves real madrid": {
+"vol": 27100,
+"cpc": 0.99,
+"kd": 0,
+"intent": "informational"
+},
+"barcelona vs atlético madrid": {
+"vol": 27100,
+"cpc": 0.57,
+"kd": 1,
+"intent": "informational"
+},
+"real madrid vs man city": {
+"vol": 27100,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"barcelona vs atl madrid": {
+"vol": 27100,
+"cpc": 0.57,
+"kd": 1,
+"intent": "informational"
+},
+"alavés real madrid": {
+"vol": 27100,
+"cpc": 0.99,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid vs barcelona": {
+"vol": 27100,
+"cpc": 0.68,
+"kd": 8,
+"intent": "informational"
+},
+"real madrid alaves": {
+"vol": 27100,
+"cpc": 0.99,
+"kd": 3,
+"intent": "informational"
+},
+"barca vs atletico madrid": {
+"vol": 27100,
+"cpc": 0.57,
+"kd": 1,
+"intent": "informational"
+},
+"barça vs atletico madrid": {
+"vol": 27100,
+"cpc": 0.57,
+"kd": 1,
+"intent": "informational"
+},
+"real madrid v man city": {
+"vol": 27100,
+"cpc": null,
+"kd": 19,
+"intent": "informational"
+},
+"real madrid alavés": {
+"vol": 27100,
+"cpc": 0.99,
+"kd": 0,
+"intent": "informational"
+},
+"r madrid vs man city": {
+"vol": 27100,
+"cpc": null,
+"kd": 23,
+"intent": "informational"
+},
+"real madrid vs benfica": {
+"vol": 27100,
+"cpc": 0.26,
+"kd": 4,
+"intent": "informational"
+},
+"atlético madrid vs barcelona": {
+"vol": 27100,
+"cpc": 0.68,
+"kd": 8,
+"intent": "informational"
+},
+"real madrid vs atlético madrid": {
+"vol": 22200,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"madrid spania": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 13,
+"intent": "informational"
+},
+"madrid area": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 18,
+"intent": "informational"
+},
+"real madrid vs atletico madrid": {
+"vol": 22200,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"real vs atletico madrid": {
+"vol": 22200,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"poziții real madrid": {
+"vol": 22200,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"benfica real madrid": {
+"vol": 22200,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"city of madrid": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 13,
+"intent": "informational"
+},
+"spain city madrid": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 18,
+"intent": "informational"
+},
+"madrid": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 13,
+"intent": "informational"
+},
+"madrid spain": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 44,
+"intent": "informational"
+},
+"atletico madrid vs real madrid": {
+"vol": 22200,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"madrid espana": {
+"vol": 22200,
+"cpc": 0.53,
+"kd": 13,
+"intent": "informational"
+},
+"real madrid vs atl madrid": {
+"vol": 22200,
+"cpc": 0.28,
+"kd": 1,
+"intent": "informational"
+},
+"atlético madrid vs real madrid": {
+"vol": 22200,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"atlético madrid real madrid": {
+"vol": 18100,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"real madrid vs barça": {
+"vol": 18100,
+"cpc": 0.3,
+"kd": 15,
+"intent": "informational"
+},
+"real madrid vs barcelona": {
+"vol": 18100,
+"cpc": 0.3,
+"kd": 10,
+"intent": "informational"
+},
+"r madrid vs": {
+"vol": 18100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meciuri din real madrid": {
+"vol": 18100,
+"cpc": 0.11,
+"kd": 10,
+"intent": "informational"
+},
+"real madrid vs": {
+"vol": 18100,
+"cpc": null,
+"kd": 24,
+"intent": "informational"
+},
+"real madrid barcelona": {
+"vol": 18100,
+"cpc": 0.63,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid v s barcelona": {
+"vol": 18100,
+"cpc": 0.3,
+"kd": 13,
+"intent": "informational"
+},
+"real madrid versus": {
+"vol": 18100,
+"cpc": null,
+"kd": 20,
+"intent": "informational"
+},
+"real madrid man city": {
+"vol": 18100,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"real madrid barça": {
+"vol": 18100,
+"cpc": 0.63,
+"kd": 11,
+"intent": "informational"
+},
+"real madrid rayo": {
+"vol": 18100,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"real madrid vs real": {
+"vol": 18100,
+"cpc": null,
+"kd": 19,
+"intent": "informational"
+},
+"real madrid v s": {
+"vol": 18100,
+"cpc": null,
+"kd": 25,
+"intent": "informational"
+},
+"real madrid versus barcelona": {
+"vol": 18100,
+"cpc": 0.3,
+"kd": 16,
+"intent": "informational"
+},
+"real madrid real sociedad": {
+"vol": 14800,
+"cpc": 0.6,
+"kd": 1,
+"intent": "informational"
+},
+"real madrid celta vigo": {
+"vol": 14800,
+"cpc": 0.82,
+"kd": 0,
+"intent": "informational"
+},
+"valencia real madrid": {
+"vol": 14800,
+"cpc": 0.71,
+"kd": 0,
+"intent": "informational"
+},
+"liste fc barcelona vs real madrid": {
+"vol": 14800,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"m city real madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"atl madrid": {
+"vol": 12100,
+"cpc": 0.8,
+"kd": 36,
+"intent": "informational"
+},
+"atletico madrid": {
+"vol": 12100,
+"cpc": 0.8,
+"kd": 40,
+"intent": "informational"
+},
+"real betis real madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"man city vs real madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"real madrid benfica": {
+"vol": 12100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"man city real madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"man city v real madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"manchester city vs real madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"real madrid sevilla": {
+"vol": 12100,
+"cpc": 0.86,
+"kd": 0,
+"intent": "informational"
+},
+"manchester city real madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"real madrid vs city": {
+"vol": 12100,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+"real madrid inter": {
+"vol": 12100,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"man city vs madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"city vs real madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"inter real madrid": {
+"vol": 12100,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"madrid vs city": {
+"vol": 12100,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+"real madrid vs real sociedad": {
+"vol": 9900,
+"cpc": 0.63,
+"kd": 3,
+"intent": "informational"
+},
+"espanyol real madrid": {
+"vol": 9900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs celta vigo": {
+"vol": 9900,
+"cpc": 1.11,
+"kd": 0,
+"intent": "informational"
+},
+"clasament real madrid": {
+"vol": 9900,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"monaco real madrid": {
+"vol": 9900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid monaco": {
+"vol": 9900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid atlético madrid": {
+"vol": 9900,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"atlético madrid real sociedad": {
+"vol": 9900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"albacete real madrid": {
+"vol": 9900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid game": {
+"vol": 9900,
+"cpc": 0.33,
+"kd": 35,
+"intent": "informational"
+},
+"real madrid getafe": {
+"vol": 9900,
+"cpc": 1.65,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid games": {
+"vol": 9900,
+"cpc": 0.33,
+"kd": 11,
+"intent": "informational"
+},
+"real madrid girona": {
+"vol": 9900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid clasament": {
+"vol": 9900,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"osasuna real madrid": {
+"vol": 9900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid real sociedad": {
+"vol": 9900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"jucatori real madrid": {
+"vol": 8100,
+"cpc": 0.17,
+"kd": 5,
+"intent": "informational"
+},
+"real madrid vs roma": {
+"vol": 8100,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"madrid open tennis": {
+"vol": 8100,
+"cpc": 0.74,
+"kd": 27,
+"intent": "informational"
+},
+"villarreal real madrid": {
+"vol": 8100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs as roma": {
+"vol": 8100,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"real madrid as roma": {
+"vol": 8100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atlético madrid arsenal": {
+"vol": 8100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"mallorca real madrid": {
+"vol": 8100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid psv": {
+"vol": 8100,
+"cpc": 0.97,
+"kd": 1,
+"intent": "informational"
+},
+"jucători real madrid": {
+"vol": 8100,
+"cpc": 0.17,
+"kd": 7,
+"intent": "informational"
+},
+"espanyol vs real madrid": {
+"vol": 8100,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"real madrid vs alaves": {
+"vol": 8100,
+"cpc": 0.79,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid mallorca": {
+"vol": 8100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"madrid masters": {
+"vol": 8100,
+"cpc": 0.74,
+"kd": 43,
+"intent": "informational"
+},
+"real madrid vs alavés": {
+"vol": 8100,
+"cpc": 0.79,
+"kd": 7,
+"intent": "informational"
+},
+"madrid tennis": {
+"vol": 8100,
+"cpc": 0.74,
+"kd": 43,
+"intent": "informational"
+},
+"madrid open": {
+"vol": 8100,
+"cpc": 0.74,
+"kd": 43,
+"intent": "informational"
+},
+"real madrid vs inter": {
+"vol": 8100,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"poziții fc barcelona vs real madrid": {
+"vol": 8100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs inter milan": {
+"vol": 8100,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"roma vs real madrid": {
+"vol": 8100,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"real madrid vs sevilla": {
+"vol": 8100,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"aek vs real madrid": {
+"vol": 8100,
+"cpc": 0.86,
+"kd": null,
+"intent": "informational"
+},
+"atl madrid arsenal": {
+"vol": 8100,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"real madrid elche": {
+"vol": 8100,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"roma real madrid": {
+"vol": 8100,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"bilbao real madrid": {
+"vol": 8100,
+"cpc": 0.65,
+"kd": 0,
+"intent": "informational"
+},
+"madrid tennis open": {
+"vol": 8100,
+"cpc": 0.74,
+"kd": 18,
+"intent": "informational"
+},
+"inter vs real madrid": {
+"vol": 8100,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"real madrid real betis": {
+"vol": 8100,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"real madrid levante": {
+"vol": 8100,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid arsenal": {
+"vol": 8100,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inter milan vs real madrid": {
+"vol": 8100,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"real madrid vs monaco": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"albacete vs real madrid": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fc barcelona vs real madrid": {
+"vol": 6600,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"vremea madrid": {
+"vol": 6600,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid oviedo": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid villarreal": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"talavera cf real madrid": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs psv": {
+"vol": 6600,
+"cpc": 1.02,
+"kd": null,
+"intent": "informational"
+},
+"statistici fc barcelona vs real madrid": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid bilbao": {
+"vol": 6600,
+"cpc": 0.79,
+"kd": 0,
+"intent": "informational"
+},
+"vreme madrid": {
+"vol": 6600,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"valencia vs real madrid": {
+"vol": 6600,
+"cpc": 0.98,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid standings": {
+"vol": 6600,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"vremea in madrid": {
+"vol": 6600,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"liste atlético madrid vs fc barcelona": {
+"vol": 6600,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"celta vigo real madrid": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid meci": {
+"vol": 6600,
+"cpc": 0.44,
+"kd": 11,
+"intent": "informational"
+},
+"monaco vs real madrid": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"modric real madrid": {
+"vol": 6600,
+"cpc": null,
+"kd": 20,
+"intent": "informational"
+},
+"real madrid vs rayo": {
+"vol": 5400,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"real madrid meciuri": {
+"vol": 5400,
+"cpc": 0.29,
+"kd": 3,
+"intent": "informational"
+},
+"madrid cf": {
+"vol": 5400,
+"cpc": 0.85,
+"kd": 51,
+"intent": "informational"
+},
+"elche real madrid": {
+"vol": 5400,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"sevilla real madrid": {
+"vol": 5400,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs real betis": {
+"vol": 5400,
+"cpc": 0.22,
+"kd": 14,
+"intent": "informational"
+},
+"meciuri real madrid": {
+"vol": 5400,
+"cpc": 0.29,
+"kd": 3,
+"intent": "informational"
+},
+"atlético madrid tottenham": {
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid fc": {
+"vol": 5400,
+"cpc": 0.85,
+"kd": 57,
+"intent": "informational"
+},
+"arsenal vs atletico madrid": {
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs rayo vallecano": {
+"vol": 5400,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid manchester city": {
+"vol": 5400,
+"cpc": 0.54,
+"kd": 3,
+"intent": "informational"
+},
+"real betis vs real madrid": {
+"vol": 5400,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+"fc real madrid": {
+"vol": 5400,
+"cpc": 0.85,
+"kd": 54,
+"intent": "informational"
+},
+"elche atlético madrid": {
+"vol": 5400,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid football club": {
+"vol": 5400,
+"cpc": 0.85,
+"kd": 51,
+"intent": "informational"
+},
+"real madrid versus rayo vallecano": {
+"vol": 5400,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid vs arsenal": {
+"vol": 5400,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"real madrid vs villarreal": {
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"madrid fc": {
+"vol": 5400,
+"cpc": 0.85,
+"kd": 51,
+"intent": "informational"
+},
+"atlético madrid vs tottenham": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid fixtures": {
+"vol": 4400,
+"cpc": 0.36,
+"kd": 6,
+"intent": "informational"
+},
+"osasuna vs real madrid": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"matches of real madrid": {
+"vol": 4400,
+"cpc": 0.36,
+"kd": 19,
+"intent": "informational"
+},
+"real madrid match": {
+"vol": 4400,
+"cpc": 0.36,
+"kd": 19,
+"intent": "informational"
+},
+"schalke real madrid": {
+"vol": 4400,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"real madrid fiorentina": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid matches": {
+"vol": 4400,
+"cpc": 0.36,
+"kd": 13,
+"intent": "informational"
+},
+"tottenham vs atlético madrid": {
+"vol": 4400,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"real madrid vs fiorentina": {
+"vol": 4400,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"liste fc barcelona vs atlético madrid": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste real madrid vs man city": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"poziții atlético madrid vs fc barcelona": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs levante": {
+"vol": 4400,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"fc barcelona vs real madrid lineups": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs getafe": {
+"vol": 4400,
+"cpc": 0.64,
+"kd": 0,
+"intent": "informational"
+},
+"mallorca vs real madrid": {
+"vol": 4400,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"tricou real madrid": {
+"vol": 4400,
+"cpc": 0.25,
+"kd": 0,
+"intent": "transactional"
+},
+"tricouri real madrid": {
+"vol": 4400,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid tricou": {
+"vol": 4400,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"celta vigo vs real madrid": {
+"vol": 4400,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"atlético de madrid": {
+"vol": 4400,
+"cpc": 0.5,
+"kd": 43,
+"intent": "informational"
+},
+"real madrid fixture": {
+"vol": 4400,
+"cpc": 0.36,
+"kd": 19,
+"intent": "informational"
+},
+"fiorentina vs real madrid": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meciuri fc barcelona vs real madrid": {
+"vol": 4400,
+"cpc": 0.5,
+"kd": 2,
+"intent": "informational"
+},
+"players real madrid": {
+"vol": 3600,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"alaves vs real madrid": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"alavés vs real madrid": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid barcelona": {
+"vol": 3600,
+"cpc": 0.62,
+"kd": 3,
+"intent": "informational"
+},
+"kroos madrid": {
+"vol": 3600,
+"cpc": null,
+"kd": 23,
+"intent": "informational"
+},
+"real madrid vs elche": {
+"vol": 3600,
+"cpc": 0.38,
+"kd": 3,
+"intent": "informational"
+},
+"real madrid players": {
+"vol": 3600,
+"cpc": null,
+"kd": 31,
+"intent": "informational"
+},
+"real madrid play": {
+"vol": 3600,
+"cpc": null,
+"kd": 23,
+"intent": "informational"
+},
+"schalke vs real madrid": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"villarreal vs real madrid": {
+"vol": 3600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"real madrid vs girona": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"elche vs real madrid": {
+"vol": 3600,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"real sociedad vs atletico madrid": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid bayern münchen": {
+"vol": 2900,
+"cpc": null,
+"kd": 16,
+"intent": "informational"
+},
+"real madrid vs athletic club": {
+"vol": 2900,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"wta madrid 2026": {
+"vol": 2900,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"atletico vs real madrid": {
+"vol": 2900,
+"cpc": 0.78,
+"kd": 1,
+"intent": "informational"
+},
+"bilbao atlético madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fc barcelona vs real madrid stats": {
+"vol": 2900,
+"cpc": null,
+"kd": 22,
+"intent": "informational"
+},
+"atlético madrid getafe": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"galatasaray atl madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste atlético madrid vs real madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"stats real madrid vs barcelona": {
+"vol": 2900,
+"cpc": null,
+"kd": 22,
+"intent": "informational"
+},
+"real madrid vs barcelona stats": {
+"vol": 2900,
+"cpc": null,
+"kd": 22,
+"intent": "informational"
+},
+"atl madrid getafe": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid bayern munchen": {
+"vol": 2900,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"galatasaray atletico madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste real madrid vs celta vigo": {
+"vol": 2900,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"poziții real madrid vs celta vigo": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bale real madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+"liste bayern vs real madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"liste benfica vs real madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"atlético madrid club brugge": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"barcelona vs real madrid stats": {
+"vol": 2900,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+"atlético vs real madrid": {
+"vol": 2900,
+"cpc": 0.78,
+"kd": 1,
+"intent": "informational"
+},
+"ferencváros vs real madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"athletic club vs real madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"galatasaray atlético madrid": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"villarreal atlético madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"atletico madrid bilbao": {
+"vol": 2400,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"liste real madrid vs rayo vallecano": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"poziții benfica vs real madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather spain madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"liverpool vs atletico madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"tenis madrid 2026": {
+"vol": 2400,
+"cpc": 3.28,
+"kd": 15,
+"intent": "informational"
+},
+"poziții espanyol vs real madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liverpool fc vs atletico madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"poziții real madrid vs rayo vallecano": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"madrid weather": {
+"vol": 2400,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"liste albacete balompié vs real madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"atlético madrid celta vigo": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs bilbao": {
+"vol": 2400,
+"cpc": 0.23,
+"kd": 1,
+"intent": "informational"
+},
+"liste real madrid vs bayern": {
+"vol": 2400,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"valencia atlético madrid": {
+"vol": 2400,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"statistici atlético madrid vs fc barcelona": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liverpool vs atlético madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"valencia atletico madrid": {
+"vol": 2400,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid vs fc barcelona": {
+"vol": 2400,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"atletico madrid vs liverpool": {
+"vol": 2400,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"poziții valencia cf vs real madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real sociedad atletico madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid atletico madrid": {
+"vol": 2400,
+"cpc": 1.31,
+"kd": 4,
+"intent": "informational"
+},
+"poziții real betis vs real madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid celta vigo": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atlético madrid vs fc barcelona": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atlético madrid bilbao": {
+"vol": 2400,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"atletico madrid valencia": {
+"vol": 2400,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid tabella": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sevilla vs real madrid": {
+"vol": 2400,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"liste real madrid vs sevilla fc": {
+"vol": 1900,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"real madrid vs celta": {
+"vol": 1900,
+"cpc": 0.88,
+"kd": 3,
+"intent": "informational"
+},
+"fc barcelona vs atlético madrid": {
+"vol": 1900,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs barca live": {
+"vol": 1900,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"cand joaca real madrid": {
+"vol": 1900,
+"cpc": 0.39,
+"kd": 5,
+"intent": "informational"
+},
+"celta vs real madrid": {
+"vol": 1900,
+"cpc": 0.88,
+"kd": 3,
+"intent": "informational"
+},
+"live barcelona real madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"betis vs real madrid": {
+"vol": 1900,
+"cpc": 1.06,
+"kd": 8,
+"intent": "informational"
+},
+"betis real madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"real madrid vs fc barcelona live": {
+"vol": 1900,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"când joacă real madrid": {
+"vol": 1900,
+"cpc": 0.39,
+"kd": 5,
+"intent": "informational"
+},
+"fc barcelona vs real madrid live": {
+"vol": 1900,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"real madrid transfermarkt": {
+"vol": 1900,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"transfermarkt real madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"girona atlético madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs barcelona live": {
+"vol": 1900,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"poziții real madrid vs sevilla fc": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atlético madrid vs club brugge": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste real madrid vs real sociedad": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"poziții atlético madrid vs real madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste espanyol vs real madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bayern münchen real madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"barcelona real madrid live": {
+"vol": 1900,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"antrenori real madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"girona atletico madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid cf vs barcelona live": {
+"vol": 1900,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"antrenor real madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liverpool atlético madrid": {
+"vol": 1900,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"real madrid emblem": {
+"vol": 1600,
+"cpc": 0.06,
+"kd": 0,
+"intent": "informational"
+},
+"meciuri real madrid vs fc barcelona": {
+"vol": 1600,
+"cpc": 0.47,
+"kd": 6,
+"intent": "informational"
+},
+"borussia dortmund vs real madrid": {
+"vol": 1600,
+"cpc": 0.78,
+"kd": 12,
+"intent": "informational"
+},
+"wta madrid 2026 flashscore": {
+"vol": 1600,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"statistici real madrid vs man city": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"madrid barajas airport": {
+"vol": 1600,
+"cpc": 0.72,
+"kd": 9,
+"intent": "navigational"
+},
+"bilet avion bucuresti madrid": {
+"vol": 1600,
+"cpc": 0.38,
+"kd": 0,
+"intent": "transactional"
+},
+"figo real madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"real madrid football ticket": {
+"vol": 1600,
+"cpc": 0.8,
+"kd": 4,
+"intent": "transactional"
+},
+"real madrid next games": {
+"vol": 1600,
+"cpc": 0.16,
+"kd": 19,
+"intent": "informational"
+},
+"real madrid tickets": {
+"vol": 1600,
+"cpc": 0.8,
+"kd": 4,
+"intent": "transactional"
+},
+"madrid-barajas airport": {
+"vol": 1600,
+"cpc": 0.72,
+"kd": 30,
+"intent": "navigational"
+},
+"real madrid v s arsenal": {
+"vol": 1600,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"rodri real madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"aeroport madrid": {
+"vol": 1600,
+"cpc": 0.72,
+"kd": 30,
+"intent": "informational"
+},
+"adolfo suarez madrid barajas airport": {
+"vol": 1600,
+"cpc": 0.72,
+"kd": 30,
+"intent": "informational"
+},
+"real madrid vs arsenal": {
+"vol": 1600,
+"cpc": 0.59,
+"kd": 17,
+"intent": "informational"
+},
+"elche vs atl madrid": {
+"vol": 1600,
+"cpc": 3.15,
+"kd": 0,
+"intent": "informational"
+},
+"talavera vs real madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"madrid airport barajas": {
+"vol": 1600,
+"cpc": 0.72,
+"kd": 30,
+"intent": "navigational"
+},
+"madrid airport mad": {
+"vol": 1600,
+"cpc": 0.72,
+"kd": 30,
+"intent": "informational"
+},
+"atlético madrid osasuna": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sevilla vs atletico madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"poziții real madrid vs atlético madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": null
+},
+"arsenal vs real madrid": {
+"vol": 1600,
+"cpc": 0.59,
+"kd": 18,
+"intent": "informational"
+},
+"madrid--barajas airport": {
+"vol": 1600,
+"cpc": 0.72,
+"kd": 30,
+"intent": "navigational"
+},
+"real madrid city tickets": {
+"vol": 1600,
+"cpc": 0.8,
+"kd": 4,
+"intent": "transactional"
+},
+"atlético madrid valencia": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"unde să urmăresc fc barcelona vs real madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste real betis vs real madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"real betis atlético madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"madrid open 2026": {
+"vol": 1600,
+"cpc": null,
+"kd": 22,
+"intent": "informational"
+},
+"aeroportul madrid": {
+"vol": 1600,
+"cpc": 0.72,
+"kd": 30,
+"intent": "informational"
+},
+"real madrid vs dortmund": {
+"vol": 1600,
+"cpc": 0.78,
+"kd": 1,
+"intent": "informational"
+},
+"fc barcelona vs atlético madrid lineups": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"dortmund vs real madrid": {
+"vol": 1600,
+"cpc": 0.78,
+"kd": 12,
+"intent": "informational"
+},
+"real madrid betis": {
+"vol": 1600,
+"cpc": 0.38,
+"kd": 5,
+"intent": "informational"
+},
+"logo real madrid": {
+"vol": 1600,
+"cpc": 0.06,
+"kd": 0,
+"intent": "informational"
+},
+"ucl real madrid": {
+"vol": 1600,
+"cpc": 0.45,
+"kd": 42,
+"intent": "informational"
+},
+"next real madrid match": {
+"vol": 1600,
+"cpc": 0.16,
+"kd": 7,
+"intent": "informational"
+},
+"real madrid vs borussia": {
+"vol": 1600,
+"cpc": 0.78,
+"kd": 1,
+"intent": "informational"
+},
+"real madrid next game": {
+"vol": 1600,
+"cpc": 0.16,
+"kd": 15,
+"intent": "informational"
+},
+"real madrid ticket": {
+"vol": 1600,
+"cpc": 0.8,
+"kd": 4,
+"intent": "transactional"
+},
+"real madrid next match": {
+"vol": 1600,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"liste real madrid vs alavés": {
+"vol": 1600,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"bilbao vs real madrid": {
+"vol": 1600,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"liste valencia cf vs real madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste man city vs real madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"arsenal atletico madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste real madrid vs atlético madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"champions real madrid": {
+"vol": 1600,
+"cpc": 0.45,
+"kd": 18,
+"intent": "informational"
+},
+"real madrid next fixtures": {
+"vol": 1600,
+"cpc": 0.16,
+"kd": 7,
+"intent": "informational"
+},
+"real madrid table": {
+"vol": 1600,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"bilete avion bucuresti madrid": {
+"vol": 1600,
+"cpc": 0.38,
+"kd": 0,
+"intent": "transactional"
+},
+"real madrid next matches": {
+"vol": 1600,
+"cpc": 0.16,
+"kd": 19,
+"intent": "informational"
+},
+"real madrid champions league": {
+"vol": 1600,
+"cpc": 0.45,
+"kd": 42,
+"intent": "informational"
+},
+"elche vs atlético madrid": {
+"vol": 1600,
+"cpc": 3.15,
+"kd": 0,
+"intent": "informational"
+},
+"arsenal v s real madrid": {
+"vol": 1600,
+"cpc": 0.59,
+"kd": 17,
+"intent": "informational"
+},
+"bilet real madrid": {
+"vol": 1600,
+"cpc": 0.8,
+"kd": 4,
+"intent": "transactional"
+},
+"adolfo suárez madrid-barajas airport": {
+"vol": 1600,
+"cpc": 0.72,
+"kd": 30,
+"intent": "informational"
+},
+"real madrid logo": {
+"vol": 1600,
+"cpc": 0.06,
+"kd": 12,
+"intent": "informational"
+},
+"poziții villarreal cf vs real madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atlético madrid vs man utd": {
+"vol": 1300,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"liste real madrid vs as monaco": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"madrid météo": {
+"vol": 1300,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"liste real madrid vs benfica": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs oviedo": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs real oviedo": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fc barcelona real madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"meci real madrid azi live": {
+"vol": 1300,
+"cpc": 0.61,
+"kd": 11,
+"intent": "informational"
+},
+"atp madrid 2026": {
+"vol": 1300,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"poziții real madrid vs as monaco": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"galatasaray vs atletico madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"real madrid játékok": {
+"vol": 1300,
+"cpc": null,
+"kd": 18,
+"intent": "informational"
+},
+"wta madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 24,
+"intent": "informational"
+},
+"poziții fc barcelona vs atlético madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"statistici bayern vs real madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs man city lineup": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs man city lineups": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid club de fútbol": {
+"vol": 1300,
+"cpc": null,
+"kd": 87,
+"intent": "informational"
+},
+"poziții real madrid vs man city": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fc barcelona vs real madrid timeline": {
+"vol": 1300,
+"cpc": null,
+"kd": 25,
+"intent": "informational"
+},
+"real madrid fc barcelona": {
+"vol": 1300,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"liste real madrid vs real betis": {
+"vol": 1300,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"cazare madrid": {
+"vol": 1300,
+"cpc": 0.61,
+"kd": 0,
+"intent": "commercial"
+},
+"olise real madrid": {
+"vol": 1300,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"liste celta vigo vs real madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"météo madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"galatasaray vs atlético madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"odegaard real madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"ødegaard real madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"meciuri fc barcelona vs atlético madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"poziții real madrid vs real betis": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"girona real madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meteo madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"statistici benfica vs real madrid": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"espanyol atlético madrid": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meciuri atlético madrid vs fc barcelona": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"statistici atlético madrid vs real madrid": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+}
+}

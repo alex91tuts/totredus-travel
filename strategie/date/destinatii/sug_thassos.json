@@ -1,0 +1,2402 @@
+{
+"thassos": {
+"vol": 14800,
+"cpc": 0.34,
+"kd": 6,
+"intent": "informational"
+},
+"thassos islands": {
+"vol": 14800,
+"cpc": 0.34,
+"kd": 6,
+"intent": "informational"
+},
+"thassos island greece": {
+"vol": 14800,
+"cpc": 0.34,
+"kd": 6,
+"intent": "informational"
+},
+"cazari thassos": {
+"vol": 5400,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"cazare thassos": {
+"vol": 5400,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"vreme thassos": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea thassos": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"potos thassos": {
+"vol": 2400,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"limenaria thassos greece": {
+"vol": 2400,
+"cpc": 0.57,
+"kd": 0,
+"intent": "informational"
+},
+"potos thassos greece": {
+"vol": 2400,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"thassos potos": {
+"vol": 2400,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"limenaria thassos": {
+"vol": 2400,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"golden beach thassos": {
+"vol": 1900,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos town": {
+"vol": 1600,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"hotel thassos grand resort thassos": {
+"vol": 1600,
+"cpc": 0.48,
+"kd": 0,
+"intent": "commercial"
+},
+"thassos limenas": {
+"vol": 1600,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"thassos grand resort thassos": {
+"vol": 1600,
+"cpc": 0.48,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel thassos grand resort": {
+"vol": 1600,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"aliki beach thassos": {
+"vol": 1600,
+"cpc": 0.12,
+"kd": 0,
+"intent": "navigational"
+},
+"limenas thassos": {
+"vol": 1600,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"grand resort thassos": {
+"vol": 1600,
+"cpc": 0.48,
+"kd": 0,
+"intent": "commercial"
+},
+"thassos town limenas": {
+"vol": 1600,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"thassos grand resort": {
+"vol": 1600,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos grand hotel": {
+"vol": 1600,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"alexandra beach spa resort thassos": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 5,
+"intent": "transactional"
+},
+"marble beach thassos": {
+"vol": 1300,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"cazare thassos 2026": {
+"vol": 1300,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"hotel alexandra beach resort thassos": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 5,
+"intent": "transactional"
+},
+"alexandra beach resort thassos": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 5,
+"intent": "navigational"
+},
+"alexandra beach hotel thassos": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 16,
+"intent": "navigational"
+},
+"plaja thassos": {
+"vol": 1300,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"feribot thassos": {
+"vol": 1300,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"plaje thassos": {
+"vol": 1300,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"hotel alexandra beach spa resort thassos": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 5,
+"intent": "transactional"
+},
+"thassos saliara beach": {
+"vol": 1300,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"alexandra beach thassos": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 5,
+"intent": "navigational"
+},
+"grecia thassos hotel alexandra beach": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 5,
+"intent": "navigational"
+},
+"thassos hotel alexandra beach": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 5,
+"intent": "navigational"
+},
+"hotel alexandra beach thassos": {
+"vol": 1300,
+"cpc": 0.41,
+"kd": 5,
+"intent": "navigational"
+},
+"thassos grecia": {
+"vol": 1300,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"paradise beach thassos": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"thassos braila": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia thassos": {
+"vol": 1000,
+"cpc": 0.27,
+"kd": 5,
+"intent": "informational"
+},
+"booking grecia thassos": {
+"vol": 880,
+"cpc": 0.26,
+"kd": 1,
+"intent": "transactional"
+},
+"weather thassos": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"thassos cazari": {
+"vol": 880,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"ilio mare hotel thassos": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos foods": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ilio mare hotels resorts thassos": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "transactional"
+},
+"princess golden beach hotel thassos": {
+"vol": 880,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"insulele thassos": {
+"vol": 880,
+"cpc": 0.29,
+"kd": 3,
+"intent": "informational"
+},
+"thassos hotel ilio mare": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel princess golden beach thassos": {
+"vol": 880,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"ferry thassos": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos grecia booking": {
+"vol": 880,
+"cpc": 0.26,
+"kd": 0,
+"intent": "transactional"
+},
+"thassos food": {
+"vol": 880,
+"cpc": null,
+"kd": 2,
+"intent": "navigational"
+},
+"thassos weather": {
+"vol": 880,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"thassos ferries": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"thassos cazare": {
+"vol": 880,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"cazari grecia thassos": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"cazari in thassos": {
+"vol": 880,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"thassos greece weather": {
+"vol": 880,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"princess golden beach thassos": {
+"vol": 880,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"ilio mare thassos": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"weather in thassos": {
+"vol": 880,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"thassos skala potamia": {
+"vol": 880,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"thassos bungalows makryammos": {
+"vol": 880,
+"cpc": 0.46,
+"kd": 1,
+"intent": "navigational"
+},
+"booking thassos": {
+"vol": 880,
+"cpc": 0.26,
+"kd": 1,
+"intent": "navigational"
+},
+"thassos booking": {
+"vol": 880,
+"cpc": 0.26,
+"kd": 1,
+"intent": "navigational"
+},
+"thassos ferry": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"pachis beach thassos": {
+"vol": 880,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"princes golden beach thassos": {
+"vol": 880,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel ilio mare thassos": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel makryammos bungalows thassos": {
+"vol": 880,
+"cpc": 0.46,
+"kd": 1,
+"intent": "transactional"
+},
+"thassos pachis": {
+"vol": 880,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"pachis thassos": {
+"vol": 880,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"skala potamia thassos": {
+"vol": 880,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"insula thassos": {
+"vol": 880,
+"cpc": 0.29,
+"kd": 3,
+"intent": "informational"
+},
+"cazare grecia thassos": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea in thassos": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare in thassos": {
+"vol": 880,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"ilio mare resort thassos": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"booking thassos greece": {
+"vol": 880,
+"cpc": 0.26,
+"kd": 1,
+"intent": "transactional"
+},
+"ferry boat thassos": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos island weather": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel thassos grecia": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"webcam thassos": {
+"vol": 720,
+"cpc": null,
+"kd": 8,
+"intent": "navigational"
+},
+"forum thassos": {
+"vol": 720,
+"cpc": null,
+"kd": 9,
+"intent": "navigational"
+},
+"thassos hotel thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos webcam": {
+"vol": 720,
+"cpc": null,
+"kd": 8,
+"intent": "navigational"
+},
+"thassos island hotels": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"thassos grecia hotel": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel aethria limenas thassos": {
+"vol": 720,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"aethria thassos": {
+"vol": 720,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"thassos giola": {
+"vol": 720,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"harta thassos": {
+"vol": 720,
+"cpc": 0.01,
+"kd": 0,
+"intent": "informational"
+},
+"hotel thassos gr": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos gr": {
+"vol": 720,
+"cpc": 0.22,
+"kd": 8,
+"intent": "informational"
+},
+"giola thassos grecia": {
+"vol": 720,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"thassos greece hotels": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel in thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel maranton beach thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"makryammos thassos": {
+"vol": 720,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"hotel aethria thassos": {
+"vol": 720,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"maranton beach hotel thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos forum": {
+"vol": 720,
+"cpc": null,
+"kd": 9,
+"intent": "navigational"
+},
+"thassos webcams": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"aethria hotel thassos": {
+"vol": 720,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"maranton beach thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "informational"
+},
+"giola thassos": {
+"vol": 720,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"hotel thassos greece": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos hotels": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos hotel": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"hotels in thassos greece": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"meteo thassos": {
+"vol": 720,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"cazari thassos pe plaja": {
+"vol": 720,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"hotel in thassos greece": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel grecia thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos live cam": {
+"vol": 720,
+"cpc": null,
+"kd": 17,
+"intent": "navigational"
+},
+"hotel thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare thassos pe plaja": {
+"vol": 720,
+"cpc": 0.43,
+"kd": 0,
+"intent": "commercial"
+},
+"hotels thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"hotels in thassos": {
+"vol": 720,
+"cpc": 0.42,
+"kd": 0,
+"intent": "commercial"
+},
+"thassos blue dream palace": {
+"vol": 590,
+"cpc": 0.95,
+"kd": 0,
+"intent": "informational"
+},
+"thassos greece golden beach": {
+"vol": 590,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"thassos potos beach": {
+"vol": 590,
+"cpc": 2.28,
+"kd": 0,
+"intent": "informational"
+},
+"skala sotiros thassos": {
+"vol": 590,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"blue dream palace hotel thassos": {
+"vol": 590,
+"cpc": 0.95,
+"kd": 0,
+"intent": "navigational"
+},
+"alea hotel suites thassos": {
+"vol": 590,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"alea hotel & suites thassos": {
+"vol": 590,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"go thassos": {
+"vol": 590,
+"cpc": 1.38,
+"kd": 6,
+"intent": "informational"
+},
+"thassos golden beach": {
+"vol": 590,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel blue dream thassos": {
+"vol": 590,
+"cpc": 0.95,
+"kd": 0,
+"intent": "navigational"
+},
+"blue dream palace thassos": {
+"vol": 590,
+"cpc": 0.95,
+"kd": 0,
+"intent": "navigational"
+},
+"blue dreams palace thassos": {
+"vol": 590,
+"cpc": 0.95,
+"kd": 0,
+"intent": "navigational"
+},
+"alea suites thassos": {
+"vol": 590,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"golden beach thassos greece": {
+"vol": 590,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"potos beach thassos": {
+"vol": 590,
+"cpc": 2.28,
+"kd": 0,
+"intent": "informational"
+},
+"royal paradise beach resort thassos": {
+"vol": 480,
+"cpc": 0.55,
+"kd": 8,
+"intent": "navigational"
+},
+"cazare golden beach thassos": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel imperial thassos": {
+"vol": 480,
+"cpc": 0.53,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos harta": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"hotel rachoni bay thassos": {
+"vol": 480,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"cazari thassos golden beach": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"hotel rachoni thassos": {
+"vol": 480,
+"cpc": 0.31,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel sentido thassos": {
+"vol": 480,
+"cpc": 0.53,
+"kd": 0,
+"intent": "navigational"
+},
+"golden beach thassos cazare": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"sentido thassos imperial hotel": {
+"vol": 480,
+"cpc": 0.53,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel sirines thassos greece": {
+"vol": 480,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"sentido imperial hotel thassos": {
+"vol": 480,
+"cpc": 0.53,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel sirines potos thassos": {
+"vol": 480,
+"cpc": 0.4,
+"kd": 0,
+"intent": "commercial"
+},
+"camping thassos greece": {
+"vol": 480,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"camping grecia thassos": {
+"vol": 480,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"sirines hotel thassos": {
+"vol": 480,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"astir notos thassos": {
+"vol": 480,
+"cpc": 0.42,
+"kd": 0,
+"intent": "informational"
+},
+"sirines thassos": {
+"vol": 480,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"hotel royal paradise thassos": {
+"vol": 480,
+"cpc": 0.55,
+"kd": 3,
+"intent": "navigational"
+},
+"hotel sirines thassos": {
+"vol": 480,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"vila thassos eforie nord": {
+"vol": 480,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"camping thassos": {
+"vol": 480,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos imperial hotel": {
+"vol": 480,
+"cpc": 0.53,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos camping": {
+"vol": 480,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"rachoni bay hotel thassos": {
+"vol": 480,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"meli suites thassos": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 7,
+"intent": "navigational"
+},
+"camping in thassos": {
+"vol": 480,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"hotel sentido thassos imperial": {
+"vol": 480,
+"cpc": 0.53,
+"kd": 0,
+"intent": "navigational"
+},
+"sentido thassos": {
+"vol": 480,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"sentido thassos imperial": {
+"vol": 480,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"rachoni bay thassos": {
+"vol": 480,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare thassos golden beach": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"taverna irene thassos": {
+"vol": 480,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"la scala beach thassos": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos imperial resort": {
+"vol": 390,
+"cpc": 0.6,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta bucuresti thassos": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"program feribot thassos": {
+"vol": 390,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"thassos maps": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"makryammos beach thassos": {
+"vol": 390,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"thassos beach": {
+"vol": 390,
+"cpc": 0.44,
+"kd": 2,
+"intent": "informational"
+},
+"scala beach thassos": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"beaches thassos": {
+"vol": 390,
+"cpc": 0.44,
+"kd": 11,
+"intent": "informational"
+},
+"beach thassos": {
+"vol": 390,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"psili ammos thassos": {
+"vol": 390,
+"cpc": 0.7,
+"kd": 0,
+"intent": "informational"
+},
+"alexandra beach resort spa thassos": {
+"vol": 390,
+"cpc": 0.5,
+"kd": 0,
+"intent": "transactional"
+},
+"thassos map": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"thassos beaches": {
+"vol": 390,
+"cpc": 0.44,
+"kd": 11,
+"intent": "informational"
+},
+"beaches in thassos": {
+"vol": 390,
+"cpc": 0.44,
+"kd": 11,
+"intent": "informational"
+},
+"alexandra beach thassos spa resort": {
+"vol": 390,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"alexandra beach spa hotel thassos": {
+"vol": 390,
+"cpc": 0.5,
+"kd": 0,
+"intent": "transactional"
+},
+"la scala beach hotel thassos": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"ocean beach hotel thassos": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel all inclusive thassos": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"thassos accuweather": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"thassos atrium hotel": {
+"vol": 320,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"bucuresti thassos": {
+"vol": 320,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"lidl thassos": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"all inclusive grecia thassos": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"atrium hotel thassos": {
+"vol": 320,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"pefkari thassos": {
+"vol": 320,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"accuweather thassos": {
+"vol": 320,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"all inclusive thassos": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"alexandra golden thassos": {
+"vol": 320,
+"cpc": 0.3,
+"kd": 5,
+"intent": "informational"
+},
+"keramoti thassos ferry": {
+"vol": 320,
+"cpc": 0.02,
+"kd": 0,
+"intent": "navigational"
+},
+"natasa hotel thassos": {
+"vol": 320,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea thassos 30 zile": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"alexandra golden thassos boutique hotel": {
+"vol": 320,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"limenaria beach thassos": {
+"vol": 320,
+"cpc": 1.1,
+"kd": 0,
+"intent": "informational"
+},
+"thassos grecia all inclusive": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"ferry keramoti thassos": {
+"vol": 320,
+"cpc": 0.02,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel alexandra boutique thassos": {
+"vol": 320,
+"cpc": 0.3,
+"kd": 6,
+"intent": "navigational"
+},
+"limenaria beach thassos greece": {
+"vol": 320,
+"cpc": 1.1,
+"kd": 0,
+"intent": "informational"
+},
+"cazare potos thassos": {
+"vol": 320,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"accuweather thassos greece": {
+"vol": 320,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"thassos resort all inclusive": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare thassos vile pe plaja": {
+"vol": 320,
+"cpc": 0.44,
+"kd": 0,
+"intent": "transactional"
+},
+"thassos all inclusive": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"panagia thassos": {
+"vol": 320,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"hotel ocean beach thassos": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia thassos all inclusive": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"aeroport thassos": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel filia thassos": {
+"vol": 260,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"kazaviti thassos": {
+"vol": 260,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"vacante thassos": {
+"vol": 260,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"kamari beach hotel thassos": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"filia hotel thassos": {
+"vol": 260,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel kamari thassos": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos vremea": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"skala prinos thassos": {
+"vol": 260,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta thassos": {
+"vol": 260,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"cazare limenas thassos": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel filia limenas thassos": {
+"vol": 260,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"the mini resort thassos": {
+"vol": 260,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel ralitsa thassos": {
+"vol": 260,
+"cpc": 0.58,
+"kd": 0,
+"intent": "navigational"
+},
+"ralitsa hotel thassos": {
+"vol": 260,
+"cpc": 0.58,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea thassos iunie": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti thassos distanta": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"kamari beach thassos": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"go thassos gr": {
+"vol": 260,
+"cpc": 0.62,
+"kd": 16,
+"intent": "navigational"
+},
+"oferte thassos 2026": {
+"vol": 260,
+"cpc": 0.15,
+"kd": 0,
+"intent": "commercial"
+},
+"vreme thassos septembrie": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"la scala thassos": {
+"vol": 260,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"hotel kamari beach thassos": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel thalassies thassos": {
+"vol": 210,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"motivo thassos": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"hotel thalassies limenaria thassos": {
+"vol": 210,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"ferry kavala thassos": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 4,
+"intent": "navigational"
+},
+"villa thassos": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"hotel enavlion thassos": {
+"vol": 210,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"korina hotel thassos": {
+"vol": 210,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"theologos thassos": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"makryammos hotel thassos": {
+"vol": 210,
+"cpc": 0.58,
+"kd": 0,
+"intent": "navigational"
+},
+"enavlion thassos": {
+"vol": 210,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos villa": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"villas in thassos": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 14,
+"intent": "commercial"
+},
+"hotel astris sun thassos": {
+"vol": 210,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"thalassies hotel thassos": {
+"vol": 210,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare thassos grecia": {
+"vol": 210,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"villas thassos": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"kavala ferry to thassos": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 4,
+"intent": "informational"
+},
+"thassos harta turistica": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"camere live thassos": {
+"vol": 210,
+"cpc": null,
+"kd": 12,
+"intent": "navigational"
+},
+"ferry kavala to thassos": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"temperatura apei thassos": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta thassos 2026": {
+"vol": 210,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"tripiti beach thassos": {
+"vol": 210,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"kavala thassos ferry": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 4,
+"intent": "navigational"
+},
+"vacante thassos 2026": {
+"vol": 210,
+"cpc": 0.41,
+"kd": 0,
+"intent": "transactional"
+},
+"prinos thassos": {
+"vol": 210,
+"cpc": 0.42,
+"kd": 0,
+"intent": "informational"
+},
+"villa natassa thassos": {
+"vol": 210,
+"cpc": 0.7,
+"kd": 0,
+"intent": "navigational"
+},
+"enavlion hotel thassos": {
+"vol": 210,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel louloudis thassos": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"astris sun thassos": {
+"vol": 210,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"temperatura apa thassos": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"louloudis hotel thassos": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"papu beach thassos": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"karnagio thassos": {
+"vol": 210,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"prinos thassos greece": {
+"vol": 210,
+"cpc": 0.42,
+"kd": 0,
+"intent": "informational"
+},
+"akti belvedere thassos": {
+"vol": 210,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"astris sun hotel thassos": {
+"vol": 210,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"louloudis thassos": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"green bay thassos": {
+"vol": 210,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"daria essence thassos": {
+"vol": 210,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"feribot keramoti thassos": {
+"vol": 210,
+"cpc": null,
+"kd": 2,
+"intent": "commercial"
+},
+"hotel makryammos thassos": {
+"vol": 210,
+"cpc": 0.58,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel villa natassa thassos": {
+"vol": 210,
+"cpc": 0.7,
+"kd": 0,
+"intent": "navigational"
+},
+"kavala to thassos ferry": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"hotel korina thassos": {
+"vol": 210,
+"cpc": 0.31,
+"kd": 1,
+"intent": "navigational"
+},
+"villa in thassos": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"vila natasa thassos": {
+"vol": 210,
+"cpc": 0.7,
+"kd": 0,
+"intent": "informational"
+},
+"cazare limenaria thassos": {
+"vol": 210,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel timoleon thassos": {
+"vol": 170,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"royal paradise beach hotel thassos": {
+"vol": 170,
+"cpc": 0.39,
+"kd": 8,
+"intent": "navigational"
+},
+"philoxenia inn thassos": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"golden sand thassos": {
+"vol": 170,
+"cpc": 0.57,
+"kd": 0,
+"intent": "informational"
+},
+"golden beach thassos camping": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"golden sands thassos": {
+"vol": 170,
+"cpc": 0.57,
+"kd": 0,
+"intent": "informational"
+},
+"rachoni bay resort thassos": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "transactional"
+},
+"makryammos bungalows thassos": {
+"vol": 170,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"rent a boat thassos": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 3,
+"intent": "transactional"
+},
+"boat rental thassos": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 0,
+"intent": "transactional"
+},
+"plaja golden beach thassos": {
+"vol": 170,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"hotel golden sand thassos": {
+"vol": 170,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"royal paradise beach resort & spa thassos": {
+"vol": 170,
+"cpc": 0.39,
+"kd": 1,
+"intent": "navigational"
+},
+"camping thassos golden beach": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"vila thassos": {
+"vol": 170,
+"cpc": 0.86,
+"kd": 0,
+"intent": "informational"
+},
+"sunrise beach thassos": {
+"vol": 170,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos marble beach": {
+"vol": 170,
+"cpc": 0.06,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel royal paradise beach resort spa thassos": {
+"vol": 170,
+"cpc": 0.39,
+"kd": 8,
+"intent": "transactional"
+},
+"marmura thassos": {
+"vol": 170,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti thassos avion": {
+"vol": 170,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"timoleon hotel thassos": {
+"vol": 170,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"aliki thassos": {
+"vol": 170,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"golden beach camping thassos": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"royal paradise thassos": {
+"vol": 170,
+"cpc": 0.39,
+"kd": 8,
+"intent": "informational"
+},
+"boat rent thassos": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 3,
+"intent": "transactional"
+},
+"hotel rachoni resort thassos": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"insula thassos harta": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hoteluri potos thassos": {
+"vol": 170,
+"cpc": 0.48,
+"kd": 0,
+"intent": "commercial"
+},
+"best beaches thassos": {
+"vol": 170,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"skala rachoni thassos": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"thassos rent a boat": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 3,
+"intent": "transactional"
+},
+"hotel rachoni bay resort thassos": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel philoxenia inn thassos": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"the dome luxury hotel thassos": {
+"vol": 170,
+"cpc": 0.35,
+"kd": 0,
+"intent": "transactional"
+},
+"best beaches in thassos": {
+"vol": 170,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"hotel potos thassos": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"blue view hotel thassos": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos plaje": {
+"vol": 170,
+"cpc": 0.74,
+"kd": 0,
+"intent": "informational"
+},
+"cazare skala potamia thassos": {
+"vol": 170,
+"cpc": 0.22,
+"kd": 0,
+"intent": "commercial"
+},
+"royal paradise beach thassos": {
+"vol": 170,
+"cpc": 0.39,
+"kd": 8,
+"intent": "navigational"
+},
+"camping golden beach thassos": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"blue view thassos": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"royal paradise beach resort spa thassos": {
+"vol": 170,
+"cpc": 0.39,
+"kd": 1,
+"intent": "transactional"
+},
+"thassos blue view hotel": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"zoe hotel thassos": {
+"vol": 170,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"golden beach thassos webcam": {
+"vol": 140,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"thassos holiday rentals": {
+"vol": 140,
+"cpc": 0.37,
+"kd": 7,
+"intent": "transactional"
+},
+"plaja pachis thassos": {
+"vol": 140,
+"cpc": 0.87,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in thassos pe 15 zile": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bungalows in thassos": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 8,
+"intent": "commercial"
+},
+"sotirelis thassos": {
+"vol": 140,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"thassos greece airport": {
+"vol": 140,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"thassos bungalows": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"webcam thassos golden beach": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos island view villa": {
+"vol": 140,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"island view villa thassos": {
+"vol": 140,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel ariadni thassos": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"pret feribot thassos": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos kinira": {
+"vol": 140,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"perla beach thassos": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos hotel grand beach": {
+"vol": 140,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel diamond thassos": {
+"vol": 140,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare thassos skala potamia": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "commercial"
+},
+"vremea thassos 15 zile": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"harta plaje thassos": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bungalow grecia thassos": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare in limenas thassos": {
+"vol": 140,
+"cpc": 0.4,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel coral thassos greece": {
+"vol": 140,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"skala marion thassos": {
+"vol": 140,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"holiday rentals thassos": {
+"vol": 140,
+"cpc": 0.37,
+"kd": 7,
+"intent": "transactional"
+},
+"hotel coral thassos": {
+"vol": 140,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"airbnb thassos": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 18,
+"intent": "navigational"
+},
+"cele mai frumoase plaje din thassos": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"hoteluri thassos": {
+"vol": 140,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"kinira thassos": {
+"vol": 140,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"bungalow thassos": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"arriba beach thassos": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja de aur thassos": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sotirelis #thassos": {
+"vol": 140,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"coral hotel thassos": {
+"vol": 140,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"marble beach thassos grecia": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"skala beach thassos": {
+"vol": 140,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+"manastire thassos": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"villa morfeas thassos": {
+"vol": 140,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"recenzii pentru thassos food": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"thassos airport": {
+"vol": 140,
+"cpc": null,
+"kd": 7,
+"intent": "navigational"
+},
+"feribot kavala thassos": {
+"vol": 140,
+"cpc": 0.17,
+"kd": 5,
+"intent": "commercial"
+},
+"bungalow in thassos": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"thassos skala potamia golden beach": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"thassos airbnb": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 18,
+"intent": "navigational"
+},
+"top plaje thassos": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"thassos live": {
+"vol": 140,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+"manastiri thassos": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bungalows thassos": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"elia stone villas thassos": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"webcam golden beach thassos": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"feribot thassos pret": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"thassos bungalow": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel thassos eforie nord": {
+"vol": 140,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"traseu bucuresti thassos harta": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"last minute grecia thassos": {
+"vol": 110,
+"cpc": null,
+"kd": 11,
+"intent": "commercial"
+},
+"last minute thassos grecia": {
+"vol": 110,
+"cpc": null,
+"kd": 9,
+"intent": "commercial"
+},
+"nikoleta luxury villa thassos": {
+"vol": 110,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"hotel zafira thassos": {
+"vol": 110,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja de marmura thassos": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea potos thassos": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fish art thassos": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"thassos all inclusive 2026": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"nikolas studios thassos": {
+"vol": 110,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"oli terra thassos": {
+"vol": 110,
+"cpc": 0.33,
+"kd": 0,
+"intent": "transactional"
+},
+"vreme grecia thassos": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+}
+}

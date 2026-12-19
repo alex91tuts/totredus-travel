@@ -1,0 +1,2402 @@
+{
+"bari": {
+"vol": 33100,
+"cpc": 0.41,
+"kd": 2,
+"intent": "informational"
+},
+"bari italia": {
+"vol": 6600,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"vreme bari": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea bari": {
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare bari": {
+"vol": 1900,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"cazari bari": {
+"vol": 1900,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"bari centrale": {
+"vol": 1900,
+"cpc": 0.66,
+"kd": 5,
+"intent": "navigational"
+},
+"alberobello bari": {
+"vol": 1600,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"weather bari": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare bari italia": {
+"vol": 1600,
+"cpc": 0.31,
+"kd": 0,
+"intent": "commercial"
+},
+"bari italy": {
+"vol": 1600,
+"cpc": 0.47,
+"kd": 11,
+"intent": "informational"
+},
+"vremea bari italia": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari italy weather": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari it": {
+"vol": 1600,
+"cpc": 0.47,
+"kd": 11,
+"intent": "informational"
+},
+"loto italia 5 90 bari": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"bari weather": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"monopoli bari": {
+"vol": 1300,
+"cpc": 0.91,
+"kd": 0,
+"intent": "informational"
+},
+"bari beaches": {
+"vol": 1000,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"bari italy beach": {
+"vol": 1000,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"bari italy beaches": {
+"vol": 1000,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"aeroportul karol wojtyla bari": {
+"vol": 1000,
+"cpc": null,
+"kd": 11,
+"intent": "navigational"
+},
+"bari beach": {
+"vol": 1000,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"bari airport": {
+"vol": 1000,
+"cpc": 0.67,
+"kd": 26,
+"intent": "navigational"
+},
+"beaches in bari": {
+"vol": 1000,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"airport bari": {
+"vol": 1000,
+"cpc": 0.67,
+"kd": 26,
+"intent": "navigational"
+},
+"il meteo bari": {
+"vol": 880,
+"cpc": 0.18,
+"kd": 16,
+"intent": "informational"
+},
+"meteo bari": {
+"vol": 880,
+"cpc": 0.18,
+"kd": 16,
+"intent": "informational"
+},
+"bari meteo": {
+"vol": 880,
+"cpc": 0.18,
+"kd": 16,
+"intent": "informational"
+},
+"puglia bari": {
+"vol": 720,
+"cpc": 0.61,
+"kd": 0,
+"intent": "informational"
+},
+"vecchia bari": {
+"vol": 720,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"bari karol wojtyła airport": {
+"vol": 720,
+"cpc": 2.59,
+"kd": 15,
+"intent": "navigational"
+},
+"rent car bari": {
+"vol": 720,
+"cpc": 2.86,
+"kd": 0,
+"intent": "transactional"
+},
+"rent a car bari italy": {
+"vol": 720,
+"cpc": 2.86,
+"kd": 0,
+"intent": "transactional"
+},
+"bucurești bari": {
+"vol": 720,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car in bari": {
+"vol": 720,
+"cpc": 2.86,
+"kd": 0,
+"intent": "transactional"
+},
+"vremea in bari": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car bari italia": {
+"vol": 720,
+"cpc": 2.86,
+"kd": 0,
+"intent": "transactional"
+},
+"bari car hire": {
+"vol": 720,
+"cpc": 2.86,
+"kd": 0,
+"intent": "commercial"
+},
+"bari apulia": {
+"vol": 720,
+"cpc": 0.61,
+"kd": 0,
+"intent": "informational"
+},
+"bari car rental": {
+"vol": 720,
+"cpc": 2.86,
+"kd": 0,
+"intent": "commercial"
+},
+"zbor bucuresti bari": {
+"vol": 720,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri bucuresti bari": {
+"vol": 720,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"bare sau bari": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aéroport bari": {
+"vol": 720,
+"cpc": 1.18,
+"kd": 10,
+"intent": "navigational"
+},
+"bari sau bare": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"car rental bari": {
+"vol": 720,
+"cpc": 2.86,
+"kd": 0,
+"intent": "commercial"
+},
+"bari vecchia": {
+"vol": 720,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"monopoli bari italy": {
+"vol": 590,
+"cpc": 2.12,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete avion bucuresti bari": {
+"vol": 590,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"bari vremea": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari vreme": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car bari": {
+"vol": 590,
+"cpc": 2.82,
+"kd": 0,
+"intent": "transactional"
+},
+"bucuresti bari avion": {
+"vol": 480,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"italia bari": {
+"vol": 480,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri către bari": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bari": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"bari harta": {
+"vol": 480,
+"cpc": 0.05,
+"kd": 0,
+"intent": "informational"
+},
+"bari booking": {
+"vol": 480,
+"cpc": 0.45,
+"kd": 0,
+"intent": "transactional"
+},
+"booking bari": {
+"vol": 480,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"italia bari 5/90": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"italia bari 5 90": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"harta bari": {
+"vol": 480,
+"cpc": 0.05,
+"kd": 0,
+"intent": "informational"
+},
+"bari italia plaja": {
+"vol": 480,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"bari alberobello": {
+"vol": 480,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri catre bari": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"castello normanno svevo bari": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bari airport car rental": {
+"vol": 390,
+"cpc": 4.38,
+"kd": 0,
+"intent": "transactional"
+},
+"bari maps": {
+"vol": 390,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"accuweather bari italy": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari italy map": {
+"vol": 390,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"loto italia bari": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"car rental bari airport": {
+"vol": 390,
+"cpc": 4.38,
+"kd": 0,
+"intent": "transactional"
+},
+"bari italia harta": {
+"vol": 390,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"castello svevo bari": {
+"vol": 390,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+"vremea in bari italia": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car in bari airport": {
+"vol": 390,
+"cpc": 4.38,
+"kd": 0,
+"intent": "transactional"
+},
+"bari palese": {
+"vol": 390,
+"cpc": 2.12,
+"kd": 5,
+"intent": "informational"
+},
+"bari aeroporto": {
+"vol": 390,
+"cpc": 2.12,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja bari": {
+"vol": 390,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"car rentals bari airport": {
+"vol": 390,
+"cpc": 4.38,
+"kd": 0,
+"intent": "transactional"
+},
+"bari fc": {
+"vol": 390,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"aeroporto bari": {
+"vol": 390,
+"cpc": 2.12,
+"kd": 16,
+"intent": "navigational"
+},
+"rent a car bari airport": {
+"vol": 390,
+"cpc": 3.25,
+"kd": 0,
+"intent": "transactional"
+},
+"castello svevo di bari": {
+"vol": 390,
+"cpc": null,
+"kd": 2,
+"intent": "navigational"
+},
+"bari map": {
+"vol": 390,
+"cpc": 0.03,
+"kd": 2,
+"intent": "informational"
+},
+"bari plaja": {
+"vol": 390,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"bari airport rent a car": {
+"vol": 390,
+"cpc": 4.38,
+"kd": 0,
+"intent": "transactional"
+},
+"fc bari": {
+"vol": 390,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"bari transversale": {
+"vol": 390,
+"cpc": 0.39,
+"kd": 0,
+"intent": "transactional"
+},
+"accuweather bari": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"car rental bari airport italy": {
+"vol": 390,
+"cpc": 4.38,
+"kd": 0,
+"intent": "transactional"
+},
+"bari airport car hire": {
+"vol": 390,
+"cpc": 4.38,
+"kd": 0,
+"intent": "transactional"
+},
+"avion bucuresti bari": {
+"vol": 390,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"mola di bari": {
+"vol": 390,
+"cpc": 2.04,
+"kd": 0,
+"intent": "informational"
+},
+"safari bari": {
+"vol": 320,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"bari safari": {
+"vol": 320,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"bari harta turistica": {
+"vol": 320,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"zbor bari": {
+"vol": 320,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"plaje bari": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"bari cazare": {
+"vol": 320,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"loto bari": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meteo italia bari": {
+"vol": 320,
+"cpc": 0.18,
+"kd": 9,
+"intent": "informational"
+},
+"zboruri bari": {
+"vol": 320,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"meteo bari italia": {
+"vol": 320,
+"cpc": 0.18,
+"kd": 15,
+"intent": "informational"
+},
+"matera bari": {
+"vol": 260,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"bari city break": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"distanta bari alberobello": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"bari matera": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"san nicola a bari": {
+"vol": 260,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"inchiriere masina bari": {
+"vol": 260,
+"cpc": 1.61,
+"kd": 0,
+"intent": "navigational"
+},
+"basilica san nicola di bari": {
+"vol": 260,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"zboruri craiova bari": {
+"vol": 260,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"basilica di san nicola bari": {
+"vol": 260,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"bari basilica san nicola": {
+"vol": 260,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"bari weiss": {
+"vol": 260,
+"cpc": null,
+"kd": 29,
+"intent": "informational"
+},
+"zbor craiova bari": {
+"vol": 260,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"zoosafari bari": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"city break bari": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"basilica san nicola bari": {
+"vol": 260,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"bari puglia": {
+"vol": 260,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"zoo safari bari": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotels bari": {
+"vol": 210,
+"cpc": 0.74,
+"kd": 0,
+"intent": "commercial"
+},
+"plaje bari italia": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"stazione di bari centrale": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bari restaurants": {
+"vol": 210,
+"cpc": 0.2,
+"kd": 0,
+"intent": "commercial"
+},
+"bari timisoara": {
+"vol": 210,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"zbor timisoara bari": {
+"vol": 210,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"lungomare bari": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bari to alberobello": {
+"vol": 210,
+"cpc": 0.54,
+"kd": 0,
+"intent": "navigational"
+},
+"lungomare di bari": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja bari italia": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"timisoara bari": {
+"vol": 210,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"bari restaurant": {
+"vol": 210,
+"cpc": 0.2,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel bari": {
+"vol": 210,
+"cpc": 0.74,
+"kd": 0,
+"intent": "navigational"
+},
+"bari obiective turistice": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"bari to matera": {
+"vol": 210,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"hotel excelsior bari": {
+"vol": 210,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"bari lungomare": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cati bari trebuie sa aiba centrala": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"restaurant bari": {
+"vol": 210,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"zbor cluj bari": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"ssc bari": {
+"vol": 170,
+"cpc": null,
+"kd": 16,
+"intent": "navigational"
+},
+"vremea bari octombrie": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"villa romanazzi bari": {
+"vol": 170,
+"cpc": 1.02,
+"kd": 1,
+"intent": "transactional"
+},
+"locauto bari": {
+"vol": 170,
+"cpc": 1.05,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete avion craiova bari": {
+"vol": 170,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"aeroport bari italia": {
+"vol": 170,
+"cpc": 1.4,
+"kd": 8,
+"intent": "navigational"
+},
+"distanta bari matera": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"timisoara bari avion": {
+"vol": 170,
+"cpc": 0.2,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel boston bari": {
+"vol": 170,
+"cpc": 0.64,
+"kd": 1,
+"intent": "navigational"
+},
+"bari rent a car": {
+"vol": 170,
+"cpc": 2.81,
+"kd": 0,
+"intent": "transactional"
+},
+"things to do bari italy": {
+"vol": 170,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"compresor aer 10 bari": {
+"vol": 170,
+"cpc": 0.44,
+"kd": 0,
+"intent": "transactional"
+},
+"zboruri bari bucuresti": {
+"vol": 170,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"airbnb bari": {
+"vol": 170,
+"cpc": 0.62,
+"kd": 20,
+"intent": "navigational"
+},
+"obiective turistice bari": {
+"vol": 170,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"cazare bari booking": {
+"vol": 170,
+"cpc": 0.29,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete avion bari italia": {
+"vol": 170,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"mercure villa bari": {
+"vol": 170,
+"cpc": 1.02,
+"kd": 1,
+"intent": "informational"
+},
+"mercure villa romanazzi carducci bari": {
+"vol": 170,
+"cpc": 1.02,
+"kd": 1,
+"intent": "navigational"
+},
+"locauto bari aeroporto": {
+"vol": 170,
+"cpc": 1.05,
+"kd": 0,
+"intent": "transactional"
+},
+"things to do in bari": {
+"vol": 170,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"boston hotel bari": {
+"vol": 170,
+"cpc": 0.64,
+"kd": 1,
+"intent": "navigational"
+},
+"bari polignano a mare": {
+"vol": 170,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"compresor 10 bari": {
+"vol": 170,
+"cpc": 0.6,
+"kd": 0,
+"intent": "transactional"
+},
+"avion bari": {
+"vol": 170,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"cluj bari": {
+"vol": 140,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"what to do in bari": {
+"vol": 140,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"harta bari si imprejurimi": {
+"vol": 140,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"cazare in bari": {
+"vol": 140,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"de vizitat in bari": {
+"vol": 140,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+"alberobello bari bus": {
+"vol": 140,
+"cpc": 0.4,
+"kd": 6,
+"intent": "navigational"
+},
+"nicolaus hotel bari": {
+"vol": 140,
+"cpc": 0.48,
+"kd": 13,
+"intent": "navigational"
+},
+"italia bari loto": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaje in bari": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"compresor aer 100l 10 bari": {
+"vol": 140,
+"cpc": 0.62,
+"kd": 0,
+"intent": "transactional"
+},
+"compresor aer 100 l 10 bari": {
+"vol": 140,
+"cpc": 0.62,
+"kd": 0,
+"intent": "transactional"
+},
+"bari alberobello treno": {
+"vol": 140,
+"cpc": 0.22,
+"kd": 0,
+"intent": "navigational"
+},
+"bari hotels": {
+"vol": 140,
+"cpc": 0.58,
+"kd": 0,
+"intent": "commercial"
+},
+"temperatura bari": {
+"vol": 140,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"outlet bari": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"locorotondo bari": {
+"vol": 140,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"bari train station": {
+"vol": 140,
+"cpc": null,
+"kd": 5,
+"intent": "navigational"
+},
+"tren bari alberobello": {
+"vol": 140,
+"cpc": 0.22,
+"kd": 0,
+"intent": "navigational"
+},
+"piazza mercantile bari": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"what to see in bari italy": {
+"vol": 140,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"bari portbagaj": {
+"vol": 140,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"bus bari alberobello": {
+"vol": 140,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"cluj bari avion": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"bari alberobello bus": {
+"vol": 140,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"restaurante bari": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"jr hotels oriente bari": {
+"vol": 140,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"craiova bari": {
+"vol": 140,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"bari alberobello tren": {
+"vol": 140,
+"cpc": 0.22,
+"kd": 0,
+"intent": "navigational"
+},
+"bari hotel": {
+"vol": 140,
+"cpc": 0.58,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel nicolaus bari": {
+"vol": 140,
+"cpc": 0.48,
+"kd": 13,
+"intent": "navigational"
+},
+"bari transversale universale": {
+"vol": 140,
+"cpc": 0.32,
+"kd": 0,
+"intent": "transactional"
+},
+"vremea bari aprilie": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaja in bari": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"durres bari ferry": {
+"vol": 140,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"webcam bari": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bari airport to bari centrale": {
+"vol": 140,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"bari paralele": {
+"vol": 110,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"bilet avion cluj bari": {
+"vol": 110,
+"cpc": 0.36,
+"kd": 0,
+"intent": "transactional"
+},
+"avion timisoara bari": {
+"vol": 110,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"bari am fost acolo": {
+"vol": 110,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"ce poti vizita in bari": {
+"vol": 110,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"bari italy weather april": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"to do in bari": {
+"vol": 110,
+"cpc": 0.78,
+"kd": 0,
+"intent": "informational"
+},
+"hotel in bari italy": {
+"vol": 110,
+"cpc": 1.07,
+"kd": 0,
+"intent": "commercial"
+},
+"bari italia vreme": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"biserica sfantul nicolae bari": {
+"vol": 110,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"tren bari matera": {
+"vol": 110,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"centauro bari": {
+"vol": 110,
+"cpc": 1.51,
+"kd": 0,
+"intent": "informational"
+},
+"ce poti face in bari": {
+"vol": 110,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"minecar bari": {
+"vol": 110,
+"cpc": 1.25,
+"kd": 0,
+"intent": "transactional"
+},
+"bari beach club": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete avion timisoara bari": {
+"vol": 110,
+"cpc": 0.13,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel majesty bari": {
+"vol": 110,
+"cpc": 0.51,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete avion cluj bari": {
+"vol": 110,
+"cpc": 0.36,
+"kd": 0,
+"intent": "transactional"
+},
+"aeroport bari plecari": {
+"vol": 110,
+"cpc": 0.11,
+"kd": 7,
+"intent": "navigational"
+},
+"bari matera bus": {
+"vol": 110,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"bucuresti bari zbor direct": {
+"vol": 110,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"hi hotel bari": {
+"vol": 110,
+"cpc": 0.2,
+"kd": 0,
+"intent": "navigational"
+},
+"aparat de spalat cu presiune 180 bari": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "transactional"
+},
+"pizzeria da michele bari": {
+"vol": 110,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+"mine car bari": {
+"vol": 110,
+"cpc": 1.25,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta bari polignano a mare": {
+"vol": 110,
+"cpc": 0.01,
+"kd": 0,
+"intent": "informational"
+},
+"supapa siguranta 3 bari dedeman": {
+"vol": 110,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+"aparat de spalat cu presiune 250 bari": {
+"vol": 110,
+"cpc": 0.45,
+"kd": 0,
+"intent": "transactional"
+},
+"feribot igoumenitsa bari": {
+"vol": 110,
+"cpc": 0.48,
+"kd": 1,
+"intent": "navigational"
+},
+"bari old town": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete de avion bari": {
+"vol": 110,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"mövenpick hotel bari": {
+"vol": 110,
+"cpc": 0.65,
+"kd": 2,
+"intent": "informational"
+},
+"craiova bari avion": {
+"vol": 110,
+"cpc": 0.15,
+"kd": 0,
+"intent": "navigational"
+},
+"bari de vizitat": {
+"vol": 110,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"bari weather april": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare bari airbnb": {
+"vol": 110,
+"cpc": 0.62,
+"kd": 20,
+"intent": "commercial"
+},
+"de vizitat in bari si imprejurimi": {
+"vol": 110,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"hotels bari italy": {
+"vol": 110,
+"cpc": 1.07,
+"kd": 0,
+"intent": "commercial"
+},
+"bari italy tourist attractions": {
+"vol": 110,
+"cpc": 0.78,
+"kd": 0,
+"intent": "informational"
+},
+"bari calisthenics": {
+"vol": 110,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"old town bari": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta bari napoli": {
+"vol": 110,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"weather bari april": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"biserica sf nicolae bari": {
+"vol": 110,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta bari lecce": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari látnivalók": {
+"vol": 90,
+"cpc": 0.07,
+"kd": null,
+"intent": "informational"
+},
+"bari iasi": {
+"vol": 90,
+"cpc": 0.22,
+"kd": 0,
+"intent": "navigational"
+},
+"bari monopoli": {
+"vol": 90,
+"cpc": 0.07,
+"kd": 0,
+"intent": "informational"
+},
+"bari cartiere": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"igoumenitsa to bari ferry": {
+"vol": 90,
+"cpc": 1.44,
+"kd": null,
+"intent": "informational"
+},
+"bari to polignano a mare": {
+"vol": 90,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"what to visit in bari": {
+"vol": 90,
+"cpc": 0.15,
+"kd": 1,
+"intent": "informational"
+},
+"supapa siguranta 3 bari": {
+"vol": 90,
+"cpc": 0.19,
+"kd": 0,
+"intent": "transactional"
+},
+"flight bucharest bari": {
+"vol": 90,
+"cpc": 0.56,
+"kd": null,
+"intent": "commercial"
+},
+"ferry dubrovnik bari": {
+"vol": 90,
+"cpc": 0.07,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel auditorium bari": {
+"vol": 90,
+"cpc": 0.65,
+"kd": null,
+"intent": "navigational"
+},
+"iasi bari": {
+"vol": 90,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"bari alberobello distanta": {
+"vol": 90,
+"cpc": 0.23,
+"kd": null,
+"intent": "informational"
+},
+"vremea in bari in octombrie": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"avion cluj bari": {
+"vol": 90,
+"cpc": 0.22,
+"kd": 0,
+"intent": "navigational"
+},
+"avion bucuresti bari italia": {
+"vol": 90,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"vremea bari mai": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto bari 5/90": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare in bari italia": {
+"vol": 90,
+"cpc": 0.41,
+"kd": null,
+"intent": "transactional"
+},
+"hoteluri bari": {
+"vol": 90,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"bari 5/90": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"best beaches in bari": {
+"vol": 90,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"igoumenitsa bari ferry": {
+"vol": 90,
+"cpc": 1.44,
+"kd": 0,
+"intent": "navigational"
+},
+"bari 5 90": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"best restaurants in bari": {
+"vol": 90,
+"cpc": 0.67,
+"kd": 0,
+"intent": "commercial"
+},
+"moastele sf nicolae bari": {
+"vol": 90,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"bari italy things to do": {
+"vol": 90,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"distanta bari monopoli": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice bari italia": {
+"vol": 90,
+"cpc": 0.45,
+"kd": null,
+"intent": "informational"
+},
+"vacanta bari": {
+"vol": 90,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"what to see in bari": {
+"vol": 90,
+"cpc": 0.15,
+"kd": 1,
+"intent": "informational"
+},
+"bari portbagaj universale": {
+"vol": 90,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"bari museums": {
+"vol": 90,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"sf nicolae bari": {
+"vol": 90,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"b&b hotel bari rondò": {
+"vol": 90,
+"cpc": 0.72,
+"kd": 0,
+"intent": "navigational"
+},
+"bari matera train": {
+"vol": 90,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"senzor map 4 bari": {
+"vol": 90,
+"cpc": 0.08,
+"kd": 0,
+"intent": "transactional"
+},
+"compresor aer 50l 10 bari": {
+"vol": 90,
+"cpc": 0.21,
+"kd": 42,
+"intent": "transactional"
+},
+"ceai bari ce inseamna": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik bari ferry": {
+"vol": 90,
+"cpc": 0.07,
+"kd": 0,
+"intent": "transactional"
+},
+"ce sa vizitezi in bari": {
+"vol": 90,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"best beach in bari": {
+"vol": 90,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"iasi bari avion": {
+"vol": 90,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"provincia bari": {
+"vol": 90,
+"cpc": 0.61,
+"kd": 9,
+"intent": "informational"
+},
+"ce sa faci in bari": {
+"vol": 90,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bucuresti bari wizz air": {
+"vol": 90,
+"cpc": 0.3,
+"kd": 7,
+"intent": "transactional"
+},
+"bari calcio": {
+"vol": 90,
+"cpc": null,
+"kd": 40,
+"intent": "informational"
+},
+"best beach in bari italy": {
+"vol": 90,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"distanta napoli bari": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"harta italia bari": {
+"vol": 70,
+"cpc": 0.05,
+"kd": 0,
+"intent": "transactional"
+},
+"pescobar bari": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"treno bari polignano a mare": {
+"vol": 70,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"pompa hidraulica u445 250 bari": {
+"vol": 70,
+"cpc": 0.28,
+"kd": 11,
+"intent": "transactional"
+},
+"bari airport departures": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bari longitudinale": {
+"vol": 70,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"city break bari italia": {
+"vol": 70,
+"cpc": 0.31,
+"kd": null,
+"intent": "informational"
+},
+"cluj bari zbor": {
+"vol": 70,
+"cpc": 0.16,
+"kd": 0,
+"intent": "transactional"
+},
+"bari google maps": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"hotel victor bari": {
+"vol": 70,
+"cpc": 1.04,
+"kd": null,
+"intent": "navigational"
+},
+"bari alberobello train": {
+"vol": 70,
+"cpc": 0.35,
+"kd": null,
+"intent": "navigational"
+},
+"avion craiova bari": {
+"vol": 70,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"tren bari polignano a mare": {
+"vol": 70,
+"cpc": 0.32,
+"kd": null,
+"intent": "transactional"
+},
+"weather bari october": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari to matera train": {
+"vol": 70,
+"cpc": 0.58,
+"kd": null,
+"intent": "navigational"
+},
+"bari matera distanta": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari olaszorszag": {
+"vol": 70,
+"cpc": 1.24,
+"kd": null,
+"intent": "informational"
+},
+"ce inseamna ceai bari": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"victor hotel bari": {
+"vol": 70,
+"cpc": 1.04,
+"kd": null,
+"intent": "navigational"
+},
+"distanta bari roma": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea bari septembrie": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"airport bari departures": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"the nicolaus hotel bari": {
+"vol": 70,
+"cpc": 0.57,
+"kd": 4,
+"intent": "navigational"
+},
+"puglia bari plaja": {
+"vol": 70,
+"cpc": 0.36,
+"kd": null,
+"intent": "informational"
+},
+"inchirieri auto bari": {
+"vol": 70,
+"cpc": 1.05,
+"kd": 0,
+"intent": "navigational"
+},
+"sicily by car bari": {
+"vol": 70,
+"cpc": 0.44,
+"kd": 1,
+"intent": "informational"
+},
+"visit bari": {
+"vol": 70,
+"cpc": 0.53,
+"kd": 0,
+"intent": "navigational"
+},
+"bari accommodation": {
+"vol": 70,
+"cpc": 0.96,
+"kd": null,
+"intent": "navigational"
+},
+"tren bari lecce": {
+"vol": 70,
+"cpc": 0.15,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta roma bari": {
+"vol": 70,
+"cpc": 0.01,
+"kd": null,
+"intent": "informational"
+},
+"bari transversale thule": {
+"vol": 70,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"ostuni bari": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bari sf nicolae": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari napoli distanta": {
+"vol": 70,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"feribot durres bari": {
+"vol": 70,
+"cpc": 0.23,
+"kd": null,
+"intent": "informational"
+},
+"bari italy shopping": {
+"vol": 70,
+"cpc": 0.41,
+"kd": null,
+"intent": "commercial"
+},
+"compresor 8 bari": {
+"vol": 70,
+"cpc": 0.31,
+"kd": 40,
+"intent": "transactional"
+},
+"vacanta in bari": {
+"vol": 70,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"the nicolaus hotel bari italy": {
+"vol": 70,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea in bari in aprilie": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea bari martie": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bari today": {
+"vol": 70,
+"cpc": null,
+"kd": 20,
+"intent": "informational"
+},
+"karol wojtyla bari": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bari bucuresti": {
+"vol": 70,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"craiova bari wizz air": {
+"vol": 70,
+"cpc": 0.1,
+"kd": null,
+"intent": "navigational"
+},
+"bari italy weather in october": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"shopping in bari": {
+"vol": 70,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"pane e pomodoro bari": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"visiting bari": {
+"vol": 70,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"aeroportul bari": {
+"vol": 70,
+"cpc": 1.72,
+"kd": 10,
+"intent": "navigational"
+},
+"bari shopping": {
+"vol": 70,
+"cpc": 0.41,
+"kd": null,
+"intent": "navigational"
+},
+"pescobar #bari": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bari lecce": {
+"vol": 70,
+"cpc": 0.12,
+"kd": 43,
+"intent": "informational"
+},
+"bari stadion": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"plaja bari cu nisip": {
+"vol": 70,
+"cpc": 0.05,
+"kd": null,
+"intent": "informational"
+},
+"bari soccer": {
+"vol": 70,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"bari weather october": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari fotbal": {
+"vol": 70,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"shopping bari": {
+"vol": 70,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"gara bari": {
+"vol": 70,
+"cpc": 0.39,
+"kd": null,
+"intent": "informational"
+},
+"inchiriere auto bari italia": {
+"vol": 70,
+"cpc": 1.52,
+"kd": null,
+"intent": "transactional"
+},
+"zoo bari": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"activități în bari": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari polignano a mare tren": {
+"vol": 70,
+"cpc": 0.32,
+"kd": null,
+"intent": "transactional"
+},
+"orasul bari": {
+"vol": 70,
+"cpc": 0.06,
+"kd": null,
+"intent": "informational"
+},
+"vremea bari 10 zile": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inchiriere masina bari aeroport": {
+"vol": 70,
+"cpc": 4.73,
+"kd": null,
+"intent": "navigational"
+},
+"ceas boost 3 bari": {
+"vol": 70,
+"cpc": 0.21,
+"kd": 0,
+"intent": "transactional"
+},
+"plaja pane e pomodoro bari": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroporturi bari": {
+"vol": 70,
+"cpc": 1.72,
+"kd": 10,
+"intent": "navigational"
+},
+"bari stadium": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta bari puglia": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea bari februarie": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bari centru": {
+"vol": 50,
+"cpc": 2.73,
+"kd": null,
+"intent": "navigational"
+},
+"supapa presiune 3 bari": {
+"vol": 50,
+"cpc": 0.13,
+"kd": null,
+"intent": "transactional"
+},
+"bari italia poze": {
+"vol": 50,
+"cpc": 0.07,
+"kd": null,
+"intent": "commercial"
+},
+"transport bari matera": {
+"vol": 50,
+"cpc": 0.46,
+"kd": null,
+"intent": "commercial"
+},
+"bari puglia italia": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bari weather march": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"da michele bari": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"excelsior bari": {
+"vol": 50,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"timisoara bari zbor": {
+"vol": 50,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"ce sa faci in bari 3 zile": {
+"vol": 50,
+"cpc": 0.13,
+"kd": null,
+"intent": "informational"
+},
+"lido san francesco bari": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"excursii din bari": {
+"vol": 50,
+"cpc": 0.46,
+"kd": null,
+"intent": "informational"
+},
+"bari italy weather march": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"mastrociccio bari": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"meteoblue bari": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"get your guide bari": {
+"vol": 50,
+"cpc": 0.21,
+"kd": null,
+"intent": "navigational"
+},
+"hotel adria bari": {
+"vol": 50,
+"cpc": 0.73,
+"kd": null,
+"intent": "navigational"
+},
+"bus from bari to alberobello": {
+"vol": 50,
+"cpc": 0.39,
+"kd": null,
+"intent": "transactional"
+},
+"o bara doua bare sau bari": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"adria hotel bari": {
+"vol": 50,
+"cpc": 0.73,
+"kd": null,
+"intent": "navigational"
+},
+"bari harta italia": {
+"vol": 50,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"zbor bari timisoara": {
+"vol": 50,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"alberobello bari distanta": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"mastro ciccio bari": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zbor bari cluj": {
+"vol": 50,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"pane e pomodoro beach bari": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bari italy weather may": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"compresor aer 12 bari": {
+"vol": 50,
+"cpc": 0.47,
+"kd": null,
+"intent": "transactional"
+},
+"inchiriere masina bari fara depozit": {
+"vol": 50,
+"cpc": 0.9,
+"kd": null,
+"intent": "transactional"
+},
+"harta bari italia": {
+"vol": 50,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"psi in bari": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+}
+}

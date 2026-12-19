@@ -1,0 +1,2402 @@
+{
+"inter bologna": {
+"vol": 22200,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bologna inter": {
+"vol": 22200,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"bologna": {
+"vol": 18100,
+"cpc": 1.3,
+"kd": 17,
+"intent": "informational"
+},
+"bologna fc": {
+"vol": 6600,
+"cpc": 0.41,
+"kd": 27,
+"intent": "informational"
+},
+"bologna fc 1909": {
+"vol": 6600,
+"cpc": 0.41,
+"kd": 36,
+"intent": "informational"
+},
+"fc bologna": {
+"vol": 6600,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"inter vs bologna": {
+"vol": 5400,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs inter": {
+"vol": 5400,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"napoli-bologna": {
+"vol": 4400,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"lazio-bologna": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"lazio bologna": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna-lazio": {
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea bologna": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in bologna": {
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna roma": {
+"vol": 2900,
+"cpc": 0.26,
+"kd": 4,
+"intent": "informational"
+},
+"bologna to parma": {
+"vol": 2400,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"bologna to milan": {
+"vol": 2400,
+"cpc": 0.25,
+"kd": 1,
+"intent": "informational"
+},
+"bologna milan": {
+"vol": 2400,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"bologna atalanta": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"genoa-bologna": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"genoa bologna": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna sassuolo": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"verona bologna": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"poziții bologna fc vs inter": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs as roma": {
+"vol": 1600,
+"cpc": 0.14,
+"kd": 3,
+"intent": "informational"
+},
+"bologna vs roma": {
+"vol": 1600,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"roma vs bologna": {
+"vol": 1600,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"bologna centrale": {
+"vol": 1600,
+"cpc": 0.36,
+"kd": 15,
+"intent": "navigational"
+},
+"bologna fiorentina": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"juventus-bologna": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"milan-bologna": {
+"vol": 1300,
+"cpc": 0.37,
+"kd": 1,
+"intent": "informational"
+},
+"bologna-brann": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aston villa bologna": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"airport bologna": {
+"vol": 1300,
+"cpc": 1.55,
+"kd": 26,
+"intent": "navigational"
+},
+"milan bologna": {
+"vol": 1300,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"bologna aston villa": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pisa bologna": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna brann": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna celtic": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pisa-bologna": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"juventus bologna": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna airport": {
+"vol": 1300,
+"cpc": 1.55,
+"kd": 26,
+"intent": "navigational"
+},
+"aeroportul bologna": {
+"vol": 1300,
+"cpc": 1.55,
+"kd": 26,
+"intent": "navigational"
+},
+"bologna juventus": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sassuolo bologna": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"napoli vs bologna": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"celta vigo bologna": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"poziții inter milan vs bologna fc": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna verona": {
+"vol": 1000,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"meteo bologna": {
+"vol": 1000,
+"cpc": 0.16,
+"kd": 19,
+"intent": "informational"
+},
+"bologna lecce": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather bologna": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather in bologna": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna italia": {
+"vol": 880,
+"cpc": 0.47,
+"kd": 7,
+"intent": "informational"
+},
+"italy weather bologna": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather italy bologna": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna weather": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare bologna": {
+"vol": 880,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"italia bologna": {
+"vol": 880,
+"cpc": 0.47,
+"kd": 7,
+"intent": "informational"
+},
+"university bologna": {
+"vol": 720,
+"cpc": 1.95,
+"kd": 39,
+"intent": "navigational"
+},
+"aeroport bologna": {
+"vol": 720,
+"cpc": 0.88,
+"kd": 0,
+"intent": "navigational"
+},
+"university of bologna": {
+"vol": 720,
+"cpc": 1.95,
+"kd": 35,
+"intent": "navigational"
+},
+"parma bologna": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs milan": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"parma-bologna": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"milan vs bologna": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti bologna": {
+"vol": 590,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs lazio": {
+"vol": 590,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"bucurești bologna": {
+"vol": 590,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri bucuresti bologna": {
+"vol": 590,
+"cpc": 0.54,
+"kd": 0,
+"intent": "commercial"
+},
+"aston villa vs bologna": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs aston villa": {
+"vol": 590,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"stazione centrale bologna": {
+"vol": 590,
+"cpc": 0.15,
+"kd": 15,
+"intent": "navigational"
+},
+"bologna stazione centrale": {
+"vol": 590,
+"cpc": 0.15,
+"kd": 16,
+"intent": "navigational"
+},
+"zbor bucuresti bologna": {
+"vol": 590,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"bilet avion bucuresti bologna": {
+"vol": 590,
+"cpc": 0.42,
+"kd": 0,
+"intent": "transactional"
+},
+"bologna cagliari": {
+"vol": 590,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"bologna cremonese": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"juventus vs bologna": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna italy": {
+"vol": 480,
+"cpc": 1.16,
+"kd": 24,
+"intent": "informational"
+},
+"venetia bologna": {
+"vol": 480,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"bologna florenta tren": {
+"vol": 480,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"tren bologna florenta": {
+"vol": 480,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"cagliari-bologna": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car italy bologna": {
+"vol": 480,
+"cpc": 3.41,
+"kd": 4,
+"intent": "transactional"
+},
+"bologna vs sassuolo": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna inter milano": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car in bologna italy": {
+"vol": 480,
+"cpc": 3.41,
+"kd": 7,
+"intent": "transactional"
+},
+"rent car bologna": {
+"vol": 480,
+"cpc": 3.41,
+"kd": 4,
+"intent": "transactional"
+},
+"bologna vs parma": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car bologna": {
+"vol": 480,
+"cpc": 3.41,
+"kd": 11,
+"intent": "transactional"
+},
+"genoa vs bologna": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna city": {
+"vol": 480,
+"cpc": 1.16,
+"kd": 18,
+"intent": "informational"
+},
+"bologna harta": {
+"vol": 390,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"bologna to florence by train": {
+"vol": 390,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs juventus": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare bologna italia": {
+"vol": 390,
+"cpc": 0.38,
+"kd": 0,
+"intent": "commercial"
+},
+"distanta bologna florenta": {
+"vol": 390,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"bologna to florence train": {
+"vol": 390,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"train from bologna to florence": {
+"vol": 390,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs udinese": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"poziții genoa vs bologna fc": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna italy to florence": {
+"vol": 390,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"train bologna florence": {
+"vol": 390,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"bologna florenta": {
+"vol": 390,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"bologna to florence": {
+"vol": 390,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"celta vigo vs bologna": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atalanta vs bologna": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"trains from bologna to florence": {
+"vol": 390,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"liste bologna fc vs inter": {
+"vol": 390,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"harta bologna": {
+"vol": 390,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"bologna map": {
+"vol": 320,
+"cpc": 0.02,
+"kd": 1,
+"intent": "informational"
+},
+"bologna vreme": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna italy map": {
+"vol": 320,
+"cpc": 0.02,
+"kd": 5,
+"intent": "informational"
+},
+"como bologna": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna maps": {
+"vol": 320,
+"cpc": 0.02,
+"kd": 1,
+"intent": "informational"
+},
+"bologna vs celtic": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pisa vs bologna": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vremea": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs fiorentina": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"verona vs bologna": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"liste inter milan vs bologna fc": {
+"vol": 320,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"rent a car bologna airport": {
+"vol": 320,
+"cpc": 3.57,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel bologna": {
+"vol": 320,
+"cpc": 0.97,
+"kd": 3,
+"intent": "navigational"
+},
+"como vs bologna": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"fcsb bologna": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"zbor bologna bucuresti": {
+"vol": 260,
+"cpc": 0.51,
+"kd": 0,
+"intent": "transactional"
+},
+"rent a car airport bologna": {
+"vol": 260,
+"cpc": 3.38,
+"kd": 0,
+"intent": "transactional"
+},
+"car rental in bologna airport": {
+"vol": 260,
+"cpc": 3.38,
+"kd": 0,
+"intent": "transactional"
+},
+"bologna vs atalanta": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bologna": {
+"vol": 260,
+"cpc": 0.31,
+"kd": 0,
+"intent": "transactional"
+},
+"bologna v s": {
+"vol": 260,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"bologna university": {
+"vol": 260,
+"cpc": 0.89,
+"kd": 39,
+"intent": "navigational"
+},
+"bologna vs": {
+"vol": 260,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"what to visit in bologna": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 7,
+"intent": "informational"
+},
+"iasi bologna": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"what to see in bologna": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"bologna airport rent a car": {
+"vol": 260,
+"cpc": 3.38,
+"kd": 1,
+"intent": "transactional"
+},
+"bologna airport car rental": {
+"vol": 260,
+"cpc": 3.38,
+"kd": 0,
+"intent": "transactional"
+},
+"car rental bologna airport": {
+"vol": 260,
+"cpc": 3.38,
+"kd": 0,
+"intent": "transactional"
+},
+"rent car bologna airport italy": {
+"vol": 260,
+"cpc": 3.38,
+"kd": 3,
+"intent": "transactional"
+},
+"what to do in bologna": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"avion bucuresti bologna": {
+"vol": 260,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna obiective turistice": {
+"vol": 260,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs brann": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti bologna zboruri": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"zbor cluj bologna": {
+"vol": 260,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti bologna zbor": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"things to do in bologna": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 2,
+"intent": "informational"
+},
+"bologna what to see": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 2,
+"intent": "informational"
+},
+"bucuresti bologna avion": {
+"vol": 210,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"liste ssc napoli vs bologna fc": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"bologna vs verona": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna florence train": {
+"vol": 210,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"fiera bologna": {
+"vol": 210,
+"cpc": 0.13,
+"kd": 28,
+"intent": "navigational"
+},
+"inter bologna 2026": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna airport to bologna centrale": {
+"vol": 210,
+"cpc": 0.3,
+"kd": 3,
+"intent": "navigational"
+},
+"bilete avion cluj bologna": {
+"vol": 210,
+"cpc": 0.32,
+"kd": 0,
+"intent": "transactional"
+},
+"bologna vs cremonese": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna fiera": {
+"vol": 210,
+"cpc": 0.13,
+"kd": 28,
+"intent": "navigational"
+},
+"bologna attractions": {
+"vol": 210,
+"cpc": 0.23,
+"kd": null,
+"intent": "informational"
+},
+"bologna fiere": {
+"vol": 210,
+"cpc": 0.13,
+"kd": 28,
+"intent": "navigational"
+},
+"marconi express bologna": {
+"vol": 210,
+"cpc": 0.7,
+"kd": 17,
+"intent": "navigational"
+},
+"cluj bologna": {
+"vol": 210,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"lazio vs bologna": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs lecce": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna towers": {
+"vol": 210,
+"cpc": 3.61,
+"kd": 12,
+"intent": "informational"
+},
+"bilet avion cluj bologna": {
+"vol": 210,
+"cpc": 0.32,
+"kd": 0,
+"intent": "transactional"
+},
+"cremonese vs bologna": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"torino vs bologna": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"universitatea din bologna": {
+"vol": 210,
+"cpc": 0.62,
+"kd": 25,
+"intent": "navigational"
+},
+"aeroporto bologna guglielmo marconi": {
+"vol": 210,
+"cpc": 0.07,
+"kd": 21,
+"intent": "navigational"
+},
+"towers of bologna": {
+"vol": 210,
+"cpc": 3.61,
+"kd": 7,
+"intent": "informational"
+},
+"parma vs bologna": {
+"vol": 210,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"portici di bologna": {
+"vol": 170,
+"cpc": null,
+"kd": 10,
+"intent": "navigational"
+},
+"cosmoprof bologna 2026": {
+"vol": 170,
+"cpc": null,
+"kd": 25,
+"intent": "informational"
+},
+"inter milan vs bologna fc": {
+"vol": 170,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"portici bologna": {
+"vol": 170,
+"cpc": null,
+"kd": 12,
+"intent": "navigational"
+},
+"hotel bologna pisa": {
+"vol": 170,
+"cpc": 0.8,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel cosmopolitan bologna": {
+"vol": 170,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete avion iasi bologna": {
+"vol": 170,
+"cpc": 0.35,
+"kd": 0,
+"intent": "transactional"
+},
+"suite hotel elite bologna": {
+"vol": 170,
+"cpc": 0.71,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel carlton royal bologna": {
+"vol": 170,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"suite hotel elite bologna italy": {
+"vol": 170,
+"cpc": 0.71,
+"kd": 0,
+"intent": "navigational"
+},
+"turnurile din bologna": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna vs cagliari": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"portico bologna": {
+"vol": 170,
+"cpc": null,
+"kd": 7,
+"intent": "navigational"
+},
+"zboruri către bologna": {
+"vol": 170,
+"cpc": 0.16,
+"kd": 0,
+"intent": "commercial"
+},
+"bologna pisa": {
+"vol": 170,
+"cpc": 0.8,
+"kd": 0,
+"intent": "informational"
+},
+"cronologie bologna fc vs inter milan": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"basilica bologna": {
+"vol": 170,
+"cpc": 0.33,
+"kd": 8,
+"intent": "informational"
+},
+"royal hotel carlton bologna": {
+"vol": 170,
+"cpc": 0.46,
+"kd": 4,
+"intent": "navigational"
+},
+"san petronio bologna": {
+"vol": 170,
+"cpc": 0.33,
+"kd": 3,
+"intent": "navigational"
+},
+"bologna vs torino": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeroporti di bologna": {
+"vol": 170,
+"cpc": 0.44,
+"kd": 13,
+"intent": "navigational"
+},
+"bologna ac milan": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna rimini treno": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"distanta bologna rimini": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna sandwich": {
+"vol": 170,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"bilete avion bologna bucuresti": {
+"vol": 170,
+"cpc": 0.52,
+"kd": 0,
+"intent": "transactional"
+},
+"aeroporto bologna": {
+"vol": 170,
+"cpc": 0.44,
+"kd": 13,
+"intent": "navigational"
+},
+"petronio bologna": {
+"vol": 170,
+"cpc": 0.33,
+"kd": 6,
+"intent": "navigational"
+},
+"sandwich bologna": {
+"vol": 170,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"basilica san petronio bologna": {
+"vol": 170,
+"cpc": 0.33,
+"kd": 13,
+"intent": "informational"
+},
+"bilet avion craiova bologna": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"obiective turistice bologna": {
+"vol": 170,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"suite elite hotel bologna": {
+"vol": 170,
+"cpc": 0.71,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete avion craiova bologna": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna restaurant": {
+"vol": 140,
+"cpc": 0.54,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna railway station": {
+"vol": 140,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"basilica san luca bologna": {
+"vol": 140,
+"cpc": 0.09,
+"kd": 28,
+"intent": "informational"
+},
+"zboruri iasi bologna": {
+"vol": 140,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"lecce vs bologna": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna cazare": {
+"vol": 140,
+"cpc": 0.61,
+"kd": 0,
+"intent": "navigational"
+},
+"santuario san luca bologna": {
+"vol": 140,
+"cpc": 0.09,
+"kd": 7,
+"intent": "informational"
+},
+"zbor iasi bologna": {
+"vol": 140,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"sistemul bologna": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"restaurant in bologna italy": {
+"vol": 140,
+"cpc": 0.54,
+"kd": 0,
+"intent": "commercial"
+},
+"bologna train stations": {
+"vol": 140,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"fcsb vs bologna": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna rimini": {
+"vol": 140,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"bologna restaurants": {
+"vol": 140,
+"cpc": 0.54,
+"kd": 0,
+"intent": "commercial"
+},
+"bologna san luca": {
+"vol": 140,
+"cpc": 0.09,
+"kd": 12,
+"intent": "informational"
+},
+"cagliari vs bologna": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"università di bologna": {
+"vol": 140,
+"cpc": 2.26,
+"kd": 54,
+"intent": "navigational"
+},
+"the social hub bologna": {
+"vol": 140,
+"cpc": 0.74,
+"kd": 1,
+"intent": "navigational"
+},
+"avion cluj bologna": {
+"vol": 140,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"san luca bologna": {
+"vol": 140,
+"cpc": 0.09,
+"kd": 10,
+"intent": "informational"
+},
+"restaurant in bologna": {
+"vol": 140,
+"cpc": 0.54,
+"kd": 0,
+"intent": "commercial"
+},
+"cosmoprof bologna": {
+"vol": 140,
+"cpc": 1.73,
+"kd": 14,
+"intent": "informational"
+},
+"universita di bologna": {
+"vol": 140,
+"cpc": 2.26,
+"kd": 54,
+"intent": "navigational"
+},
+"restaurant bologna": {
+"vol": 140,
+"cpc": 0.54,
+"kd": 0,
+"intent": "navigational"
+},
+"booking bologna": {
+"vol": 140,
+"cpc": 1.25,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna station": {
+"vol": 140,
+"cpc": 0.28,
+"kd": 15,
+"intent": "navigational"
+},
+"taxi bologna": {
+"vol": 140,
+"cpc": 0.9,
+"kd": 3,
+"intent": "navigational"
+},
+"vremea bologna italia": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"madonna san luca bologna": {
+"vol": 140,
+"cpc": 0.09,
+"kd": 12,
+"intent": "informational"
+},
+"cluj bologna zbor": {
+"vol": 140,
+"cpc": 0.31,
+"kd": 0,
+"intent": "transactional"
+},
+"bologna train station": {
+"vol": 140,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"food in bologna": {
+"vol": 140,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri bologna": {
+"vol": 140,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"sistem bologna": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri craiova bologna": {
+"vol": 140,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"bologna food": {
+"vol": 140,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"bilet avion suceava bologna": {
+"vol": 110,
+"cpc": 0.25,
+"kd": 0,
+"intent": "transactional"
+},
+"live inter bologna": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"live inter-bologna": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inter milan vs bologna fc standings": {
+"vol": 110,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zbor suceava bologna": {
+"vol": 110,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"inter-bologna live": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ospedale maggiore bologna": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"inter bologna live": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"piazza maggiore bologna": {
+"vol": 110,
+"cpc": null,
+"kd": 5,
+"intent": "navigational"
+},
+"universitatea bologna": {
+"vol": 110,
+"cpc": 0.21,
+"kd": 28,
+"intent": "informational"
+},
+"iasi bologna avion": {
+"vol": 110,
+"cpc": 0.2,
+"kd": 0,
+"intent": "navigational"
+},
+"aeroport bologna plecari": {
+"vol": 110,
+"cpc": 0.06,
+"kd": 10,
+"intent": "informational"
+},
+"zbor timisoara bologna": {
+"vol": 110,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"sassuolo vs bologna": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bologna things to do": {
+"vol": 110,
+"cpc": 0.22,
+"kd": 5,
+"intent": "informational"
+},
+"meteo in bologna": {
+"vol": 110,
+"cpc": null,
+"kd": 20,
+"intent": "informational"
+},
+"bologna rimini distanta": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna things to see and do": {
+"vol": 110,
+"cpc": 0.22,
+"kd": 5,
+"intent": "informational"
+},
+"bologna hotels": {
+"vol": 110,
+"cpc": 0.66,
+"kd": 9,
+"intent": "commercial"
+},
+"bologna clasament": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"outlet bologna": {
+"vol": 110,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"osteria da fortunata bologna": {
+"vol": 110,
+"cpc": 0.82,
+"kd": 1,
+"intent": "navigational"
+},
+"bologna hotel": {
+"vol": 110,
+"cpc": 0.66,
+"kd": 10,
+"intent": "navigational"
+},
+"tren bologna venetia": {
+"vol": 110,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna inter live": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna stadium": {
+"vol": 110,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"accuweather bologna": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna bucuresti": {
+"vol": 110,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"timisoara bologna avion": {
+"vol": 110,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"to see in bologna": {
+"vol": 110,
+"cpc": 0.22,
+"kd": 5,
+"intent": "informational"
+},
+"liste celta vigo vs bologna fc": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"bologna meteo": {
+"vol": 110,
+"cpc": null,
+"kd": 20,
+"intent": "informational"
+},
+"bologna tourist attractions": {
+"vol": 110,
+"cpc": 0.22,
+"kd": 11,
+"intent": "informational"
+},
+"airbnb bologna": {
+"vol": 110,
+"cpc": 0.74,
+"kd": 19,
+"intent": "navigational"
+},
+"bologna outlet": {
+"vol": 110,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna firenze": {
+"vol": 110,
+"cpc": 0.27,
+"kd": 4,
+"intent": "informational"
+},
+"bologna-inter live": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion suceava bologna": {
+"vol": 110,
+"cpc": 0.25,
+"kd": 0,
+"intent": "transactional"
+},
+"zboruri suceava bologna": {
+"vol": 110,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"bologna rimini train": {
+"vol": 110,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"gara bologna": {
+"vol": 90,
+"cpc": 0.7,
+"kd": 0,
+"intent": "informational"
+},
+"bologna aeroporto": {
+"vol": 90,
+"cpc": 0.2,
+"kd": 42,
+"intent": "navigational"
+},
+"best restaurants in bologna": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"timisoara bologna": {
+"vol": 90,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"bologna de vizitat": {
+"vol": 90,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"distanta bologna venezia": {
+"vol": 90,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"best restaurant bologna": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "commercial"
+},
+"bologna booking": {
+"vol": 90,
+"cpc": 1.32,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna visit": {
+"vol": 90,
+"cpc": 0.57,
+"kd": 14,
+"intent": "informational"
+},
+"vremea bologna 30 zile": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna city break": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"bologna airport to florence": {
+"vol": 90,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"starhotels excelsior bologna": {
+"vol": 90,
+"cpc": 0.95,
+"kd": 0,
+"intent": "informational"
+},
+"de vizitat in bologna": {
+"vol": 90,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"hotel bologna airport": {
+"vol": 90,
+"cpc": 2.5,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna airport to firenze": {
+"vol": 90,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"inter bologna 2025": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"visit bologna": {
+"vol": 90,
+"cpc": 0.57,
+"kd": 14,
+"intent": "informational"
+},
+"bologna airport departures": {
+"vol": 90,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bologna restaurants best": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"venezia vs bologna": {
+"vol": 90,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+"train from bologna to venice": {
+"vol": 90,
+"cpc": 0.69,
+"kd": 1,
+"intent": "informational"
+},
+"best restaurants in bologna italy": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "commercial"
+},
+"bologna to venice train": {
+"vol": 90,
+"cpc": 0.69,
+"kd": 1,
+"intent": "informational"
+},
+"calciomercato bologna": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"liste ac milan vs bologna fc": {
+"vol": 90,
+"cpc": null,
+"kd": 3,
+"intent": "transactional"
+},
+"bologna meat": {
+"vol": 90,
+"cpc": null,
+"kd": 2,
+"intent": "transactional"
+},
+"virtus bologna": {
+"vol": 90,
+"cpc": null,
+"kd": 26,
+"intent": "navigational"
+},
+"ce poti vizita in bologna": {
+"vol": 90,
+"cpc": 0.52,
+"kd": null,
+"intent": "transactional"
+},
+"craiova bologna": {
+"vol": 90,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"zbor bologna cluj": {
+"vol": 90,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"city break bologna": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bucuresti bologna ryanair": {
+"vol": 90,
+"cpc": 0.42,
+"kd": 0,
+"intent": "transactional"
+},
+"bologna florenta train": {
+"vol": 90,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"distanta bologna milano": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"visit bologna italy": {
+"vol": 90,
+"cpc": 0.57,
+"kd": 14,
+"intent": "informational"
+},
+"top restaurants in bologna": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"bologna iasi": {
+"vol": 90,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"suceava bologna": {
+"vol": 90,
+"cpc": 0.2,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri bologna cluj": {
+"vol": 90,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"cronologie inter milan vs bologna fc": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bologna venice train": {
+"vol": 90,
+"cpc": 0.69,
+"kd": 1,
+"intent": "informational"
+},
+"bologna today": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"casa bologna brasov": {
+"vol": 90,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"mortadella bologna": {
+"vol": 70,
+"cpc": 0.85,
+"kd": null,
+"intent": "informational"
+},
+"bilet avion timisoara bologna": {
+"vol": 70,
+"cpc": 0.31,
+"kd": null,
+"intent": "transactional"
+},
+"bologna to rimini": {
+"vol": 70,
+"cpc": 0.51,
+"kd": null,
+"intent": "informational"
+},
+"aeroporto di bologna partenze": {
+"vol": 70,
+"cpc": 0.06,
+"kd": null,
+"intent": "commercial"
+},
+"activități în bologna": {
+"vol": 70,
+"cpc": 0.07,
+"kd": null,
+"intent": "informational"
+},
+"museums in bologna": {
+"vol": 70,
+"cpc": 0.15,
+"kd": null,
+"intent": "informational"
+},
+"bologna as roma": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"fotbal bologna": {
+"vol": 70,
+"cpc": null,
+"kd": 30,
+"intent": "informational"
+},
+"avion bologna": {
+"vol": 70,
+"cpc": 0.38,
+"kd": null,
+"intent": "navigational"
+},
+"bologna pisa distanta": {
+"vol": 70,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice bologna si imprejurimi": {
+"vol": 70,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"hotel living place bologna": {
+"vol": 70,
+"cpc": 0.53,
+"kd": null,
+"intent": "navigational"
+},
+"bologna museums": {
+"vol": 70,
+"cpc": 0.15,
+"kd": null,
+"intent": "informational"
+},
+"bologna italy population": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bologna fc standings": {
+"vol": 70,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"liste bologna fc vs juventus": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bucuresti bologna ieftine": {
+"vol": 70,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"i portici hotel bologna": {
+"vol": 70,
+"cpc": 0.69,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel bologna praga": {
+"vol": 70,
+"cpc": 0.64,
+"kd": null,
+"intent": "commercial"
+},
+"wizz air cluj bologna": {
+"vol": 70,
+"cpc": 0.3,
+"kd": null,
+"intent": "transactional"
+},
+"centauro bologna": {
+"vol": 70,
+"cpc": 0.68,
+"kd": null,
+"intent": "navigational"
+},
+"distanta milano bologna": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zboruri bacau bologna": {
+"vol": 70,
+"cpc": 0.24,
+"kd": 5,
+"intent": "informational"
+},
+"bologna bucuresti zbor": {
+"vol": 70,
+"cpc": 0.59,
+"kd": 0,
+"intent": "transactional"
+},
+"zbor bologna bucuresti azi": {
+"vol": 70,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"ce poti face in bologna": {
+"vol": 70,
+"cpc": 0.36,
+"kd": null,
+"intent": "informational"
+},
+"portici bologna hotel": {
+"vol": 70,
+"cpc": 0.69,
+"kd": null,
+"intent": "navigational"
+},
+"aeroporto bologna partenze": {
+"vol": 70,
+"cpc": 0.06,
+"kd": null,
+"intent": "informational"
+},
+"ferrari museum bologna": {
+"vol": 70,
+"cpc": 0.31,
+"kd": 10,
+"intent": "navigational"
+},
+"stadion bologna": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"alma mater studiorum università di bologna": {
+"vol": 70,
+"cpc": null,
+"kd": 72,
+"intent": "navigational"
+},
+"avion bologna bucuresti": {
+"vol": 70,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"bologna to verona train": {
+"vol": 70,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion cluj bologna wizz air": {
+"vol": 70,
+"cpc": 0.18,
+"kd": null,
+"intent": "transactional"
+},
+"distanta bologna verona": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport bologna sosiri": {
+"vol": 70,
+"cpc": 1.5,
+"kd": null,
+"intent": "navigational"
+},
+"bilete tren bologna florenta": {
+"vol": 70,
+"cpc": 0.98,
+"kd": null,
+"intent": "transactional"
+},
+"as roma vs bologna": {
+"vol": 70,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"bologna milano": {
+"vol": 70,
+"cpc": 0.53,
+"kd": null,
+"intent": "informational"
+},
+"bologna transfermarkt": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"distance from bologna to florence": {
+"vol": 70,
+"cpc": 3.35,
+"kd": 1,
+"intent": "informational"
+},
+"cluj bologna avion": {
+"vol": 70,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"archiginnasio bologna": {
+"vol": 70,
+"cpc": 0.54,
+"kd": null,
+"intent": "navigational"
+},
+"zboruri bologna iasi": {
+"vol": 70,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"shuttle bologna rimini": {
+"vol": 70,
+"cpc": 0.17,
+"kd": null,
+"intent": "navigational"
+},
+"bologna vs inter milan": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bologna verona train": {
+"vol": 70,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"meteo bologna italia": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"inchiriere masina bologna": {
+"vol": 70,
+"cpc": 1.76,
+"kd": null,
+"intent": "transactional"
+},
+"distanta bologna roma": {
+"vol": 70,
+"cpc": 0.15,
+"kd": null,
+"intent": "informational"
+},
+"bologna fotbal": {
+"vol": 70,
+"cpc": null,
+"kd": 28,
+"intent": "informational"
+},
+"archiginnasio di bologna": {
+"vol": 70,
+"cpc": 0.54,
+"kd": null,
+"intent": "informational"
+},
+"bologna i portici": {
+"vol": 70,
+"cpc": 0.69,
+"kd": null,
+"intent": "informational"
+},
+"bilet tren bologna florenta": {
+"vol": 70,
+"cpc": 0.98,
+"kd": null,
+"intent": "transactional"
+},
+"vremea bologna 10 zile": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"una hotel bologna fiera": {
+"vol": 70,
+"cpc": 0.7,
+"kd": 0,
+"intent": "navigational"
+},
+"living place hotel bologna": {
+"vol": 70,
+"cpc": 0.53,
+"kd": null,
+"intent": "navigational"
+},
+"bologna milano treno": {
+"vol": 70,
+"cpc": 0.55,
+"kd": null,
+"intent": "informational"
+},
+"bologna milano distanta": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion timisoara bologna": {
+"vol": 70,
+"cpc": 0.31,
+"kd": null,
+"intent": "transactional"
+},
+"bologna central bus station": {
+"vol": 70,
+"cpc": 0.14,
+"kd": 0,
+"intent": "navigational"
+},
+"suceava bologna wizz air": {
+"vol": 70,
+"cpc": 0.29,
+"kd": null,
+"intent": "transactional"
+},
+"bologna florence distance": {
+"vol": 70,
+"cpc": 3.35,
+"kd": 0,
+"intent": "informational"
+},
+"bologna to florence distance": {
+"vol": 70,
+"cpc": 3.35,
+"kd": 0,
+"intent": "informational"
+},
+"temperatura bologna": {
+"vol": 70,
+"cpc": 0.13,
+"kd": null,
+"intent": "informational"
+},
+"bologna population": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"statistici atalanta vs bologna fc": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"appennino shuttle bologna airport to florence": {
+"vol": 70,
+"cpc": 0.52,
+"kd": null,
+"intent": "transactional"
+},
+"hotel maggiore bologna": {
+"vol": 70,
+"cpc": 0.4,
+"kd": 2,
+"intent": "navigational"
+},
+"shuttle rimini bologna": {
+"vol": 70,
+"cpc": 0.17,
+"kd": null,
+"intent": "navigational"
+},
+"avion iasi bologna": {
+"vol": 70,
+"cpc": 0.25,
+"kd": null,
+"intent": "navigational"
+},
+"cârnat bologna": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

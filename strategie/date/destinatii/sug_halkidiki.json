@@ -1,0 +1,2402 @@
+{
+"halkidiki": {
+"vol": 22200,
+"cpc": 0.39,
+"kd": 5,
+"intent": "informational"
+},
+"afitos kassandra halkidiki": {
+"vol": 4400,
+"cpc": 0.6,
+"kd": 0,
+"intent": "informational"
+},
+"afitos halkidiki": {
+"vol": 4400,
+"cpc": 0.6,
+"kd": 0,
+"intent": "informational"
+},
+"afitos halkidiki greece": {
+"vol": 4400,
+"cpc": 0.6,
+"kd": 0,
+"intent": "informational"
+},
+"vourvourou halkidiki": {
+"vol": 4400,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"vourvourou halkidiki greece": {
+"vol": 4400,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki vourvourou": {
+"vol": 4400,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"afytos halkidiki": {
+"vol": 4400,
+"cpc": 0.6,
+"kd": 0,
+"intent": "informational"
+},
+"cazari halkidiki": {
+"vol": 3600,
+"cpc": 0.32,
+"kd": 2,
+"intent": "informational"
+},
+"cazare halkidiki": {
+"vol": 3600,
+"cpc": 0.32,
+"kd": 2,
+"intent": "informational"
+},
+"halkidiki grecia": {
+"vol": 2900,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki ammouliani": {
+"vol": 2400,
+"cpc": 0.45,
+"kd": 3,
+"intent": "informational"
+},
+"lagomandra beach hotel halkidiki": {
+"vol": 2400,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki pefkohori": {
+"vol": 2400,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"pefkohori halkidiki greece": {
+"vol": 2400,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"pefkohori halkidiki": {
+"vol": 2400,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"siviri kassandra halkidiki": {
+"vol": 1900,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"ouranoupolis halkidiki": {
+"vol": 1900,
+"cpc": 0.89,
+"kd": 0,
+"intent": "informational"
+},
+"siviri halkidiki": {
+"vol": 1900,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki ouranoupolis": {
+"vol": 1900,
+"cpc": 0.89,
+"kd": 4,
+"intent": "informational"
+},
+"halkidiki siviri": {
+"vol": 1900,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"sani beach hotel halkidiki": {
+"vol": 1600,
+"cpc": 2.35,
+"kd": 0,
+"intent": "navigational"
+},
+"sani beach resort halkidiki": {
+"vol": 1600,
+"cpc": 2.35,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki hanioti": {
+"vol": 1600,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"karidi beach halkidiki": {
+"vol": 1600,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"vremea halkidiki": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"chaniotis halkidiki": {
+"vol": 1600,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"cazari grecia halkidiki": {
+"vol": 1300,
+"cpc": 0.35,
+"kd": 8,
+"intent": "informational"
+},
+"blue dolphin hotel halkidiki greece": {
+"vol": 1300,
+"cpc": 0.71,
+"kd": 10,
+"intent": "navigational"
+},
+"miraggio thermal spa resort halkidiki": {
+"vol": 1300,
+"cpc": 0.67,
+"kd": 8,
+"intent": "navigational"
+},
+"hotel melathron halkidiki": {
+"vol": 1300,
+"cpc": 2.18,
+"kd": 0,
+"intent": "navigational"
+},
+"blue dolphin halkidiki greece": {
+"vol": 1300,
+"cpc": 0.71,
+"kd": 10,
+"intent": "informational"
+},
+"kassandra halkidiki": {
+"vol": 1300,
+"cpc": 0.37,
+"kd": 3,
+"intent": "informational"
+},
+"chrousso village hotel halkidiki": {
+"vol": 1300,
+"cpc": 0.46,
+"kd": 8,
+"intent": "navigational"
+},
+"hotel blue dolphin halkidiki": {
+"vol": 1300,
+"cpc": 0.71,
+"kd": 10,
+"intent": "navigational"
+},
+"hotel chrousso village halkidiki": {
+"vol": 1300,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare grecia halkidiki": {
+"vol": 1300,
+"cpc": 0.35,
+"kd": 8,
+"intent": "commercial"
+},
+"halkidiki polichrono": {
+"vol": 1300,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"melathron hotel halkidiki": {
+"vol": 1300,
+"cpc": 2.18,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki nikiti beach": {
+"vol": 1300,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"blue dolphin halkidiki": {
+"vol": 1300,
+"cpc": 0.71,
+"kd": 10,
+"intent": "informational"
+},
+"nikiti beach halkidiki": {
+"vol": 1300,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"chrousso village halkidiki": {
+"vol": 1300,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"polichrono halkidiki": {
+"vol": 1300,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"grecia halkidiki": {
+"vol": 1300,
+"cpc": 0.33,
+"kd": 1,
+"intent": "informational"
+},
+"polychrono halkidiki": {
+"vol": 1300,
+"cpc": 0.47,
+"kd": 0,
+"intent": "informational"
+},
+"hotel aegean melathron thalasso spa halkidiki": {
+"vol": 1300,
+"cpc": 2.18,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel miraggio thermal spa resort halkidiki": {
+"vol": 1300,
+"cpc": 0.67,
+"kd": 8,
+"intent": "transactional"
+},
+"miraggio thermal spa halkidiki": {
+"vol": 1300,
+"cpc": 0.67,
+"kd": 8,
+"intent": "navigational"
+},
+"halkidiki kassandra": {
+"vol": 1300,
+"cpc": 0.37,
+"kd": 3,
+"intent": "informational"
+},
+"blue lagoon halkidiki greece": {
+"vol": 1000,
+"cpc": 0.7,
+"kd": 1,
+"intent": "informational"
+},
+"blue lagoon greece halkidiki": {
+"vol": 1000,
+"cpc": 0.7,
+"kd": 5,
+"intent": "informational"
+},
+"porto carras hotel halkidiki": {
+"vol": 1000,
+"cpc": 0.74,
+"kd": 11,
+"intent": "navigational"
+},
+"kriopigi beach halkidiki": {
+"vol": 1000,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki blue lagoon": {
+"vol": 1000,
+"cpc": 0.7,
+"kd": 5,
+"intent": "informational"
+},
+"toroni halkidiki": {
+"vol": 1000,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki sithonia": {
+"vol": 1000,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki kriopigi": {
+"vol": 1000,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"aristotel holiday resort halkidiki": {
+"vol": 1000,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel aristoteles holiday resort & spa halkidiki": {
+"vol": 1000,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"blue lagoon halkidiki": {
+"vol": 1000,
+"cpc": 0.7,
+"kd": 5,
+"intent": "informational"
+},
+"hotel aristoteles holiday resort spa halkidiki": {
+"vol": 1000,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"aristoteles holiday resort spa halkidiki": {
+"vol": 1000,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki toroni": {
+"vol": 1000,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki harta": {
+"vol": 1000,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"kriopigi halkidiki": {
+"vol": 1000,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"nikiti halkidiki greece": {
+"vol": 880,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"lagonisi beach halkidiki": {
+"vol": 880,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"portes beach hotel halkidiki": {
+"vol": 880,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki gr": {
+"vol": 880,
+"cpc": 0.5,
+"kd": 11,
+"intent": "informational"
+},
+"halkidiki sarti": {
+"vol": 880,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"ioli village pefkohori halkidiki": {
+"vol": 880,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki nikiti": {
+"vol": 880,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"ioli village halkidiki": {
+"vol": 880,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"sarti halkidiki": {
+"vol": 880,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"nikiti halkidiki": {
+"vol": 880,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"portes beach halkidiki": {
+"vol": 880,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"nikiti sithonia halkidiki greece": {
+"vol": 880,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"siviri beach halkidiki": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"orange beach halkidiki": {
+"vol": 720,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"anthemus hotel halkidiki": {
+"vol": 720,
+"cpc": 0.46,
+"kd": 2,
+"intent": "navigational"
+},
+"cazare halkidiki 2026": {
+"vol": 720,
+"cpc": 0.28,
+"kd": 3,
+"intent": "informational"
+},
+"kallithea kassandra halkidiki": {
+"vol": 720,
+"cpc": 0.41,
+"kd": 1,
+"intent": "informational"
+},
+"armenistis camping halkidiki": {
+"vol": 720,
+"cpc": 0.5,
+"kd": 2,
+"intent": "navigational"
+},
+"potidea halkidiki": {
+"vol": 720,
+"cpc": 0.61,
+"kd": 3,
+"intent": "informational"
+},
+"kallithea halkidiki greece": {
+"vol": 720,
+"cpc": 0.41,
+"kd": 4,
+"intent": "informational"
+},
+"xenios anastasia resort & spa halkidiki": {
+"vol": 720,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"potidea halkidiki greece": {
+"vol": 720,
+"cpc": 0.61,
+"kd": 3,
+"intent": "informational"
+},
+"armenistis halkidiki": {
+"vol": 720,
+"cpc": 0.5,
+"kd": 2,
+"intent": "informational"
+},
+"incendii halkidiki": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare sithonia halkidiki": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "navigational"
+},
+"acrotel athena pallas village halkidiki": {
+"vol": 720,
+"cpc": 1.01,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki kallithea": {
+"vol": 720,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"anastasia resort and spa halkidiki": {
+"vol": 720,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel kriopigi halkidiki": {
+"vol": 720,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki kalamitsi": {
+"vol": 720,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"kriopigi hotel halkidiki": {
+"vol": 720,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki cazare": {
+"vol": 720,
+"cpc": 0.41,
+"kd": 2,
+"intent": "informational"
+},
+"marmaras halkidiki": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"kallithea halkidiki": {
+"vol": 720,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"nea potidea halkidiki": {
+"vol": 720,
+"cpc": 0.61,
+"kd": 3,
+"intent": "informational"
+},
+"incendiu halkidiki": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"porto carras halkidiki": {
+"vol": 720,
+"cpc": 0.76,
+"kd": 9,
+"intent": "informational"
+},
+"hotel anthemus sea halkidiki": {
+"vol": 720,
+"cpc": 0.46,
+"kd": 2,
+"intent": "navigational"
+},
+"kalamitsi halkidiki": {
+"vol": 720,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"nea potidea halkidiki greece": {
+"vol": 720,
+"cpc": 0.61,
+"kd": 3,
+"intent": "informational"
+},
+"lagomandra hotel and spa halkidiki": {
+"vol": 590,
+"cpc": 0.56,
+"kd": 1,
+"intent": "navigational"
+},
+"possidi halkidiki greece": {
+"vol": 590,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"gerakini halkidiki greece": {
+"vol": 590,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"hotel dolphin beach halkidiki": {
+"vol": 590,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel potidea palace halkidiki": {
+"vol": 590,
+"cpc": 0.75,
+"kd": 5,
+"intent": "navigational"
+},
+"dolphin beach hotel halkidiki": {
+"vol": 590,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja halkidiki": {
+"vol": 590,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"paliouri beach halkidiki": {
+"vol": 590,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"possidi kassandra halkidiki": {
+"vol": 590,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"dolphin beach possidi halkidiki": {
+"vol": 590,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"dolphin beach hotel halkidiki greece": {
+"vol": 590,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"plaje halkidiki": {
+"vol": 590,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"potidea palace hotel halkidiki": {
+"vol": 590,
+"cpc": 0.75,
+"kd": 6,
+"intent": "navigational"
+},
+"potidea palace halkidiki": {
+"vol": 590,
+"cpc": 0.75,
+"kd": 5,
+"intent": "informational"
+},
+"pefkohori beach halkidiki": {
+"vol": 590,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"pomegranate wellness spa hotel halkidiki": {
+"vol": 590,
+"cpc": 0.98,
+"kd": 12,
+"intent": "navigational"
+},
+"gerakini halkidiki": {
+"vol": 590,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"atrium hotel halkidiki": {
+"vol": 590,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"ikos olivia halkidiki": {
+"vol": 590,
+"cpc": 1.37,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel atrium halkidiki": {
+"vol": 590,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"dolphin beach halkidiki": {
+"vol": 590,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"psakoudia halkidiki": {
+"vol": 590,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"cazare halkidiki pe plaja": {
+"vol": 590,
+"cpc": 0.42,
+"kd": 2,
+"intent": "commercial"
+},
+"pomegranate hotel halkidiki": {
+"vol": 590,
+"cpc": 0.98,
+"kd": 12,
+"intent": "navigational"
+},
+"halkidiki fourka": {
+"vol": 480,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki nea kallikratia": {
+"vol": 480,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki palace": {
+"vol": 480,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"bratul halkidiki": {
+"vol": 480,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"fourka halkidiki": {
+"vol": 480,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"hotel flegra palace halkidiki": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"manassu halkidiki": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"toroni beach halkidiki": {
+"vol": 480,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"elinotel apolamare halkidiki": {
+"vol": 480,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"fourka kassandra halkidiki": {
+"vol": 480,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"vergos hotel halkidiki": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"nea kallikratia halkidiki": {
+"vol": 480,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"seacoast resort halkidiki": {
+"vol": 480,
+"cpc": 0.38,
+"kd": 6,
+"intent": "navigational"
+},
+"hotel vergos vourvourou halkidiki greece": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "transactional"
+},
+"flegra hotel halkidiki": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki greece maps": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 2,
+"intent": "informational"
+},
+"sea coast resort halkidiki": {
+"vol": 480,
+"cpc": 0.38,
+"kd": 6,
+"intent": "navigational"
+},
+"greece map halkidiki": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 2,
+"intent": "informational"
+},
+"halkidiki map": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 2,
+"intent": "informational"
+},
+"halkidiki maps": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 2,
+"intent": "informational"
+},
+"map of halkidiki": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 2,
+"intent": "informational"
+},
+"flegra palace halkidiki": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"ikos oceania halkidiki": {
+"vol": 480,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"palladium hotel halkidiki": {
+"vol": 480,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki greece map": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 2,
+"intent": "informational"
+},
+"brate halkidiki": {
+"vol": 480,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki map greece": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 1,
+"intent": "informational"
+},
+"hotel palladium halkidiki": {
+"vol": 480,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"manassu beach halkidiki": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sani resort halkidiki": {
+"vol": 480,
+"cpc": 2.66,
+"kd": 12,
+"intent": "informational"
+},
+"nea kallikratia halkidiki greece": {
+"vol": 480,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"cazare halkidiki sithonia": {
+"vol": 480,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"flegra palace hotel halkidiki": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"flegra hotels halkidiki": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"alexandros palace hotel suites halkidiki": {
+"vol": 390,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"secret paradise halkidiki hotel & spa": {
+"vol": 390,
+"cpc": 1.01,
+"kd": 1,
+"intent": "informational"
+},
+"camping halkidiki sithonia": {
+"vol": 390,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"camping grecia halkidiki": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"sousouras hotel halkidiki": {
+"vol": 390,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"mendi hotel halkidiki": {
+"vol": 390,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"paradise beach halkidiki": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"camping in sithonia halkidiki": {
+"vol": 390,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"secret paradise halkidiki": {
+"vol": 390,
+"cpc": 1.01,
+"kd": 0,
+"intent": "informational"
+},
+"alexandros palace hotel & suites halkidiki": {
+"vol": 390,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"secret paradise hotel spa halkidiki": {
+"vol": 390,
+"cpc": 1.01,
+"kd": 1,
+"intent": "navigational"
+},
+"camping sithonia halkidiki": {
+"vol": 390,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki sithonia beaches": {
+"vol": 390,
+"cpc": 0.63,
+"kd": 0,
+"intent": "informational"
+},
+"weather halkidiki greece": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel alexandros palace halkidiki": {
+"vol": 390,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki greece weather": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"harta halkidiki": {
+"vol": 390,
+"cpc": 0.89,
+"kd": 0,
+"intent": "informational"
+},
+"camping in halkidiki greece": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"hotel porto koufo halkidiki": {
+"vol": 390,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"secret paradise hotel & spa halkidiki": {
+"vol": 390,
+"cpc": 1.01,
+"kd": 0,
+"intent": "navigational"
+},
+"lily ann village halkidiki": {
+"vol": 390,
+"cpc": 0.78,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki beaches": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"campinguri halkidiki": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"beaches in halkidiki": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki camping": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"alexandros halkidiki hotel": {
+"vol": 390,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"armenistis beach halkidiki": {
+"vol": 390,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"sykia halkidiki": {
+"vol": 390,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki beach": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"flogita halkidiki": {
+"vol": 390,
+"cpc": 1.04,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki weather": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"kassandra bay village halkidiki": {
+"vol": 390,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"philoxenia bungalows halkidiki": {
+"vol": 390,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"weather greece halkidiki": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in halkidiki": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"paliouri halkidiki": {
+"vol": 390,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"kassandra bay halkidiki": {
+"vol": 390,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"camping greece halkidiki": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"lily ann village nikiti halkidiki": {
+"vol": 390,
+"cpc": 0.78,
+"kd": 0,
+"intent": "informational"
+},
+"weather halkidiki": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"philoxenia hotel halkidiki": {
+"vol": 390,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"weather in halkidiki": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"alexandros palace hotel halkidiki": {
+"vol": 390,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"camping halkidiki": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki greece beaches": {
+"vol": 390,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"sani beach halkidiki": {
+"vol": 390,
+"cpc": 1.59,
+"kd": 0,
+"intent": "informational"
+},
+"fourka beach halkidiki": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"grecia halkidiki all inclusive": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel lagomandra beach halkidiki": {
+"vol": 320,
+"cpc": 0.56,
+"kd": 2,
+"intent": "navigational"
+},
+"afitos beach halkidiki": {
+"vol": 320,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki hotel all inclusive": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 0,
+"intent": "commercial"
+},
+"halkidiki fourka beach": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"all inclusive halkidiki": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 0,
+"intent": "commercial"
+},
+"hanioti melathron hotel halkidiki": {
+"vol": 320,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel vourvourou halkidiki": {
+"vol": 320,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki vremea": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki resorts all inclusive": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 0,
+"intent": "commercial"
+},
+"halkidiki sithonia map": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"olympion sunset halkidiki": {
+"vol": 320,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki all inclusive resorts": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 1,
+"intent": "commercial"
+},
+"all inclusive greece halkidiki": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 3,
+"intent": "commercial"
+},
+"halkidiki all inclusive": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 0,
+"intent": "commercial"
+},
+"hanioti melathron halkidiki": {
+"vol": 320,
+"cpc": 0.4,
+"kd": 0,
+"intent": "transactional"
+},
+"meteo halkidiki": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki hotels all inclusive": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 0,
+"intent": "commercial"
+},
+"elani bay resort halkidiki": {
+"vol": 320,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki vreme": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"all inclusive grecia halkidiki": {
+"vol": 320,
+"cpc": 0.33,
+"kd": 0,
+"intent": "commercial"
+},
+"halkidiki brate": {
+"vol": 320,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri către halkidiki": {
+"vol": 320,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"sani dunes halkidiki": {
+"vol": 320,
+"cpc": 1.32,
+"kd": 0,
+"intent": "informational"
+},
+"météo halkidiki": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hanioti halkidiki": {
+"vol": 320,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"sun hotel halkidiki": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"eagles palace halkidiki": {
+"vol": 260,
+"cpc": 1.4,
+"kd": 9,
+"intent": "navigational"
+},
+"iris hotel siviri halkidiki": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"kappa resort halkidiki": {
+"vol": 260,
+"cpc": 1.09,
+"kd": 0,
+"intent": "navigational"
+},
+"ammon zeus halkidiki": {
+"vol": 260,
+"cpc": 1,
+"kd": 3,
+"intent": "transactional"
+},
+"booking halkidiki": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel eagles palace halkidiki": {
+"vol": 260,
+"cpc": 1.4,
+"kd": 3,
+"intent": "navigational"
+},
+"naias beach hotel halkidiki": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"naias hotel greece halkidiki": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki hotel": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 2,
+"intent": "navigational"
+},
+"alia palace halkidiki": {
+"vol": 260,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"kassandra halkidiki beaches": {
+"vol": 260,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"hotels in halkidiki": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 2,
+"intent": "commercial"
+},
+"akti ouranoupolis hotel halkidiki": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"siviris golden beach halkidiki": {
+"vol": 260,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"kassandra beach halkidiki": {
+"vol": 260,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki grecia hotel": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 2,
+"intent": "navigational"
+},
+"cazari halkidiki grecia": {
+"vol": 260,
+"cpc": 0.46,
+"kd": 4,
+"intent": "informational"
+},
+"bucuresti halkidiki": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"hotel iris siviri halkidiki": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"vacante halkidiki 2026": {
+"vol": 260,
+"cpc": 0.68,
+"kd": 0,
+"intent": "informational"
+},
+"alia palace hotel halkidiki": {
+"vol": 260,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel halkidiki greece": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 2,
+"intent": "navigational"
+},
+"hotel halkidiki grecia": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 2,
+"intent": "navigational"
+},
+"distanta bucuresti halkidiki": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"naias hotel halkidiki": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel naias halkidiki": {
+"vol": 260,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel blue lagoon princess halkidiki": {
+"vol": 260,
+"cpc": 0.6,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel grecia halkidiki": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 2,
+"intent": "navigational"
+},
+"hotel akti ouranoupoli halkidiki": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"blue lagoon princess hotel halkidiki": {
+"vol": 260,
+"cpc": 0.6,
+"kd": 0,
+"intent": "navigational"
+},
+"beaches in kassandra halkidiki": {
+"vol": 260,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta halkidiki 2026": {
+"vol": 260,
+"cpc": 0.68,
+"kd": 0,
+"intent": "informational"
+},
+"cazare halkidiki grecia": {
+"vol": 260,
+"cpc": 0.46,
+"kd": 4,
+"intent": "commercial"
+},
+"sithonia halkidiki": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 1,
+"intent": "informational"
+},
+"halkidiki hotels": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 2,
+"intent": "informational"
+},
+"hotel possidi paradise halkidiki": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"best beach halkidiki": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"toroni blue sea halkidiki": {
+"vol": 210,
+"cpc": 0.65,
+"kd": 0,
+"intent": "informational"
+},
+"hotel medusa kriopigi halkidiki": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel village mare halkidiki": {
+"vol": 210,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"stratos hotel halkidiki": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"assa maris hotel halkidiki": {
+"vol": 210,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel medusa halkidiki": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"village mare hotel halkidiki": {
+"vol": 210,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"studios nikiti beach halkidiki": {
+"vol": 210,
+"cpc": 0.55,
+"kd": 0,
+"intent": "navigational"
+},
+"sani club halkidiki": {
+"vol": 210,
+"cpc": 4.24,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel halkidiki": {
+"vol": 210,
+"cpc": 0.62,
+"kd": 0,
+"intent": "navigational"
+},
+"best beaches in halkidiki": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"elinotel polis halkidiki": {
+"vol": 210,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"aeroport halkidiki": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"village mare halkidiki": {
+"vol": 210,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"pallini beach hotel halkidiki": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare kallithea halkidiki": {
+"vol": 210,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel makednos halkidiki": {
+"vol": 210,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"elinotel polis hotel halkidiki": {
+"vol": 210,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"kallithea halkidiki cazare": {
+"vol": 210,
+"cpc": 0.42,
+"kd": 0,
+"intent": "informational"
+},
+"hotel stefani sarti halkidiki": {
+"vol": 210,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"melissa gold coast halkidiki": {
+"vol": 210,
+"cpc": 0.68,
+"kd": 0,
+"intent": "informational"
+},
+"hotel pallini beach halkidiki greece": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki best beaches": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"best beaches halkidiki": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"hotel pallini beach halkidiki": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"oferte halkidiki 2026": {
+"vol": 210,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki neos marmaras": {
+"vol": 210,
+"cpc": 0.4,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel mendi halkidiki": {
+"vol": 210,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki hotel medusa": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"neos marmaras halkidiki": {
+"vol": 210,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"best halkidiki beaches": {
+"vol": 210,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"possidi paradise halkidiki": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"toroni blue sea hotel halkidiki": {
+"vol": 210,
+"cpc": 0.65,
+"kd": 0,
+"intent": "navigational"
+},
+"grand victoria halkidiki": {
+"vol": 210,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"hotels halkidiki": {
+"vol": 210,
+"cpc": 0.62,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia halkidiki sithonia": {
+"vol": 210,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"hanioti grand victoria halkidiki": {
+"vol": 210,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"diaporos hotel halkidiki": {
+"vol": 210,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"medusa hotel halkidiki": {
+"vol": 210,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"grecia harta turistica halkidiki": {
+"vol": 210,
+"cpc": 0.01,
+"kd": 0,
+"intent": "informational"
+},
+"possidi paradise hotel halkidiki": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"kassandra palace halkidiki": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 5,
+"intent": "navigational"
+},
+"booking grecia halkidiki": {
+"vol": 170,
+"cpc": 0.59,
+"kd": 0,
+"intent": "transactional"
+},
+"xenios port marina hotel halkidiki": {
+"vol": 170,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta salonic halkidiki": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"booking halkidiki greece": {
+"vol": 170,
+"cpc": 0.59,
+"kd": 0,
+"intent": "transactional"
+},
+"harta grecia halkidiki": {
+"vol": 170,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"kassandra palace hotel halkidiki": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 2,
+"intent": "navigational"
+},
+"cazare halkidiki kassandra": {
+"vol": 170,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"simantro resort halkidiki": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"vreme grecia halkidiki": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki plaje": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki booking": {
+"vol": 170,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki all inclusive 2026": {
+"vol": 170,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"sejur halkidiki 2026": {
+"vol": 170,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki hotel philoxenia": {
+"vol": 170,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel istion club and spa halkidiki": {
+"vol": 170,
+"cpc": 0.58,
+"kd": 5,
+"intent": "navigational"
+},
+"hotel port marina halkidiki": {
+"vol": 170,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki kassandra palace hotel": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 5,
+"intent": "navigational"
+},
+"port marina halkidiki": {
+"vol": 170,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"xenios port marina halkidiki": {
+"vol": 170,
+"cpc": 0.45,
+"kd": 0,
+"intent": "navigational"
+},
+"porto sani halkidiki": {
+"vol": 170,
+"cpc": 1.04,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki harta turistica": {
+"vol": 170,
+"cpc": 1.1,
+"kd": 0,
+"intent": "informational"
+},
+"sarti halkidiki weather": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"afitis boutique hotel halkidiki": {
+"vol": 170,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"alexandros palace halkidiki": {
+"vol": 170,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"vacanta halkidiki": {
+"vol": 170,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"hotel kassandra palace halkidiki": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 5,
+"intent": "navigational"
+},
+"hotel kassandra bay village halkidiki": {
+"vol": 170,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel philoxenia halkidiki": {
+"vol": 170,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea grecia halkidiki": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel tropical hanioti halkidiki": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"booking halkidiki sithonia": {
+"vol": 170,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"port marina hotel halkidiki": {
+"vol": 170,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"vacante halkidiki": {
+"vol": 170,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki fire": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki palace hotel kassandra": {
+"vol": 140,
+"cpc": 0.35,
+"kd": 1,
+"intent": "navigational"
+},
+"vremea halkidiki septembrie": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki resorts": {
+"vol": 140,
+"cpc": 1.99,
+"kd": 3,
+"intent": "informational"
+},
+"hotel dionysos halkidiki grecia": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"olympiada halkidiki": {
+"vol": 140,
+"cpc": 0.95,
+"kd": 0,
+"intent": "informational"
+},
+"sarantis hotel halkidiki": {
+"vol": 140,
+"cpc": 0.8,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki airbnb": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 20,
+"intent": "navigational"
+},
+"dionysos hotel halkidiki": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki fires": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"resort halkidiki": {
+"vol": 140,
+"cpc": 1.99,
+"kd": 12,
+"intent": "informational"
+},
+"vreme kallithea halkidiki": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel in sithonia halkidiki": {
+"vol": 140,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"fire halkidiki": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel halkidiki palace": {
+"vol": 140,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"halkidiki palace hotel": {
+"vol": 140,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"bucuresti halkidiki avion": {
+"vol": 140,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"iris hotel halkidiki": {
+"vol": 140,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"resort halkidiki greece": {
+"vol": 140,
+"cpc": 1.99,
+"kd": 19,
+"intent": "commercial"
+},
+"hotel sithonia halkidiki": {
+"vol": 140,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"kassandra bay hotel halkidiki": {
+"vol": 140,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel rema halkidiki": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"coral blue beach hotel halkidiki": {
+"vol": 140,
+"cpc": 0.14,
+"kd": 0,
+"intent": "navigational"
+},
+"asteris village halkidiki": {
+"vol": 140,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare kassandra halkidiki": {
+"vol": 140,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"case de vanzare grecia halkidiki": {
+"vol": 140,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"vremea kallithea halkidiki": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"peninsula halkidiki": {
+"vol": 140,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"martha haus hotel halkidiki": {
+"vol": 140,
+"cpc": 0.05,
+"kd": 0,
+"intent": "transactional"
+},
+"resort grecia halkidiki": {
+"vol": 140,
+"cpc": 1.99,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel halkidiki sithonia": {
+"vol": 140,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"coral blue hotel halkidiki": {
+"vol": 140,
+"cpc": 0.14,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel kassandra bay halkidiki": {
+"vol": 140,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"tigania beach halkidiki": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"halkidiki peninsula": {
+"vol": 140,
+"cpc": 0.23,
+"kd": 17,
+"intent": "informational"
+},
+"halkidiki resort": {
+"vol": 140,
+"cpc": 1.99,
+"kd": 4,
+"intent": "informational"
+},
+"hoteluri halkidiki": {
+"vol": 140,
+"cpc": 0.48,
+"kd": 2,
+"intent": "navigational"
+},
+"hotel dionysos halkidiki": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"ammouliani halkidiki": {
+"vol": 140,
+"cpc": 0.39,
+"kd": 1,
+"intent": "informational"
+},
+"best beaches in sithonia halkidiki": {
+"vol": 140,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"airbnb halkidiki": {
+"vol": 140,
+"cpc": 0.25,
+"kd": 20,
+"intent": "navigational"
+},
+"vremea in halkidiki pe 30 zile": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vreme halkidiki septembrie": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"thea hotel halkidiki": {
+"vol": 140,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel thea halkidiki": {
+"vol": 140,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"zelia halkidiki": {
+"vol": 140,
+"cpc": 0.69,
+"kd": 7,
+"intent": "informational"
+},
+"plaje kassandra halkidiki": {
+"vol": 110,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"dryades hotel halkidiki": {
+"vol": 110,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare grecia halkidiki all inclusive": {
+"vol": 110,
+"cpc": 0.57,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel dionysos hanioti halkidiki": {
+"vol": 110,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+}
+}

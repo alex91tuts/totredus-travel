@@ -1,0 +1,2402 @@
+{
+"malta malta": {
+"vol": 49500,
+"cpc": 0.42,
+"kd": 24,
+"intent": "informational"
+},
+"malta": {
+"vol": 49500,
+"cpc": 0.42,
+"kd": 23,
+"intent": "informational"
+},
+"malta wizz air": {
+"vol": 6600,
+"cpc": 0.92,
+"kd": 2,
+"intent": "navigational"
+},
+"wizz air malta": {
+"vol": 6600,
+"cpc": 0.92,
+"kd": 2,
+"intent": "navigational"
+},
+"wizz malta": {
+"vol": 6600,
+"cpc": 0.92,
+"kd": 2,
+"intent": "informational"
+},
+"wizzair malta": {
+"vol": 6600,
+"cpc": 0.92,
+"kd": 2,
+"intent": "informational"
+},
+"vremea in malta": {
+"vol": 5400,
+"cpc": 0.6,
+"kd": 0,
+"intent": "informational"
+},
+"malta capital city valletta": {
+"vol": 5400,
+"cpc": 0.67,
+"kd": 9,
+"intent": "informational"
+},
+"vremea malta": {
+"vol": 5400,
+"cpc": 0.6,
+"kd": 0,
+"intent": "informational"
+},
+"malta valletta": {
+"vol": 5400,
+"cpc": 0.67,
+"kd": 9,
+"intent": "informational"
+},
+"malta vremea": {
+"vol": 5400,
+"cpc": 0.6,
+"kd": 0,
+"intent": "informational"
+},
+"malta harta": {
+"vol": 3600,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"harta malta": {
+"vol": 3600,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"malta vreme": {
+"vol": 2900,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"malta popeye": {
+"vol": 2900,
+"cpc": 0.44,
+"kd": 5,
+"intent": "transactional"
+},
+"malta cazare": {
+"vol": 2900,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"popeye's village malta": {
+"vol": 2900,
+"cpc": 0.44,
+"kd": 7,
+"intent": "informational"
+},
+"popeye village malta": {
+"vol": 2900,
+"cpc": 0.44,
+"kd": 5,
+"intent": "navigational"
+},
+"vreme malta": {
+"vol": 2900,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"popeyes village malta": {
+"vol": 2900,
+"cpc": 0.44,
+"kd": 4,
+"intent": "navigational"
+},
+"cazare malta": {
+"vol": 2900,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"weather malta": {
+"vol": 2400,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"sliema malta": {
+"vol": 2400,
+"cpc": 0.91,
+"kd": 0,
+"intent": "informational"
+},
+"malta forecast": {
+"vol": 2400,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"malta weather": {
+"vol": 2400,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"forecast malta": {
+"vol": 2400,
+"cpc": null,
+"kd": 18,
+"intent": "informational"
+},
+"airport malta": {
+"vol": 1900,
+"cpc": 1.18,
+"kd": 23,
+"intent": "informational"
+},
+"mla malta": {
+"vol": 1900,
+"cpc": 1.18,
+"kd": 23,
+"intent": "informational"
+},
+"aeroport malta": {
+"vol": 1900,
+"cpc": 1.18,
+"kd": 23,
+"intent": "navigational"
+},
+"airports malta": {
+"vol": 1900,
+"cpc": 1.18,
+"kd": 23,
+"intent": "informational"
+},
+"malta international airport": {
+"vol": 1900,
+"cpc": 1.18,
+"kd": 23,
+"intent": "informational"
+},
+"aeroport luqa malta": {
+"vol": 1900,
+"cpc": 1.18,
+"kd": 23,
+"intent": "navigational"
+},
+"malta blue lagoon": {
+"vol": 1600,
+"cpc": 0.59,
+"kd": 13,
+"intent": "informational"
+},
+"st julians malta": {
+"vol": 1600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"malta gozo": {
+"vol": 1600,
+"cpc": 0.86,
+"kd": 11,
+"intent": "informational"
+},
+"gozo in malta": {
+"vol": 1600,
+"cpc": 0.86,
+"kd": 11,
+"intent": "informational"
+},
+"saint julian malta": {
+"vol": 1600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"malta st julians": {
+"vol": 1600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"st julian malta": {
+"vol": 1600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"malta san julian": {
+"vol": 1600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"blue lagoon comino malta": {
+"vol": 1600,
+"cpc": 0.59,
+"kd": 13,
+"intent": "navigational"
+},
+"malta st julien": {
+"vol": 1600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"blue lagoon in malta": {
+"vol": 1600,
+"cpc": 0.59,
+"kd": 13,
+"intent": "informational"
+},
+"saint julians malta": {
+"vol": 1600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"malta saint julian": {
+"vol": 1600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"blue lagoon malta": {
+"vol": 1600,
+"cpc": 0.59,
+"kd": 13,
+"intent": "informational"
+},
+"malta st julian's": {
+"vol": 1600,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"luqa airport malta": {
+"vol": 1300,
+"cpc": 1.16,
+"kd": 22,
+"intent": "navigational"
+},
+"saint paul's bay malta": {
+"vol": 1300,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"malta mla": {
+"vol": 1300,
+"cpc": 1.16,
+"kd": 22,
+"intent": "informational"
+},
+"st paul bay malta": {
+"vol": 1300,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"malta luqa airport": {
+"vol": 1300,
+"cpc": 1.16,
+"kd": 12,
+"intent": "navigational"
+},
+"luqa malta airport": {
+"vol": 1300,
+"cpc": 1.16,
+"kd": 11,
+"intent": "navigational"
+},
+"malta airport luqa": {
+"vol": 1300,
+"cpc": 1.16,
+"kd": 22,
+"intent": "navigational"
+},
+"malta airport": {
+"vol": 1300,
+"cpc": 1.16,
+"kd": 22,
+"intent": "informational"
+},
+"st paul's bay malta": {
+"vol": 1300,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"san pawl il-baħar malta": {
+"vol": 1300,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"mla malta airport": {
+"vol": 1300,
+"cpc": 1.16,
+"kd": 22,
+"intent": "navigational"
+},
+"vacanta malta": {
+"vol": 1000,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"plaja in malta": {
+"vol": 1000,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"map malta": {
+"vol": 1000,
+"cpc": 0.06,
+"kd": 15,
+"intent": "informational"
+},
+"malta plaje": {
+"vol": 1000,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion malta": {
+"vol": 1000,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"map malta mediterranean": {
+"vol": 1000,
+"cpc": 0.06,
+"kd": 15,
+"intent": "informational"
+},
+"bucuresti malta zbor": {
+"vol": 1000,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"malta map europe": {
+"vol": 1000,
+"cpc": 0.06,
+"kd": 15,
+"intent": "informational"
+},
+"malta beaches": {
+"vol": 1000,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"malta vacanta": {
+"vol": 1000,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"beach in malta": {
+"vol": 1000,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"malta map": {
+"vol": 1000,
+"cpc": 0.06,
+"kd": 15,
+"intent": "informational"
+},
+"beach malta": {
+"vol": 1000,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"aeroportul internațional malta": {
+"vol": 1000,
+"cpc": 0.56,
+"kd": 4,
+"intent": "informational"
+},
+"malta maps": {
+"vol": 1000,
+"cpc": 0.06,
+"kd": 0,
+"intent": "informational"
+},
+"malta beach": {
+"vol": 1000,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"malta on europe map": {
+"vol": 1000,
+"cpc": 0.06,
+"kd": 15,
+"intent": "informational"
+},
+"plaje in malta": {
+"vol": 1000,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"beaches malta": {
+"vol": 1000,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta in malta": {
+"vol": 1000,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"plaje malta": {
+"vol": 1000,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"malta bilete avion": {
+"vol": 1000,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"map of malta in europe": {
+"vol": 1000,
+"cpc": 0.06,
+"kd": 15,
+"intent": "informational"
+},
+"malta plaja": {
+"vol": 1000,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"maps malta": {
+"vol": 1000,
+"cpc": 0.06,
+"kd": 15,
+"intent": "informational"
+},
+"concediu in malta": {
+"vol": 1000,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"beaches in malta": {
+"vol": 1000,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"map of malta in the mediterranean": {
+"vol": 1000,
+"cpc": 0.06,
+"kd": 5,
+"intent": "informational"
+},
+"malta harta europei": {
+"vol": 880,
+"cpc": 0.07,
+"kd": 0,
+"intent": "informational"
+},
+"unde e malta": {
+"vol": 880,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"zbor romania malta": {
+"vol": 880,
+"cpc": 0.25,
+"kd": 0,
+"intent": "transactional"
+},
+"ramla bay malta": {
+"vol": 880,
+"cpc": 0.61,
+"kd": 0,
+"intent": "informational"
+},
+"unde este malta": {
+"vol": 880,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"malta meteo": {
+"vol": 880,
+"cpc": 2.27,
+"kd": 0,
+"intent": "informational"
+},
+"malta mdina": {
+"vol": 880,
+"cpc": 2.46,
+"kd": 7,
+"intent": "informational"
+},
+"zboruri malta": {
+"vol": 880,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"ramla bay malta hotel": {
+"vol": 880,
+"cpc": 0.61,
+"kd": 0,
+"intent": "transactional"
+},
+"malta flag": {
+"vol": 880,
+"cpc": 0.06,
+"kd": 17,
+"intent": "informational"
+},
+"malta time": {
+"vol": 880,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"steag malta": {
+"vol": 880,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"café del mar malta": {
+"vol": 880,
+"cpc": 0.51,
+"kd": 6,
+"intent": "transactional"
+},
+"bucuresti malta": {
+"vol": 880,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"travel malta": {
+"vol": 880,
+"cpc": 0.41,
+"kd": 20,
+"intent": "informational"
+},
+"insula malta": {
+"vol": 880,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"malta travel": {
+"vol": 880,
+"cpc": 0.41,
+"kd": 20,
+"intent": "informational"
+},
+"flags of malta": {
+"vol": 880,
+"cpc": 0.06,
+"kd": 0,
+"intent": "informational"
+},
+"zbor malta": {
+"vol": 880,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"steagul malta": {
+"vol": 880,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri romania malta": {
+"vol": 880,
+"cpc": 0.25,
+"kd": 0,
+"intent": "commercial"
+},
+"meteo malta": {
+"vol": 880,
+"cpc": 2.27,
+"kd": 3,
+"intent": "informational"
+},
+"mdina malta": {
+"vol": 880,
+"cpc": 2.46,
+"kd": 7,
+"intent": "informational"
+},
+"travel to malta": {
+"vol": 880,
+"cpc": 0.41,
+"kd": 20,
+"intent": "informational"
+},
+"valletta malta": {
+"vol": 880,
+"cpc": 0.73,
+"kd": 15,
+"intent": "informational"
+},
+"țări vecine cu malta": {
+"vol": 880,
+"cpc": 0.06,
+"kd": 1,
+"intent": "informational"
+},
+"flags in malta": {
+"vol": 880,
+"cpc": 0.06,
+"kd": 13,
+"intent": "informational"
+},
+"cafe del mar malta": {
+"vol": 880,
+"cpc": 0.51,
+"kd": 6,
+"intent": "navigational"
+},
+"trip malta": {
+"vol": 880,
+"cpc": 0.41,
+"kd": 20,
+"intent": "informational"
+},
+"malta cafe del mar": {
+"vol": 880,
+"cpc": 0.51,
+"kd": 6,
+"intent": "transactional"
+},
+"malta insula": {
+"vol": 880,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"times of malta": {
+"vol": 880,
+"cpc": null,
+"kd": 39,
+"intent": "informational"
+},
+"capitala malta": {
+"vol": 720,
+"cpc": 0.82,
+"kd": 0,
+"intent": "informational"
+},
+"il mellieha malta": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"ce limba se vb in malta": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"dingli cliffs malta": {
+"vol": 720,
+"cpc": 2.61,
+"kd": 1,
+"intent": "informational"
+},
+"malta mellieħa": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 4,
+"intent": "informational"
+},
+"malta capitala": {
+"vol": 720,
+"cpc": 0.75,
+"kd": 0,
+"intent": "informational"
+},
+"mellieha malta": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"mellieħa malta": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"malta mellieha": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"ce limba se vorbeste in malta": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"mellieha village malta": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"mellieha town malta": {
+"vol": 720,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"barrakka gardens malta": {
+"vol": 590,
+"cpc": 0.55,
+"kd": 3,
+"intent": "informational"
+},
+"upper barrakka gardens malta": {
+"vol": 590,
+"cpc": 0.55,
+"kd": 2,
+"intent": "informational"
+},
+"gozo island malta": {
+"vol": 590,
+"cpc": 0.44,
+"kd": 5,
+"intent": "informational"
+},
+"golden bay malta": {
+"vol": 590,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"malta golden bay": {
+"vol": 590,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"upper barrakka malta": {
+"vol": 590,
+"cpc": 0.55,
+"kd": 8,
+"intent": "informational"
+},
+"malta ora": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ghadira bay malta": {
+"vol": 590,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"barrakka malta": {
+"vol": 590,
+"cpc": 0.55,
+"kd": 4,
+"intent": "informational"
+},
+"ora malta": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hugo boutique hotel malta": {
+"vol": 590,
+"cpc": 1.2,
+"kd": 0,
+"intent": "navigational"
+},
+"hugo's boutique hotel malta": {
+"vol": 590,
+"cpc": 1.2,
+"kd": 0,
+"intent": "transactional"
+},
+"island gozo malta": {
+"vol": 590,
+"cpc": 0.44,
+"kd": 15,
+"intent": "informational"
+},
+"gozo malta": {
+"vol": 590,
+"cpc": 0.44,
+"kd": 5,
+"intent": "informational"
+},
+"malta beaches golden bay": {
+"vol": 590,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"golden bay beach malta": {
+"vol": 590,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"soreda malta": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"malta live cam": {
+"vol": 480,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"sovereign order of malta": {
+"vol": 480,
+"cpc": null,
+"kd": 26,
+"intent": "informational"
+},
+"national aquarium malta": {
+"vol": 480,
+"cpc": 0.62,
+"kd": 10,
+"intent": "navigational"
+},
+"cavaler de malta": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malta hotel soreda": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"mellieha bay hotel malta": {
+"vol": 480,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"malta sejur": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 2,
+"intent": "informational"
+},
+"malta city break": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"mellieha bay hotels malta": {
+"vol": 480,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"valletta malta weather": {
+"vol": 480,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"cavaleri de malta": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"paceville malta": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"mellieha bay malta hotels": {
+"vol": 480,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"soreda hotel malta": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"mellieha bay malta hotel": {
+"vol": 480,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"malta valletta weather": {
+"vol": 480,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"zboruri către malta": {
+"vol": 480,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"malta mellieha bay": {
+"vol": 480,
+"cpc": 0.34,
+"kd": 2,
+"intent": "informational"
+},
+"order of malta": {
+"vol": 480,
+"cpc": null,
+"kd": 23,
+"intent": "informational"
+},
+"sejur malta": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 2,
+"intent": "informational"
+},
+"sovereign military order of malta": {
+"vol": 480,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"bucuresti malta avion": {
+"vol": 480,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"soreda hotel st paul's bay malta": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "transactional"
+},
+"ordinul de malta": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel soreda malta": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"malta paceville": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"malta national aquarium": {
+"vol": 480,
+"cpc": 0.62,
+"kd": 10,
+"intent": "navigational"
+},
+"weather valletta malta": {
+"vol": 480,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"malta este in ue": {
+"vol": 480,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"paceville st julians malta": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"city break malta": {
+"vol": 480,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"hotel mellieha bay malta": {
+"vol": 480,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"malta webcam": {
+"vol": 480,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"malta marsaskala": {
+"vol": 480,
+"cpc": 1.82,
+"kd": 0,
+"intent": "informational"
+},
+"webcam malta": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"vreme malta octombrie": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rent car malta": {
+"vol": 390,
+"cpc": 1.51,
+"kd": 10,
+"intent": "commercial"
+},
+"wizz air malta check in": {
+"vol": 390,
+"cpc": 1.58,
+"kd": 9,
+"intent": "navigational"
+},
+"car rental malta": {
+"vol": 390,
+"cpc": 1.51,
+"kd": 10,
+"intent": "commercial"
+},
+"malta car rental": {
+"vol": 390,
+"cpc": 1.51,
+"kd": 19,
+"intent": "commercial"
+},
+"temperatura malta": {
+"vol": 390,
+"cpc": 0.64,
+"kd": 0,
+"intent": "informational"
+},
+"malta rentals car": {
+"vol": 390,
+"cpc": 1.51,
+"kd": 17,
+"intent": "commercial"
+},
+"avion bucuresti malta": {
+"vol": 390,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"gianpula malta": {
+"vol": 390,
+"cpc": 0.68,
+"kd": 9,
+"intent": "informational"
+},
+"vremea malta octombrie": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malta rent a car": {
+"vol": 390,
+"cpc": 1.51,
+"kd": 19,
+"intent": "commercial"
+},
+"malta rabat": {
+"vol": 390,
+"cpc": 0.92,
+"kd": 0,
+"intent": "commercial"
+},
+"malta obiective turistice": {
+"vol": 390,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta malta 2026": {
+"vol": 390,
+"cpc": 0.37,
+"kd": 5,
+"intent": "informational"
+},
+"malta pe harta": {
+"vol": 390,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"malta temperatura": {
+"vol": 390,
+"cpc": 0.64,
+"kd": 0,
+"intent": "informational"
+},
+"avion malta": {
+"vol": 390,
+"cpc": 0.27,
+"kd": 4,
+"intent": "informational"
+},
+"rabat malta": {
+"vol": 390,
+"cpc": 0.92,
+"kd": 0,
+"intent": "commercial"
+},
+"sejur malta 2026": {
+"vol": 390,
+"cpc": 0.4,
+"kd": 2,
+"intent": "informational"
+},
+"rental car malta": {
+"vol": 390,
+"cpc": 1.51,
+"kd": 10,
+"intent": "commercial"
+},
+"ramla bay gozo malta": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malta avion": {
+"vol": 390,
+"cpc": 0.27,
+"kd": 3,
+"intent": "informational"
+},
+"malta booking": {
+"vol": 390,
+"cpc": 0.27,
+"kd": 3,
+"intent": "commercial"
+},
+"booking malta": {
+"vol": 390,
+"cpc": 0.63,
+"kd": 1,
+"intent": "transactional"
+},
+"car rentals malta": {
+"vol": 390,
+"cpc": 1.51,
+"kd": 19,
+"intent": "commercial"
+},
+"rabat in malta": {
+"vol": 390,
+"cpc": 0.92,
+"kd": 0,
+"intent": "informational"
+},
+"wizz air malta check-in": {
+"vol": 390,
+"cpc": 1.58,
+"kd": 9,
+"intent": "navigational"
+},
+"renting a car in malta": {
+"vol": 390,
+"cpc": 1.51,
+"kd": 10,
+"intent": "transactional"
+},
+"car hire malta": {
+"vol": 390,
+"cpc": 1.51,
+"kd": 13,
+"intent": "commercial"
+},
+"obiective turistice in malta": {
+"vol": 320,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"malta accuweather": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malta fina": {
+"vol": 320,
+"cpc": 0.1,
+"kd": 0,
+"intent": "informational"
+},
+"hilton malta st julian": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"st george's bay malta": {
+"vol": 320,
+"cpc": 0.81,
+"kd": 6,
+"intent": "informational"
+},
+"vremea malta decembrie": {
+"vol": 320,
+"cpc": 0.94,
+"kd": 0,
+"intent": "informational"
+},
+"suprafata malta": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hilton malta hotel": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel intercontinental malta": {
+"vol": 320,
+"cpc": 0.5,
+"kd": 4,
+"intent": "navigational"
+},
+"malta capital city": {
+"vol": 320,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"excursie malta": {
+"vol": 320,
+"cpc": 0.36,
+"kd": 2,
+"intent": "informational"
+},
+"bugibba malta": {
+"vol": 320,
+"cpc": 0.94,
+"kd": 0,
+"intent": "informational"
+},
+"malta suprafata": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel hilton malta st julians": {
+"vol": 320,
+"cpc": 0.63,
+"kd": null,
+"intent": "navigational"
+},
+"blue grotto malta": {
+"vol": 320,
+"cpc": 0.46,
+"kd": 9,
+"intent": "transactional"
+},
+"hilton malta": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 6,
+"intent": "navigational"
+},
+"malta eurovision 2026": {
+"vol": 320,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"buġibba malta": {
+"vol": 320,
+"cpc": 0.94,
+"kd": 0,
+"intent": "informational"
+},
+"laguna albastra malta": {
+"vol": 320,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"intercontinental malta st julian's": {
+"vol": 320,
+"cpc": 0.5,
+"kd": null,
+"intent": "navigational"
+},
+"malta bugibba": {
+"vol": 320,
+"cpc": 0.94,
+"kd": 0,
+"intent": "informational"
+},
+"ordinul cavalerilor de malta": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vreme malta decembrie": {
+"vol": 320,
+"cpc": 0.94,
+"kd": 0,
+"intent": "informational"
+},
+"to do malta": {
+"vol": 320,
+"cpc": 0.26,
+"kd": 5,
+"intent": "transactional"
+},
+"intercontinental malta": {
+"vol": 320,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"curiozitati despre malta": {
+"vol": 320,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+"malta excursie": {
+"vol": 320,
+"cpc": 0.36,
+"kd": 2,
+"intent": "informational"
+},
+"things to visit in malta": {
+"vol": 320,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"hilton malta st julians": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"ora in malta": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malta language": {
+"vol": 320,
+"cpc": 1.34,
+"kd": 0,
+"intent": "informational"
+},
+"novotel malta sliema": {
+"vol": 320,
+"cpc": 1.13,
+"kd": 5,
+"intent": "informational"
+},
+"things to do malta": {
+"vol": 320,
+"cpc": 0.26,
+"kd": 2,
+"intent": "informational"
+},
+"accuweather malta": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel hilton malta": {
+"vol": 320,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"excursii malta": {
+"vol": 320,
+"cpc": 0.36,
+"kd": 2,
+"intent": "commercial"
+},
+"malta steag": {
+"vol": 320,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"malta what to see": {
+"vol": 320,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice malta": {
+"vol": 320,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"language of malta": {
+"vol": 320,
+"cpc": 1.34,
+"kd": 0,
+"intent": "informational"
+},
+"things to do in malta": {
+"vol": 320,
+"cpc": 0.26,
+"kd": 4,
+"intent": "informational"
+},
+"golden tulip vivaldi malta": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "transactional"
+},
+"vreme malta februarie": {
+"vol": 260,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"il gzira malta": {
+"vol": 260,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"hypogeum malta": {
+"vol": 260,
+"cpc": 1.75,
+"kd": 18,
+"intent": "informational"
+},
+"hotel vivaldi malta st julians": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"is malta in eu": {
+"vol": 260,
+"cpc": null,
+"kd": 22,
+"intent": "informational"
+},
+"gzira malta": {
+"vol": 260,
+"cpc": 0.56,
+"kd": 5,
+"intent": "informational"
+},
+"vremea malta februarie": {
+"vol": 260,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"vreme malta noiembrie": {
+"vol": 260,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"airbnb malta": {
+"vol": 260,
+"cpc": 0.45,
+"kd": 20,
+"intent": "navigational"
+},
+"gżira malta": {
+"vol": 260,
+"cpc": 0.56,
+"kd": 5,
+"intent": "informational"
+},
+"is malta in the european union": {
+"vol": 260,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"vivaldi malta hotel": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"in ce tara este malta": {
+"vol": 260,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"malta beaches best": {
+"vol": 260,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"cazare malta booking": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "transactional"
+},
+"unde este malta pe harta": {
+"vol": 260,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"zbor cluj malta": {
+"vol": 260,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"malta comino": {
+"vol": 260,
+"cpc": 0.45,
+"kd": 10,
+"intent": "informational"
+},
+"malta best beaches": {
+"vol": 260,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest malta flights": {
+"vol": 260,
+"cpc": 0.43,
+"kd": 0,
+"intent": "commercial"
+},
+"hypogeum hal saflieni malta": {
+"vol": 260,
+"cpc": 1.75,
+"kd": 18,
+"intent": "transactional"
+},
+"malta in ce tara este": {
+"vol": 260,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"vremea malta noiembrie": {
+"vol": 260,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"malta qawra": {
+"vol": 260,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"vreme malta aprilie": {
+"vol": 260,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"fort manoel malta": {
+"vol": 260,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"malta populatie": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaja malta": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"vremea malta aprilie": {
+"vol": 260,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"population of malta": {
+"vol": 260,
+"cpc": null,
+"kd": 28,
+"intent": "informational"
+},
+"comino island malta": {
+"vol": 260,
+"cpc": 0.45,
+"kd": 4,
+"intent": "informational"
+},
+"il gżira malta": {
+"vol": 260,
+"cpc": 0.56,
+"kd": 5,
+"intent": "informational"
+},
+"malta population": {
+"vol": 260,
+"cpc": null,
+"kd": 32,
+"intent": "informational"
+},
+"malta time now": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vivaldi hotel malta st julians": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"golden tulip malta": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "transactional"
+},
+"malta top beaches": {
+"vol": 260,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"vivaldi hotel malta": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"vistajet malta": {
+"vol": 260,
+"cpc": 1.18,
+"kd": 17,
+"intent": "navigational"
+},
+"hotel vivaldi malta": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"comino malta": {
+"vol": 260,
+"cpc": 0.45,
+"kd": 4,
+"intent": "informational"
+},
+"zboruri bucuresti malta": {
+"vol": 260,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"unde se afla malta": {
+"vol": 260,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"hotel golden tulip vivaldi malta": {
+"vol": 260,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"best beaches in malta": {
+"vol": 260,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"malta e in ue": {
+"vol": 260,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"qawra malta": {
+"vol": 260,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"best beach malta": {
+"vol": 260,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"flights from bucharest to malta": {
+"vol": 260,
+"cpc": 0.43,
+"kd": 0,
+"intent": "commercial"
+},
+"luqa malta": {
+"vol": 260,
+"cpc": 1.03,
+"kd": 11,
+"intent": "informational"
+},
+"best beaches malta": {
+"vol": 260,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"de evitat in malta": {
+"vol": 210,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"be hotel malta": {
+"vol": 210,
+"cpc": 0.58,
+"kd": 3,
+"intent": "navigational"
+},
+"what language is spoken in malta": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"st elmo malta": {
+"vol": 210,
+"cpc": null,
+"kd": 14,
+"intent": "navigational"
+},
+"hagar qim temple malta": {
+"vol": 210,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"topaz hotel malta": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"malta cavalieri art hotel": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"bilet avion malta": {
+"vol": 210,
+"cpc": 0.21,
+"kd": 1,
+"intent": "transactional"
+},
+"malta hotel argento": {
+"vol": 210,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel bella vista malta": {
+"vol": 210,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea malta martie": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"point shopping mall malta": {
+"vol": 210,
+"cpc": 0.03,
+"kd": 16,
+"intent": "navigational"
+},
+"air malta": {
+"vol": 210,
+"cpc": 0.72,
+"kd": 16,
+"intent": "informational"
+},
+"rent a car malta": {
+"vol": 210,
+"cpc": 1.4,
+"kd": 14,
+"intent": "commercial"
+},
+"the point shopping mall sliema malta": {
+"vol": 210,
+"cpc": 0.03,
+"kd": 8,
+"intent": "transactional"
+},
+"santana hotel malta": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"radisson blu golden sands malta": {
+"vol": 210,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel malta": {
+"vol": 210,
+"cpc": 0.76,
+"kd": 12,
+"intent": "navigational"
+},
+"hagar qim malta": {
+"vol": 210,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"fort elmo malta": {
+"vol": 210,
+"cpc": null,
+"kd": 14,
+"intent": "navigational"
+},
+"topaz hotel malta bugibba": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel preluna malta": {
+"vol": 210,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"hotels malta": {
+"vol": 210,
+"cpc": 0.76,
+"kd": 0,
+"intent": "commercial"
+},
+"preluna hotel and spa malta": {
+"vol": 210,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"preluna hotel malta": {
+"vol": 210,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"unde se află malta": {
+"vol": 210,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"sejur malta 2026 all inclusive": {
+"vol": 210,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"mayflower hotel malta": {
+"vol": 210,
+"cpc": 0.66,
+"kd": 0,
+"intent": "navigational"
+},
+"3 cities malta": {
+"vol": 210,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"hotel cavalieri art malta": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"cluj malta": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"malta ta pinu": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"moneda malta": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel topaz malta bugibba": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"malta hotel topaz bugibba": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"santana malta": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"radisson malta golden sands": {
+"vol": 210,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"cavalerii de malta": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"paradise bay malta": {
+"vol": 210,
+"cpc": 0.13,
+"kd": 1,
+"intent": "informational"
+},
+"malta ue": {
+"vol": 210,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"ta pinu malta": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bella vista hotel malta location": {
+"vol": 210,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"the point shopping centre malta": {
+"vol": 210,
+"cpc": 0.03,
+"kd": 17,
+"intent": "navigational"
+},
+"malta currency": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malta hotels": {
+"vol": 210,
+"cpc": 0.39,
+"kd": 0,
+"intent": "commercial"
+},
+"doubletree by hilton malta": {
+"vol": 210,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel argento malta": {
+"vol": 210,
+"cpc": 0.42,
+"kd": 1,
+"intent": "navigational"
+},
+"vreme malta martie": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cavalieri art hotel malta": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"radisson blu resort spa malta golden sands": {
+"vol": 210,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"malta hotel": {
+"vol": 210,
+"cpc": 0.39,
+"kd": 2,
+"intent": "navigational"
+},
+"malta zboruri": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"malta golden sands radisson blu": {
+"vol": 210,
+"cpc": 0.63,
+"kd": 0,
+"intent": "commercial"
+},
+"the point shopping mall malta": {
+"vol": 210,
+"cpc": 0.03,
+"kd": 1,
+"intent": "navigational"
+},
+"paradise hotel malta": {
+"vol": 210,
+"cpc": 0.13,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel santana malta": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"be.hotel malta": {
+"vol": 210,
+"cpc": 0.58,
+"kd": 0,
+"intent": "navigational"
+},
+"clubbing in malta": {
+"vol": 210,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"clubs in malta": {
+"vol": 210,
+"cpc": 0.49,
+"kd": 4,
+"intent": "informational"
+},
+"hotel cavalieri malta": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"weather in malta": {
+"vol": 210,
+"cpc": null,
+"kd": 19,
+"intent": "informational"
+},
+"bella vista hotel malta": {
+"vol": 210,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"argento hotel malta": {
+"vol": 210,
+"cpc": 0.42,
+"kd": 1,
+"intent": "navigational"
+},
+"cazare malta 2026": {
+"vol": 210,
+"cpc": 1.03,
+"kd": 0,
+"intent": "informational"
+},
+"cavalieri hotel st julian's malta": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"malta fort st elmo": {
+"vol": 210,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"bilete de avion malta": {
+"vol": 210,
+"cpc": 0.17,
+"kd": 0,
+"intent": "transactional"
+},
+"fort st elmo malta": {
+"vol": 210,
+"cpc": null,
+"kd": 16,
+"intent": "informational"
+},
+"radisson blu resort malta golden sands": {
+"vol": 210,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea in malta in octombrie": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel malta santana": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"three cities malta": {
+"vol": 210,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"hotel topaz malta": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"marsaxlokk malta": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"the point malta": {
+"vol": 210,
+"cpc": 0.03,
+"kd": 8,
+"intent": "informational"
+},
+"topaz malta": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"preluna malta": {
+"vol": 210,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"oferte malta 2026": {
+"vol": 210,
+"cpc": 0.5,
+"kd": 6,
+"intent": "informational"
+},
+"vremea in malta octombrie": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"crystal lagoon malta": {
+"vol": 210,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"what to do in malta": {
+"vol": 170,
+"cpc": 0.21,
+"kd": 4,
+"intent": "informational"
+},
+"st john co cathedral malta": {
+"vol": 170,
+"cpc": 1.17,
+"kd": 14,
+"intent": "informational"
+},
+"vremea in malta in decembrie": {
+"vol": 170,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"ggantija malta": {
+"vol": 170,
+"cpc": 0.12,
+"kd": 10,
+"intent": "informational"
+},
+"playmobil funpark malta": {
+"vol": 170,
+"cpc": 0.76,
+"kd": 11,
+"intent": "navigational"
+},
+"am fost acolo malta": {
+"vol": 170,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"wizz air malta check in online": {
+"vol": 170,
+"cpc": 1.28,
+"kd": 6,
+"intent": "navigational"
+},
+"weather in april in malta": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malta weather october": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malta harta vecini": {
+"vol": 170,
+"cpc": 0.07,
+"kd": 0,
+"intent": "informational"
+},
+"malta temperature february": {
+"vol": 170,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"zbor direct bucuresti malta": {
+"vol": 170,
+"cpc": 1.07,
+"kd": 0,
+"intent": "navigational"
+},
+"wizz air malta check-in online": {
+"vol": 170,
+"cpc": 1.28,
+"kd": 6,
+"intent": "navigational"
+},
+"weather in malta in december": {
+"vol": 170,
+"cpc": 0.68,
+"kd": 0,
+"intent": "informational"
+},
+"radisson blu resort malta": {
+"vol": 170,
+"cpc": 0.52,
+"kd": 7,
+"intent": "navigational"
+},
+"vremea valletta malta": {
+"vol": 170,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+}
+}

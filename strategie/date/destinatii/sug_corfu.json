@@ -1,0 +1,2402 @@
+{
+"corfu kerkira greece": {
+"vol": 22200,
+"cpc": 0.4,
+"kd": 5,
+"intent": "informational"
+},
+"corfu island": {
+"vol": 22200,
+"cpc": 0.4,
+"kd": 16,
+"intent": "informational"
+},
+"corfu": {
+"vol": 22200,
+"cpc": 0.4,
+"kd": 12,
+"intent": "informational"
+},
+"corfu island greece": {
+"vol": 22200,
+"cpc": 0.4,
+"kd": 14,
+"intent": "informational"
+},
+"corfu paleokastritsa": {
+"vol": 2900,
+"cpc": 0.6,
+"kd": 0,
+"intent": "informational"
+},
+"corfu grecia": {
+"vol": 2400,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"cazare corfu": {
+"vol": 1600,
+"cpc": 0.33,
+"kd": 1,
+"intent": "navigational"
+},
+"cazari corfu": {
+"vol": 1600,
+"cpc": 0.33,
+"kd": 1,
+"intent": "navigational"
+},
+"insula corfu": {
+"vol": 1300,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"vremea corfu": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"corfu towns": {
+"vol": 1300,
+"cpc": 1.23,
+"kd": 18,
+"intent": "informational"
+},
+"corfu insula": {
+"vol": 1300,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"corfu town": {
+"vol": 1300,
+"cpc": 1.23,
+"kd": 18,
+"intent": "informational"
+},
+"vreme corfu": {
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"corfu cities": {
+"vol": 1300,
+"cpc": 1.23,
+"kd": 18,
+"intent": "informational"
+},
+"cities in corfu": {
+"vol": 1300,
+"cpc": 1.23,
+"kd": 18,
+"intent": "informational"
+},
+"insula corfu grecia": {
+"vol": 1300,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"corfu city": {
+"vol": 1300,
+"cpc": 1.23,
+"kd": 18,
+"intent": "informational"
+},
+"sidari corfu": {
+"vol": 1000,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"corfu sidari": {
+"vol": 1000,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"sidari village corfu": {
+"vol": 1000,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu rent car": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "transactional"
+},
+"corfu greece": {
+"vol": 880,
+"cpc": 0.19,
+"kd": 19,
+"intent": "informational"
+},
+"car hire corfu": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "commercial"
+},
+"corfu car rentals": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "commercial"
+},
+"auto rent corfu": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "transactional"
+},
+"rent car corfu": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 23,
+"intent": "transactional"
+},
+"automatic car rental corfu": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "transactional"
+},
+"corfu agios gordios": {
+"vol": 880,
+"cpc": 0.83,
+"kd": 0,
+"intent": "informational"
+},
+"airport corfu greece": {
+"vol": 880,
+"cpc": 0.8,
+"kd": 26,
+"intent": "informational"
+},
+"corfu car rent": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "transactional"
+},
+"corfu beaches": {
+"vol": 880,
+"cpc": 1.09,
+"kd": 0,
+"intent": "informational"
+},
+"corfu greece rent a car": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "transactional"
+},
+"car rental corfu": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 23,
+"intent": "transactional"
+},
+"corfu gr": {
+"vol": 880,
+"cpc": 0.19,
+"kd": 19,
+"intent": "informational"
+},
+"beaches in corfu": {
+"vol": 880,
+"cpc": 1.09,
+"kd": 0,
+"intent": "informational"
+},
+"corfu beach": {
+"vol": 880,
+"cpc": 1.09,
+"kd": 0,
+"intent": "informational"
+},
+"corfu airport": {
+"vol": 880,
+"cpc": 0.8,
+"kd": 26,
+"intent": "navigational"
+},
+"car rent corfu": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "transactional"
+},
+"corfu rent a car": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 19,
+"intent": "transactional"
+},
+"corfu car rental": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "transactional"
+},
+"car rental corfu greece": {
+"vol": 880,
+"cpc": 1.87,
+"kd": 20,
+"intent": "transactional"
+},
+"corfu kerkyra airport": {
+"vol": 880,
+"cpc": 0.8,
+"kd": 26,
+"intent": "navigational"
+},
+"hotel sandy beach resort corfu": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "navigational"
+},
+"aquis sandy beach resort corfu": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "navigational"
+},
+"aquis sandy beach corfu": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"hotel aquis sandy beach resort corfu": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "navigational"
+},
+"plaje in corfu": {
+"vol": 720,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"sandy beach corfu": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"sandy beaches corfu": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"plaje corfu": {
+"vol": 720,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"sandy beach hotel corfu": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja corfu": {
+"vol": 720,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"sandy beach resort corfu": {
+"vol": 720,
+"cpc": 0.55,
+"kd": 0,
+"intent": "commercial"
+},
+"aeroportul internațional corfu": {
+"vol": 720,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"paxos island corfu": {
+"vol": 720,
+"cpc": 1.27,
+"kd": 0,
+"intent": "informational"
+},
+"maps corfu": {
+"vol": 590,
+"cpc": 0.02,
+"kd": 2,
+"intent": "informational"
+},
+"corfu weather": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather corfu": {
+"vol": 590,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"greece map corfu": {
+"vol": 590,
+"cpc": 0.02,
+"kd": 2,
+"intent": "navigational"
+},
+"corfu island map": {
+"vol": 590,
+"cpc": 0.02,
+"kd": 2,
+"intent": "informational"
+},
+"rovinia beach corfu": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"corfu maps": {
+"vol": 590,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"map of corfu": {
+"vol": 590,
+"cpc": 0.02,
+"kd": 2,
+"intent": "informational"
+},
+"corfu town weather": {
+"vol": 590,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"weather corfu town": {
+"vol": 590,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"corfu paleokastritsa beach": {
+"vol": 590,
+"cpc": 0.7,
+"kd": 2,
+"intent": "informational"
+},
+"corfu harta": {
+"vol": 590,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"map of corfu greece": {
+"vol": 590,
+"cpc": 0.02,
+"kd": 2,
+"intent": "informational"
+},
+"corfu on map of europe": {
+"vol": 590,
+"cpc": 0.02,
+"kd": 2,
+"intent": "informational"
+},
+"paleokastritsa beach corfu": {
+"vol": 590,
+"cpc": 0.7,
+"kd": 0,
+"intent": "informational"
+},
+"corfu map": {
+"vol": 590,
+"cpc": 0.02,
+"kd": 2,
+"intent": "informational"
+},
+"sunshine corfu hotel spa": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"igoumenitsa ferry to corfu": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 1,
+"intent": "informational"
+},
+"elea beach hotel corfu": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 11,
+"intent": "navigational"
+},
+"sunshine corfu spa": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"sunshine corfu": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"aeolos beach resort perama corfu": {
+"vol": 480,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel sunshine corfu spa": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel angela beach corfu": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel ikos dassia corfu": {
+"vol": 480,
+"cpc": 1.07,
+"kd": 0,
+"intent": "navigational"
+},
+"ikos corfu": {
+"vol": 480,
+"cpc": 1.07,
+"kd": 4,
+"intent": "navigational"
+},
+"barbati beach corfu": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel mare blue beach corfu": {
+"vol": 480,
+"cpc": 0.18,
+"kd": 3,
+"intent": "navigational"
+},
+"potamaki beach hotel corfu": {
+"vol": 480,
+"cpc": 0.22,
+"kd": 0,
+"intent": "navigational"
+},
+"mareblue beach corfu resort": {
+"vol": 480,
+"cpc": 0.18,
+"kd": 3,
+"intent": "navigational"
+},
+"hotel sunshine corfu": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"sunshine corfu hotel and spa": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"igoumenitsa corfu ferry": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"zbor bucuresti corfu": {
+"vol": 480,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"angela beach corfu": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"aeroport corfu": {
+"vol": 480,
+"cpc": 0.69,
+"kd": 17,
+"intent": "navigational"
+},
+"zboruri bucuresti corfu": {
+"vol": 480,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"corfu roda beach resort": {
+"vol": 480,
+"cpc": 0.29,
+"kd": 0,
+"intent": "commercial"
+},
+"sunshine corfu hotel & spa": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"old corfu town": {
+"vol": 480,
+"cpc": null,
+"kd": 16,
+"intent": "informational"
+},
+"corfu hotel angela beach": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"ferry to corfu": {
+"vol": 480,
+"cpc": 0.31,
+"kd": 8,
+"intent": "commercial"
+},
+"potamaki hotel corfu": {
+"vol": 480,
+"cpc": 0.22,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu sunshine hotel": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"bucuresti corfu": {
+"vol": 480,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"feribot corfu": {
+"vol": 480,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu aeroport": {
+"vol": 480,
+"cpc": 0.69,
+"kd": 17,
+"intent": "navigational"
+},
+"ferry igoumenitsa corfu": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 3,
+"intent": "navigational"
+},
+"corfu old town": {
+"vol": 480,
+"cpc": null,
+"kd": 16,
+"intent": "informational"
+},
+"ferry corfu": {
+"vol": 480,
+"cpc": 0.31,
+"kd": 8,
+"intent": "navigational"
+},
+"sunshine corfu hotel & spa hotel": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu hotel elea beach": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 3,
+"intent": "navigational"
+},
+"feribot igoumenitsa corfu": {
+"vol": 480,
+"cpc": 0.21,
+"kd": 1,
+"intent": "navigational"
+},
+"old town corfu": {
+"vol": 480,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+"corfu potamaki beach hotel": {
+"vol": 480,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"hotel corfu grecia": {
+"vol": 390,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"acharavi corfu": {
+"vol": 390,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"corfu plaje": {
+"vol": 390,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"corfu holiday palace hotel": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 5,
+"intent": "navigational"
+},
+"corfu acharavi": {
+"vol": 390,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"corfu lefkimi": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"agios georgios beach corfu": {
+"vol": 390,
+"cpc": 0.1,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu hotel ayia napa": {
+"vol": 390,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"issos beach corfu": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti corfu avion": {
+"vol": 390,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"issos corfu": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"corfu grecia hotel": {
+"vol": 390,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"lefkimmi corfu": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"marathias beach corfu": {
+"vol": 390,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"hotel corfu holiday palace corfu": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 4,
+"intent": "navigational"
+},
+"corfu cazare": {
+"vol": 390,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel corfu ayia napa": {
+"vol": 390,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu hotel": {
+"vol": 390,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"greek hotel corfu": {
+"vol": 390,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"rentacar corfu": {
+"vol": 390,
+"cpc": 1.89,
+"kd": 20,
+"intent": "commercial"
+},
+"corfu hotels": {
+"vol": 390,
+"cpc": 0.48,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel corfu holiday palace": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 6,
+"intent": "navigational"
+},
+"rent a car corfu": {
+"vol": 390,
+"cpc": 1.89,
+"kd": 20,
+"intent": "transactional"
+},
+"corfu plaja": {
+"vol": 390,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"corfu holiday palace": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"moraitika village corfu": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"canal d'amour corfu": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu kavos": {
+"vol": 320,
+"cpc": 0.07,
+"kd": 0,
+"intent": "navigational"
+},
+"harta corfu": {
+"vol": 320,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"dassia corfu": {
+"vol": 320,
+"cpc": 0.59,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare corfu pe plaja": {
+"vol": 320,
+"cpc": 0.47,
+"kd": 0,
+"intent": "commercial"
+},
+"corfu paradise beach": {
+"vol": 320,
+"cpc": 1.41,
+"kd": 0,
+"intent": "informational"
+},
+"hotel kontokali bay resort & spa corfu": {
+"vol": 320,
+"cpc": 0.49,
+"kd": 10,
+"intent": "transactional"
+},
+"corfu dassia": {
+"vol": 320,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in corfu": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"top beaches corfu": {
+"vol": 320,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"kavos corfu": {
+"vol": 320,
+"cpc": 0.07,
+"kd": 0,
+"intent": "navigational"
+},
+"canal d amour corfu": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel century resort corfu": {
+"vol": 320,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"dassia village corfu": {
+"vol": 320,
+"cpc": 0.59,
+"kd": 0,
+"intent": "navigational"
+},
+"century resort corfu": {
+"vol": 320,
+"cpc": 0.18,
+"kd": 3,
+"intent": "commercial"
+},
+"century resort hotel corfu": {
+"vol": 320,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"best beaches in corfu": {
+"vol": 320,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"best beaches corfu": {
+"vol": 320,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"corfu gouvia": {
+"vol": 320,
+"cpc": 1.96,
+"kd": 0,
+"intent": "navigational"
+},
+"best beach corfu": {
+"vol": 320,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"hotel ariti corfu": {
+"vol": 320,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"sf spiridon corfu": {
+"vol": 320,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"best corfu beaches": {
+"vol": 320,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"gouvia corfu": {
+"vol": 320,
+"cpc": 1.96,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare corfu 2026": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 1,
+"intent": "informational"
+},
+"ariti grand hotel corfu": {
+"vol": 320,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"moraitika corfu": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta corfu 2026": {
+"vol": 320,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"paradise beach corfu": {
+"vol": 320,
+"cpc": 1.41,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu moraitika": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"sfântul spiridon corfu": {
+"vol": 320,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"corfu benitses": {
+"vol": 320,
+"cpc": 1.19,
+"kd": 0,
+"intent": "informational"
+},
+"corfu hotel alexandros": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"delfinia hotel corfu": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"ipsos beach corfu": {
+"vol": 260,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel alexandros perama corfu": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"ipsos beach corfu greece": {
+"vol": 260,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"alexandros perama corfu": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"booking corfu grecia": {
+"vol": 260,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"olympion village corfu": {
+"vol": 260,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel delfinia corfu": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"bilet avion corfu": {
+"vol": 260,
+"cpc": 0.15,
+"kd": 0,
+"intent": "transactional"
+},
+"aqualand resort corfu": {
+"vol": 260,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"daphnila bay corfu": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"bilet avion bucuresti corfu": {
+"vol": 260,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel olympion village corfu": {
+"vol": 260,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"aqualand corfu water park": {
+"vol": 260,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"aqualand corfu": {
+"vol": 260,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel ipsos beach corfu": {
+"vol": 260,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu aqualand": {
+"vol": 260,
+"cpc": 0.42,
+"kd": 0,
+"intent": "navigational"
+},
+"grecotel daphnila bay corfu": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete avion bucuresti corfu": {
+"vol": 260,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"liapades beach: corfu": {
+"vol": 260,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"meteo corfu": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"corfu meteo": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grecia corfu": {
+"vol": 260,
+"cpc": 0.25,
+"kd": 3,
+"intent": "informational"
+},
+"cazare corfu grecia": {
+"vol": 260,
+"cpc": 0.37,
+"kd": 1,
+"intent": "navigational"
+},
+"bilete avion corfu": {
+"vol": 260,
+"cpc": 0.15,
+"kd": 0,
+"intent": "transactional"
+},
+"messonghi beach holiday resort corfu": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "commercial"
+},
+"halikounas beach corfu": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"avion bucuresti corfu": {
+"vol": 260,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"alexandros corfu": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"liapades beach corfu": {
+"vol": 260,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"delfinia corfu": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"booking grecia corfu": {
+"vol": 260,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"booking corfu greece": {
+"vol": 260,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"corfu booking": {
+"vol": 260,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"booking greece corfu": {
+"vol": 260,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"sejur corfu 2026": {
+"vol": 260,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"cazari corfu grecia": {
+"vol": 260,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"messonghi beach corfu": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"hotel alexandros corfu": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"alexandros hotel corfu": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 1,
+"intent": "navigational"
+},
+"ipsos beach hotel corfu": {
+"vol": 260,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"grecotel imperial corfu": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"alkionis hotel corfu": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"alkionis corfu": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu grecotel": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu imperial grecotel exclusive resort": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"kavos corfu beaches": {
+"vol": 210,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"dassia beach corfu": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"hotel alkionis corfu": {
+"vol": 210,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"kavos beaches corfu": {
+"vol": 210,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"grecotel eva palace corfu": {
+"vol": 210,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"eva palace corfu": {
+"vol": 210,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu imperial grecotel": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"booking corfu": {
+"vol": 210,
+"cpc": 0.25,
+"kd": 0,
+"intent": "transactional"
+},
+"insula corfu harta": {
+"vol": 210,
+"cpc": 0.03,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri către corfu": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"paleokastritsa corfu": {
+"vol": 210,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"insula corfu pareri": {
+"vol": 210,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"eva palace hotel corfu": {
+"vol": 210,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea corfu grecia": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"blue princess beach resort corfu": {
+"vol": 210,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu vreme": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"kavos beach corfu": {
+"vol": 210,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu imperial": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"corfu kavos beach": {
+"vol": 210,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"kavos corfu beach": {
+"vol": 210,
+"cpc": 0.04,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu vremea": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"oferte corfu 2026": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"glyfa corfu": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 5,
+"intent": "navigational"
+},
+"rent car corfu airport": {
+"vol": 170,
+"cpc": 3.44,
+"kd": 9,
+"intent": "transactional"
+},
+"benitses beach corfu": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"corfu roda": {
+"vol": 170,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"roda corfu": {
+"vol": 170,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"domes of corfu autograph collection": {
+"vol": 170,
+"cpc": 1.24,
+"kd": 6,
+"intent": "navigational"
+},
+"inchiriere masini corfu": {
+"vol": 170,
+"cpc": 0.93,
+"kd": 0,
+"intent": "navigational"
+},
+"biserica sfântul spiridon corfu": {
+"vol": 170,
+"cpc": 0.8,
+"kd": 0,
+"intent": "transactional"
+},
+"corfu glyfada": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"inchirieri masina corfu": {
+"vol": 170,
+"cpc": 0.93,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu airport rent a car": {
+"vol": 170,
+"cpc": 3.44,
+"kd": 7,
+"intent": "transactional"
+},
+"ferry corfu saranda": {
+"vol": 170,
+"cpc": 0.48,
+"kd": 8,
+"intent": "navigational"
+},
+"oferta corfu 2026": {
+"vol": 170,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"biserica sfantul spiridon corfu": {
+"vol": 170,
+"cpc": 0.8,
+"kd": 0,
+"intent": "navigational"
+},
+"roda in corfu": {
+"vol": 170,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"zbor cluj corfu": {
+"vol": 170,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"divani corfu palace": {
+"vol": 170,
+"cpc": 0.42,
+"kd": 5,
+"intent": "transactional"
+},
+"sfantul spiridon corfu": {
+"vol": 170,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"glyfada beach corfu": {
+"vol": 170,
+"cpc": 0.13,
+"kd": 8,
+"intent": "navigational"
+},
+"rent a car airport corfu": {
+"vol": 170,
+"cpc": 3.44,
+"kd": 9,
+"intent": "transactional"
+},
+"boat rental corfu": {
+"vol": 170,
+"cpc": 0.57,
+"kd": 16,
+"intent": "transactional"
+},
+"divani hotel corfu": {
+"vol": 170,
+"cpc": 0.42,
+"kd": 5,
+"intent": "navigational"
+},
+"rent a car in corfu airport": {
+"vol": 170,
+"cpc": 3.44,
+"kd": 7,
+"intent": "transactional"
+},
+"car rental corfu airport": {
+"vol": 170,
+"cpc": 3.44,
+"kd": 9,
+"intent": "transactional"
+},
+"corfu boat rental": {
+"vol": 170,
+"cpc": 0.57,
+"kd": 14,
+"intent": "transactional"
+},
+"lidl corfu": {
+"vol": 170,
+"cpc": null,
+"kd": 12,
+"intent": "navigational"
+},
+"rent a boat corfu": {
+"vol": 170,
+"cpc": 0.57,
+"kd": 16,
+"intent": "transactional"
+},
+"avlaki corfu": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"glyfada corfu beach": {
+"vol": 170,
+"cpc": 0.13,
+"kd": 8,
+"intent": "informational"
+},
+"divani corfu palace hotel": {
+"vol": 170,
+"cpc": 0.42,
+"kd": 4,
+"intent": "transactional"
+},
+"avlaki beach corfu": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inchiriere masina corfu": {
+"vol": 170,
+"cpc": 0.93,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu airport car hire": {
+"vol": 170,
+"cpc": 3.44,
+"kd": 6,
+"intent": "transactional"
+},
+"biserica sf spiridon corfu": {
+"vol": 170,
+"cpc": 0.8,
+"kd": 0,
+"intent": "navigational"
+},
+"acharavi beach corfu": {
+"vol": 170,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"domes of corfu": {
+"vol": 170,
+"cpc": 0.96,
+"kd": 7,
+"intent": "informational"
+},
+"corfu airport car rentals": {
+"vol": 170,
+"cpc": 3.44,
+"kd": 14,
+"intent": "transactional"
+},
+"sentido apollo palace corfu": {
+"vol": 170,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu sarande ferry": {
+"vol": 170,
+"cpc": 0.48,
+"kd": 8,
+"intent": "navigational"
+},
+"liapades corfu": {
+"vol": 170,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"glyfada corfu": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"liapades village corfu": {
+"vol": 170,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"agios gordios beach corfu": {
+"vol": 140,
+"cpc": 1.6,
+"kd": 0,
+"intent": "informational"
+},
+"marbella corfu": {
+"vol": 140,
+"cpc": 0.35,
+"kd": 5,
+"intent": "informational"
+},
+"hotel nautilus corfu": {
+"vol": 140,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"marbella corfu hotel": {
+"vol": 140,
+"cpc": 0.35,
+"kd": 4,
+"intent": "navigational"
+},
+"corfu messonghi": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel marbella corfu": {
+"vol": 140,
+"cpc": 0.35,
+"kd": 5,
+"intent": "navigational"
+},
+"hotel mareblue beach corfu": {
+"vol": 140,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu port": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel aeolos beach resort corfu": {
+"vol": 140,
+"cpc": 0.7,
+"kd": 4,
+"intent": "navigational"
+},
+"la grotta corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pelekas corfu greece": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"gardenos beach corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu old fortress": {
+"vol": 140,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"distanta bucuresti corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"last minute corfu": {
+"vol": 140,
+"cpc": 0.2,
+"kd": 0,
+"intent": "commercial"
+},
+"messonghi hotel corfu": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"aeolos beach corfu": {
+"vol": 140,
+"cpc": 0.7,
+"kd": 4,
+"intent": "informational"
+},
+"port corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeolos corfu beach resort": {
+"vol": 140,
+"cpc": 0.7,
+"kd": 4,
+"intent": "navigational"
+},
+"aeolos corfu": {
+"vol": 140,
+"cpc": 0.7,
+"kd": 4,
+"intent": "navigational"
+},
+"benitses corfu": {
+"vol": 140,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"corfu last minute": {
+"vol": 140,
+"cpc": 0.2,
+"kd": 0,
+"intent": "commercial"
+},
+"pelekas corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"arillas beach corfu": {
+"vol": 140,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"hotel corfu": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"mare blue resort corfu": {
+"vol": 140,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"mar-bella corfu": {
+"vol": 140,
+"cpc": 0.35,
+"kd": 5,
+"intent": "informational"
+},
+"ipsos corfu": {
+"vol": 140,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"pelekas village corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"old fortress corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"hotels corfu": {
+"vol": 140,
+"cpc": 0.46,
+"kd": 0,
+"intent": "commercial"
+},
+"mare blu corfu": {
+"vol": 140,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"mareblue corfu": {
+"vol": 140,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"aeolos beach resort corfu": {
+"vol": 140,
+"cpc": 0.7,
+"kd": 3,
+"intent": "navigational"
+},
+"mareblue beach resort corfu": {
+"vol": 140,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"messonghi corfu": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel aeolos corfu": {
+"vol": 140,
+"cpc": 0.7,
+"kd": 3,
+"intent": "navigational"
+},
+"hotel mare blue corfu": {
+"vol": 140,
+"cpc": 0.32,
+"kd": 3,
+"intent": "navigational"
+},
+"glyfada beach hotel corfu": {
+"vol": 140,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu fortress": {
+"vol": 140,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"old fortress of corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"aeolos beach hotel corfu": {
+"vol": 140,
+"cpc": 0.7,
+"kd": 5,
+"intent": "navigational"
+},
+"messonghi resort corfu": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"vacanta corfu": {
+"vol": 140,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"kontokali corfu": {
+"vol": 140,
+"cpc": 0.1,
+"kd": 0,
+"intent": "navigational"
+},
+"kontogialos beach corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"gardeno beach corfu": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"corfu town old fortress": {
+"vol": 140,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"mareblue beach corfu": {
+"vol": 140,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"arillas corfu beach": {
+"vol": 140,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"corfu ipsos": {
+"vol": 140,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"michelangelo resort corfu": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu sunrise rent a car": {
+"vol": 110,
+"cpc": 0.72,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel roda beach resort corfu": {
+"vol": 110,
+"cpc": 0.24,
+"kd": 9,
+"intent": "navigational"
+},
+"bucuresti corfu cu masina": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cele mai frumoase plaje din corfu": {
+"vol": 110,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"hotel hellinis corfu": {
+"vol": 110,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"things to do in corfu": {
+"vol": 110,
+"cpc": 1.54,
+"kd": 0,
+"intent": "informational"
+},
+"hotel silver beach corfu": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"oasis hotel corfu": {
+"vol": 110,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"hellinis hotel corfu": {
+"vol": 110,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri corfu bucuresti": {
+"vol": 110,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"moraitika corfu beach": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"moastele sf spiridon corfu": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel roda beach resort & spa corfu": {
+"vol": 110,
+"cpc": 0.24,
+"kd": 1,
+"intent": "navigational"
+},
+"water park corfu": {
+"vol": 110,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"corfu aquapark": {
+"vol": 110,
+"cpc": null,
+"kd": 2,
+"intent": "navigational"
+},
+"corfu hotel cyprus": {
+"vol": 110,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"vacante in corfu": {
+"vol": 110,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"apollon hotel corfu": {
+"vol": 110,
+"cpc": 0.31,
+"kd": 3,
+"intent": "navigational"
+},
+"nafsika livadi corfu": {
+"vol": 110,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"livadi nafsika hotel dassia corfu": {
+"vol": 110,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"vreme corfu septembrie": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel apollon corfu": {
+"vol": 110,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"sejururi corfu": {
+"vol": 110,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"plaja sidari corfu": {
+"vol": 110,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"hotel oasis corfu": {
+"vol": 110,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu attractions": {
+"vol": 110,
+"cpc": 1.54,
+"kd": 0,
+"intent": "informational"
+},
+"corfu hellinis hotel": {
+"vol": 110,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"kontokali beach corfu": {
+"vol": 110,
+"cpc": 1.08,
+"kd": 0,
+"intent": "informational"
+},
+"silver beach corfu": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"sunrise car rental corfu": {
+"vol": 110,
+"cpc": 0.72,
+"kd": 0,
+"intent": "transactional"
+},
+"cluj corfu avion": {
+"vol": 110,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"roda beach corfu": {
+"vol": 110,
+"cpc": 0.24,
+"kd": 9,
+"intent": "informational"
+},
+"moraitika beach corfu": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"arillas corfu": {
+"vol": 110,
+"cpc": 0.68,
+"kd": 0,
+"intent": "informational"
+},
+"moastele sfantului spiridon corfu": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sidari corfu beaches": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ikos dassia corfu": {
+"vol": 110,
+"cpc": 0.79,
+"kd": 0,
+"intent": "navigational"
+},
+"angsana corfu resort & spa": {
+"vol": 110,
+"cpc": 0.21,
+"kd": 1,
+"intent": "navigational"
+},
+"corfu water park": {
+"vol": 110,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"roda beach hotel corfu": {
+"vol": 110,
+"cpc": 0.24,
+"kd": 8,
+"intent": "navigational"
+},
+"hotel roda beach resort spa corfu": {
+"vol": 110,
+"cpc": 0.24,
+"kd": 1,
+"intent": "transactional"
+},
+"sejur corfu": {
+"vol": 110,
+"cpc": 0.34,
+"kd": 0,
+"intent": "commercial"
+},
+"corfu accuweather": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"corfu places to visit": {
+"vol": 110,
+"cpc": 1.54,
+"kd": 1,
+"intent": "informational"
+},
+"livadi nafsika hotel corfu": {
+"vol": 110,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu arillas": {
+"vol": 110,
+"cpc": 0.68,
+"kd": 0,
+"intent": "informational"
+},
+"hotel mitsis corfu": {
+"vol": 110,
+"cpc": 0.24,
+"kd": 9,
+"intent": "navigational"
+},
+"achilleion palace corfu": {
+"vol": 110,
+"cpc": null,
+"kd": 5,
+"intent": "navigational"
+},
+"corfu hotel cipru": {
+"vol": 110,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"accuweather corfu": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car corfu airport": {
+"vol": 110,
+"cpc": 1.25,
+"kd": 7,
+"intent": "transactional"
+},
+"corfu sunrise car rental": {
+"vol": 110,
+"cpc": 0.72,
+"kd": 0,
+"intent": "transactional"
+},
+"vacanta in corfu": {
+"vol": 110,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"cluj corfu": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"silver beach hotel corfu": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"accuweather corfu greece": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"silver beach hotel and annexe apartments corfu": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"airbnb corfu": {
+"vol": 110,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu aquarium": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"aquarium corfu": {
+"vol": 110,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"concediu in corfu": {
+"vol": 110,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"ferry corfu to paxos": {
+"vol": 110,
+"cpc": 0.13,
+"kd": 2,
+"intent": "commercial"
+},
+"ray hotel corfu": {
+"vol": 110,
+"cpc": 0.09,
+"kd": 5,
+"intent": "navigational"
+},
+"dreams corfu resort & spa": {
+"vol": 110,
+"cpc": 0.14,
+"kd": 0,
+"intent": "navigational"
+},
+"achillion palace corfu": {
+"vol": 110,
+"cpc": null,
+"kd": 5,
+"intent": "navigational"
+},
+"airbnb greece corfu": {
+"vol": 110,
+"cpc": 0.47,
+"kd": 0,
+"intent": "commercial"
+},
+"sunrise rent a car corfu": {
+"vol": 110,
+"cpc": 0.72,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel silver beach roda corfu": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+}
+}

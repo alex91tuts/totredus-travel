@@ -1,0 +1,2402 @@
+{
+"florenta": {
+"vol": 6600,
+"cpc": 0.7,
+"kd": 0,
+"intent": "informational"
+},
+"vreme florenta": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea florenta": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"loto italia 5 90 florenta": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"loto italia 5/90 florenta": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"florenta italia": {
+"vol": 720,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"cazare florenta": {
+"vol": 720,
+"cpc": 0.36,
+"kd": 0,
+"intent": "commercial"
+},
+"domul din florenta": {
+"vol": 590,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"alex florenta": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"florenta obiective turistice": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"bologna florenta tren": {
+"vol": 480,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"tren bologna florenta": {
+"vol": 480,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta bologna florenta": {
+"vol": 390,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"bologna florenta": {
+"vol": 390,
+"cpc": 0.44,
+"kd": 0,
+"intent": "informational"
+},
+"monstrul din florenta": {
+"vol": 390,
+"cpc": 0.26,
+"kd": 4,
+"intent": "informational"
+},
+"zboruri bucuresti florenta": {
+"vol": 320,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"zbor bucuresti florenta": {
+"vol": 320,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"meteo florenta": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti florenta": {
+"vol": 260,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in florenta": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"florenta vreme": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"florenta vremea": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"distanta pisa florenta": {
+"vol": 210,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice florenta": {
+"vol": 210,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"florenta mihai": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeroporturi florenta": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"florenta city break": {
+"vol": 170,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"city break florenta": {
+"vol": 170,
+"cpc": 0.24,
+"kd": 0,
+"intent": "commercial"
+},
+"boierul la florenta cluj": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"pisa florenta distanta": {
+"vol": 170,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"boierul la florenta": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea florenta 30 zile": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"tren pisa florenta": {
+"vol": 140,
+"cpc": 0.26,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri florenta": {
+"vol": 140,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"distanta roma florenta": {
+"vol": 140,
+"cpc": 0.21,
+"kd": 10,
+"intent": "informational"
+},
+"bilete avion bucuresti florenta": {
+"vol": 140,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"avion bucuresti florenta": {
+"vol": 140,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+},
+"bucuresti florenta avion": {
+"vol": 140,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"florenta harta": {
+"vol": 140,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion florenta": {
+"vol": 140,
+"cpc": 0.21,
+"kd": 0,
+"intent": "transactional"
+},
+"bucuresti florenta zbor": {
+"vol": 110,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"statuia lui david florenta": {
+"vol": 110,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"boierul la florenta dej": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"distanta milano florenta": {
+"vol": 90,
+"cpc": 1.73,
+"kd": 0,
+"intent": "informational"
+},
+"vremea florenta 10 zile": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zbor direct bucuresti florenta": {
+"vol": 90,
+"cpc": 0.24,
+"kd": 0,
+"intent": "transactional"
+},
+"distanta florenta pisa": {
+"vol": 90,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"accuweather florenta": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"roma florenta distanta": {
+"vol": 90,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"de vizitat in florenta": {
+"vol": 90,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"tren roma florenta": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"florenta mihaila": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"florenta manea": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bologna florenta train": {
+"vol": 90,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"milano florenta distanta": {
+"vol": 90,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"florenta de vizitat": {
+"vol": 90,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"casa florenta venus": {
+"vol": 90,
+"cpc": 0.3,
+"kd": 12,
+"intent": "navigational"
+},
+"piata michelangelo florenta": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"obiective florenta": {
+"vol": 70,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"florenta procuror": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"distanta florenta roma": {
+"vol": 70,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"zboruri cluj florenta": {
+"vol": 70,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"florenta toscana": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare florenta centru": {
+"vol": 70,
+"cpc": 0.49,
+"kd": 17,
+"intent": "commercial"
+},
+"muzeu florenta": {
+"vol": 70,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"booking florenta": {
+"vol": 70,
+"cpc": 0.75,
+"kd": 0,
+"intent": "navigational"
+},
+"airbnb florenta": {
+"vol": 70,
+"cpc": 0.58,
+"kd": null,
+"intent": "navigational"
+},
+"bilete tren bologna florenta": {
+"vol": 70,
+"cpc": 0.98,
+"kd": null,
+"intent": "transactional"
+},
+"pisa florenta": {
+"vol": 70,
+"cpc": 0.56,
+"kd": 0,
+"intent": "informational"
+},
+"muzee florenta": {
+"vol": 70,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"florenta booking": {
+"vol": 70,
+"cpc": 0.75,
+"kd": 0,
+"intent": "navigational"
+},
+"florenta aeroport": {
+"vol": 70,
+"cpc": 0.35,
+"kd": 3,
+"intent": "navigational"
+},
+"bilet tren bologna florenta": {
+"vol": 70,
+"cpc": 0.98,
+"kd": null,
+"intent": "transactional"
+},
+"catedrala din florenta": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta pisa distanta": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"alex florenta sotie": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"toscana florenta": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"city break florenta 2026": {
+"vol": 50,
+"cpc": 0.42,
+"kd": null,
+"intent": "transactional"
+},
+"florenta mihai actrita": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta florenta bologna": {
+"vol": 50,
+"cpc": 0.06,
+"kd": 0,
+"intent": "informational"
+},
+"cazare florenta italia": {
+"vol": 50,
+"cpc": 0.42,
+"kd": 1,
+"intent": "commercial"
+},
+"florenta roma distanta": {
+"vol": 50,
+"cpc": 0.24,
+"kd": 10,
+"intent": "informational"
+},
+"gara florenta": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"alex florenta data nasterii": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"alex florin florenta": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pisa florenta tren": {
+"vol": 50,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"sminchise florenta": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"outlet florenta": {
+"vol": 50,
+"cpc": 0.14,
+"kd": 3,
+"intent": "navigational"
+},
+"distanta venetia florenta": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti florenta zbor direct": {
+"vol": 50,
+"cpc": 0.28,
+"kd": 12,
+"intent": "transactional"
+},
+"transport bologna florenta": {
+"vol": 50,
+"cpc": 0.76,
+"kd": null,
+"intent": "navigational"
+},
+"florenta plaja": {
+"vol": 50,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"roma florenta tren": {
+"vol": 50,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"tren milano florenta": {
+"vol": 50,
+"cpc": 0.39,
+"kd": null,
+"intent": "informational"
+},
+"curiozitati despre florenta": {
+"vol": 50,
+"cpc": 1.6,
+"kd": null,
+"intent": "informational"
+},
+"new florenta hotel": {
+"vol": 50,
+"cpc": 2.35,
+"kd": null,
+"intent": "navigational"
+},
+"loto florenta": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"florenta mihai toate panzele sus": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti florenta ryanair": {
+"vol": 50,
+"cpc": 0.15,
+"kd": null,
+"intent": "navigational"
+},
+"florenta cazare": {
+"vol": 50,
+"cpc": 0.29,
+"kd": 0,
+"intent": "commercial"
+},
+"tren florenta bologna": {
+"vol": 50,
+"cpc": 0.46,
+"kd": 0,
+"intent": "navigational"
+},
+"cluj florenta avion": {
+"vol": 50,
+"cpc": 0.15,
+"kd": null,
+"intent": "informational"
+},
+"meniul zilei boierul la florenta dej": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"alex florenta cv": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"distanta roma florenta cu trenul": {
+"vol": 40,
+"cpc": 0.21,
+"kd": null,
+"intent": "informational"
+},
+"ce sa cumperi din florenta": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"roma florenta": {
+"vol": 40,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"vremea florenta martie": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"alex florenta varsta": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ponte vecchio florenta": {
+"vol": 40,
+"cpc": 0.4,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport bologna florenta": {
+"vol": 40,
+"cpc": 0.41,
+"kd": null,
+"intent": "navigational"
+},
+"monstrul din florenta caz real": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion bucuresti florenta fara escala": {
+"vol": 40,
+"cpc": 0.31,
+"kd": null,
+"intent": "transactional"
+},
+"venetia florenta distanta": {
+"vol": 40,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"distanta rimini florenta": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta maps": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel florenta": {
+"vol": 40,
+"cpc": 0.92,
+"kd": 0,
+"intent": "navigational"
+},
+"florenta weather": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"galeriile uffizi florenta": {
+"vol": 40,
+"cpc": 0.73,
+"kd": null,
+"intent": "navigational"
+},
+"tren florenta pisa": {
+"vol": 40,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"florenta am fost acolo": {
+"vol": 40,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"milano florenta": {
+"vol": 40,
+"cpc": 0.29,
+"kd": null,
+"intent": "informational"
+},
+"distanta bologna florenta cu trenul": {
+"vol": 40,
+"cpc": 0.42,
+"kd": null,
+"intent": "informational"
+},
+"santa croce florenta": {
+"vol": 40,
+"cpc": 0.47,
+"kd": 14,
+"intent": "navigational"
+},
+"distanta florenta cinque terre": {
+"vol": 40,
+"cpc": 0.32,
+"kd": null,
+"intent": "informational"
+},
+"cluj florenta": {
+"vol": 40,
+"cpc": 0.14,
+"kd": null,
+"intent": "navigational"
+},
+"galeria uffizi florenta": {
+"vol": 40,
+"cpc": 0.7,
+"kd": null,
+"intent": "navigational"
+},
+"florenta bologna distanta": {
+"vol": 40,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+"distanta florenta siena": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"uffizi florenta": {
+"vol": 40,
+"cpc": 1.91,
+"kd": null,
+"intent": "informational"
+},
+"florenta mihaila retete": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"avion florenta": {
+"vol": 40,
+"cpc": 0.24,
+"kd": null,
+"intent": "informational"
+},
+"florenta italia harta": {
+"vol": 40,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"iasi florenta": {
+"vol": 30,
+"cpc": 0.41,
+"kd": null,
+"intent": "informational"
+},
+"vremea florenta octombrie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in florenta": {
+"vol": 30,
+"cpc": 1.1,
+"kd": null,
+"intent": "informational"
+},
+"cupola domului din florenta": {
+"vol": 30,
+"cpc": null,
+"kd": 36,
+"intent": "informational"
+},
+"milano florenta tren": {
+"vol": 30,
+"cpc": 0.19,
+"kd": null,
+"intent": "informational"
+},
+"rimini florenta distanta": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete de avion florenta": {
+"vol": 30,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"restaurante florenta": {
+"vol": 30,
+"cpc": 0.31,
+"kd": null,
+"intent": "navigational"
+},
+"florenta manea actrita": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta pisa": {
+"vol": 30,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"zbor direct florenta": {
+"vol": 30,
+"cpc": 0.21,
+"kd": null,
+"intent": "navigational"
+},
+"florenta cinque terre distanta": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in florenta o zi": {
+"vol": 30,
+"cpc": 0.19,
+"kd": null,
+"intent": "informational"
+},
+"domul din florenta interior": {
+"vol": 30,
+"cpc": 0.59,
+"kd": null,
+"intent": "informational"
+},
+"hostel florenta": {
+"vol": 30,
+"cpc": 0.69,
+"kd": null,
+"intent": "navigational"
+},
+"domul din florenta bilete": {
+"vol": 30,
+"cpc": 0.61,
+"kd": null,
+"intent": "transactional"
+},
+"distanta pisa florenta cu trenul": {
+"vol": 30,
+"cpc": 0.11,
+"kd": null,
+"intent": "informational"
+},
+"boierul la florenta dej meniu": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"duomo florenta": {
+"vol": 30,
+"cpc": 0.83,
+"kd": null,
+"intent": "informational"
+},
+"cazare florenta am fost acolo": {
+"vol": 30,
+"cpc": 0.96,
+"kd": null,
+"intent": "commercial"
+},
+"palatul pitti florenta": {
+"vol": 30,
+"cpc": 0.37,
+"kd": null,
+"intent": "informational"
+},
+"florenta mihaila cofetarie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vremea in florenta pe 15 zile": {
+"vol": 30,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"vremea in florenta pe 10 zile": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zbor florenta bucurești": {
+"vol": 30,
+"cpc": 0.3,
+"kd": null,
+"intent": "informational"
+},
+"florenta manea biografie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta bergamo florenta": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"atractii turistice florenta": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta italia obiective turistice": {
+"vol": 30,
+"cpc": 0.91,
+"kd": null,
+"intent": "informational"
+},
+"cazare florenta airbnb": {
+"vol": 30,
+"cpc": 0.29,
+"kd": null,
+"intent": "transactional"
+},
+"distanta florenta venetia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vila sparta florenta": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"locuri de vizitat in florenta si imprejurimi": {
+"vol": 30,
+"cpc": 0.17,
+"kd": 11,
+"intent": "informational"
+},
+"vremea florenta aprilie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"alex florenta familie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta florenta": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"florenta venetia distanta": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"librarul din florenta": {
+"vol": 30,
+"cpc": 0.06,
+"kd": 0,
+"intent": "informational"
+},
+"bilete florenta": {
+"vol": 30,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"vremea florenta februarie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"outlet florenta italia": {
+"vol": 20,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"galeria academiei florenta": {
+"vol": 20,
+"cpc": 1.05,
+"kd": null,
+"intent": "navigational"
+},
+"florenta meteo": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"florenta bilete avion": {
+"vol": 20,
+"cpc": 0.11,
+"kd": 0,
+"intent": "transactional"
+},
+"biserica santa croce florenta": {
+"vol": 20,
+"cpc": 0.31,
+"kd": null,
+"intent": "navigational"
+},
+"otopeni florenta": {
+"vol": 20,
+"cpc": 0.25,
+"kd": null,
+"intent": "informational"
+},
+"vremea la florenta pe 10 zile": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"florenta populatie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea in florenta in februarie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport langa florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"parcare florenta": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"distanta bucuresti florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta map": {
+"vol": 20,
+"cpc": 0.93,
+"kd": null,
+"intent": "informational"
+},
+"atractii florenta": {
+"vol": 20,
+"cpc": 0.13,
+"kd": null,
+"intent": "informational"
+},
+"venetia florenta": {
+"vol": 20,
+"cpc": 0.32,
+"kd": null,
+"intent": "informational"
+},
+"florenta toscana distanta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"webcam florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"santa maria novella florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta sau firenze": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea florenta noiembrie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta verona florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta imagini": {
+"vol": 20,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice florenta preturi": {
+"vol": 20,
+"cpc": 0.23,
+"kd": null,
+"intent": "commercial"
+},
+"distanta florenta toscana": {
+"vol": 20,
+"cpc": 0.24,
+"kd": null,
+"intent": "informational"
+},
+"city break florenta aventurescu": {
+"vol": 20,
+"cpc": 0.08,
+"kd": null,
+"intent": "commercial"
+},
+"trenuri bologna florenta": {
+"vol": 20,
+"cpc": 0.64,
+"kd": 20,
+"intent": "informational"
+},
+"excursie florenta": {
+"vol": 20,
+"cpc": 0.4,
+"kd": null,
+"intent": "commercial"
+},
+"florenta hotel": {
+"vol": 20,
+"cpc": 0.77,
+"kd": 0,
+"intent": "navigational"
+},
+"harta florenta italia": {
+"vol": 20,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"harta turistica florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pod florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"autobuz aeroport bologna florenta": {
+"vol": 20,
+"cpc": 0.44,
+"kd": null,
+"intent": "navigational"
+},
+"florenta bologna": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meniu boierul la florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare ieftina florenta": {
+"vol": 20,
+"cpc": 0.73,
+"kd": null,
+"intent": "commercial"
+},
+"rataciti in florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta siena distanta": {
+"vol": 20,
+"cpc": 3.78,
+"kd": null,
+"intent": "informational"
+},
+"pret bilet tren roma florenta": {
+"vol": 20,
+"cpc": 0.16,
+"kd": null,
+"intent": "transactional"
+},
+"distanta milano florenta cu trenul": {
+"vol": 20,
+"cpc": 0.09,
+"kd": null,
+"intent": "informational"
+},
+"rau in florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"avion cluj florenta": {
+"vol": 20,
+"cpc": 0.11,
+"kd": null,
+"intent": "informational"
+},
+"firenze sau florenta": {
+"vol": 20,
+"cpc": 0.46,
+"kd": null,
+"intent": "informational"
+},
+"baptisteriu florenta": {
+"vol": 20,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"florenta procuror general": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta manea varsta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta milano distanta": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"am fost acolo florenta": {
+"vol": 20,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"transport pisa florenta": {
+"vol": 20,
+"cpc": 0.2,
+"kd": null,
+"intent": "transactional"
+},
+"autobuz bologna florenta": {
+"vol": 20,
+"cpc": 0.41,
+"kd": null,
+"intent": "navigational"
+},
+"rau florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"muzeul leonardo da vinci florenta": {
+"vol": 20,
+"cpc": 0.87,
+"kd": null,
+"intent": "navigational"
+},
+"vremea florenta mai": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea florenta 15 zile": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hoteluri florenta": {
+"vol": 20,
+"cpc": 1.12,
+"kd": null,
+"intent": "commercial"
+},
+"florenta obiective turistice harta": {
+"vol": 20,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"academia florenta": {
+"vol": 20,
+"cpc": 0.77,
+"kd": null,
+"intent": "informational"
+},
+"aeroport bologna florenta": {
+"vol": 20,
+"cpc": 0.3,
+"kd": null,
+"intent": "navigational"
+},
+"distanta siena florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"statuie david florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta mihai a jucat in filme": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"piata signoriei florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"orasul florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"excursii florenta": {
+"vol": 20,
+"cpc": 0.4,
+"kd": null,
+"intent": "commercial"
+},
+"meteoblue florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta albu": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"iasi florenta zbor direct": {
+"vol": 20,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"galeriile academiei florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"palazzo vecchio florenta": {
+"vol": 20,
+"cpc": 0.35,
+"kd": null,
+"intent": "navigational"
+},
+"unde sa nascut alex florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta ciobotaru": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"city break florenta last minute": {
+"vol": 20,
+"cpc": 0.36,
+"kd": null,
+"intent": "transactional"
+},
+"centru florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete tren roma florenta": {
+"vol": 20,
+"cpc": 0.43,
+"kd": null,
+"intent": "transactional"
+},
+"tren florenta roma": {
+"vol": 20,
+"cpc": 1.84,
+"kd": 0,
+"intent": "navigational"
+},
+"vacanta florenta": {
+"vol": 20,
+"cpc": 0.4,
+"kd": null,
+"intent": "informational"
+},
+"hotel florenta italia": {
+"vol": 20,
+"cpc": 0.84,
+"kd": null,
+"intent": "navigational"
+},
+"meteo florenta 15 zile": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"familia medici florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta harta italia": {
+"vol": 20,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"capela medici florenta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"florenta roma": {
+"vol": 20,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"bilete tren pisa florenta": {
+"vol": 20,
+"cpc": 0.29,
+"kd": null,
+"intent": "transactional"
+},
+"vremea florenta 14 zile": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta florenta san gimignano": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta florenta portofino": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"mall uri in florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"florenta bucuresti": {
+"vol": 10,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"alex florenta biografie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"panorama florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucătărie florenta mobexpert": {
+"vol": 10,
+"cpc": null,
+"kd": 42,
+"intent": "navigational"
+},
+"ghid turistic florenta pdf": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"love and gelato vacanta la florenta pdf": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"florenta mihaila prajituri": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"gara centrala florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"florenta san gimignano distanta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"alex florenta declaratie de avere": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cristi si ralu florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"fantana lui neptun florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucatarie florenta mobexpert": {
+"vol": 10,
+"cpc": null,
+"kd": 42,
+"intent": "navigational"
+},
+"florenta in 3 zile": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"camping florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare florenta-italia apartamente": {
+"vol": 10,
+"cpc": 0.49,
+"kd": null,
+"intent": "transactional"
+},
+"gradini florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"medici florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bologna florenta transport": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"florenta hotel istanbul booking": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"ora florenta italia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pisa florenta train": {
+"vol": 10,
+"cpc": 0.23,
+"kd": null,
+"intent": "informational"
+},
+"portile paradisului florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"monstrul din florenta wikipedia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"poze florenta italia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea florenta accuweather": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta genova florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta italia poze": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"city break florenta 2022": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta hotel istanbul reviews": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"unde mancam in florenta": {
+"vol": 10,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"monstrul din florenta real": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cine este monstrul din florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa nu ratezi in florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"galeria academia florenta": {
+"vol": 10,
+"cpc": 1.14,
+"kd": null,
+"intent": "navigational"
+},
+"aeroporturi langa florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta vacanta": {
+"vol": 10,
+"cpc": 0.21,
+"kd": null,
+"intent": "informational"
+},
+"palatul vechi florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"imagini florenta italia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta obiective turistice gratis": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vila florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"prajitura florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"procuror general florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta card": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"casa florenta 2 mai": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"florenta wikipedia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cofetar florenta mihaila": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"florenta la spezia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta mihai securitate": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta florenta pissa": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"distanta florenta la spezia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea in florenta in septembrie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"targ craciun florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"inundatii florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta outlet": {
+"vol": 10,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+"alex florenta procuror": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti florenta wizz air": {
+"vol": 10,
+"cpc": 0.11,
+"kd": null,
+"intent": "navigational"
+},
+"bilete avion florenta blue air": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"atractii turistice florenta italia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta muzee": {
+"vol": 10,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"galleria dell'accademia florenta": {
+"vol": 10,
+"cpc": 1.02,
+"kd": null,
+"intent": "navigational"
+},
+"florenta rau": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"parcare in florenta": {
+"vol": 10,
+"cpc": 0.75,
+"kd": null,
+"intent": "commercial"
+},
+"medici conducatorii orasului florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"shopping in florenta": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "commercial"
+},
+"ce rau trece prin florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel paris florenta": {
+"vol": 10,
+"cpc": 1.4,
+"kd": 5,
+"intent": "navigational"
+},
+"distanta florenta san marino": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta napoli florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport roma florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"o zi in florenta": {
+"vol": 10,
+"cpc": 0.21,
+"kd": null,
+"intent": "informational"
+},
+"vremea in florenta martie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea in florenta in martie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"love and gelato vacanta la florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cinque terre florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"librarul din florenta carte": {
+"vol": 10,
+"cpc": 0.34,
+"kd": null,
+"intent": "informational"
+},
+"cazare florenta forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bilete avion bucuresti florenta blue air": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cluj florenta wizz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"tren bucuresti florenta": {
+"vol": 10,
+"cpc": 0.12,
+"kd": null,
+"intent": "navigational"
+},
+"wizz air bucuresti florenta": {
+"vol": 10,
+"cpc": 0.66,
+"kd": null,
+"intent": "navigational"
+},
+"bilete dom florenta": {
+"vol": 10,
+"cpc": 0.91,
+"kd": null,
+"intent": "transactional"
+},
+"prajitura zmeurica florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"alex florenta wikipedia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pret parcare florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"shopping florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"restaurant florenta": {
+"vol": 10,
+"cpc": 0.3,
+"kd": null,
+"intent": "navigational"
+},
+"avion timisoara florenta": {
+"vol": 10,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"florenta cinque terre harta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta mihai tenis": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta blog": {
+"vol": 10,
+"cpc": 0.83,
+"kd": null,
+"intent": "navigational"
+},
+"sejur florenta 2026": {
+"vol": 10,
+"cpc": 0.15,
+"kd": null,
+"intent": "informational"
+},
+"florenta hotel istanbul": {
+"vol": 10,
+"cpc": 0.33,
+"kd": 14,
+"intent": "navigational"
+},
+"florenta restaurante": {
+"vol": 10,
+"cpc": 0.63,
+"kd": null,
+"intent": "navigational"
+},
+"florenta airport": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"harta florenta cu obiective turistice": {
+"vol": 10,
+"cpc": 0.24,
+"kd": null,
+"intent": "informational"
+},
+"harta italiei florenta": {
+"vol": 10,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"excursii din florenta": {
+"vol": 10,
+"cpc": 0.11,
+"kd": null,
+"intent": "commercial"
+},
+"alex florin florenta varsta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta manea wikipedia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"blue air bucuresti florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"florenta cofetarie dorobanti": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vremea florenta pe 15 zile": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"monstrul din florenta online subtitrat": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"priori florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"wizz air florenta": {
+"vol": 10,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"vremea in florenta in mai": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"despre florenta italia": {
+"vol": 10,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+"domul din florenta program": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti florenta km": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta si imprejurimi": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"alex florenta diicot": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"targ de craciun florenta": {
+"vol": 10,
+"cpc": 0.42,
+"kd": null,
+"intent": "navigational"
+},
+"florenta pe harta italiei": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "informational"
+},
+"galleria dell accademia florenta": {
+"vol": 10,
+"cpc": 1.02,
+"kd": null,
+"intent": "navigational"
+},
+"suveniruri florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare florenta italia apartamente": {
+"vol": 10,
+"cpc": 0.49,
+"kd": null,
+"intent": "transactional"
+},
+"florenta alex florin": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeroport florenta plecari": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"centru istoric florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"deplasare bologna florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"circuit florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"florenta harta turistica": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta cinque terre": {
+"vol": 10,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"unde sa mananci in florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"bologna florenta am fost acolo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete domul din florenta": {
+"vol": 10,
+"cpc": 0.72,
+"kd": null,
+"intent": "transactional"
+},
+"bilete avion timisoara florenta": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "transactional"
+},
+"vremea florenta ianuarie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"florenta istorie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vacanta florenta 2025": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"podul vechi din florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ponturi florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"familia de medici florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"monstrul din florenta serial": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"card turistic florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"oferte city break florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"transport florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cumparaturi ieftine florenta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"casa florenta eforie nord": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta roma florenta tren": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

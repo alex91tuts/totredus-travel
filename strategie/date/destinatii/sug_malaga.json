@@ -1,0 +1,2402 @@
+{
+"spain city malaga": {
+"vol": 27100,
+"cpc": 0.4,
+"kd": 7,
+"intent": "informational"
+},
+"malaga malaga": {
+"vol": 27100,
+"cpc": 0.4,
+"kd": 9,
+"intent": "informational"
+},
+"andalusia malaga": {
+"vol": 27100,
+"cpc": 0.4,
+"kd": 7,
+"intent": "informational"
+},
+"malaga": {
+"vol": 27100,
+"cpc": 0.4,
+"kd": 7,
+"intent": "informational"
+},
+"vremea in malaga": {
+"vol": 4400,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"vremea malaga": {
+"vol": 4400,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"vremea.in malaga": {
+"vol": 4400,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"malaga weather": {
+"vol": 2400,
+"cpc": 1.93,
+"kd": 5,
+"intent": "informational"
+},
+"malaga spania": {
+"vol": 2400,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"weather spain malaga": {
+"vol": 2400,
+"cpc": 1.93,
+"kd": 5,
+"intent": "informational"
+},
+"spania malaga": {
+"vol": 2400,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"weather malaga": {
+"vol": 2400,
+"cpc": 1.93,
+"kd": 5,
+"intent": "informational"
+},
+"weather in malaga": {
+"vol": 2400,
+"cpc": 1.93,
+"kd": 5,
+"intent": "informational"
+},
+"aeroport malaga": {
+"vol": 1600,
+"cpc": 1.18,
+"kd": 54,
+"intent": "navigational"
+},
+"malaga airport": {
+"vol": 1600,
+"cpc": 1.18,
+"kd": 54,
+"intent": "informational"
+},
+"agp malaga": {
+"vol": 1600,
+"cpc": 1.18,
+"kd": 54,
+"intent": "informational"
+},
+"aeroportul malaga": {
+"vol": 1600,
+"cpc": 1.18,
+"kd": 54,
+"intent": "navigational"
+},
+"cazare malaga": {
+"vol": 1300,
+"cpc": 0.54,
+"kd": 0,
+"intent": "commercial"
+},
+"rent a car malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "transactional"
+},
+"car rental in malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "transactional"
+},
+"car hire spain malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "transactional"
+},
+"frigiliana malaga": {
+"vol": 880,
+"cpc": 0.63,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car in malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 27,
+"intent": "transactional"
+},
+"car rent spain malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "transactional"
+},
+"malaga car rental": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 29,
+"intent": "commercial"
+},
+"car rental malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "commercial"
+},
+"car rental spain malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "transactional"
+},
+"rent a car spain malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "transactional"
+},
+"meteo malaga": {
+"vol": 880,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"malaga meteo": {
+"vol": 880,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"bucuresti malaga": {
+"vol": 880,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"rent car malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "transactional"
+},
+"bucurești malaga": {
+"vol": 880,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"renting a car in malaga": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "transactional"
+},
+"malaga car rentals": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 21,
+"intent": "commercial"
+},
+"malaga car hire": {
+"vol": 880,
+"cpc": 2.49,
+"kd": 0,
+"intent": "commercial"
+},
+"zbor bucuresti malaga": {
+"vol": 880,
+"cpc": 0.35,
+"kd": 0,
+"intent": "navigational"
+},
+"bilet avion bucuresti malaga": {
+"vol": 720,
+"cpc": 0.33,
+"kd": 0,
+"intent": "transactional"
+},
+"vreme malaga": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid vs malaga": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bucuresti malaga": {
+"vol": 720,
+"cpc": 0.33,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga vreme": {
+"vol": 720,
+"cpc": 1.76,
+"kd": 0,
+"intent": "informational"
+},
+"malaga vremea": {
+"vol": 720,
+"cpc": 1.76,
+"kd": 0,
+"intent": "informational"
+},
+"beach in malaga": {
+"vol": 590,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"bilet avion malaga": {
+"vol": 590,
+"cpc": 0.26,
+"kd": 0,
+"intent": "transactional"
+},
+"bilete avion malaga": {
+"vol": 590,
+"cpc": 0.26,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga beach": {
+"vol": 590,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"beach in malaga city": {
+"vol": 590,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"malaga spain": {
+"vol": 590,
+"cpc": 0.69,
+"kd": 33,
+"intent": "informational"
+},
+"malaga car": {
+"vol": 590,
+"cpc": 1.79,
+"kd": 5,
+"intent": "commercial"
+},
+"malaga beaches": {
+"vol": 590,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri malaga": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 0,
+"intent": "commercial"
+},
+"alcazaba malaga": {
+"vol": 480,
+"cpc": 0.83,
+"kd": 13,
+"intent": "informational"
+},
+"bucuresti malaga zbor": {
+"vol": 480,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"zbor malaga": {
+"vol": 480,
+"cpc": 0.28,
+"kd": 0,
+"intent": "commercial"
+},
+"bucuresti malaga zboruri": {
+"vol": 480,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"zbor cluj malaga": {
+"vol": 390,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"accuweather malaga spain": {
+"vol": 390,
+"cpc": 5.52,
+"kd": 0,
+"intent": "informational"
+},
+"cazare malaga spania": {
+"vol": 390,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"accuweather malaga": {
+"vol": 390,
+"cpc": 5.52,
+"kd": 0,
+"intent": "informational"
+},
+"avion bucuresti malaga": {
+"vol": 390,
+"cpc": 0.33,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel best triton benalmadena malaga": {
+"vol": 390,
+"cpc": 0.89,
+"kd": 0,
+"intent": "commercial"
+},
+"caminito del rey malaga": {
+"vol": 390,
+"cpc": 0.59,
+"kd": 25,
+"intent": "informational"
+},
+"malaga harta": {
+"vol": 390,
+"cpc": 0.12,
+"kd": 3,
+"intent": "informational"
+},
+"malaga marbella": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"marbella malaga": {
+"vol": 320,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"picasso museum malaga": {
+"vol": 320,
+"cpc": 0.52,
+"kd": 32,
+"intent": "informational"
+},
+"muzeul picasso malaga": {
+"vol": 320,
+"cpc": 0.52,
+"kd": 20,
+"intent": "informational"
+},
+"malaga obiective turistice": {
+"vol": 320,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"hotel best benalmadena malaga": {
+"vol": 320,
+"cpc": 0.41,
+"kd": 0,
+"intent": "commercial"
+},
+"malaga map": {
+"vol": 260,
+"cpc": 0.98,
+"kd": 2,
+"intent": "informational"
+},
+"malaga vacanta": {
+"vol": 260,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"malaga gibraltar": {
+"vol": 260,
+"cpc": 0.67,
+"kd": 0,
+"intent": "informational"
+},
+"cluj malaga": {
+"vol": 260,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"malaga maps": {
+"vol": 260,
+"cpc": 0.98,
+"kd": 2,
+"intent": "informational"
+},
+"vacanta in malaga": {
+"vol": 260,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"distanta malaga sevilla": {
+"vol": 260,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"malaga temperatura": {
+"vol": 260,
+"cpc": 0.27,
+"kd": 3,
+"intent": "informational"
+},
+"malaga to gibraltar": {
+"vol": 260,
+"cpc": 0.67,
+"kd": 0,
+"intent": "informational"
+},
+"temperatura malaga": {
+"vol": 260,
+"cpc": 0.27,
+"kd": 3,
+"intent": "informational"
+},
+"gibralfaro malaga": {
+"vol": 260,
+"cpc": 0.97,
+"kd": 1,
+"intent": "informational"
+},
+"plaja malaga": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"plaje malaga": {
+"vol": 260,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta malaga": {
+"vol": 260,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"things to do in malaga city": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car spain malaga airport": {
+"vol": 210,
+"cpc": 4.44,
+"kd": 27,
+"intent": "transactional"
+},
+"malaga spania harta": {
+"vol": 210,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"gibraltar malaga": {
+"vol": 210,
+"cpc": 0.63,
+"kd": 0,
+"intent": "informational"
+},
+"malaga sevilla": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"car rental malaga airport": {
+"vol": 210,
+"cpc": 4.44,
+"kd": 27,
+"intent": "transactional"
+},
+"vreme malaga octombrie": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "informational"
+},
+"malaga car rental airport": {
+"vol": 210,
+"cpc": 4.44,
+"kd": 27,
+"intent": "transactional"
+},
+"vin malaga": {
+"vol": 210,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car in malaga airport spain": {
+"vol": 210,
+"cpc": 4.44,
+"kd": null,
+"intent": "transactional"
+},
+"sevilla malaga": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"renta car malaga airport": {
+"vol": 210,
+"cpc": 3.47,
+"kd": 26,
+"intent": "transactional"
+},
+"things to do in malaga": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"malaga airport rent a car": {
+"vol": 210,
+"cpc": 4.44,
+"kd": 26,
+"intent": "transactional"
+},
+"bilete avion cluj malaga": {
+"vol": 210,
+"cpc": 0.3,
+"kd": 0,
+"intent": "transactional"
+},
+"to do in malaga": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"vin de malaga": {
+"vol": 210,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"distanta malaga marbella": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rental car malaga airport": {
+"vol": 210,
+"cpc": 4.44,
+"kd": 27,
+"intent": "transactional"
+},
+"malaga airport rental cars": {
+"vol": 210,
+"cpc": 4.44,
+"kd": 27,
+"intent": "transactional"
+},
+"zbor direct bucuresti malaga": {
+"vol": 210,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"ronda malaga": {
+"vol": 210,
+"cpc": 0.73,
+"kd": 1,
+"intent": "informational"
+},
+"malaga attractions": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri bucuresti malaga": {
+"vol": 210,
+"cpc": 0.35,
+"kd": 0,
+"intent": "commercial"
+},
+"vremea malaga octombrie": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "informational"
+},
+"malaga airport car rental": {
+"vol": 210,
+"cpc": 4.44,
+"kd": 27,
+"intent": "transactional"
+},
+"optica malaga": {
+"vol": 210,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"malaga things to see": {
+"vol": 210,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car malaga airport": {
+"vol": 210,
+"cpc": 3.47,
+"kd": 26,
+"intent": "transactional"
+},
+"vremea la malaga": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vreme malaga noiembrie": {
+"vol": 170,
+"cpc": 0.87,
+"kd": 0,
+"intent": "informational"
+},
+"vremea malaga aprilie": {
+"vol": 170,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"torremolinos malaga": {
+"vol": 170,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"booking malaga": {
+"vol": 170,
+"cpc": 0.57,
+"kd": 0,
+"intent": "transactional"
+},
+"distanta malaga gibraltar": {
+"vol": 170,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"what to do malaga": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"malaga harta turistica": {
+"vol": 170,
+"cpc": 0.1,
+"kd": 0,
+"intent": "informational"
+},
+"vreme malaga martie": {
+"vol": 170,
+"cpc": 2.96,
+"kd": 0,
+"intent": "informational"
+},
+"vremea malaga februarie": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"costa del sol malaga": {
+"vol": 170,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"bilete de avion bucuresti malaga": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga cazare": {
+"vol": 170,
+"cpc": 0.46,
+"kd": 0,
+"intent": "commercial"
+},
+"what to visit in malaga": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion malaga bucuresti": {
+"vol": 170,
+"cpc": 0.54,
+"kd": 0,
+"intent": "transactional"
+},
+"what to do in malaga": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"what to see in malaga spain": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"vremea malaga noiembrie": {
+"vol": 170,
+"cpc": 0.87,
+"kd": 0,
+"intent": "informational"
+},
+"costa de sol malaga": {
+"vol": 170,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"malaga outlet": {
+"vol": 170,
+"cpc": 0.13,
+"kd": 0,
+"intent": "navigational"
+},
+"obiective turistice malaga": {
+"vol": 170,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"what to do in malaga city": {
+"vol": 170,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"vacanta malaga 2026": {
+"vol": 170,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"cluj malaga zbor": {
+"vol": 170,
+"cpc": 0.33,
+"kd": 0,
+"intent": "transactional"
+},
+"vremea malaga martie": {
+"vol": 170,
+"cpc": 2.96,
+"kd": 0,
+"intent": "informational"
+},
+"ora malaga": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vreme malaga aprilie": {
+"vol": 170,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"malaga time": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga february weather": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather in malaga in february": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga weather in february": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga rent a car": {
+"vol": 140,
+"cpc": 2.16,
+"kd": 21,
+"intent": "transactional"
+},
+"weather in malaga spain in february": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sejur malaga 2026": {
+"vol": 140,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"distanta malaga granada": {
+"vol": 140,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"inchiriere masina malaga": {
+"vol": 140,
+"cpc": 1.86,
+"kd": 0,
+"intent": "commercial"
+},
+"malaga booking": {
+"vol": 140,
+"cpc": 0.36,
+"kd": 0,
+"intent": "transactional"
+},
+"weather malaga february": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea malaga decembrie": {
+"vol": 140,
+"cpc": 0.97,
+"kd": 0,
+"intent": "informational"
+},
+"malaga weather february": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel malaga": {
+"vol": 140,
+"cpc": 0.87,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel in malaga spain": {
+"vol": 140,
+"cpc": 1.04,
+"kd": 1,
+"intent": "commercial"
+},
+"vreme malaga decembrie": {
+"vol": 140,
+"cpc": 0.97,
+"kd": 0,
+"intent": "informational"
+},
+"time in spain malaga": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga camino del rey": {
+"vol": 140,
+"cpc": 0.85,
+"kd": 24,
+"intent": "informational"
+},
+"malaga plaja": {
+"vol": 140,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"bilete de avion malaga": {
+"vol": 140,
+"cpc": 0.33,
+"kd": 0,
+"intent": "transactional"
+},
+"poze malaga spania": {
+"vol": 140,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"avion malaga": {
+"vol": 140,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"catedrala malaga": {
+"vol": 140,
+"cpc": 0.56,
+"kd": 14,
+"intent": "informational"
+},
+"fuengirola park hotel malaga spain": {
+"vol": 140,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"malaga hotels": {
+"vol": 140,
+"cpc": 1.04,
+"kd": 0,
+"intent": "commercial"
+},
+"sea temperature malaga": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga apartments for sale": {
+"vol": 110,
+"cpc": 0.75,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga weather in december": {
+"vol": 110,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"malaga weather march": {
+"vol": 110,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"mall malaga": {
+"vol": 110,
+"cpc": 0.27,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete avion bucuresti malaga wizz air": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga stadium": {
+"vol": 110,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"bucurești malaga avion": {
+"vol": 110,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"zbor budapesta malaga": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"airport malaga departures": {
+"vol": 110,
+"cpc": 0.91,
+"kd": 0,
+"intent": "informational"
+},
+"weather malaga march": {
+"vol": 110,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"de vizitat in malaga": {
+"vol": 110,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"weather in malaga in march": {
+"vol": 110,
+"cpc": 0.12,
+"kd": 0,
+"intent": "navigational"
+},
+"malaga weather december": {
+"vol": 110,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"city break malaga": {
+"vol": 110,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"malaga to marbella": {
+"vol": 110,
+"cpc": 0.62,
+"kd": 0,
+"intent": "informational"
+},
+"apartment for sale malaga": {
+"vol": 110,
+"cpc": 0.75,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga weather in march": {
+"vol": 110,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"malaga temperature march": {
+"vol": 110,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"malaga plaje": {
+"vol": 110,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"apartments in malaga for sale": {
+"vol": 110,
+"cpc": 0.75,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga airport departures": {
+"vol": 110,
+"cpc": 0.91,
+"kd": 0,
+"intent": "informational"
+},
+"airbnb malaga": {
+"vol": 110,
+"cpc": 0.93,
+"kd": 20,
+"intent": "transactional"
+},
+"tren malaga sevilla": {
+"vol": 110,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"malaga sea temperature": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather in malaga in december": {
+"vol": 110,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"fc malaga": {
+"vol": 110,
+"cpc": null,
+"kd": 20,
+"intent": "informational"
+},
+"malaga gibraltar distanta": {
+"vol": 110,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"malaga december weather": {
+"vol": 110,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"temperature in malaga in march": {
+"vol": 110,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"apartments for sale malaga city": {
+"vol": 110,
+"cpc": 0.75,
+"kd": 0,
+"intent": "transactional"
+},
+"water temperature malaga": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga in december weather": {
+"vol": 110,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"benalmadena malaga": {
+"vol": 110,
+"cpc": 0.19,
+"kd": null,
+"intent": "informational"
+},
+"apartments to buy in malaga": {
+"vol": 110,
+"cpc": 0.75,
+"kd": 0,
+"intent": "transactional"
+},
+"harta malaga": {
+"vol": 110,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"malaga water temperature": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"designer outlet malaga": {
+"vol": 110,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"apartments malaga for sale": {
+"vol": 110,
+"cpc": 0.75,
+"kd": 0,
+"intent": "transactional"
+},
+"weather in malaga december": {
+"vol": 110,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"malaga sevilla distanta": {
+"vol": 110,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"malaga to seville": {
+"vol": 90,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"malaga temperature november": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga costa del sol": {
+"vol": 90,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"malaga de vizitat": {
+"vol": 90,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"malaga weather november": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"distanta malaga cordoba": {
+"vol": 90,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"distanta madrid malaga": {
+"vol": 90,
+"cpc": 0.12,
+"kd": null,
+"intent": "informational"
+},
+"novotel suites malaga centro": {
+"vol": 90,
+"cpc": 0.71,
+"kd": 0,
+"intent": "navigational"
+},
+"malaga apartments for rent": {
+"vol": 90,
+"cpc": 0.54,
+"kd": 0,
+"intent": "commercial"
+},
+"malaga population": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga spain weather in november": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"malaga vs": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"novotel malaga": {
+"vol": 90,
+"cpc": 0.71,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri cluj malaga": {
+"vol": 90,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"temperature malaga in april": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga avion": {
+"vol": 90,
+"cpc": 0.17,
+"kd": 0,
+"intent": "commercial"
+},
+"house for sale in spain malaga": {
+"vol": 90,
+"cpc": 0.89,
+"kd": 0,
+"intent": "transactional"
+},
+"velez de malaga": {
+"vol": 90,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"malaga houses for sale": {
+"vol": 90,
+"cpc": 0.89,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga temperature in november": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga marbella distanta": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"houses for sale in malaga province": {
+"vol": 90,
+"cpc": 0.89,
+"kd": 0,
+"intent": "transactional"
+},
+"weather malaga january": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeroport malaga plecari": {
+"vol": 90,
+"cpc": 0.13,
+"kd": null,
+"intent": "informational"
+},
+"iasi malaga avion": {
+"vol": 90,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"bilete malaga": {
+"vol": 90,
+"cpc": 0.31,
+"kd": null,
+"intent": "transactional"
+},
+"malaga cathedral": {
+"vol": 90,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"distanta malaga ronda": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"weather in malaga in april": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather in malaga january": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"centauro car malaga": {
+"vol": 90,
+"cpc": 1.25,
+"kd": 0,
+"intent": "transactional"
+},
+"timisoara malaga": {
+"vol": 90,
+"cpc": 0.22,
+"kd": null,
+"intent": "informational"
+},
+"vremea in malaga in octombrie": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"budapesta malaga": {
+"vol": 90,
+"cpc": 0.48,
+"kd": null,
+"intent": "informational"
+},
+"iasi malaga": {
+"vol": 90,
+"cpc": 0.2,
+"kd": null,
+"intent": "informational"
+},
+"weather malaga in january": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga old town": {
+"vol": 90,
+"cpc": 0.05,
+"kd": 0,
+"intent": "informational"
+},
+"temperature malaga april": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri malaga cluj": {
+"vol": 90,
+"cpc": 0.21,
+"kd": null,
+"intent": "informational"
+},
+"sejur malaga": {
+"vol": 90,
+"cpc": 0.5,
+"kd": 0,
+"intent": "commercial"
+},
+"centauro malaga": {
+"vol": 90,
+"cpc": 1.25,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga november weather": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga house for sale": {
+"vol": 90,
+"cpc": 0.89,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga weather in january": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga granada": {
+"vol": 90,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"malaga temperature april": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"madrid malaga tren": {
+"vol": 90,
+"cpc": 0.35,
+"kd": null,
+"intent": "informational"
+},
+"house for sale malaga": {
+"vol": 90,
+"cpc": 0.89,
+"kd": 0,
+"intent": "transactional"
+},
+"weather in malaga in january": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga weather january": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga weather april": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga things to do": {
+"vol": 90,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"distanta sevilla malaga": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"malaga weather october": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"temp malaga": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"otopeni malaga": {
+"vol": 70,
+"cpc": 0.35,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in malaga": {
+"vol": 70,
+"cpc": 0.33,
+"kd": null,
+"intent": "informational"
+},
+"malaga museum": {
+"vol": 70,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in malaga in noiembrie": {
+"vol": 70,
+"cpc": 0.82,
+"kd": null,
+"intent": "informational"
+},
+"malaga live webcam": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"viata in malaga": {
+"vol": 70,
+"cpc": 1.78,
+"kd": 0,
+"intent": "informational"
+},
+"iberostar waves malaga playa": {
+"vol": 70,
+"cpc": 1.07,
+"kd": null,
+"intent": "navigational"
+},
+"weather in malaga in may": {
+"vol": 70,
+"cpc": 0.41,
+"kd": null,
+"intent": "informational"
+},
+"avion malaga bucuresti": {
+"vol": 70,
+"cpc": 0.23,
+"kd": 12,
+"intent": "transactional"
+},
+"malaga bucuresti avion": {
+"vol": 70,
+"cpc": 0.52,
+"kd": 12,
+"intent": "navigational"
+},
+"malaga weather may": {
+"vol": 70,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"malaga museums": {
+"vol": 70,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"vremea malaga mai": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"durata zbor bucuresti malaga": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ce poti vizita in malaga": {
+"vol": 70,
+"cpc": 0.22,
+"kd": null,
+"intent": "informational"
+},
+"malaga weather in may": {
+"vol": 70,
+"cpc": 0.41,
+"kd": null,
+"intent": "informational"
+},
+"vremea in malaga in februarie": {
+"vol": 70,
+"cpc": 0.66,
+"kd": null,
+"intent": "informational"
+},
+"inchirieri auto malaga": {
+"vol": 70,
+"cpc": 1.74,
+"kd": null,
+"intent": "commercial"
+},
+"optica malaga braila": {
+"vol": 70,
+"cpc": 1.43,
+"kd": 12,
+"intent": "navigational"
+},
+"oferte malaga 2026": {
+"vol": 70,
+"cpc": 0.23,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion cluj malaga wizz air": {
+"vol": 70,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga in october weather": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga map google": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"all car hire malaga": {
+"vol": 70,
+"cpc": 1.44,
+"kd": null,
+"intent": "commercial"
+},
+"malaga granada distanta": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga temperature": {
+"vol": 70,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"hoteluri malaga": {
+"vol": 70,
+"cpc": 0.71,
+"kd": 0,
+"intent": "commercial"
+},
+"zbor bucuresti malaga ryanair": {
+"vol": 70,
+"cpc": 0.23,
+"kd": null,
+"intent": "navigational"
+},
+"malaga spania plaja": {
+"vol": 70,
+"cpc": 0.35,
+"kd": null,
+"intent": "informational"
+},
+"university of malaga": {
+"vol": 70,
+"cpc": 1.43,
+"kd": 1,
+"intent": "informational"
+},
+"all in car hire malaga": {
+"vol": 70,
+"cpc": 1.44,
+"kd": null,
+"intent": "transactional"
+},
+"nerja malaga": {
+"vol": 70,
+"cpc": 0.85,
+"kd": null,
+"intent": "informational"
+},
+"malaga zbor": {
+"vol": 70,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"arrival malaga airport": {
+"vol": 70,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"aeroport malaga sosiri": {
+"vol": 70,
+"cpc": 0.46,
+"kd": null,
+"intent": "navigational"
+},
+"distanta alicante malaga": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti malaga avion": {
+"vol": 70,
+"cpc": 0.44,
+"kd": 12,
+"intent": "navigational"
+},
+"ora spania malaga": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea malaga ianuarie": {
+"vol": 70,
+"cpc": 0.33,
+"kd": null,
+"intent": "informational"
+},
+"train malaga madrid": {
+"vol": 70,
+"cpc": 1.18,
+"kd": null,
+"intent": "informational"
+},
+"cand sa vizitezi malaga": {
+"vol": 70,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"get your guide malaga": {
+"vol": 70,
+"cpc": 0.2,
+"kd": null,
+"intent": "navigational"
+},
+"weather in malaga in october": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare malaga am fost acolo": {
+"vol": 70,
+"cpc": 0.46,
+"kd": null,
+"intent": "transactional"
+},
+"malaga airport arrivals": {
+"vol": 70,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"weather malaga may": {
+"vol": 70,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"vremea malaga septembrie": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"distanta valencia malaga": {
+"vol": 70,
+"cpc": 0.89,
+"kd": 38,
+"intent": "informational"
+},
+"catedrala din malaga": {
+"vol": 70,
+"cpc": 0.76,
+"kd": null,
+"intent": "informational"
+},
+"ora in malaga": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"weather malaga october": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga october weather": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"malaga google maps": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"unde este malaga": {
+"vol": 70,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+"zbor otopeni malaga": {
+"vol": 70,
+"cpc": 0.56,
+"kd": null,
+"intent": "transactional"
+},
+"vremea malaga 15 zile": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa vizitezi in malaga": {
+"vol": 50,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"malaga gibraltar transport": {
+"vol": 50,
+"cpc": 0.61,
+"kd": null,
+"intent": "commercial"
+},
+"unde sa te cazezi in malaga": {
+"vol": 50,
+"cpc": 0.64,
+"kd": null,
+"intent": "commercial"
+},
+"best beaches in malaga": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"gold car malaga": {
+"vol": 50,
+"cpc": 3.02,
+"kd": 45,
+"intent": "transactional"
+},
+"ronda from malaga": {
+"vol": 50,
+"cpc": 0.79,
+"kd": null,
+"intent": "informational"
+},
+"obiective malaga": {
+"vol": 50,
+"cpc": 0.21,
+"kd": null,
+"intent": "informational"
+},
+"excursii din malaga": {
+"vol": 50,
+"cpc": 0.13,
+"kd": null,
+"intent": "commercial"
+},
+"malaga tourist attractions": {
+"vol": 50,
+"cpc": 0.32,
+"kd": 5,
+"intent": "informational"
+},
+"zboruri malaga bucuresti": {
+"vol": 50,
+"cpc": 0.41,
+"kd": 0,
+"intent": "commercial"
+},
+"castel malaga": {
+"vol": 50,
+"cpc": 0.25,
+"kd": null,
+"intent": "informational"
+},
+"best beaches in malaga city": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"barceló malaga": {
+"vol": 50,
+"cpc": 0.65,
+"kd": null,
+"intent": "informational"
+},
+"zbor iasi malaga": {
+"vol": 50,
+"cpc": 0.22,
+"kd": null,
+"intent": "informational"
+},
+"vremea in malaga in martie": {
+"vol": 50,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"car gest malaga": {
+"vol": 50,
+"cpc": 2.81,
+"kd": null,
+"intent": "navigational"
+},
+"malaga marathon": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"malaga marbella distance": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meteoblue malaga": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri malaga bucuresti azi": {
+"vol": 50,
+"cpc": 0.18,
+"kd": null,
+"intent": "transactional"
+},
+"zbor direct cluj malaga": {
+"vol": 50,
+"cpc": 0.19,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel fuengirola park malaga": {
+"vol": 50,
+"cpc": 0.16,
+"kd": null,
+"intent": "transactional"
+},
+"vremea in malaga in aprilie": {
+"vol": 50,
+"cpc": 0.07,
+"kd": null,
+"intent": "informational"
+},
+"cazare in malaga": {
+"vol": 50,
+"cpc": 0.6,
+"kd": null,
+"intent": "commercial"
+},
+"five guys malaga": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"malaga transfermarkt": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"visit malaga": {
+"vol": 50,
+"cpc": 0.59,
+"kd": 33,
+"intent": "informational"
+},
+"visit malaga spain": {
+"vol": 50,
+"cpc": 0.59,
+"kd": null,
+"intent": "informational"
+},
+"distanta barcelona malaga": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"atletico madrid malaga": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"centauro rent a car malaga": {
+"vol": 50,
+"cpc": 0.82,
+"kd": 0,
+"intent": "transactional"
+},
+"plaza mayor malaga": {
+"vol": 50,
+"cpc": 0.15,
+"kd": null,
+"intent": "navigational"
+},
+"distanta malaga madrid": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"malaga visit": {
+"vol": 50,
+"cpc": 0.59,
+"kd": 33,
+"intent": "informational"
+},
+"best restaurants in malaga": {
+"vol": 50,
+"cpc": 0.13,
+"kd": 2,
+"intent": "informational"
+},
+"distanta malaga valencia": {
+"vol": 50,
+"cpc": 0.06,
+"kd": 38,
+"intent": "informational"
+},
+"malaga am fost acolo": {
+"vol": 50,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"marbesol malaga": {
+"vol": 50,
+"cpc": 0.51,
+"kd": 22,
+"intent": "transactional"
+},
+"plaja malaga spania": {
+"vol": 50,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"best beach in malaga": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel sol principe torremolinos malaga": {
+"vol": 50,
+"cpc": 0.42,
+"kd": null,
+"intent": "navigational"
+},
+"wizzair malaga": {
+"vol": 50,
+"cpc": 0.19,
+"kd": null,
+"intent": "navigational"
+},
+"centauro malaga car hire": {
+"vol": 50,
+"cpc": 0.82,
+"kd": 0,
+"intent": "transactional"
+},
+"goldcar malaga": {
+"vol": 50,
+"cpc": 3.02,
+"kd": 45,
+"intent": "navigational"
+},
+"distanta malaga barcelona": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"city break malaga 2026": {
+"vol": 50,
+"cpc": 0.21,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice malaga si imprejurimi": {
+"vol": 50,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"zoo malaga": {
+"vol": 50,
+"cpc": 0.55,
+"kd": null,
+"intent": "navigational"
+},
+"transport malaga gibraltar": {
+"vol": 50,
+"cpc": 0.61,
+"kd": null,
+"intent": "commercial"
+},
+"malaga spania poze": {
+"vol": 50,
+"cpc": 0.05,
+"kd": 0,
+"intent": "informational"
+},
+"distanta malaga caminito del rey": {
+"vol": 50,
+"cpc": 0.43,
+"kd": null,
+"intent": "informational"
+},
+"distanta marbella malaga": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"wizz air malaga": {
+"vol": 50,
+"cpc": 0.19,
+"kd": null,
+"intent": "navigational"
+},
+"airport malaga": {
+"vol": 50,
+"cpc": 0.49,
+"kd": 54,
+"intent": "navigational"
+},
+"vremea in malaga in decembrie": {
+"vol": 50,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"vacanta malaga pareri": {
+"vol": 50,
+"cpc": 0.24,
+"kd": null,
+"intent": "informational"
+},
+"seat malaga": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"muelle uno malaga": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"malaga best beaches": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"wiber rent a car malaga": {
+"vol": 50,
+"cpc": 0.76,
+"kd": null,
+"intent": "transactional"
+},
+"best beach in malaga city": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cargest malaga": {
+"vol": 50,
+"cpc": 2.81,
+"kd": null,
+"intent": "navigational"
+},
+"bilete avion bucuresti malaga fara escala": {
+"vol": 50,
+"cpc": 0.11,
+"kd": 3,
+"intent": "transactional"
+},
+"record go malaga": {
+"vol": 50,
+"cpc": 1.05,
+"kd": null,
+"intent": "navigational"
+},
+"best beach malaga": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ce poti face in malaga": {
+"vol": 50,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"things to see in malaga city": {
+"vol": 50,
+"cpc": 0.32,
+"kd": 3,
+"intent": "informational"
+},
+"castle malaga": {
+"vol": 50,
+"cpc": 0.41,
+"kd": null,
+"intent": "informational"
+},
+"bilete avion malaga ryanair": {
+"vol": 50,
+"cpc": 0.31,
+"kd": null,
+"intent": "transactional"
+},
+"canion malaga": {
+"vol": 50,
+"cpc": 0.62,
+"kd": null,
+"intent": "informational"
+},
+"vremea malaga 30 zile": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"mijas costa malaga": {
+"vol": 40,
+"cpc": 0.56,
+"kd": null,
+"intent": "informational"
+},
+"malaga poze": {
+"vol": 40,
+"cpc": 0.15,
+"kd": null,
+"intent": "transactional"
+},
+"morph malaga": {
+"vol": 40,
+"cpc": 0.08,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport malaga marbella": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete de avion malaga bucuresti": {
+"vol": 40,
+"cpc": 0.45,
+"kd": 0,
+"intent": "transactional"
+},
+"malaga sevilia distanta": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"bucuresti malaga wizz air": {
+"vol": 40,
+"cpc": 0.43,
+"kd": null,
+"intent": "navigational"
+},
+"gara malaga": {
+"vol": 40,
+"cpc": 0.32,
+"kd": null,
+"intent": "informational"
+},
+"malaga ronda distanta": {
+"vol": 40,
+"cpc": 0.18,
+"kd": null,
+"intent": "transactional"
+},
+"gran hotel miramar malaga": {
+"vol": 40,
+"cpc": 1.24,
+"kd": null,
+"intent": "navigational"
+},
+"marbella malaga distanta": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cicar malaga": {
+"vol": 40,
+"cpc": 0.91,
+"kd": null,
+"intent": "informational"
+}
+}

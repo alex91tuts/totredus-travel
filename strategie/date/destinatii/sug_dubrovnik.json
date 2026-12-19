@@ -1,0 +1,2402 @@
+{
+"dubrovnik croaţia": {
+"vol": 14800,
+"cpc": 0.44,
+"kd": 17,
+"intent": "informational"
+},
+"dubrovnik": {
+"vol": 14800,
+"cpc": 0.44,
+"kd": 17,
+"intent": "informational"
+},
+"croatia dubrovnik": {
+"vol": 1900,
+"cpc": 0.59,
+"kd": 21,
+"intent": "informational"
+},
+"dubrovnik croatia": {
+"vol": 1900,
+"cpc": 0.59,
+"kd": 21,
+"intent": "informational"
+},
+"dubrovnik airport": {
+"vol": 1600,
+"cpc": 0.55,
+"kd": 17,
+"intent": "informational"
+},
+"zracna luka dubrovnik": {
+"vol": 1600,
+"cpc": 0.55,
+"kd": 17,
+"intent": "navigational"
+},
+"airport dubrovnik": {
+"vol": 1600,
+"cpc": 0.55,
+"kd": 17,
+"intent": "navigational"
+},
+"vremea dubrovnik": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik cazare": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare dubrovnik": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "commercial"
+},
+"vremea in dubrovnik": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cazare dubrovnik croatia": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare croatia dubrovnik": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"weather croatia dubrovnik": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik weather": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik croatia weather": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"beach dubrovnik": {
+"vol": 590,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik beaches": {
+"vol": 590,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik beach": {
+"vol": 590,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"croatia beach dubrovnik": {
+"vol": 590,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"weather dubrovnik": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"croatia weather dubrovnik": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik filming locations game of thrones": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 1,
+"intent": "informational"
+},
+"dubrovnik plaja": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"game of thrones croatia dubrovnik": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"banje beach dubrovnik": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 5,
+"intent": "navigational"
+},
+"banje beach in dubrovnik": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 5,
+"intent": "informational"
+},
+"dubrovnik game of thrones": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"game of thrones filming locations dubrovnik": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik game of thrones locations": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"croatia game of thrones dubrovnik": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"game of thrones dubrovnik": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik got locations": {
+"vol": 320,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik pass": {
+"vol": 260,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"walls of dubrovnik": {
+"vol": 260,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+"dubrovnik city walls": {
+"vol": 260,
+"cpc": null,
+"kd": 36,
+"intent": "informational"
+},
+"dubrovnik wall": {
+"vol": 260,
+"cpc": null,
+"kd": 36,
+"intent": "informational"
+},
+"city walls dubrovnik": {
+"vol": 260,
+"cpc": null,
+"kd": 36,
+"intent": "informational"
+},
+"dubrovnik walls": {
+"vol": 260,
+"cpc": null,
+"kd": 36,
+"intent": "informational"
+},
+"rent a car dubrovnik": {
+"vol": 210,
+"cpc": 0.81,
+"kd": 12,
+"intent": "transactional"
+},
+"dubrovnik meteo": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meteo dubrovnik": {
+"vol": 210,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bucuresti dubrovnik": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik old town": {
+"vol": 170,
+"cpc": null,
+"kd": 16,
+"intent": "informational"
+},
+"dubrovnik croatia map": {
+"vol": 140,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"cluj dubrovnik": {
+"vol": 140,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"plaje dubrovnik": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel valamar lacroma dubrovnik": {
+"vol": 140,
+"cpc": 0.33,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik obiective turistice": {
+"vol": 140,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"croatia map dubrovnik": {
+"vol": 140,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"dubrovnik map": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"map of croatia dubrovnik": {
+"vol": 140,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"plaja dubrovnik": {
+"vol": 110,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri către dubrovnik": {
+"vol": 110,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"grand hotel park dubrovnik": {
+"vol": 110,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel dubrovnik palace": {
+"vol": 110,
+"cpc": 0.51,
+"kd": 0,
+"intent": "navigational"
+},
+"things to do in dubrovnik croatia": {
+"vol": 110,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"hotel dubrovnik": {
+"vol": 110,
+"cpc": 1.12,
+"kd": 7,
+"intent": "navigational"
+},
+"things to do in dubrovnik": {
+"vol": 110,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik palace hotel croatia": {
+"vol": 110,
+"cpc": 0.51,
+"kd": 0,
+"intent": "navigational"
+},
+"sun gardens dubrovnik": {
+"vol": 110,
+"cpc": 0.66,
+"kd": 4,
+"intent": "informational"
+},
+"booking dubrovnik": {
+"vol": 110,
+"cpc": 0.56,
+"kd": 0,
+"intent": "transactional"
+},
+"hotel vis dubrovnik croatia": {
+"vol": 110,
+"cpc": 0.19,
+"kd": 0,
+"intent": "transactional"
+},
+"panorama restaurant dubrovnik": {
+"vol": 110,
+"cpc": null,
+"kd": 5,
+"intent": "navigational"
+},
+"copacabana beach dubrovnik": {
+"vol": 110,
+"cpc": 0.16,
+"kd": null,
+"intent": "navigational"
+},
+"car rental dubrovnik airport": {
+"vol": 110,
+"cpc": 0.74,
+"kd": null,
+"intent": "commercial"
+},
+"zbor cluj dubrovnik": {
+"vol": 110,
+"cpc": 0.22,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik vreme": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grand park hotel dubrovnik": {
+"vol": 110,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"restaurant panorama dubrovnik": {
+"vol": 110,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"copacabana dubrovnik": {
+"vol": 110,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"panorama dubrovnik": {
+"vol": 110,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"hotel vis dubrovnik": {
+"vol": 110,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel vis croatia dubrovnik": {
+"vol": 110,
+"cpc": 0.19,
+"kd": 0,
+"intent": "navigational"
+},
+"stradun dubrovnik": {
+"vol": 110,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+"rixos premium dubrovnik": {
+"vol": 110,
+"cpc": 0.18,
+"kd": 0,
+"intent": "transactional"
+},
+"hotels croatia dubrovnik": {
+"vol": 90,
+"cpc": 0.76,
+"kd": 7,
+"intent": "commercial"
+},
+"croatia hotels dubrovnik": {
+"vol": 90,
+"cpc": 0.76,
+"kd": 39,
+"intent": "commercial"
+},
+"booking croatia dubrovnik": {
+"vol": 90,
+"cpc": 0.3,
+"kd": 45,
+"intent": "transactional"
+},
+"vremea dubrovnik septembrie": {
+"vol": 90,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"kompas hotel dubrovnik": {
+"vol": 90,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"dubrovnik booking": {
+"vol": 90,
+"cpc": 0.3,
+"kd": 45,
+"intent": "transactional"
+},
+"bucuresti dubrovnik zbor direct": {
+"vol": 90,
+"cpc": 0.2,
+"kd": null,
+"intent": "transactional"
+},
+"ferry dubrovnik bari": {
+"vol": 90,
+"cpc": 0.07,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel komodor dubrovnik": {
+"vol": 90,
+"cpc": 0.18,
+"kd": null,
+"intent": "navigational"
+},
+"komodor hotel dubrovnik": {
+"vol": 90,
+"cpc": 0.18,
+"kd": null,
+"intent": "navigational"
+},
+"hotel croatia dubrovnik": {
+"vol": 90,
+"cpc": 0.76,
+"kd": 7,
+"intent": "navigational"
+},
+"croatia hotel dubrovnik": {
+"vol": 90,
+"cpc": 0.76,
+"kd": 39,
+"intent": "navigational"
+},
+"hotel lero dubrovnik": {
+"vol": 90,
+"cpc": 0.25,
+"kd": 43,
+"intent": "navigational"
+},
+"dubrovnik restaurant": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"lero hotel dubrovnik": {
+"vol": 90,
+"cpc": 0.25,
+"kd": 43,
+"intent": "navigational"
+},
+"hotel kompas dubrovnik": {
+"vol": 90,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel in dubrovnik croatia": {
+"vol": 90,
+"cpc": 0.76,
+"kd": 7,
+"intent": "transactional"
+},
+"dubrovnik hotel": {
+"vol": 90,
+"cpc": 0.76,
+"kd": 7,
+"intent": "navigational"
+},
+"accuweather dubrovnik": {
+"vol": 90,
+"cpc": null,
+"kd": 44,
+"intent": "informational"
+},
+"booking dubrovnik croatia": {
+"vol": 90,
+"cpc": 0.3,
+"kd": 45,
+"intent": "transactional"
+},
+"dubrovnik bari ferry": {
+"vol": 90,
+"cpc": 0.07,
+"kd": 0,
+"intent": "transactional"
+},
+"dubrovnik cable car": {
+"vol": 90,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"accuweather dubrovnik croatia": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"avion bucuresti dubrovnik": {
+"vol": 70,
+"cpc": 0.13,
+"kd": null,
+"intent": "informational"
+},
+"what to do in dubrovnik croatia": {
+"vol": 70,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"blue cave dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"what to do in dubrovnik": {
+"vol": 70,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik sea temperature": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vacanta dubrovnik": {
+"vol": 70,
+"cpc": 0.69,
+"kd": 23,
+"intent": "informational"
+},
+"airbnb dubrovnik": {
+"vol": 70,
+"cpc": 1.27,
+"kd": 44,
+"intent": "transactional"
+},
+"dubrovnik weather in september": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"sea temperature dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"blue cave croatia from dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta bucuresti dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cluj dubrovnik avion": {
+"vol": 70,
+"cpc": 0.3,
+"kd": null,
+"intent": "informational"
+},
+"airbnb croatia dubrovnik": {
+"vol": 70,
+"cpc": 1.27,
+"kd": null,
+"intent": "transactional"
+},
+"vacanta croatia dubrovnik": {
+"vol": 70,
+"cpc": 0.69,
+"kd": 23,
+"intent": "informational"
+},
+"water temperature dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel rixos dubrovnik": {
+"vol": 70,
+"cpc": 0.77,
+"kd": null,
+"intent": "navigational"
+},
+"weather in dubrovnik croatia in september": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik harta": {
+"vol": 70,
+"cpc": 0.01,
+"kd": null,
+"intent": "informational"
+},
+"rixos dubrovnik": {
+"vol": 70,
+"cpc": 0.77,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik weather september": {
+"vol": 70,
+"cpc": null,
+"kd": 45,
+"intent": "informational"
+},
+"dubrovnik vacanta": {
+"vol": 70,
+"cpc": 0.69,
+"kd": 23,
+"intent": "informational"
+},
+"best beaches in dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": 46,
+"intent": "informational"
+},
+"sheraton dubrovnik riviera hotel": {
+"vol": 70,
+"cpc": 0.34,
+"kd": null,
+"intent": "navigational"
+},
+"bellevue beach dubrovnik": {
+"vol": 70,
+"cpc": 1.58,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik water temperature": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"what to visit in dubrovnik": {
+"vol": 70,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"blue caves dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vacanta in dubrovnik": {
+"vol": 70,
+"cpc": 0.69,
+"kd": 23,
+"intent": "informational"
+},
+"best beaches dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": 46,
+"intent": "informational"
+},
+"plaja copacabana dubrovnik": {
+"vol": 70,
+"cpc": 0.18,
+"kd": 0,
+"intent": "navigational"
+},
+"sea water temperature dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"best beach in dubrovnik": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"sheraton dubrovnik riviera": {
+"vol": 70,
+"cpc": 0.34,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik to kotor": {
+"vol": 50,
+"cpc": 0.43,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice dubrovnik": {
+"vol": 50,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"cetatea dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"croatia dubrovnik plaja": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel excelsior dubrovnik": {
+"vol": 50,
+"cpc": 0.35,
+"kd": null,
+"intent": "navigational"
+},
+"hotel uvala dubrovnik": {
+"vol": 50,
+"cpc": 0.13,
+"kd": null,
+"intent": "navigational"
+},
+"buza bar dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik republic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"parking dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": 4,
+"intent": "navigational"
+},
+"hotel more dubrovnik": {
+"vol": 50,
+"cpc": 0.14,
+"kd": null,
+"intent": "navigational"
+},
+"distanta budva dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel imperial dubrovnik": {
+"vol": 50,
+"cpc": 0.48,
+"kd": null,
+"intent": "navigational"
+},
+"uvala hotel dubrovnik": {
+"vol": 50,
+"cpc": 0.13,
+"kd": null,
+"intent": "navigational"
+},
+"distanta split dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"coral beach dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik flights": {
+"vol": 50,
+"cpc": 0.09,
+"kd": null,
+"intent": "transactional"
+},
+"weather dubrovnik october": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel adria dubrovnik": {
+"vol": 50,
+"cpc": 0.36,
+"kd": null,
+"intent": "navigational"
+},
+"pile gate dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bilete avion dubrovnik": {
+"vol": 50,
+"cpc": 0.25,
+"kd": null,
+"intent": "transactional"
+},
+"bus dubrovnik": {
+"vol": 50,
+"cpc": 0.19,
+"kd": null,
+"intent": "navigational"
+},
+"vremea dubrovnik octombrie": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"sunset beach dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cetate dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik in october weather": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"coral beach club dubrovnik": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik parking": {
+"vol": 50,
+"cpc": null,
+"kd": 4,
+"intent": "navigational"
+},
+"cazare dubrovnik mare": {
+"vol": 50,
+"cpc": 0.47,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik am fost acolo": {
+"vol": 50,
+"cpc": 0.03,
+"kd": 10,
+"intent": "informational"
+},
+"dubrovnik weather october": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik plaje": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"distanta dubrovnik split": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"timisoara dubrovnik": {
+"vol": 40,
+"cpc": null,
+"kd": 38,
+"intent": "informational"
+},
+"dubrovnik avion": {
+"vol": 40,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik city break": {
+"vol": 40,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"hotel dubrovnik lapad": {
+"vol": 40,
+"cpc": 0.02,
+"kd": null,
+"intent": "navigational"
+},
+"city break dubrovnik": {
+"vol": 40,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik bus map": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"city breaks croatia dubrovnik": {
+"vol": 40,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"camping dubrovnik": {
+"vol": 40,
+"cpc": 0.62,
+"kd": 44,
+"intent": "navigational"
+},
+"bucuresti dubrovnik avion": {
+"vol": 40,
+"cpc": 0.68,
+"kd": null,
+"intent": "informational"
+},
+"camping dubrovnik croatia": {
+"vol": 40,
+"cpc": 0.62,
+"kd": null,
+"intent": "informational"
+},
+"timişoara dubrovnik": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti dubrovnik cu masina": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel bellevue dubrovnik": {
+"vol": 40,
+"cpc": 0.31,
+"kd": 45,
+"intent": "navigational"
+},
+"zbor dubrovnik": {
+"vol": 40,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"distanta timisoara dubrovnik": {
+"vol": 40,
+"cpc": 0.62,
+"kd": 36,
+"intent": "informational"
+},
+"hoteluri dubrovnik": {
+"vol": 40,
+"cpc": 0.43,
+"kd": null,
+"intent": "commercial"
+},
+"lapad hotel dubrovnik": {
+"vol": 40,
+"cpc": 0.02,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik things to do": {
+"vol": 40,
+"cpc": 0.48,
+"kd": null,
+"intent": "informational"
+},
+"srd dubrovnik": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"city break dubrovnik croatia": {
+"vol": 40,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"distanta dubrovnik plitvice": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"avion dubrovnik": {
+"vol": 40,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"avion cluj dubrovnik": {
+"vol": 40,
+"cpc": 0.19,
+"kd": null,
+"intent": "navigational"
+},
+"cable car dubrovnik": {
+"vol": 40,
+"cpc": null,
+"kd": 2,
+"intent": "commercial"
+},
+"dubrovnik tourist attractions": {
+"vol": 40,
+"cpc": 0.48,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik population": {
+"vol": 30,
+"cpc": null,
+"kd": 45,
+"intent": "informational"
+},
+"lapad dubrovnik": {
+"vol": 30,
+"cpc": 1.14,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik croatia population": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"feribot dubrovnik bari": {
+"vol": 30,
+"cpc": 0.1,
+"kd": null,
+"intent": "transactional"
+},
+"prognoza meteo dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik center parking": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"dubrovnik king's landing": {
+"vol": 30,
+"cpc": null,
+"kd": 44,
+"intent": "informational"
+},
+"zbor dubrovnik bucuresti": {
+"vol": 30,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik beaches sandy": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"royal palm hotel dubrovnik": {
+"vol": 30,
+"cpc": 1.41,
+"kd": null,
+"intent": "navigational"
+},
+"de vizitat in dubrovnik": {
+"vol": 30,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"kings landing dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": 44,
+"intent": "informational"
+},
+"tickets for dubrovnik city walls": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"dubrovnik hotel zagreb": {
+"vol": 30,
+"cpc": 1.25,
+"kd": null,
+"intent": "navigational"
+},
+"zagreb dubrovnik": {
+"vol": 30,
+"cpc": 0.3,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik de vizitat": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"city hotel dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"zbor direct bucuresti dubrovnik": {
+"vol": 30,
+"cpc": 0.31,
+"kd": null,
+"intent": "transactional"
+},
+"ora dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"airport dubrovnik departures": {
+"vol": 30,
+"cpc": null,
+"kd": 43,
+"intent": "informational"
+},
+"dubrovnik croația": {
+"vol": 30,
+"cpc": 0.28,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik airbnb": {
+"vol": 30,
+"cpc": 0.07,
+"kd": 44,
+"intent": "transactional"
+},
+"vremea dubrovnik 30 zile": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucharest to dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik vremea": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"dubrovnik walls tickets": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"hotel splendid dubrovnik": {
+"vol": 30,
+"cpc": 0.68,
+"kd": 42,
+"intent": "navigational"
+},
+"libertas dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"plaje dubrovnik croatia": {
+"vol": 30,
+"cpc": 0.07,
+"kd": null,
+"intent": "informational"
+},
+"plaja bellevue dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"hotel dubrovnik zagreb": {
+"vol": 30,
+"cpc": 1.25,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik castle": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"centrul vechi dubrovnik": {
+"vol": 30,
+"cpc": 0.14,
+"kd": null,
+"intent": "navigational"
+},
+"old town dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": 16,
+"intent": "informational"
+},
+"distanta zadar dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zagreb croatia to dubrovnik": {
+"vol": 30,
+"cpc": 0.3,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik airport to old town": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik airport departures": {
+"vol": 30,
+"cpc": null,
+"kd": 43,
+"intent": "informational"
+},
+"temperatura dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"taj mahal dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"sandy beaches in dubrovnik": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik city walls ticket": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"dubrovnik plaje cu nisip": {
+"vol": 30,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik sandy beaches": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"croatia dubrovnik all inclusive": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"dubrovnik airport bus": {
+"vol": 20,
+"cpc": 0.1,
+"kd": null,
+"intent": "navigational"
+},
+"cave bar dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik bucuresti": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather dubrovnik in june": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ferry dubrovnik lokrum": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"parcare dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": 2,
+"intent": "navigational"
+},
+"cazare dubrovnik all inclusive": {
+"vol": 20,
+"cpc": 0.36,
+"kd": null,
+"intent": "commercial"
+},
+"distanta zagreb dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"weather in dubrovnik in august": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel neptun dubrovnik": {
+"vol": 20,
+"cpc": 0.02,
+"kd": null,
+"intent": "navigational"
+},
+"royal blue hotel dubrovnik": {
+"vol": 20,
+"cpc": 1.1,
+"kd": null,
+"intent": "navigational"
+},
+"bucuresti dubrovnik distanta": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea dubrovnik iulie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"visit dubrovnik": {
+"vol": 20,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"distanta kotor dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik weather august": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea dubrovnik august": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"am fost acolo dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+"oradea dubrovnik distanta": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik cetate": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"telecabina dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik all inclusive": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"ragusa dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transfer dubrovnik airport": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"google maps croatia dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"arad dubrovnik distanta rutiera": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik ragusa": {
+"vol": 20,
+"cpc": null,
+"kd": 45,
+"intent": "informational"
+},
+"zadar to dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta dubrovnik": {
+"vol": 20,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"valamar lacroma dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"obiective dubrovnik": {
+"vol": 20,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"palatul rectorului dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"restaurante dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"weather dubrovnik june": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik airport transfer": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"vremea dubrovnik 10 zile": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik temperature": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"activități în dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik bari ferry price": {
+"vol": 20,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"cazare ieftina dubrovnik": {
+"vol": 20,
+"cpc": 0.26,
+"kd": null,
+"intent": "transactional"
+},
+"split croatia vs dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik weather june": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ce sa vizitezi in dubrovnik": {
+"vol": 20,
+"cpc": 0.39,
+"kd": null,
+"intent": "informational"
+},
+"distanta makarska dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hard rock cafe dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"time in croatia dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"plitvice dubrovnik distance": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"budva dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"iasi dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"villa dubrovnik": {
+"vol": 20,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"valamar dubrovnik": {
+"vol": 20,
+"cpc": 0.27,
+"kd": null,
+"intent": "navigational"
+},
+"unde sa te cazezi in dubrovnik": {
+"vol": 20,
+"cpc": 0.3,
+"kd": null,
+"intent": "commercial"
+},
+"grand parking dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"all inclusive resort dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"hotel perla dubrovnik": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vremea dubrovnik iunie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik president valamar collection hotel": {
+"vol": 20,
+"cpc": 0.22,
+"kd": null,
+"intent": "navigational"
+},
+"sejur dubrovnik": {
+"vol": 20,
+"cpc": 1,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik lokrum ferry": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"zadar dubrovnik distance": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel dubrovnik palace reviews": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik old town parking": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"rixos hotel dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik airport flight schedule": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zaton dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": 43,
+"intent": "informational"
+},
+"fort lovrijenac in dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"what movies were filmed in dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik old town museums": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"excursie dubrovnik": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"restaurant 360 dubrovnik menu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"croaziera budva dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"direct booking dubrovnik": {
+"vol": 10,
+"cpc": 1.09,
+"kd": null,
+"intent": "transactional"
+},
+"bbc weather dubrovnik croatia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik airport lounge": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cavtat to dubrovnik boat": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik fort": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"duty free dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cavtat croatia to dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"o zi in dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel petka dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik weather february": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"iasi dubrovnik avion": {
+"vol": 10,
+"cpc": 0.2,
+"kd": null,
+"intent": "informational"
+},
+"capital of croatia dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"can you walk dubrovnik walls for free": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"poze dubrovnik croatia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ploiesti dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik city walls closing time": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport public dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"places to see near dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"what country is dubrovnik in": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"boutique hotels dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"hotel splendid dubrovnik reviews": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"placa dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"map of dubrovnik old town": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel adriatic dubrovnik": {
+"vol": 10,
+"cpc": 0.2,
+"kd": 44,
+"intent": "navigational"
+},
+"banje beach dubrovnik sunbed price": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"krka waterfalls from dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotels in dubrovnik old town": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"parking dubrovnik old town": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"water park croatia dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"walk the city walls dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"forum dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pret parcare dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"dubrovnik hotels on the beach": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"dubrovnik to korcula": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"litoral croatia dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"rector's palace dubrovnik tickets": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"vremea în dubrovnik mâine": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"game of thrones dubrovnik self tour": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"airbnb dubrovnik old town": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"grand hotel park dubrovnik reviews": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"dubrovnik airport arrivals today": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"game of thrones walk of shame dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"city card dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"preturi dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"weather dubrovnik 14 days": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"best hotels in dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"constanta dubrovnik distanta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik old town walls": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"remisens albatros dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ferry dubrovnik korcula": {
+"vol": 10,
+"cpc": 0.34,
+"kd": null,
+"intent": "navigational"
+},
+"makarska dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik bucuresti km": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"top hotel dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"sulic beach dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"ethnographic museum dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"meteoblue dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik old town restaurants": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"jysk dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"is dubrovnik the capital of croatia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"booking hotel dubrovnik zagreb": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"mljet ferry from dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"timisoara dubrovnik distanta": {
+"vol": 10,
+"cpc": null,
+"kd": 36,
+"intent": "informational"
+},
+"dubrovnik turism": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"royal resort dubrovnik": {
+"vol": 10,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"guest house dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"yr no dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"exploring dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"valamar hotels dubrovnik": {
+"vol": 10,
+"cpc": 0.9,
+"kd": null,
+"intent": "commercial"
+},
+"neum to dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hidden beaches dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik walls price": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"rixos premium dubrovnik restaurants": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"oferte dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"dubrovnik weather forecast 30 days met office": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tripadvisor dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"game of thrones stairs dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"yacht charter dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"katedrala dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"castel dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik old town history": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tutto bene dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"korcula from dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"weather underground dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik obiective": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik to vis": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik airport restaurants": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik bridge": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"rixos premium dubrovnik to old town": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"how to get to pasjaca beach from dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hidden beach dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"5-star hotels dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"dubrovnik parc national": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"things to do in dubrovnik old town for free": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik weather radar": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"dubrovnik apartments with pool": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}

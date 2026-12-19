@@ -1,0 +1,2402 @@
+{
+"cracovia": {
+"vol": 18100,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"vreme cracovia": {
+"vol": 2900,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"vremea cracovia": {
+"vol": 2900,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+"cracovia polonia": {
+"vol": 1600,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"polonia cracovia": {
+"vol": 1600,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"cazare cracovia": {
+"vol": 1000,
+"cpc": 0.5,
+"kd": 1,
+"intent": "navigational"
+},
+"wisla cracovia": {
+"vol": 590,
+"cpc": 0.51,
+"kd": 15,
+"intent": "informational"
+},
+"cracovia obiective turistice": {
+"vol": 590,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"meteo cracovia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cracovia de vizitat": {
+"vol": 480,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri bucuresti cracovia": {
+"vol": 480,
+"cpc": 0.38,
+"kd": 0,
+"intent": "commercial"
+},
+"zbor bucuresti cracovia": {
+"vol": 480,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti cracovia": {
+"vol": 390,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in cracovia": {
+"vol": 390,
+"cpc": 1.21,
+"kd": 0,
+"intent": "informational"
+},
+"cracovia auschwitz": {
+"vol": 390,
+"cpc": 0.41,
+"kd": 6,
+"intent": "informational"
+},
+"bucuresti cracovia avion": {
+"vol": 320,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"aeroport cracovia": {
+"vol": 320,
+"cpc": 0.3,
+"kd": 6,
+"intent": "navigational"
+},
+"cracovia vreme": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cracovia fc": {
+"vol": 260,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"obiective turistice cracovia": {
+"vol": 260,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"fc cracovia": {
+"vol": 260,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"bilete avion bucuresti cracovia": {
+"vol": 260,
+"cpc": 0.39,
+"kd": 0,
+"intent": "transactional"
+},
+"avion bucuresti cracovia": {
+"vol": 210,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"ks cracovia": {
+"vol": 210,
+"cpc": null,
+"kd": 17,
+"intent": "navigational"
+},
+"krakow cracovia": {
+"vol": 210,
+"cpc": null,
+"kd": 19,
+"intent": "informational"
+},
+"cracovia krakow": {
+"vol": 210,
+"cpc": null,
+"kd": 36,
+"intent": "informational"
+},
+"cracovia kraków": {
+"vol": 210,
+"cpc": null,
+"kd": 30,
+"intent": "informational"
+},
+"mks cracovia": {
+"vol": 210,
+"cpc": null,
+"kd": 16,
+"intent": "navigational"
+},
+"bilete avion cracovia": {
+"vol": 170,
+"cpc": 0.23,
+"kd": 0,
+"intent": "transactional"
+},
+"cracovia booking": {
+"vol": 170,
+"cpc": 0.64,
+"kd": 0,
+"intent": "navigational"
+},
+"cracovia targ de craciun": {
+"vol": 170,
+"cpc": 0.38,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare cracovia in centru": {
+"vol": 170,
+"cpc": 0.54,
+"kd": 1,
+"intent": "transactional"
+},
+"booking cracovia": {
+"vol": 170,
+"cpc": 0.64,
+"kd": 0,
+"intent": "navigational"
+},
+"cracovia airport": {
+"vol": 170,
+"cpc": 0.42,
+"kd": 24,
+"intent": "informational"
+},
+"salina cracovia": {
+"vol": 170,
+"cpc": 0.61,
+"kd": 10,
+"intent": "informational"
+},
+"distanta cracovia varsovia": {
+"vol": 170,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"targul de craciun cracovia": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea cracovia 10 zile": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"targ de craciun cracovia": {
+"vol": 170,
+"cpc": 0.47,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta cracovia auschwitz": {
+"vol": 170,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"ce sa cumperi din cracovia": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cracovia varsovia tren": {
+"vol": 140,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"de vizitat in cracovia": {
+"vol": 140,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"varsovia cracovia tren": {
+"vol": 140,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"cracovia auschwitz distanta": {
+"vol": 140,
+"cpc": 0.36,
+"kd": 0,
+"intent": "informational"
+},
+"accuweather cracovia": {
+"vol": 140,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"tren varsovia cracovia": {
+"vol": 140,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"cracovia am fost acolo": {
+"vol": 140,
+"cpc": 0.28,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car cracovia": {
+"vol": 140,
+"cpc": 1.62,
+"kd": 8,
+"intent": "transactional"
+},
+"distanta varsovia cracovia": {
+"vol": 110,
+"cpc": 0.87,
+"kd": 0,
+"intent": "informational"
+},
+"vremea la cracovia": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cartierul evreiesc cracovia": {
+"vol": 110,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"hotel cracovia": {
+"vol": 110,
+"cpc": 0.65,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri către cracovia": {
+"vol": 110,
+"cpc": 0.17,
+"kd": 0,
+"intent": "commercial"
+},
+"cracovia hotel": {
+"vol": 110,
+"cpc": 0.65,
+"kd": 0,
+"intent": "navigational"
+},
+"zbor cracovia bucuresti": {
+"vol": 110,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"city break cracovia": {
+"vol": 110,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"cracovia weather": {
+"vol": 110,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"auschwitz cracovia": {
+"vol": 110,
+"cpc": 1.24,
+"kd": 17,
+"intent": "informational"
+},
+"cracovia cazare": {
+"vol": 90,
+"cpc": 0.42,
+"kd": 1,
+"intent": "navigational"
+},
+"weather cracovia": {
+"vol": 90,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"castel wawel cracovia": {
+"vol": 90,
+"cpc": 0.25,
+"kd": null,
+"intent": "informational"
+},
+"obiective cracovia": {
+"vol": 90,
+"cpc": 0.21,
+"kd": null,
+"intent": "navigational"
+},
+"distanta oradea cracovia": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia harta": {
+"vol": 90,
+"cpc": 0.07,
+"kd": null,
+"intent": "informational"
+},
+"curiozitati despre cracovia": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"mall cracovia": {
+"vol": 90,
+"cpc": 0.32,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia varsovia distanta": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"targ craciun cracovia": {
+"vol": 90,
+"cpc": 0.16,
+"kd": 0,
+"intent": "navigational"
+},
+"mina de sare cracovia": {
+"vol": 90,
+"cpc": 0.72,
+"kd": 10,
+"intent": "informational"
+},
+"castelul wawel cracovia": {
+"vol": 90,
+"cpc": 0.25,
+"kd": null,
+"intent": "informational"
+},
+"ce poti vizita in cracovia": {
+"vol": 90,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"zbor cracovia": {
+"vol": 90,
+"cpc": 0.33,
+"kd": null,
+"intent": "informational"
+},
+"ora cracovia": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia poland": {
+"vol": 90,
+"cpc": 1.21,
+"kd": null,
+"intent": "informational"
+},
+"restaurante cracovia": {
+"vol": 70,
+"cpc": 0.65,
+"kd": null,
+"intent": "navigational"
+},
+"wisła cracovia": {
+"vol": 70,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"cracovia webcam": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"webcam cracovia": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cracovia auschwitz tren": {
+"vol": 70,
+"cpc": 0.45,
+"kd": null,
+"intent": "informational"
+},
+"cracovia christmas market": {
+"vol": 70,
+"cpc": 0.94,
+"kd": null,
+"intent": "informational"
+},
+"varsovia cracovia distanta": {
+"vol": 70,
+"cpc": 2.05,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri cracovia": {
+"vol": 70,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"oradea cracovia": {
+"vol": 70,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"cracovia restaurante": {
+"vol": 70,
+"cpc": 0.65,
+"kd": null,
+"intent": "informational"
+},
+"zoo cracovia": {
+"vol": 70,
+"cpc": 0.7,
+"kd": null,
+"intent": "navigational"
+},
+"cluj cracovia": {
+"vol": 70,
+"cpc": 0.32,
+"kd": null,
+"intent": "informational"
+},
+"activități în cracovia": {
+"vol": 70,
+"cpc": 0.2,
+"kd": null,
+"intent": "informational"
+},
+"cracovia populatie": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta bucuresti cracovia": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel convictus cracovia": {
+"vol": 70,
+"cpc": 0.42,
+"kd": null,
+"intent": "transactional"
+},
+"castel cracovia": {
+"vol": 70,
+"cpc": 0.37,
+"kd": null,
+"intent": "informational"
+},
+"cracovia varsovia": {
+"vol": 70,
+"cpc": 0.37,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti cracovia distanta": {
+"vol": 70,
+"cpc": 0.43,
+"kd": null,
+"intent": "informational"
+},
+"ce poti face in cracovia": {
+"vol": 70,
+"cpc": 0.2,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in cracovia": {
+"vol": 70,
+"cpc": 0.28,
+"kd": null,
+"intent": "informational"
+},
+"tren cracovia auschwitz": {
+"vol": 70,
+"cpc": 0.45,
+"kd": null,
+"intent": "informational"
+},
+"cazare cracovia polonia": {
+"vol": 70,
+"cpc": 0.58,
+"kd": null,
+"intent": "commercial"
+},
+"targ de craciun cracovia 2026": {
+"vol": 70,
+"cpc": 0.27,
+"kd": null,
+"intent": "navigational"
+},
+"bucuresti cracovia zbor direct": {
+"vol": 70,
+"cpc": 0.25,
+"kd": null,
+"intent": "transactional"
+},
+"ce vizitam in cracovia": {
+"vol": 50,
+"cpc": 1.5,
+"kd": null,
+"intent": "informational"
+},
+"piața centrală din cracovia": {
+"vol": 50,
+"cpc": 0.02,
+"kd": null,
+"intent": "navigational"
+},
+"zbor cluj cracovia": {
+"vol": 50,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+"cracovia temperatura": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"city break cracovia 2026": {
+"vol": 50,
+"cpc": 0.34,
+"kd": null,
+"intent": "informational"
+},
+"distanta cracovia gdansk": {
+"vol": 50,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"meteo cracovia 15 zile": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia bucuresti": {
+"vol": 50,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+"cracovia auschwitz train": {
+"vol": 50,
+"cpc": 0.33,
+"kd": null,
+"intent": "informational"
+},
+"cracovia zakopane": {
+"vol": 50,
+"cpc": 0.66,
+"kd": null,
+"intent": "informational"
+},
+"harta obiective turistice cracovia": {
+"vol": 50,
+"cpc": 0.18,
+"kd": null,
+"intent": "informational"
+},
+"oradea cracovia distanta": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea cracovia polonia 15 zile": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in cracovia pe 10 zile": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"airbnb cracovia": {
+"vol": 50,
+"cpc": 0.65,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia maps": {
+"vol": 50,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"varsovia cracovia": {
+"vol": 50,
+"cpc": 0.22,
+"kd": null,
+"intent": "informational"
+},
+"vremea cracovia 30 zile": {
+"vol": 50,
+"cpc": 1.56,
+"kd": null,
+"intent": "informational"
+},
+"vremea in cracovia pe 15 zile": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"temperatura cracovia": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"gara cracovia": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia fotografii": {
+"vol": 50,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"avion cracovia": {
+"vol": 50,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"cracovia parc de distractii": {
+"vol": 40,
+"cpc": 0.3,
+"kd": null,
+"intent": "informational"
+},
+"distanta cluj cracovia": {
+"vol": 40,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"excursie cracovia": {
+"vol": 40,
+"cpc": 0.4,
+"kd": null,
+"intent": "informational"
+},
+"cluj cracovia avion": {
+"vol": 40,
+"cpc": 0.2,
+"kd": null,
+"intent": "informational"
+},
+"muzeul național din cracovia": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vremea cracovia aprilie": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"muzee cracovia": {
+"vol": 40,
+"cpc": 0.35,
+"kd": null,
+"intent": "informational"
+},
+"vremea polonia cracovia": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"preturi cracovia": {
+"vol": 40,
+"cpc": 1.91,
+"kd": null,
+"intent": "commercial"
+},
+"cracovia sau varsovia": {
+"vol": 40,
+"cpc": 0.32,
+"kd": null,
+"intent": "informational"
+},
+"fabrica lui schindler cracovia": {
+"vol": 40,
+"cpc": 0.61,
+"kd": null,
+"intent": "informational"
+},
+"cracovia iarna": {
+"vol": 40,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"timisoara cracovia distanta": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cluj cracovia distanta": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"excursii cracovia": {
+"vol": 40,
+"cpc": 0.4,
+"kd": null,
+"intent": "informational"
+},
+"distanta katowice cracovia": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete bucuresti cracovia": {
+"vol": 40,
+"cpc": 0.44,
+"kd": null,
+"intent": "transactional"
+},
+"cracovia live cam": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti cracovia wizz air": {
+"vol": 40,
+"cpc": 0.15,
+"kd": null,
+"intent": "informational"
+},
+"vremea cracovia polonia 30 zile": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ghetoul din cracovia": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"iasi cracovia": {
+"vol": 40,
+"cpc": 0.22,
+"kd": null,
+"intent": "informational"
+},
+"distanta cracovia zakopane": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"piata centrala cracovia": {
+"vol": 40,
+"cpc": 0.36,
+"kd": null,
+"intent": "navigational"
+},
+"distanta praga cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bazilica sf maria cracovia": {
+"vol": 30,
+"cpc": 0.44,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia imagini": {
+"vol": 30,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"cracovia auschwitz bus": {
+"vol": 30,
+"cpc": 0.24,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice cracovia si imprejurimi": {
+"vol": 30,
+"cpc": 0.2,
+"kd": null,
+"intent": "informational"
+},
+"targ de craciun cracovia 2025": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"harta turistica cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tren bucuresti cracovia": {
+"vol": 30,
+"cpc": 0.64,
+"kd": null,
+"intent": "navigational"
+},
+"transport aeroport cracovia centru": {
+"vol": 30,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"vremea in cracovia pe 7 zile": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"gara centrala cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"centru cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"despre cracovia": {
+"vol": 30,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"targul de craciun cracovia 2026": {
+"vol": 30,
+"cpc": 0.27,
+"kd": null,
+"intent": "navigational"
+},
+"castelul wawel cracovia pret intrare": {
+"vol": 30,
+"cpc": 0.42,
+"kd": null,
+"intent": "informational"
+},
+"imagini cracovia": {
+"vol": 30,
+"cpc": 0.19,
+"kd": null,
+"intent": "informational"
+},
+"distanta cracovia praga": {
+"vol": 30,
+"cpc": 0.04,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti cracovia zbor": {
+"vol": 30,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+"vremea cracovia octombrie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"visit cracovia": {
+"vol": 30,
+"cpc": 0.38,
+"kd": null,
+"intent": "informational"
+},
+"cracovia centru": {
+"vol": 30,
+"cpc": 0.95,
+"kd": null,
+"intent": "navigational"
+},
+"distanta budapesta cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia bilete avion": {
+"vol": 30,
+"cpc": 0.18,
+"kd": null,
+"intent": "transactional"
+},
+"get your guide cracovia": {
+"vol": 30,
+"cpc": 0.24,
+"kd": null,
+"intent": "transactional"
+},
+"transport cracovia auschwitz": {
+"vol": 30,
+"cpc": 0.75,
+"kd": null,
+"intent": "informational"
+},
+"cartier evreiesc cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"ora cracovia acum": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea cracovia martie": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"varsovia sau cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"meteoblue cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta cracovia": {
+"vol": 30,
+"cpc": 0.07,
+"kd": null,
+"intent": "informational"
+},
+"gradina zoologica cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"outlet cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vremea cracovia 7 zile": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare cracovia airbnb": {
+"vol": 30,
+"cpc": 0.47,
+"kd": null,
+"intent": "transactional"
+},
+"cracovia de craciun": {
+"vol": 30,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"distanta timisoara cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport cracovia plecari": {
+"vol": 30,
+"cpc": 0.4,
+"kd": null,
+"intent": "informational"
+},
+"vremea la cracovia pe 10 zile": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia city break": {
+"vol": 30,
+"cpc": 0.34,
+"kd": 0,
+"intent": "informational"
+},
+"distanta cracovia katowice": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia mall": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta cracovia wroclaw": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cumparaturi in cracovia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"vremea cracovia septembrie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pestera dragonului cracovia": {
+"vol": 20,
+"cpc": 0.25,
+"kd": null,
+"intent": "informational"
+},
+"vremea cracovia 15 zile": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport cracovia centru": {
+"vol": 20,
+"cpc": 0.4,
+"kd": null,
+"intent": "informational"
+},
+"ryanair bucuresti cracovia": {
+"vol": 20,
+"cpc": 0.18,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti cracovia cu masina": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bruk bet termalica vs cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"centru vechi cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"poze cracovia": {
+"vol": 20,
+"cpc": 0.15,
+"kd": null,
+"intent": "informational"
+},
+"cracovia ora": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"accuweather cracovia polonia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea cracovia februarie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea cracovia decembrie": {
+"vol": 20,
+"cpc": 0.52,
+"kd": null,
+"intent": "informational"
+},
+"biserica ortodoxa cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"excursie cracovia auschwitz": {
+"vol": 20,
+"cpc": 2.05,
+"kd": null,
+"intent": "transactional"
+},
+"cracovia harta turistica": {
+"vol": 20,
+"cpc": 0.05,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia gdansk": {
+"vol": 20,
+"cpc": 0.58,
+"kd": null,
+"intent": "informational"
+},
+"distanta baia mare cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea in cracovia in aprilie": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"locuri de vizitat cracovia": {
+"vol": 20,
+"cpc": 0.33,
+"kd": null,
+"intent": "informational"
+},
+"baia mare cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"centrul vechi cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"catedrala cracovia": {
+"vol": 20,
+"cpc": 0.05,
+"kd": null,
+"intent": "navigational"
+},
+"bilete avion bucuresti cracovia wizz air": {
+"vol": 20,
+"cpc": 0.17,
+"kd": null,
+"intent": "transactional"
+},
+"unde mancam in cracovia": {
+"vol": 20,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"auschwitz cracovia distanta": {
+"vol": 20,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"dragonul din cracovia": {
+"vol": 20,
+"cpc": 2.45,
+"kd": null,
+"intent": "informational"
+},
+"sergiu hanca cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"satu mare cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vreme polonia cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"orasul cracovia": {
+"vol": 20,
+"cpc": 0.63,
+"kd": null,
+"intent": "informational"
+},
+"universitatea din cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"muzeul aviatiei cracovia": {
+"vol": 20,
+"cpc": 0.43,
+"kd": null,
+"intent": "informational"
+},
+"excursie cracovia 2026": {
+"vol": 20,
+"cpc": 0.43,
+"kd": null,
+"intent": "informational"
+},
+"zbor direct bucuresti cracovia": {
+"vol": 20,
+"cpc": 0.31,
+"kd": null,
+"intent": "transactional"
+},
+"vremea cracovia mai": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"mancare traditionala cracovia": {
+"vol": 20,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"cracovia craciun": {
+"vol": 20,
+"cpc": 0.4,
+"kd": null,
+"intent": "informational"
+},
+"cracovia vs": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport public cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"biserica sf maria cracovia": {
+"vol": 20,
+"cpc": 0.03,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia polonia harta": {
+"vol": 20,
+"cpc": 0.1,
+"kd": null,
+"intent": "navigational"
+},
+"dragon cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia wikipedia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"budapesta cracovia": {
+"vol": 20,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"distanta arad cracovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vacanta cracovia": {
+"vol": 20,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+"cracovia vs varsovia": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bazar cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"christmas market cracovia": {
+"vol": 10,
+"cpc": 1.38,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia pl": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia fc transfermarkt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia transfermarkt": {
+"vol": 10,
+"cpc": null,
+"kd": 43,
+"intent": "informational"
+},
+"varsovia cracovia train": {
+"vol": 10,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"tren varsovia cracovia pret": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tort cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia airport arrivals": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia mecz dzisiaj": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"tren brasov cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia stadion": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"tren cracovia": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "navigational"
+},
+"piata cu scaune cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia fotbal": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"stadion cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia krakau": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"kazimierz cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia wiki": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"craciun in cracovia": {
+"vol": 10,
+"cpc": 0.37,
+"kd": null,
+"intent": "informational"
+},
+"cracovia turism": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"rynek główny cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"ibm cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia bilety": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"ce sa mananci in cracovia": {
+"vol": 10,
+"cpc": 0.13,
+"kd": null,
+"intent": "informational"
+},
+"rent a car cracovia airport": {
+"vol": 10,
+"cpc": 2.56,
+"kd": null,
+"intent": "transactional"
+},
+"bucuresti cracovia tren": {
+"vol": 10,
+"cpc": 0.47,
+"kd": null,
+"intent": "informational"
+},
+"cracovia 3": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia fc results": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bus 300 cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"house of beer cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia preturi": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"targul de craciun cracovia 2024": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "navigational"
+},
+"vremea in cracovia in martie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"autocar bucuresti cracovia": {
+"vol": 10,
+"cpc": 0.06,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia shop": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"katowice cracovia distanza": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"targ de craciun cracovia 2024": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sukiennice cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vienna house cracovia": {
+"vol": 10,
+"cpc": 0.43,
+"kd": null,
+"intent": "navigational"
+},
+"mecz cracovia dzisiaj transmisja": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"silfi cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"fk cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia rozgrywki": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"muzeul de ceara cracovia": {
+"vol": 10,
+"cpc": 1.97,
+"kd": null,
+"intent": "navigational"
+},
+"wisla cracovia transfermarkt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea in cracovia in noiembrie": {
+"vol": 10,
+"cpc": 0.41,
+"kd": null,
+"intent": "informational"
+},
+"q hotel cracovia": {
+"vol": 10,
+"cpc": 0.61,
+"kd": 17,
+"intent": "navigational"
+},
+"cracovia polonia targ de craciun": {
+"vol": 10,
+"cpc": 0.2,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia fan shop": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"hotel perla cracovia": {
+"vol": 10,
+"cpc": 0.34,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia twitter": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"galaxy hotel cracovia": {
+"vol": 10,
+"cpc": 0.37,
+"kd": null,
+"intent": "navigational"
+},
+"distanta bratislava cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"traseu oradea cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"castelul din cracovia": {
+"vol": 10,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"bilet tren varsovia cracovia": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "transactional"
+},
+"tripadvisor cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia christmas": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"arena cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"piata craciun cracovia": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cracovia pensiuni": {
+"vol": 10,
+"cpc": 0.34,
+"kd": null,
+"intent": "transactional"
+},
+"cracovia in english": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti cracovia autocar": {
+"vol": 10,
+"cpc": 0.44,
+"kd": null,
+"intent": "informational"
+},
+"meininger hotel cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"stadium cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"wisla cracovia flashscore": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"schindler museum cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"shopping cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia atracții turistice": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zbor cracovia bucuresti azi": {
+"vol": 10,
+"cpc": 0.23,
+"kd": null,
+"intent": "transactional"
+},
+"targul de craciun cracovia 2025": {
+"vol": 10,
+"cpc": 2.65,
+"kd": 0,
+"intent": "navigational"
+},
+"pret bilet tren varsovia cracovia": {
+"vol": 10,
+"cpc": 0.12,
+"kd": null,
+"intent": "transactional"
+},
+"budapest cracovia": {
+"vol": 10,
+"cpc": 0.57,
+"kd": null,
+"intent": "informational"
+},
+"top 10 cracovia": {
+"vol": 10,
+"cpc": 0.45,
+"kd": null,
+"intent": "informational"
+},
+"polonia cracovia auschwitz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport varsovia cracovia": {
+"vol": 10,
+"cpc": 0.47,
+"kd": null,
+"intent": "informational"
+},
+"cracovia auschwitz km": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta viena cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"rankingi cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea cracovia ianuarie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia old town": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia varsovia train": {
+"vol": 10,
+"cpc": 0.18,
+"kd": null,
+"intent": "informational"
+},
+"meteo cracovia 30 giorni": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia google maps": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"city pass cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"piata en gros cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vremea cracovia noiembrie": {
+"vol": 10,
+"cpc": 0.4,
+"kd": null,
+"intent": "informational"
+},
+"tren aeroport cracovia": {
+"vol": 10,
+"cpc": 0.04,
+"kd": null,
+"intent": "informational"
+},
+"radisson red hotel cracovia": {
+"vol": 10,
+"cpc": 0.59,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia targ de craciun 2024": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"tauron arena cracovia": {
+"vol": 10,
+"cpc": 2.2,
+"kd": null,
+"intent": "navigational"
+},
+"legia cracovia bilety": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"universitatea cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"weekend cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"timisoara cracovia km": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia livescore": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ghid turistic cracovia pdf": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ora in polonia cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ghetoul evreiesc cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"romania cracovia": {
+"vol": 10,
+"cpc": 0.31,
+"kd": 41,
+"intent": "informational"
+},
+"cracovia time": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"weather in cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia football": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti cracovia distanta avion": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia capitale polonia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"top 10 obiective turistice cracovia": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"cracovia galeria": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vremea cracovia august": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"wisla cracovia store": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"orașul vechi din cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia craiova": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"targ cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"train from varsovia to cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"wisla krakow vs cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"www cracovia pl": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"ghetou cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ghid turistic cracovia": {
+"vol": 10,
+"cpc": 0.46,
+"kd": null,
+"intent": "informational"
+},
+"cracovia termalica": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"virgil ghita cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"śląsk cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"salam cracovia lidl": {
+"vol": 10,
+"cpc": 0.18,
+"kd": null,
+"intent": "navigational"
+},
+"parcare cracovia": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "navigational"
+},
+"ks cracovia shop": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"kantor cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"moneda cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"banksy museum cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia flashscore": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia auschwitz maps": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"de vizitat langa cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"piata cracovia": {
+"vol": 10,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"ibis budget cracovia": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "navigational"
+},
+"targu de craciun cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"de vizitat in cracovia cu copii": {
+"vol": 10,
+"cpc": 0.04,
+"kd": null,
+"intent": "informational"
+},
+"meteo radar cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"meteo cracovia 15 giorni": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia polonia obiective turistice": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"hard rock cafe cracovia": {
+"vol": 10,
+"cpc": 0.18,
+"kd": null,
+"intent": "navigational"
+},
+"hutnik cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia live": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"info cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia stadium": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"ks cracovia transfermarkt": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zbor timisoara cracovia": {
+"vol": 10,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"hora en cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"webcam cracovia auschwitz": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare cracovia centru": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "transactional"
+},
+"train varsovia cracovia": {
+"vol": 10,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"cracovia slovacia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vreme cracovia aprilie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"msk cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia vs widzew łódź": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia ks": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"piata de haine cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cracovia metro": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cartierul evreiesc cracovia am fost acolo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aqua park cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"targ de craciun cracovia 2023": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"salam cracovia pret": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cracovia facebook": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta brasov cracovia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}
