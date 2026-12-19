@@ -22,7 +22,7 @@ export default function Header({ locale }: { locale: Locale }) {
       <Brand locale={locale}/>
       <div className={s.menu}>
         <Link href={prefix + '/destinations'}>{ro ? 'Destinații' : 'Destinations'}</Link>
-        {ro && <><Link href="/#weekend">Idei de weekend</Link><Link href="/#europa">În Europa</Link></>}
+        {ro && <><Link href="/romania">România</Link><Link href="/#europa">Europa</Link><Link href="/#cazare">Unde să stai</Link><Link href="/#sfaturi">Sfaturi</Link></>}
         <Link href={prefix + '/about'}>{t.nav.about}</Link>
         {!ro && <Link href="/en/contact">Contact</Link>}
       </div>

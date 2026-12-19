@@ -23,6 +23,7 @@ export const locations = {
     "HARGHITA",
     "ISTANBUL",
     "LISABONA",
+    "MALTA",
     "MILANO",
     "PIATRA NEAMT",
     "PRAGA",
@@ -42,6 +43,7 @@ export const locations = {
     "CROATIA",
     "GRECIA",
     "ITALIA",
+    "MALTA",
     "PORTUGALIA",
     "ROMANIA",
     "SPANIA",
@@ -92,6 +94,10 @@ export const locations = {
     "PORTUGALIA_LISABONA": {
       "tara": "PORTUGALIA",
       "oras": "LISABONA"
+    },
+    "MALTA_MALTA": {
+      "tara": "MALTA",
+      "oras": "MALTA"
     },
     "ITALIA_MILANO": {
       "tara": "ITALIA",

@@ -1,6 +1,6 @@
 import Header from '@/components/Header'
 import Hero from '@/components/Hero'
-import CitiesAttractions from '@/components/CitiesAttractions'
+import HomeRo from '@/components/HomeRo'
 import Footer from '@/components/Footer'
 import { type Locale } from '@/lib/translations'
 import type { Metadata } from 'next'
@@ -23,12 +23,26 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function Home() {
   const locale: Locale = 'ro'
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://toplocuri.ro'
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'TopLocuri',
+    url: `${siteUrl}/`,
+    inLanguage: 'ro-RO',
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: `${siteUrl}/cauta?q={search_term_string}`,
+      'query-input': 'required name=search_term_string',
+    },
+  }
 
   return (
     <main className="min-h-screen bg-background w-full">
       <Header locale={locale} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero locale={locale} />
-      <CitiesAttractions locale={locale} />
+      <HomeRo />
       <Footer locale={locale} />
     </main>
   )
