@@ -1,0 +1,1202 @@
+{
+"valencia": {
+"vol": 22200,
+"cpc": 0.45,
+"kd": 27,
+"intent": "informational"
+},
+"valencia a barcelona": {
+"vol": 14800,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"valencia-barcelona": {
+"vol": 14800,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"valencia real madrid": {
+"vol": 14800,
+"cpc": 0.71,
+"kd": 0,
+"intent": "informational"
+},
+"valencia barcelona": {
+"vol": 14800,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"valencia vs barcelona": {
+"vol": 8100,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"valencia vs real madrid": {
+"vol": 6600,
+"cpc": 0.98,
+"kd": 0,
+"intent": "informational"
+},
+"vremea valencia": {
+"vol": 5400,
+"cpc": 2,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in valencia": {
+"vol": 5400,
+"cpc": 2,
+"kd": 0,
+"intent": "informational"
+},
+"vremea la valencia": {
+"vol": 5400,
+"cpc": 2,
+"kd": 0,
+"intent": "informational"
+},
+"oceanografic valencia": {
+"vol": 4400,
+"cpc": 0.75,
+"kd": 15,
+"intent": "informational"
+},
+"valencia oceanogràfic": {
+"vol": 4400,
+"cpc": 0.75,
+"kd": 18,
+"intent": "informational"
+},
+"cf valencia": {
+"vol": 4400,
+"cpc": 0.92,
+"kd": 48,
+"intent": "navigational"
+},
+"oceanografie valencia": {
+"vol": 4400,
+"cpc": 0.75,
+"kd": 15,
+"intent": "informational"
+},
+"valencia oceanografic": {
+"vol": 4400,
+"cpc": 0.75,
+"kd": 16,
+"intent": "informational"
+},
+"valencia cf": {
+"vol": 4400,
+"cpc": 0.92,
+"kd": 48,
+"intent": "informational"
+},
+"oceanogràfic valencia": {
+"vol": 4400,
+"cpc": 0.75,
+"kd": 16,
+"intent": "informational"
+},
+"oceanograf valencia": {
+"vol": 4400,
+"cpc": 0.75,
+"kd": 10,
+"intent": "informational"
+},
+"bioparc valencia": {
+"vol": 2900,
+"cpc": 0.83,
+"kd": 12,
+"intent": "navigational"
+},
+"valencia bioparc": {
+"vol": 2900,
+"cpc": 0.83,
+"kd": 12,
+"intent": "informational"
+},
+"bioparc valencia zoo": {
+"vol": 2900,
+"cpc": 0.83,
+"kd": 12,
+"intent": "navigational"
+},
+"weather valencia": {
+"vol": 2400,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"valencia atlético madrid": {
+"vol": 2400,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"valencia weather": {
+"vol": 2400,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"valencia atletico madrid": {
+"vol": 2400,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"poziții valencia cf vs real madrid": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid valencia": {
+"vol": 2400,
+"cpc": 0.49,
+"kd": 0,
+"intent": "informational"
+},
+"weather in valencia": {
+"vol": 2400,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"valencia aeroport": {
+"vol": 1900,
+"cpc": 1.85,
+"kd": 7,
+"intent": "navigational"
+},
+"valencia airport vlc": {
+"vol": 1900,
+"cpc": 1.85,
+"kd": 7,
+"intent": "navigational"
+},
+"valencia cazare": {
+"vol": 1900,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"airport valencia": {
+"vol": 1900,
+"cpc": 1.85,
+"kd": 7,
+"intent": "informational"
+},
+"valencia airport": {
+"vol": 1900,
+"cpc": 1.85,
+"kd": 7,
+"intent": "navigational"
+},
+"cazare valencia": {
+"vol": 1900,
+"cpc": 0.49,
+"kd": 0,
+"intent": "navigational"
+},
+"liste valencia cf vs fc barcelona": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"poziții valencia cf vs fc barcelona": {
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rayo valencia": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"spania valencia": {
+"vol": 1600,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"atlético madrid valencia": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia spania": {
+"vol": 1600,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"liste valencia cf vs real madrid": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia spain": {
+"vol": 1300,
+"cpc": 0.88,
+"kd": 28,
+"intent": "informational"
+},
+"valencia meteo": {
+"vol": 1000,
+"cpc": 0.2,
+"kd": 2,
+"intent": "informational"
+},
+"valencia météo": {
+"vol": 1000,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"valencia rayo": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"météo valencia": {
+"vol": 1000,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"valencia celta vigo": {
+"vol": 1000,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meteo en valencia": {
+"vol": 1000,
+"cpc": 0.2,
+"kd": 2,
+"intent": "informational"
+},
+"castellón valencia": {
+"vol": 1000,
+"cpc": 0.92,
+"kd": 6,
+"intent": "informational"
+},
+"vreme valencia": {
+"vol": 1000,
+"cpc": 2.75,
+"kd": 0,
+"intent": "informational"
+},
+"castellón-valencia": {
+"vol": 1000,
+"cpc": 0.92,
+"kd": 16,
+"intent": "informational"
+},
+"meteo valencia": {
+"vol": 1000,
+"cpc": 0.2,
+"kd": 2,
+"intent": "informational"
+},
+"barca vs valencia": {
+"vol": 880,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti valencia": {
+"vol": 880,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+"barcelona vs valencia": {
+"vol": 880,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"sevilla valencia": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"bilet avion bucuresti valencia": {
+"vol": 880,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"barcelona a valencia": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid valencia": {
+"vol": 880,
+"cpc": 0.82,
+"kd": 0,
+"intent": "informational"
+},
+"barcelona valencia": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bucuresti valencia": {
+"vol": 880,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"valencia osasuna": {
+"vol": 880,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"celta vigo valencia": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia vreme": {
+"vol": 880,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia ocean": {
+"vol": 720,
+"cpc": 0.46,
+"kd": 16,
+"intent": "informational"
+},
+"valencia real sociedad": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"piscina valencia craiova": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"valencia vs celta vigo": {
+"vol": 720,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia beaches": {
+"vol": 720,
+"cpc": 0.8,
+"kd": 0,
+"intent": "informational"
+},
+"valencia bilbao": {
+"vol": 720,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"real madrid vs valencia": {
+"vol": 720,
+"cpc": 0.62,
+"kd": 0,
+"intent": "informational"
+},
+"beach valencia spain": {
+"vol": 720,
+"cpc": 0.8,
+"kd": 0,
+"intent": "informational"
+},
+"valencia beach": {
+"vol": 720,
+"cpc": 0.8,
+"kd": 0,
+"intent": "informational"
+},
+"valencia oceanograf": {
+"vol": 720,
+"cpc": 0.46,
+"kd": 16,
+"intent": "informational"
+},
+"zbor bucuresti valencia": {
+"vol": 720,
+"cpc": 0.35,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion valencia": {
+"vol": 720,
+"cpc": 0.26,
+"kd": 0,
+"intent": "transactional"
+},
+"valencia cf vs fc barcelona lineups": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"statistici valencia cf vs real madrid": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeroportul din valencia": {
+"vol": 590,
+"cpc": 0.02,
+"kd": 0,
+"intent": "navigational"
+},
+"villarreal valencia": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia cf vs fc barcelona standings": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia villarreal": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia cf vs real madrid lineups": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaje valencia": {
+"vol": 480,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"sevilla vs valencia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaje in valencia": {
+"vol": 480,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"plaja valencia": {
+"vol": 480,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"atletico madrid vs valencia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"celta vigo vs valencia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"levante valencia": {
+"vol": 480,
+"cpc": null,
+"kd": 26,
+"intent": "informational"
+},
+"elche vs valencia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"rosalinda gonzález valencia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia plaje": {
+"vol": 480,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+"valencia cf vs real madrid standings": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia accuweather": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia zoo": {
+"vol": 390,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"accuweather valencia": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia aquarium": {
+"vol": 390,
+"cpc": 0.6,
+"kd": 7,
+"intent": "navigational"
+},
+"valencia plaja": {
+"vol": 390,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"aquarium valencia": {
+"vol": 390,
+"cpc": 0.6,
+"kd": 17,
+"intent": "navigational"
+},
+"city breaks in valencia spain": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"city break valencia": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"city break valencia spain": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"valencia sevilla": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia obiective turistice": {
+"vol": 390,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri valencia": {
+"vol": 390,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"mallorca valencia": {
+"vol": 390,
+"cpc": 0.09,
+"kd": 0,
+"intent": null
+},
+"statistici valencia cf vs fc barcelona": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia espanyol": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zbor valencia": {
+"vol": 390,
+"cpc": 0.31,
+"kd": 0,
+"intent": "informational"
+},
+"valencia vs osasuna": {
+"vol": 390,
+"cpc": 1.04,
+"kd": 0,
+"intent": "informational"
+},
+"city breaks to valencia": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 0,
+"intent": "commercial"
+},
+"zoo valencia": {
+"vol": 390,
+"cpc": 0.52,
+"kd": 0,
+"intent": "navigational"
+},
+"valencia city break": {
+"vol": 390,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car valencia": {
+"vol": 320,
+"cpc": 2.52,
+"kd": 4,
+"intent": "transactional"
+},
+"valencia car rental": {
+"vol": 320,
+"cpc": 2.52,
+"kd": 9,
+"intent": "transactional"
+},
+"rent a car spain valencia": {
+"vol": 320,
+"cpc": 2.52,
+"kd": 11,
+"intent": "transactional"
+},
+"valencia-alicante": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"stadionul valencia": {
+"vol": 320,
+"cpc": 0.64,
+"kd": 1,
+"intent": "informational"
+},
+"turia hotel valencia": {
+"vol": 320,
+"cpc": 0.6,
+"kd": 0,
+"intent": "navigational"
+},
+"temperatura valencia": {
+"vol": 320,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"obiective turistice valencia": {
+"vol": 320,
+"cpc": 0.13,
+"kd": 0,
+"intent": "informational"
+},
+"hemisferico valencia": {
+"vol": 320,
+"cpc": 0.77,
+"kd": 2,
+"intent": "informational"
+},
+"valencia maps": {
+"vol": 320,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"iasi valencia": {
+"vol": 320,
+"cpc": 0.25,
+"kd": 0,
+"intent": "navigational"
+},
+"car rental valencia": {
+"vol": 320,
+"cpc": 2.52,
+"kd": 4,
+"intent": "commercial"
+},
+"alavés vs valencia": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia vs villarreal": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zbor cluj valencia": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"valencia city of arts and sciences": {
+"vol": 320,
+"cpc": 0.77,
+"kd": 0,
+"intent": "navigational"
+},
+"valencia stadium": {
+"vol": 320,
+"cpc": 0.64,
+"kd": 9,
+"intent": "informational"
+},
+"liste rayo vallecano vs valencia cf": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"catedrala din valencia": {
+"vol": 320,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"stadion valencia": {
+"vol": 320,
+"cpc": 0.64,
+"kd": 0,
+"intent": "navigational"
+},
+"map of valencia": {
+"vol": 320,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"stadium valencia": {
+"vol": 320,
+"cpc": 0.64,
+"kd": 12,
+"intent": "informational"
+},
+"valencia cf vs fc barcelona": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"villarreal vs valencia": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hemisferic valencia": {
+"vol": 320,
+"cpc": 0.77,
+"kd": 2,
+"intent": "informational"
+},
+"alicante valencia": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"city of arts and sciences valencia": {
+"vol": 320,
+"cpc": 0.77,
+"kd": 25,
+"intent": "navigational"
+},
+"valencia map": {
+"vol": 320,
+"cpc": 0.38,
+"kd": 16,
+"intent": "informational"
+},
+"cac valencia": {
+"vol": 320,
+"cpc": 0.77,
+"kd": 33,
+"intent": "navigational"
+},
+"fc barcelona vs valencia cf": {
+"vol": 320,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"hemisfèric valencia": {
+"vol": 320,
+"cpc": 0.77,
+"kd": 4,
+"intent": "informational"
+},
+"city of science valencia": {
+"vol": 320,
+"cpc": 0.77,
+"kd": 25,
+"intent": "navigational"
+},
+"valencia alicante": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"avion bucuresti valencia": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"valencia temperatura": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"car rental spain valencia": {
+"vol": 320,
+"cpc": 2.52,
+"kd": 12,
+"intent": "commercial"
+},
+"hotel turia valencia": {
+"vol": 320,
+"cpc": 0.6,
+"kd": 0,
+"intent": "navigational"
+},
+"valencia alaves": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia alavés": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"alicante a valencia": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"mallorca vs valencia": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia cf vs real madrid stats": {
+"vol": 260,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"valencia cathedral": {
+"vol": 260,
+"cpc": 0.45,
+"kd": 5,
+"intent": "informational"
+},
+"getafe valencia": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"pablo aimar valencia": {
+"vol": 260,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"senator parque central hotel valencia": {
+"vol": 260,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"valencia girona": {
+"vol": 260,
+"cpc": 0.07,
+"kd": 0,
+"intent": "informational"
+},
+"central market valencia": {
+"vol": 260,
+"cpc": 0.13,
+"kd": 11,
+"intent": "navigational"
+},
+"enner valencia": {
+"vol": 260,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"valencia cf vs real madrid": {
+"vol": 260,
+"cpc": 0.84,
+"kd": 0,
+"intent": "informational"
+},
+"museum of science valencia": {
+"vol": 260,
+"cpc": 0.98,
+"kd": 9,
+"intent": "navigational"
+},
+"senator parque central valencia": {
+"vol": 260,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"real sociedad vs valencia": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel valencia": {
+"vol": 260,
+"cpc": 1.4,
+"kd": 0,
+"intent": "navigational"
+},
+"liste celta vigo vs valencia cf": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"hoteles valencia": {
+"vol": 260,
+"cpc": 1.4,
+"kd": 0,
+"intent": "commercial"
+},
+"zbor timisoara valencia": {
+"vol": 260,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"valencia what to do": {
+"vol": 260,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"valencia central market": {
+"vol": 260,
+"cpc": 0.13,
+"kd": 12,
+"intent": "navigational"
+},
+"piața centrală din valencia": {
+"vol": 260,
+"cpc": 0.03,
+"kd": 0,
+"intent": "navigational"
+},
+"fc valencia": {
+"vol": 260,
+"cpc": 0.44,
+"kd": 23,
+"intent": "informational"
+},
+"bioparc valencia tickets": {
+"vol": 260,
+"cpc": 1.1,
+"kd": 0,
+"intent": "transactional"
+},
+"ticket bioparc valencia": {
+"vol": 260,
+"cpc": 1.1,
+"kd": 0,
+"intent": "transactional"
+},
+"valencia things to do": {
+"vol": 260,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"science museum valencia": {
+"vol": 260,
+"cpc": 0.98,
+"kd": 9,
+"intent": "navigational"
+},
+"fallas valencia": {
+"vol": 260,
+"cpc": 0.07,
+"kd": 15,
+"intent": "informational"
+},
+"valencia attractions": {
+"vol": 260,
+"cpc": 0.37,
+"kd": 4,
+"intent": "informational"
+},
+"piscina valencia": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"valencia fallas": {
+"vol": 260,
+"cpc": 0.07,
+"kd": 17,
+"intent": "informational"
+},
+"valencia vs girona": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"enner valencia west ham": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"valencia museum of science": {
+"vol": 260,
+"cpc": 0.98,
+"kd": 11,
+"intent": "navigational"
+},
+"valencia things to see": {
+"vol": 260,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"valencia vs real sociedad": {
+"vol": 260,
+"cpc": 0.48,
+"kd": 0,
+"intent": "informational"
+},
+"valencia apartment for sale": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "transactional"
+},
+"apartments for sale in spain valencia": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "transactional"
+},
+"oras valencia": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"apartments for sale in valencia city spain": {
+"vol": 210,
+"cpc": 0.15,
+"kd": 0,
+"intent": "transactional"
+},
+"zboruri către valencia": {
+"vol": 210,
+"cpc": 0.25,
+"kd": 0,
+"intent": "commercial"
+},
+"valencia vs espanyol": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"burgos valencia": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"madrid valencia train": {
+"vol": 210,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri bucuresti valencia": {
+"vol": 210,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"vreme valencia noiembrie": {
+"vol": 210,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"iasi valencia avion": {
+"vol": 210,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"barca valencia": {
+"vol": 210,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+}
+}
