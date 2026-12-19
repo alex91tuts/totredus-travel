@@ -1,0 +1,210 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"images",
+"google_reviews",
+"third_party_reviews",
+"knowledge_graph"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://airportinfo.live",
+"titlu": "All 3 airports in Malta"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.visitmalta.com",
+"titlu": "https://www.visitmalta.com/pl/info/airportdirect"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.ukairportinformation.com",
+"titlu": "Malta Airport - Airport Arrivals and Departures"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "93,9 K+",
+"titlu": "Malta International Airport - Home"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://arrangy.com",
+"titlu": "Malta International Airport Travel Information"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "93,9 K+",
+"titlu": "Main Airport in Malta"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.omio.ie",
+"titlu": "Malta International Airport MLA: Departures and guide - Omio"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://ourairports.com",
+"titlu": "Flights at Malta International Airport"
+},
+{
+"tip": "knowledge_graph",
+"rank": 1,
+"site": "",
+"titlu": "Aeroportul Internațional Malta"
+},
+{
+"tip": "google_reviews",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "third_party_reviews",
+"rank": 1,
+"site": "",
+"titlu": "Travelocity"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "http://sur.ly",
+"titlu": "Home - Malta International Airport"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://mt.geoview.info",
+"titlu": "Ajruport Internazzjonali ta' Malta (Airport) — Map & Info"
+},
+{
+"tip": "images",
+"rank": 2,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "93,9 K+",
+"titlu": "Malta International Airport | Luqa"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.wego.co.id",
+"titlu": "Malta AirportMLA"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://ca.trip.com",
+"titlu": "Malta International Airport (MLA) Arrivals and Departures"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "93,9 K+",
+"titlu": "Malta International Airport - Home"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "93,9 K+",
+"titlu": "Malta International Airport - Home"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.airportliquids.com",
+"titlu": "Lista aeroporturilor: Malta - airportLiquids.com"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "93,9 K+",
+"titlu": "Malta International Airport | Luqa"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://www.avionio.com",
+"titlu": "Airport arrivals and departures in Malta"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://you-fly.com",
+"titlu": "Airport Information Malta"
+},
+{
+"tip": "images",
+"rank": 3,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.airportia.com",
+"titlu": "Malta Airport (MLA): Flights, Delays & Airport Info"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "93,9 K+",
+"titlu": "Malta International Airport | Luqa"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "93,9 K+",
+"titlu": "Malta International Airport | Luqa"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "93,9 K+",
+"titlu": "Malta International Airport | Luqa"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "93,9 K+",
+"titlu": "Malta International Airport | Luqa"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "93,9 K+",
+"titlu": "Malta International Airport | Luqa"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "93,9 K+",
+"titlu": "Malta International Airport | Luqa"
+}
+]
+}

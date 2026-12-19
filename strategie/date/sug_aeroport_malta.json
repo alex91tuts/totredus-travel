@@ -1,0 +1,146 @@
+{
+"aeroport malta": {
+"vol": 1900,
+"cpc": 1.18,
+"kd": 23,
+"intent": "navigational"
+},
+"aeroport luqa malta": {
+"vol": 1900,
+"cpc": 1.18,
+"kd": 23,
+"intent": "navigational"
+},
+"plecari aeroport malta": {
+"vol": 70,
+"cpc": 0.04,
+"kd": null,
+"intent": "informational"
+},
+"aeroport malta sosiri": {
+"vol": 40,
+"cpc": 0.01,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport malta plecari": {
+"vol": 40,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"transfer aeroport malta": {
+"vol": 30,
+"cpc": 1.81,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport malta valletta": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"sosiri aeroport malta": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport in malta": {
+"vol": 20,
+"cpc": 0.04,
+"kd": null,
+"intent": "informational"
+},
+"aeroport malta harta": {
+"vol": 20,
+"cpc": 1.59,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport malta": {
+"vol": 10,
+"cpc": 0.52,
+"kd": null,
+"intent": "informational"
+},
+"taxi aeroport malta": {
+"vol": 10,
+"cpc": 0.39,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport malta st julians": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport malta wizz air": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"transport aeroport malta sliema": {
+"vol": 10,
+"cpc": 0.06,
+"kd": null,
+"intent": "navigational"
+},
+"transport de la aeroport malta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"distanta aeroport malta mellieha": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transfer aeroport malta sliema": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"transport aeroport malta valletta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"transfer aeroport malta centru": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"autobuze aeroport malta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"autobuz aeroport malta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport luqa malta harta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport malta inchis": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}
