@@ -41,6 +41,32 @@ const travelpayoutsDrive = `(function () {
   if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
 })();`
 
+// Clickuri pe linkurile partenerilor, numărate în afiliere-dashboard (pagina, partenerul; fără cookie sau identificator).
+// Prinde și linkul original (booking.com…) și pe cel convertit de Drive (emrld.ltd/re?...&u=<destinație>).
+const affiliateClicks = `(function () {
+  var DEST = 'https://afiliere-dashboard.locuirivizitat.workers.dev/webhook/click';
+  var PARTNERS = /(^|\\.)(booking\\.com|getyourguide\\.[a-z.]+|viator\\.com|tiqets\\.com|welcomepickups\\.com|momondo\\.[a-z.]+|kiwi\\.com|klook\\.com|rentalcars\\.com|discovercars\\.com|airalo\\.com|aviasales\\.[a-z.]+)$/;
+  var REDIRECTS = /(^|\\.)(emrld\\.ltd|tp\\.media|tpk\\.[a-z]+|tp\\.st|travelpayouts\\.com)$/;
+  function host(s) { try { return new URL(s).hostname.toLowerCase().replace(/^www\\./, ''); } catch (e) { return ''; } }
+  function store(a) {
+    var h = host(a.href);
+    if (PARTNERS.test(h)) return h;
+    if (!REDIRECTS.test(h)) return null;
+    var u; try { u = new URL(a.href).searchParams.get('u'); } catch (e) {}
+    var d = u ? host(u) : '';
+    return d && PARTNERS.test(d) ? d : '';
+  }
+  function on(ev) {
+    if (ev.type === 'auxclick' && ev.button !== 1) return;
+    var a = ev.target instanceof Element ? ev.target.closest('a[href]') : null;
+    var s = a ? store(a) : null;
+    if (s === null || !navigator.sendBeacon) return;
+    try { navigator.sendBeacon(DEST, JSON.stringify({ path: location.pathname, network: 'travelpayouts', store: s })); } catch (e) {}
+  }
+  addEventListener('click', on, true);
+  addEventListener('auxclick', on, true);
+})();`
+
 export default function RootLayout({
   children,
 }: {
@@ -50,6 +76,7 @@ export default function RootLayout({
     <html lang="ro" suppressHydrationWarning>
       <head>
         <script data-cfasync="false" data-cmp-ab="2" dangerouslySetInnerHTML={{ __html: travelpayoutsDrive }}/>
+        <script dangerouslySetInnerHTML={{ __html: affiliateClicks }}/>
       </head>
       <body>
         <ThemeProvider>
