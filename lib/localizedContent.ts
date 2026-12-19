@@ -1,4 +1,4 @@
-import { getAllPosts, getAllPostSlugs, type Post } from './posts'
+import { getAllPosts, getAllPostSlugs, getListedPosts, type Post } from './posts'
 import { decodeSegment, localizedPath, staticPageSlugs, type LocalizedPaths } from './localizedPaths'
 import type { Locale } from './translations'
 
@@ -28,7 +28,7 @@ function city(post: Post, locale: Locale): string | undefined {
 function collectLocations(locale: Locale): Map<string, LocationPage> {
   const locations = new Map<string, LocationPage>()
 
-  for (const post of getAllPosts(locale)) {
+  for (const post of getListedPosts(locale)) {
     const entries = [['country', country(post)], ['city', city(post, locale)]] as const
 
     for (const [kind, name] of entries) {

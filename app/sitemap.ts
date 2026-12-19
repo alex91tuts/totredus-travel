@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next'
-import { getAllPosts, type Post } from '@/lib/posts'
+import { getAllPosts, isUnlisted, type Post } from '@/lib/posts'
 import { getLocationPages, getLocationPaths, getPostPageSlugs, getPostPaths } from '@/lib/localizedContent'
 import { languageAlternates, parseContentDate } from '@/lib/localizedMetadata'
 import { absoluteUrl, localizedPath, staticPageSlugs } from '@/lib/localizedPaths'
@@ -26,6 +26,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const posts = new Map(getAllPosts(locale).map(post => [post.frontmatter.slug, post]))
     for (const slug of getPostPageSlugs(locale)) {
+      const post = posts.get(slug)
+      if (post && isUnlisted(post.frontmatter)) continue
       entries.push({
         url: absoluteUrl(localizedPath(locale, slug)),
         lastModified: lastModified(posts.get(slug)),

@@ -107,10 +107,10 @@ export function postMetadata(post: Post, locale: Locale, slug: string, paths: Lo
       images: [image],
     },
     robots: {
-      index: true,
+      index: post.frontmatter.noindex !== true,
       follow: true,
       googleBot: {
-        index: true,
+        index: post.frontmatter.noindex !== true,
         follow: true,
         'max-video-preview': -1,
         'max-image-preview': 'large',

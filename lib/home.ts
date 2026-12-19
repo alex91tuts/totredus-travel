@@ -1,4 +1,4 @@
-import { getAllPosts, isAttraction, type PostFrontmatter } from './posts'
+import { getListedPosts, isAttraction, type PostFrontmatter } from './posts'
 import { getLocationPages } from './localizedContent'
 
 // Datele din frontmatter vin în mai multe formate: 2026-12-03, "19.04.2023", 01.03.2022.
@@ -107,7 +107,7 @@ const europe: ReadonlyArray<Spot> = [
 export interface HomeLocation { slug: string; name: string; note: string; count: number; image: string }
 
 export function getHomeData() {
-  const posts = getAllPosts('ro').map(p => p.frontmatter)
+  const posts = getListedPosts('ro').map(p => p.frontmatter)
   const items = posts.map(toItem)
   const bySlug = new Map(items.map(i => [i.slug, i]))
   const guides = items.filter(i => i.kind !== 'atractie')

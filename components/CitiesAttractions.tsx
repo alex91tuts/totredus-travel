@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
-import { getAllPosts } from '@/lib/posts'
+import { getListedPosts } from '@/lib/posts'
 import type { Locale } from '@/lib/translations'
 import { PlaceCard } from './PlaceCard'
 import s from './Explore.module.css'
@@ -34,7 +34,7 @@ const collections: ReadonlyArray<Group> = [
 const capital = (value?: string) => value ? value.toLowerCase().replace(/(^|[\s-])\p{L}/gu, m => m.toUpperCase()) : ''
 
 export default function CitiesAttractions({ locale }: { locale: Locale }) {
-  const all = getAllPosts(locale)
+  const all = getListedPosts(locale)
   const posts = all.map(p => p.frontmatter)
   const ro = locale === 'ro'
   const used = new Set(collections.flatMap(group => group[4].map(item => item[0])))

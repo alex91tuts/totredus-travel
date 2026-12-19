@@ -163,6 +163,16 @@ function getMdxFilesRecursively(dir: string): string[] {
   return results
 }
 
+// Paginile cu `noindex: true` (ex. ofertele de zbor) se generează, dar nu intră în Google, sitemap, căutare și liste.
+export function isUnlisted(frontmatter: PostFrontmatter): boolean {
+  return frontmatter.noindex === true
+}
+
+// Articolele care apar în listele site-ului (prima pagină, carusele, căutare, pagini de locații).
+export function getListedPosts(locale: Locale): Post[] {
+  return getAllPosts(locale).filter(post => !isUnlisted(post.frontmatter))
+}
+
 export function getAllPosts(locale: Locale): Post[] {
   const localeDirectory = path.join(postsDirectory, locale)
 
@@ -654,7 +664,7 @@ export function getAllPostSlugs(locale: Locale): string[] {
 export function getRelatedPostsByCity(city: string, currentSlug: string, locale: Locale, limit: number = 7, country?: string): Post[] {
   if (!city) return []
 
-  const allPosts = getAllPosts(locale)
+  const allPosts = getListedPosts(locale)
 
   // Filter posts by city and exclude current post
   const relatedPosts = allPosts
@@ -694,7 +704,7 @@ export function getRelatedPostsByCity(city: string, currentSlug: string, locale:
 // Articole fără oraș (ghiduri practice, cazări inedite): întâi aceeași categorie (`categorie`),
 // apoi aceeași țară, apoi articole recente cu poză, ca să existe mereu un carusel.
 export function getRelatedPostsGeneral(currentSlug: string, locale: Locale, limit: number = 12, category?: string, country?: string): Post[] {
-  const allPosts = getAllPosts(locale).filter(post => post.frontmatter.slug !== currentSlug)
+  const allPosts = getListedPosts(locale).filter(post => post.frontmatter.slug !== currentSlug)
   const picked: Post[] = []
   const taken = new Set<string>()
   const add = (posts: Post[]) => {
@@ -724,7 +734,7 @@ function normalizeLocation(value: string): string {
 
 export function getPostsByLocation(location: string, locale: Locale): Post[] {
   const normalizedLocation = normalizeLocation(location)
-  const allPosts = getAllPosts(locale)
+  const allPosts = getListedPosts(locale)
 
   return allPosts.filter(post => {
     const normalizedTara = normalizeLocation(post.frontmatter.tara || post.frontmatter.country || '')

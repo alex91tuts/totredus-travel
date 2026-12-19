@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import sharp from 'sharp'
-import { getAllPosts, isAttraction } from '../lib/posts'
+import { getAllPosts, isAttraction, isUnlisted } from '../lib/posts'
 import { mediaPath } from '../lib/media'
 import { getTravelPhotos } from '../lib/travelPhotos'
 
@@ -10,7 +10,12 @@ async function buildMedia() {
   const dir = path.join(process.cwd(), 'public', 'media')
   fs.mkdirSync(dir, { recursive: true })
   for (const locale of ['ro', 'en'] as const) {
-    const index = getAllPosts(locale).map(post => {
+    const index = getAllPosts(locale).filter(post => {
+      // Pozele paginilor fără index se pregătesc și ele, dar paginile nu intră în căutare.
+      if (post.frontmatter.layout === 'travel') for (const photo of getTravelPhotos(post)) sources.add(decodeURIComponent(photo.src))
+      if (post.frontmatter.featuredImage.startsWith('/')) sources.add(post.frontmatter.featuredImage)
+      return !isUnlisted(post.frontmatter)
+    }).map(post => {
       const f = post.frontmatter
       if (f.layout === 'travel') {
         for (const photo of getTravelPhotos(post)) sources.add(decodeURIComponent(photo.src))

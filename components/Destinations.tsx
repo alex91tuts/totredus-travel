@@ -1,11 +1,11 @@
 import { authorName } from '@/lib/author'
 import Link from 'next/link'
 import { getTranslations, type Locale } from '@/lib/translations'
-import { getAllPosts } from '@/lib/posts'
+import { getListedPosts } from '@/lib/posts'
 
 export default async function Destinations({ locale }: { locale: Locale }) {
   const t = getTranslations(locale)
-  const posts = getAllPosts(locale).slice(0, 6) // Show first 6 posts
+  const posts = getListedPosts(locale).slice(0, 6) // Show first 6 posts
 
   return (
     <section className="py-20 bg-background">
