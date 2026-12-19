@@ -1,0 +1,157 @@
+{
+ "hotels Spinola Bay St Julian's": [
+  {
+   "nume": "St Julian's Bay Hotel",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 1680,
+   "pret_noapte": 76,
+   "lat": 35.9150631,
+   "lng": 14.492975799999998
+  },
+  {
+   "nume": "Spinola Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 391,
+   "pret_noapte": 66,
+   "lat": 35.9207676,
+   "lng": 14.490195799999999
+  },
+  {
+   "nume": "IKYK Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 814,
+   "pret_noapte": 72,
+   "lat": 35.9236454,
+   "lng": 14.490117499999998
+  },
+  {
+   "nume": "Hotel Valentina",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1389,
+   "pret_noapte": 88,
+   "lat": 35.922612199999996,
+   "lng": 14.491384399999998
+  },
+  {
+   "nume": "Dean Hamlet Hotel",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 380,
+   "pret_noapte": 61,
+   "lat": 35.9205166,
+   "lng": 14.489471100000001
+  },
+  {
+   "nume": "Mercure St. Julian's Malta",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1622,
+   "pret_noapte": 107,
+   "lat": 35.920843700000006,
+   "lng": 14.489785000000001
+  },
+  {
+   "nume": "Alexandra Hotel Malta",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 2956,
+   "pret_noapte": 93,
+   "lat": 35.922924,
+   "lng": 14.491765
+  },
+  {
+   "nume": "The Londoner Hotel St. Julian's",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 161,
+   "pret_noapte": 91,
+   "lat": 35.9232055,
+   "lng": 14.489840800000001
+  },
+  {
+   "nume": "Hotel Argento",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1238,
+   "pret_noapte": 97,
+   "lat": 35.9206388,
+   "lng": 14.489720000000002
+  },
+  {
+   "nume": "The St. George's Park Hotel Paceville",
+   "stele": 3,
+   "nota": 2.8,
+   "recenzii": 2713,
+   "pret_noapte": 58,
+   "lat": 35.9242998,
+   "lng": 14.489441200000002
+  },
+  {
+   "nume": "The Howard Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 421,
+   "pret_noapte": 81,
+   "lat": 35.9152505,
+   "lng": 14.4997221
+  },
+  {
+   "nume": "Holiday Inn Express Malta by IHG",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 2304,
+   "pret_noapte": 96,
+   "lat": 35.924272099999996,
+   "lng": 14.488347899999999
+  },
+  {
+   "nume": "The G Hotel by JL",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 242,
+   "pret_noapte": 78,
+   "lat": 35.921678199999995,
+   "lng": 14.490561199999998
+  },
+  {
+   "nume": "Carlton Hotel",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 938,
+   "pret_noapte": 90,
+   "lat": 35.9145296,
+   "lng": 14.496717799999999
+  },
+  {
+   "nume": "Hotel Scirocco St. Julian's, Affiliated by Meliá",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 137,
+   "pret_noapte": 94,
+   "lat": 35.9212462,
+   "lng": 14.490072699999999
+  },
+  {
+   "nume": "Number 11, St. Julian's Malta - Handwritten Collection",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 536,
+   "pret_noapte": 97,
+   "lat": 35.9230486,
+   "lng": 14.491502799999997
+  },
+  {
+   "nume": "Vegas Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 485,
+   "pret_noapte": 84,
+   "lat": 35.924349899999996,
+   "lng": 14.490770200000002
+  }
+ ]
+}

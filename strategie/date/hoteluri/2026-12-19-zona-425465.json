@@ -1,0 +1,166 @@
+{
+ "hotels in Gozo Malta": [
+  {
+   "nume": "Reef Hotel & Spa",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 307,
+   "pret_noapte": 73,
+   "lat": 36.0690234,
+   "lng": 14.2591237
+  },
+  {
+   "nume": "Hotel Ben Marsalforn, Affiliated by Meliá",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 48,
+   "pret_noapte": 96,
+   "lat": 36.070837,
+   "lng": 14.257137
+  },
+  {
+   "nume": "Grand Hotel Gozo",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 879,
+   "pret_noapte": 52,
+   "lat": 36.0266484,
+   "lng": 14.296073
+  },
+  {
+   "nume": "Hotel Calypso",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 920,
+   "pret_noapte": 74,
+   "lat": 36.071914,
+   "lng": 14.2607935
+  },
+  {
+   "nume": "Mandaraggio",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 4,
+   "pret_noapte": 93,
+   "lat": 36.0437619,
+   "lng": 14.2375796
+  },
+  {
+   "nume": "The Duke Boutique Hotel",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 705,
+   "pret_noapte": 76,
+   "lat": 36.044072299999996,
+   "lng": 14.2427572
+  },
+  {
+   "nume": "Cornucopia Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 664,
+   "pret_noapte": 86,
+   "lat": 36.0550399,
+   "lng": 14.2604863
+  },
+  {
+   "nume": "Electra Guesthouse",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 346,
+   "pret_noapte": 63,
+   "lat": 36.0708664,
+   "lng": 14.260100099999999
+  },
+  {
+   "nume": "Hotel Ta' Cenc & Spa",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 943,
+   "pret_noapte": 144,
+   "lat": 36.0210005,
+   "lng": 14.2509406
+  },
+  {
+   "nume": "Murella Living",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 433,
+   "pret_noapte": 51,
+   "lat": 36.0711576,
+   "lng": 14.2576103
+  },
+  {
+   "nume": "Ferrieha Farmhouse B&B",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 74,
+   "pret_noapte": 63,
+   "lat": 36.0316488,
+   "lng": 14.3110866
+  },
+  {
+   "nume": "San Andrea Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 443,
+   "pret_noapte": 63,
+   "lat": 36.0299078,
+   "lng": 14.217718699999999
+  },
+  {
+   "nume": "Lantern Guest House",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 245,
+   "pret_noapte": 71,
+   "lat": 36.070615499999995,
+   "lng": 14.2586148
+  },
+  {
+   "nume": "BLOCK Hotel Gozo Malta",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 283,
+   "pret_noapte": 40,
+   "lat": 36.0312292,
+   "lng": 14.2179742
+  },
+  {
+   "nume": "Kempinski Hotel San Lawrenz Malta",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 2544,
+   "pret_noapte": 175,
+   "lat": 36.0533558,
+   "lng": 14.2084125
+  },
+  {
+   "nume": "Azure W. House Bed & Breakfast",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 26,
+   "pret_noapte": 75,
+   "lat": 36.051881699999996,
+   "lng": 14.2031782
+  },
+  {
+   "nume": "Battistini Boutique Living Hotel and Spa",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 124,
+   "pret_noapte": 110,
+   "lat": 36.0406006,
+   "lng": 14.241731199999998
+  },
+  {
+   "nume": "Ta' Battista B&B Gozo",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 18,
+   "pret_noapte": 51,
+   "lat": 36.032303,
+   "lng": 14.265632
+  }
+ ]
+}

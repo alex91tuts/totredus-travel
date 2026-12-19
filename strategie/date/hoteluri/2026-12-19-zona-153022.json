@@ -1,0 +1,166 @@
+{
+ "hotels in Qawra Bugibba Malta": [
+  {
+   "nume": "Canifor Hotel",
+   "stele": 4,
+   "nota": 3.1,
+   "recenzii": 2639,
+   "pret_noapte": 39,
+   "lat": 35.9550629,
+   "lng": 14.4215114
+  },
+  {
+   "nume": "Hotel Santana Malta",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 3021,
+   "pret_noapte": 83,
+   "lat": 35.9538347,
+   "lng": 14.4209614
+  },
+  {
+   "nume": "Best Western Premier Malta",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 861,
+   "pret_noapte": 85,
+   "lat": 35.952523299999996,
+   "lng": 14.421991499999999
+  },
+  {
+   "nume": "Topaz Hotel",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 3330,
+   "pret_noapte": 59,
+   "lat": 35.946919699999995,
+   "lng": 14.412213099999999
+  },
+  {
+   "nume": "AX ODYCY Hotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 6360,
+   "pret_noapte": 104,
+   "lat": 35.9537913,
+   "lng": 14.423667599999998
+  },
+  {
+   "nume": "Primera Hotel",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 701,
+   "pret_noapte": 62,
+   "lat": 35.9506848,
+   "lng": 14.414436400000001
+  },
+  {
+   "nume": "Relax Inn Hotel",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 908,
+   "pret_noapte": 52,
+   "lat": 35.951037,
+   "lng": 14.414544000000001
+  },
+  {
+   "nume": "EUROCLUB Hotel",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 1058,
+   "pret_noapte": 73,
+   "lat": 35.953375699999995,
+   "lng": 14.4201508
+  },
+  {
+   "nume": "QAWRA Palace Resort & SPA",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 5509,
+   "pret_noapte": 0,
+   "lat": 35.9547343,
+   "lng": 14.4236424
+  },
+  {
+   "nume": "Hotel Soreda",
+   "stele": 4,
+   "nota": 3.8,
+   "recenzii": 2911,
+   "pret_noapte": 0,
+   "lat": 35.9502144,
+   "lng": 14.421978699999997
+  },
+  {
+   "nume": "ibis Styles St. Paul's Bay Malta",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 599,
+   "pret_noapte": 88,
+   "lat": 35.9512767,
+   "lng": 14.414672000000001
+  },
+  {
+   "nume": "Mayflower Hotel Malta",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1735,
+   "pret_noapte": 104,
+   "lat": 35.9542648,
+   "lng": 14.421201499999999
+  },
+  {
+   "nume": "Pebbles",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2692,
+   "pret_noapte": 71,
+   "lat": 35.94800550000001,
+   "lng": 14.410168700000002
+  },
+  {
+   "nume": "INNSiDE by Meliá Bugibba",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 79,
+   "pret_noapte": 126,
+   "lat": 35.952104,
+   "lng": 14.414467000000002
+  },
+  {
+   "nume": "Salini Resort",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2967,
+   "pret_noapte": 101,
+   "lat": 35.9480135,
+   "lng": 14.4278756
+  },
+  {
+   "nume": "Seaview Hotel Malta",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1970,
+   "pret_noapte": 135,
+   "lat": 35.953131299999995,
+   "lng": 14.416022899999998
+  },
+  {
+   "nume": "Coral",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 624,
+   "pret_noapte": 86,
+   "lat": 35.9473504,
+   "lng": 14.4137563
+  },
+  {
+   "nume": "DoubleTree by Hilton Malta",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1645,
+   "pret_noapte": 153,
+   "lat": 35.9541241,
+   "lng": 14.4181203
+  }
+ ]
+}

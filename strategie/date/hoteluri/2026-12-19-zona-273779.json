@@ -1,0 +1,166 @@
+{
+ "boutique hotels Valletta": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Hotel Opera",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 366,
+   "pret_noapte": 84,
+   "lat": 45.7531282,
+   "lng": 21.2236849
+  },
+  {
+   "nume": "The View",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 103,
+   "pret_noapte": 101,
+   "lat": 47.0029952,
+   "lng": 26.0914115
+  },
+  {
+   "nume": "Brătescu Mansion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 744,
+   "pret_noapte": 143,
+   "lat": 45.5126552,
+   "lng": 25.3735882
+  },
+  {
+   "nume": "Colț de Rai Hârtoape",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 130,
+   "pret_noapte": 47,
+   "lat": 47.3147996,
+   "lng": 26.7273857
+  },
+  {
+   "nume": "Pensiunea Avalanche",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 143,
+   "pret_noapte": 37,
+   "lat": 45.2807436,
+   "lng": 23.688698
+  },
+  {
+   "nume": "Thaya Rooms",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 79,
+   "pret_noapte": 49,
+   "lat": 43.8138487,
+   "lng": 28.5772864
+  },
+  {
+   "nume": "RED HOUSE",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 317,
+   "pret_noapte": 33,
+   "lat": 44.7441372,
+   "lng": 22.398970499999997
+  },
+  {
+   "nume": "Crowne Plaza Constanta - Mamaia Beach",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 428,
+   "pret_noapte": 134,
+   "lat": 44.2724116,
+   "lng": 28.620519599999998
+  },
+  {
+   "nume": "Pleiada Boutique Hotel & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2731,
+   "pret_noapte": 0,
+   "lat": 47.1349267,
+   "lng": 27.607415
+  },
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3517,
+   "pret_noapte": 0,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  },
+  {
+   "nume": "Absolut Residence Hateg",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 167,
+   "pret_noapte": 41,
+   "lat": 45.591262799999996,
+   "lng": 22.9299337
+  },
+  {
+   "nume": "Cascada Hotel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 438,
+   "pret_noapte": 69,
+   "lat": 45.2032751,
+   "lng": 24.242155399999998
+  },
+  {
+   "nume": "Carol Residence powered by NEO",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 55,
+   "pret_noapte": 37,
+   "lat": 45.7489552,
+   "lng": 21.2193196
+  },
+  {
+   "nume": "Curtea Brâncovenească",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 1293,
+   "pret_noapte": 37,
+   "lat": 44.186550499999996,
+   "lng": 28.6461264
+  },
+  {
+   "nume": "Hotel Acapulco",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1356,
+   "pret_noapte": 34,
+   "lat": 44.07071200000001,
+   "lng": 28.6384416
+  },
+  {
+   "nume": "Conacul Bernady Gyorgy",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 28,
+   "pret_noapte": 0,
+   "lat": 46.60372650000001,
+   "lng": 25.0897941
+  },
+  {
+   "nume": "Relax Eaza - Casa cu Hamac",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 236,
+   "pret_noapte": 26,
+   "lat": 44.1930164,
+   "lng": 28.614827299999998
+  }
+ ]
+}

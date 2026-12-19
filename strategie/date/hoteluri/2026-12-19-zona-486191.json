@@ -1,0 +1,157 @@
+{
+ "5 star hotels Valletta Floriana": [
+  {
+   "nume": "Epoque Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1265,
+   "pret_noapte": 170,
+   "lat": 44.4368267,
+   "lng": 26.0868979
+  },
+  {
+   "nume": "Sky Blue Hotel & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1004,
+   "pret_noapte": 182,
+   "lat": 44.984240199999995,
+   "lng": 25.9830156
+  },
+  {
+   "nume": "Radisson Blu Hotel, Cluj",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 869,
+   "pret_noapte": 100,
+   "lat": 46.767465099999995,
+   "lng": 23.5736051
+  },
+  {
+   "nume": "JW Marriott Bucharest Grand Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 12108,
+   "pret_noapte": 183,
+   "lat": 44.4256044,
+   "lng": 26.0768937
+  },
+  {
+   "nume": "Tresor Le Palais Timisoara, Curio Collection by Hilton",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1834,
+   "pret_noapte": 95,
+   "lat": 45.7628108,
+   "lng": 21.2748413
+  },
+  {
+   "nume": "Radisson Blu Hotel, Sinaia Cota 1400",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 215,
+   "pret_noapte": 245,
+   "lat": 45.3555287,
+   "lng": 25.5195513
+  },
+  {
+   "nume": "Lux Garden",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 791,
+   "pret_noapte": 72,
+   "lat": 45.4429892,
+   "lng": 25.589995899999998
+  },
+  {
+   "nume": "Grand Hotel Continental Bucharest",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 2463,
+   "pret_noapte": 149,
+   "lat": 44.4369829,
+   "lng": 26.0978814
+  },
+  {
+   "nume": "Lotus Therm Spa&Luxury Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 3928,
+   "pret_noapte": 253,
+   "lat": 46.9896245,
+   "lng": 21.9759751
+  },
+  {
+   "nume": "ELANIA Resort & Spa",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 212,
+   "pret_noapte": 112,
+   "lat": 46.7258692,
+   "lng": 23.5810942
+  },
+  {
+   "nume": "Radisson Blu Hotel Bucharest",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 16047,
+   "pret_noapte": 185,
+   "lat": 44.441334,
+   "lng": 26.0943887
+  },
+  {
+   "nume": "SunGarden",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 3907,
+   "pret_noapte": 175,
+   "lat": 46.8108691,
+   "lng": 23.4856338
+  },
+  {
+   "nume": "Grand Hotel Bucharest",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 7245,
+   "pret_noapte": 132,
+   "lat": 44.4371686,
+   "lng": 26.102331300000003
+  },
+  {
+   "nume": "Corinthia Grand Hotel du Boulevard Bucharest",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 358,
+   "pret_noapte": 335,
+   "lat": 44.4346745,
+   "lng": 26.0978642
+  },
+  {
+   "nume": "Grand Hotel Italia",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 5652,
+   "pret_noapte": 158,
+   "lat": 46.752095499999996,
+   "lng": 23.6060333
+  },
+  {
+   "nume": "ZET Hotel Timișoara",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 334,
+   "pret_noapte": 137,
+   "lat": 45.7307821,
+   "lng": 21.2490605
+  },
+  {
+   "nume": "InterContinental AthéNéE Palace Bucharest by IHG",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1397,
+   "pret_noapte": 157,
+   "lat": 44.4410854,
+   "lng": 26.0959725
+  }
+ ]
+}

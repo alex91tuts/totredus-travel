@@ -1,0 +1,166 @@
+{
+ "hotels Mdina Rabat Malta": [
+  {
+   "nume": "Howard House Hotel",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 31,
+   "pret_noapte": 165,
+   "lat": 35.883806799999995,
+   "lng": 14.4021616
+  },
+  {
+   "nume": "Maison Medina Malta",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 77,
+   "pret_noapte": 0,
+   "lat": 35.8839602,
+   "lng": 14.401549000000001
+  },
+  {
+   "nume": "Ta' Nina Boutique Hotel",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 10,
+   "pret_noapte": 0,
+   "lat": 35.884208799999996,
+   "lng": 14.4008509
+  },
+  {
+   "nume": "The Hidden Gem - Boutique Hotel",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 38,
+   "pret_noapte": 144,
+   "lat": 35.8825565,
+   "lng": 14.398869099999999
+  },
+  {
+   "nume": "Domus Boutique Hotel",
+   "stele": 2,
+   "nota": 5,
+   "recenzii": 43,
+   "pret_noapte": 0,
+   "lat": 35.8848018,
+   "lng": 14.400323199999999
+  },
+  {
+   "nume": "Villa Vittoria Guesthouse",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 44,
+   "pret_noapte": 0,
+   "lat": 35.883648799999996,
+   "lng": 14.4004605
+  },
+  {
+   "nume": "Il Bekka Suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 31,
+   "pret_noapte": 0,
+   "lat": 35.8838814,
+   "lng": 14.401569799999999
+  },
+  {
+   "nume": "Casa Radiant",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 18,
+   "pret_noapte": 0,
+   "lat": 35.883265,
+   "lng": 14.3994452
+  },
+  {
+   "nume": "Maleth Inn",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 164,
+   "pret_noapte": 151,
+   "lat": 35.883909599999996,
+   "lng": 14.401854199999999
+  },
+  {
+   "nume": "The Heritage Boutique Hotel - By Luxury Villas International",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 105,
+   "pret_noapte": 0,
+   "lat": 35.881948099999995,
+   "lng": 14.398138099999999
+  },
+  {
+   "nume": "Casa Azzopardi Suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 40,
+   "pret_noapte": 0,
+   "lat": 35.884183199999995,
+   "lng": 14.400289800000001
+  },
+  {
+   "nume": "MYN in Rabat",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 68,
+   "pret_noapte": 0,
+   "lat": 35.8835468,
+   "lng": 14.3985928
+  },
+  {
+   "nume": "Palazzo Bifora Boutique Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 208,
+   "pret_noapte": 249,
+   "lat": 35.8861916,
+   "lng": 14.402483499999999
+  },
+  {
+   "nume": "Adelphi Boutique Hotel",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 1,
+   "pret_noapte": 0,
+   "lat": 35.8829454,
+   "lng": 14.400712599999999
+  },
+  {
+   "nume": "Point de Vue",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 709,
+   "pret_noapte": 0,
+   "lat": 35.8833422,
+   "lng": 14.403669299999999
+  },
+  {
+   "nume": "XVI Suites",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 151,
+   "pret_noapte": 83,
+   "lat": 35.938982599999996,
+   "lng": 14.456462799999999
+  },
+  {
+   "nume": "Medina Lodge",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 19,
+   "pret_noapte": 0,
+   "lat": 35.882936799999996,
+   "lng": 14.3979571
+  },
+  {
+   "nume": "116 Townhouse",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 49,
+   "pret_noapte": 0,
+   "lat": 35.8780193,
+   "lng": 14.400205600000001
+  }
+ ]
+}

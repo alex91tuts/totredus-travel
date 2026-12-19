@@ -1,0 +1,218 @@
+{
+"malta cazare": {
+"vol": 2900,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"cazare malta": {
+"vol": 2900,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"cazare malta booking": {
+"vol": 260,
+"cpc": 0.41,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare malta 2026": {
+"vol": 210,
+"cpc": 1.03,
+"kd": 0,
+"intent": "informational"
+},
+"cazare valletta malta": {
+"vol": 170,
+"cpc": 0.58,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare malta valletta": {
+"vol": 140,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare sliema malta": {
+"vol": 140,
+"cpc": 0.6,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare malta airbnb": {
+"vol": 90,
+"cpc": 0.65,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina malta": {
+"vol": 50,
+"cpc": 0.89,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta sliema": {
+"vol": 40,
+"cpc": 0.78,
+"kd": null,
+"intent": "commercial"
+},
+"cazare mellieha malta": {
+"vol": 40,
+"cpc": 0.12,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta am fost acolo": {
+"vol": 40,
+"cpc": 1.02,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta st julians": {
+"vol": 40,
+"cpc": 0.6,
+"kd": null,
+"intent": "transactional"
+},
+"cazare st julians malta": {
+"vol": 40,
+"cpc": 0.46,
+"kd": null,
+"intent": "commercial"
+},
+"malta cazare plaja": {
+"vol": 30,
+"cpc": 0.57,
+"kd": null,
+"intent": "informational"
+},
+"malta cazare si avion": {
+"vol": 20,
+"cpc": 0.23,
+"kd": null,
+"intent": "transactional"
+},
+"cazare malta all inclusive": {
+"vol": 20,
+"cpc": 0.45,
+"kd": null,
+"intent": "commercial"
+},
+"cazare gozo malta": {
+"vol": 20,
+"cpc": 0.07,
+"kd": null,
+"intent": "commercial"
+},
+"oferte cazare malta": {
+"vol": 10,
+"cpc": 0.46,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta recomandari": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta 2025": {
+"vol": 10,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"cazare malta 2024": {
+"vol": 10,
+"cpc": null,
+"kd": 7,
+"intent": "commercial"
+},
+"cazare malta ieftina": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta plaja": {
+"vol": 10,
+"cpc": 0.82,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta apartamente": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"malta cazare ieftina": {
+"vol": 10,
+"cpc": 0.41,
+"kd": null,
+"intent": "commercial"
+},
+"malta zbor si cazare": {
+"vol": 10,
+"cpc": 0.41,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta 2023": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare insula gozo malta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare malta 2019": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta 2022": {
+"vol": 0,
+"cpc": null,
+"kd": 14,
+"intent": "commercial"
+},
+"cazare malta 2018": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare buna in malta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"am fost acolo malta cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malta 2020": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zbor si cazare malta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}

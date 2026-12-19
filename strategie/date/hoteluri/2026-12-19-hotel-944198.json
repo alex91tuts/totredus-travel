@@ -1,0 +1,84 @@
+{
+ "The Phoenicia Malta": [],
+ "Rosselli Valletta": [],
+ "Casa Ellul": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "The Palace Sliema": [],
+ "Hotel Juliani": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Hyatt Regency Malta": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Malta Marriott Resort & Spa": [
+  {
+   "nume": "JW Marriott Bucharest Grand Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 12108,
+   "pret_noapte": 203,
+   "lat": 44.4256044,
+   "lng": 26.0768937
+  }
+ ],
+ "db San Antonio Hotel + Spa": [],
+ "Xara Palace Relais": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 424,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  }
+ ],
+ "Cugó Gran Macina Grand Harbour": [
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3517,
+   "pret_noapte": 0,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  }
+ ],
+ "Mr Todd Hotel": [
+  {
+   "nume": "Casa Irinuca",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 235,
+   "pret_noapte": 26,
+   "lat": 47.5681977,
+   "lng": 25.469103500000003
+  }
+ ],
+ "Palazzo Consiglia": []
+}

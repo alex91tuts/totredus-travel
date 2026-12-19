@@ -1,0 +1,166 @@
+{
+ "hotels Floriana Malta": [
+  {
+   "nume": "Tritoni Mini Studios Floriana",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 64,
+   "pret_noapte": 99,
+   "lat": 35.8903144,
+   "lng": 14.506537499999999
+  },
+  {
+   "nume": "Tritoni Valletta Boutique Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 584,
+   "pret_noapte": 127,
+   "lat": 35.894065499999996,
+   "lng": 14.5038276
+  },
+  {
+   "nume": "Palazzo Sant Ursula",
+   "stele": 0,
+   "nota": 3.8,
+   "recenzii": 90,
+   "pret_noapte": 46,
+   "lat": 35.8974071,
+   "lng": 14.5151477
+  },
+  {
+   "nume": "Stylish Retro Suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 33,
+   "pret_noapte": 113,
+   "lat": 35.8899678,
+   "lng": 14.505766099999999
+  },
+  {
+   "nume": "St. Anne Palace by Tritoni Prestige",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 13,
+   "pret_noapte": 208,
+   "lat": 35.8913796,
+   "lng": 14.504738099999999
+  },
+  {
+   "nume": "Kapuccini Hill Boutique hotel",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 34,
+   "pret_noapte": 134,
+   "lat": 35.8906926,
+   "lng": 14.5059647
+  },
+  {
+   "nume": "23 Boutique Hotel",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 252,
+   "pret_noapte": 159,
+   "lat": 35.8907682,
+   "lng": 14.5057747
+  },
+  {
+   "nume": "Ellul Living",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 111,
+   "pret_noapte": 223,
+   "lat": 35.893159700000005,
+   "lng": 14.504266
+  },
+  {
+   "nume": "The Central guesthouse",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 124,
+   "pret_noapte": 91,
+   "lat": 35.891331099999995,
+   "lng": 14.4944649
+  },
+  {
+   "nume": "Quayside - Tritoni Express Rooms",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 12,
+   "pret_noapte": 153,
+   "lat": 35.890560300000004,
+   "lng": 14.506447300000001
+  },
+  {
+   "nume": "Grand Hotel Excelsior Malta",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 4835,
+   "pret_noapte": 0,
+   "lat": 35.8968634,
+   "lng": 14.5050961
+  },
+  {
+   "nume": "Mandera's Boutique Suites & Dorms",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 201,
+   "pret_noapte": 142,
+   "lat": 35.8991459,
+   "lng": 14.510381199999998
+  },
+  {
+   "nume": "Furjaniza Tritoni -Apartments and Suites",
+   "stele": 0,
+   "nota": 3.2,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 35.8903193,
+   "lng": 14.506544400000001
+  },
+  {
+   "nume": "Castille Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 619,
+   "pret_noapte": 135,
+   "lat": 35.895590999999996,
+   "lng": 14.511705
+  },
+  {
+   "nume": "Palazzo Leonardo",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 43,
+   "pret_noapte": 0,
+   "lat": 35.891026,
+   "lng": 14.5071787
+  },
+  {
+   "nume": "Floriana One Bedroom Studio House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 4,
+   "pret_noapte": 0,
+   "lat": 35.891007,
+   "lng": 14.505854799999998
+  },
+  {
+   "nume": "Senglea Suites",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 161,
+   "pret_noapte": 0,
+   "lat": 35.8895038,
+   "lng": 14.51611
+  },
+  {
+   "nume": "Floriana Waterfront",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 0,
+   "lat": 35.890965,
+   "lng": 14.507237000000002
+  }
+ ]
+}

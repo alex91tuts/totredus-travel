@@ -1,0 +1,166 @@
+{
+ "hotels in Mellieha Malta": [
+  {
+   "nume": "Maritim Antonine Hotel & Spa Malta",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 5413,
+   "pret_noapte": 64,
+   "lat": 35.958785299999995,
+   "lng": 14.361946300000001
+  },
+  {
+   "nume": "Radisson Blu Resort & Spa, Malta Golden Sands",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 5497,
+   "pret_noapte": 131,
+   "lat": 35.935623299999996,
+   "lng": 14.3432821
+  },
+  {
+   "nume": "Luna Holiday Complex",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1068,
+   "pret_noapte": 60,
+   "lat": 35.9657505,
+   "lng": 14.359088600000002
+  },
+  {
+   "nume": "Paradise Bay Resort",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 4588,
+   "pret_noapte": 63,
+   "lat": 35.9861028,
+   "lng": 14.332243399999998
+  },
+  {
+   "nume": "Riviera Spa Resort - Adults Only",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 7791,
+   "pret_noapte": 94,
+   "lat": 35.986418,
+   "lng": 14.343975700000001
+  },
+  {
+   "nume": "Ramla Bay Resort",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 5631,
+   "pret_noapte": 98,
+   "lat": 35.9872776,
+   "lng": 14.3483371
+  },
+  {
+   "nume": "Solana Hotel & Spa",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 3882,
+   "pret_noapte": 80,
+   "lat": 35.9571344,
+   "lng": 14.3624811
+  },
+  {
+   "nume": "db Seabank Resort + Spa",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 9682,
+   "pret_noapte": 236,
+   "lat": 35.9658586,
+   "lng": 14.3538319
+  },
+  {
+   "nume": "Pergola Hotel & Spa",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 2200,
+   "pret_noapte": 87,
+   "lat": 35.9592911,
+   "lng": 14.363514199999997
+  },
+  {
+   "nume": "Mellieha Bajja",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 6495,
+   "pret_noapte": 0,
+   "lat": 35.9667502,
+   "lng": 14.3526939
+  },
+  {
+   "nume": "Hotel VIU57",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 583,
+   "pret_noapte": 62,
+   "lat": 35.9616882,
+   "lng": 14.358814899999999
+  },
+  {
+   "nume": "Damare Resort & Spa",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 518,
+   "pret_noapte": 167,
+   "lat": 35.9497571,
+   "lng": 14.385829600000001
+  },
+  {
+   "nume": "Lure Hotel & Spa",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 157,
+   "pret_noapte": 230,
+   "lat": 35.9598094,
+   "lng": 14.360879899999999
+  },
+  {
+   "nume": "M31 Boutique Suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 139,
+   "pret_noapte": 159,
+   "lat": 35.9567517,
+   "lng": 14.364261599999997
+  },
+  {
+   "nume": "Xemxija Bay Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 378,
+   "pret_noapte": 46,
+   "lat": 35.9474795,
+   "lng": 14.3825278
+  },
+  {
+   "nume": "DOMS Boutique Living",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 83,
+   "pret_noapte": 129,
+   "lat": 35.960023899999996,
+   "lng": 14.3608572
+  },
+  {
+   "nume": "Azure - Golden Sands Resort & Spa",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 63,
+   "pret_noapte": 0,
+   "lat": 35.934652,
+   "lng": 14.344432000000001
+  },
+  {
+   "nume": "Porto Azzurro Aparthotel, Malta",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 1269,
+   "pret_noapte": 63,
+   "lat": 35.947285,
+   "lng": 14.382446999999999
+  }
+ ]
+}

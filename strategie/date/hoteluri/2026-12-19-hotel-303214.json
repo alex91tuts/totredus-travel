@@ -1,0 +1,168 @@
+{
+ "The Phoenicia Malta Floriana": [],
+ "Rosselli AX Privilege Valletta": [],
+ "Osborne Hotel Valletta": [
+  {
+   "nume": "Osborne Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1217,
+   "pret_noapte": 158,
+   "lat": 35.8985663,
+   "lng": 14.508766
+  }
+ ],
+ "Grand Harbour Hotel Valletta": [
+  {
+   "nume": "Grand Harbour Hotel",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 649,
+   "pret_noapte": 168,
+   "lat": 35.896028699999995,
+   "lng": 14.513327699999998
+  }
+ ],
+ "Casa Ellul Valletta": [],
+ "Palazzo Consiglia Valletta": [],
+ "AX The Palace Sliema": [],
+ "Mr Todd Hotel Sliema": [
+  {
+   "nume": "Pensiunea El Passo",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 642,
+   "pret_noapte": 34,
+   "lat": 46.559509299999995,
+   "lng": 24.5776272
+  }
+ ],
+ "Palazzo Violetta Sliema": [],
+ "Two Pillows Boutique Hostel Sliema": [
+  {
+   "nume": "Nest Boutique Hostel",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 392,
+   "pret_noapte": 27,
+   "lat": 44.424876499999996,
+   "lng": 26.096443999999998
+  }
+ ],
+ "Hotel Juliani St Julians": [
+  {
+   "nume": "Hotel Valentina",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1389,
+   "pret_noapte": 83,
+   "lat": 35.922612199999996,
+   "lng": 14.491384399999998
+  }
+ ],
+ "Hyatt Regency Malta St Julians": [
+  {
+   "nume": "Radisson Blu Resort, Malta St. Julian's",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 6931,
+   "pret_noapte": 98,
+   "lat": 35.9298791,
+   "lng": 14.490506599999998
+  }
+ ],
+ "Hotel Valentina St Julians": [
+  {
+   "nume": "Hotel Valentina",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1389,
+   "pret_noapte": 88,
+   "lat": 35.922612199999996,
+   "lng": 14.491384399999998
+  }
+ ],
+ "Malta Marriott Resort Balluta": [],
+ "db San Antonio Hotel Qawra": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "DoubleTree by Hilton Malta Bugibba": [],
+ "Hotel Santana Qawra": [
+  {
+   "nume": "Cardor Holiday Complex",
+   "stele": 3,
+   "nota": 3,
+   "recenzii": 518,
+   "pret_noapte": 24,
+   "lat": 35.9555012,
+   "lng": 14.421883800000002
+  }
+ ],
+ "Radisson Blu Resort Golden Sands Malta": [],
+ "Maritim Antonine Hotel Mellieha": [
+  {
+   "nume": "Maritim Antonine Hotel & Spa Malta",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 5413,
+   "pret_noapte": 64,
+   "lat": 35.958785299999995,
+   "lng": 14.361946300000001
+  }
+ ],
+ "Lure Hotel Mellieha": [
+  {
+   "nume": "Lure Hotel & Spa",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 157,
+   "pret_noapte": 230,
+   "lat": 35.9598094,
+   "lng": 14.360879899999999
+  }
+ ],
+ "Kempinski Hotel San Lawrenz Gozo": [],
+ "Hotel Calypso Marsalforn Gozo": [
+  {
+   "nume": "Hotel Calypso",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 920,
+   "pret_noapte": 70,
+   "lat": 36.071914,
+   "lng": 14.2607935
+  }
+ ],
+ "Quaint Boutique Hotel Nadur Gozo": [
+  {
+   "nume": "Quaint Boutique Hotel Nadur",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 232,
+   "pret_noapte": 81,
+   "lat": 36.0377748,
+   "lng": 14.294813099999999
+  }
+ ],
+ "The Duke Boutique Hotel Victoria Gozo": [
+  {
+   "nume": "The Duke Boutique Hotel",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 705,
+   "pret_noapte": 88,
+   "lat": 36.044072299999996,
+   "lng": 14.2427572
+  }
+ ],
+ "Cugo Gran Macina Senglea": [],
+ "The Xara Palace Mdina": []
+}

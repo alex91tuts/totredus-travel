@@ -1,0 +1,103 @@
+{
+ "5 star hotels St Julian's Malta": [
+  {
+   "nume": "Hilton Malta",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 7711,
+   "pret_noapte": 177,
+   "lat": 35.922019299999995,
+   "lng": 14.4930656
+  },
+  {
+   "nume": "The Westin Dragonara Resort, Malta",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 4056,
+   "pret_noapte": 210,
+   "lat": 35.925391700000006,
+   "lng": 14.492265000000002
+  },
+  {
+   "nume": "Corinthia St George's Bay",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 6845,
+   "pret_noapte": 143,
+   "lat": 35.929182,
+   "lng": 14.490134000000001
+  },
+  {
+   "nume": "Hyatt Regency Malta",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1312,
+   "pret_noapte": 138,
+   "lat": 35.9240606,
+   "lng": 14.487101299999999
+  },
+  {
+   "nume": "ME Malta",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 491,
+   "pret_noapte": 198,
+   "lat": 35.922444,
+   "lng": 14.489110999999998
+  },
+  {
+   "nume": "Malta Marriott Resort & Spa",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 2154,
+   "pret_noapte": 220,
+   "lat": 35.914488299999995,
+   "lng": 14.4928924
+  },
+  {
+   "nume": "InterContinental Malta by IHG",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 4669,
+   "pret_noapte": 182,
+   "lat": 35.923789299999996,
+   "lng": 14.488293299999999
+  },
+  {
+   "nume": "Hard Rock Hotel Malta",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 248,
+   "pret_noapte": 162,
+   "lat": 35.9277077,
+   "lng": 14.4887479
+  },
+  {
+   "nume": "Hyatt Centric Malta",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 532,
+   "pret_noapte": 143,
+   "lat": 35.923665899999996,
+   "lng": 14.486860700000001
+  },
+  {
+   "nume": "Radisson Blu Resort, Malta St. Julian's",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 6931,
+   "pret_noapte": 169,
+   "lat": 35.9298791,
+   "lng": 14.490506599999998
+  },
+  {
+   "nume": "voco Malta by IHG",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 494,
+   "pret_noapte": 131,
+   "lat": 35.9237667,
+   "lng": 14.487373400000001
+  }
+ ]
+}

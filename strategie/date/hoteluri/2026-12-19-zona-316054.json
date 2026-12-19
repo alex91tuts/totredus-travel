@@ -1,0 +1,166 @@
+{
+ "luxury hotels Valletta Malta": [
+  {
+   "nume": "Iniala Valletta",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 217,
+   "pret_noapte": 521,
+   "lat": 35.8962596,
+   "lng": 14.514270299999998
+  },
+  {
+   "nume": "Romègas Hotel",
+   "stele": 5,
+   "nota": 4.9,
+   "recenzii": 22,
+   "pret_noapte": 409,
+   "lat": 35.899075499999995,
+   "lng": 14.5117072
+  },
+  {
+   "nume": "Ursulino Valletta",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 219,
+   "pret_noapte": 210,
+   "lat": 35.8975436,
+   "lng": 14.515332499999998
+  },
+  {
+   "nume": "The Embassy Valletta Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1343,
+   "pret_noapte": 250,
+   "lat": 35.8987622,
+   "lng": 14.512534800000001
+  },
+  {
+   "nume": "The Phoenicia Malta",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 2195,
+   "pret_noapte": 896,
+   "lat": 35.895400599999995,
+   "lng": 14.5071474
+  },
+  {
+   "nume": "Grand Hotel Excelsior Malta",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 4835,
+   "pret_noapte": 0,
+   "lat": 35.8968634,
+   "lng": 14.5050961
+  },
+  {
+   "nume": "Barceló Fortina Malta",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 613,
+   "pret_noapte": 159,
+   "lat": 35.9071922,
+   "lng": 14.509236300000001
+  },
+  {
+   "nume": "Rosselli - AX Privilege",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 330,
+   "pret_noapte": 357,
+   "lat": 35.8988758,
+   "lng": 14.5153813
+  },
+  {
+   "nume": "The Gomerino Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 338,
+   "pret_noapte": 333,
+   "lat": 35.8977034,
+   "lng": 14.514870900000002
+  },
+  {
+   "nume": "Land's End Boutique Hotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 455,
+   "pret_noapte": 161,
+   "lat": 35.9076038,
+   "lng": 14.5076247
+  },
+  {
+   "nume": "The Vincent Boutique Hotel, BW Premier Collection",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 151,
+   "pret_noapte": 244,
+   "lat": 35.900278199999995,
+   "lng": 14.5167041
+  },
+  {
+   "nume": "1926 Le Soleil Hotel & Spa, Sliema Malta",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1857,
+   "pret_noapte": 166,
+   "lat": 35.909596799999996,
+   "lng": 14.508749
+  },
+  {
+   "nume": "AX The Saint John Boutique Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 219,
+   "pret_noapte": 198,
+   "lat": 35.898700999999996,
+   "lng": 14.515081
+  },
+  {
+   "nume": "The Barrister",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 302,
+   "pret_noapte": 271,
+   "lat": 35.899982400000006,
+   "lng": 14.514421399999998
+  },
+  {
+   "nume": "Palais Le Brun",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 445,
+   "pret_noapte": 245,
+   "lat": 35.9005915,
+   "lng": 14.514210799999999
+  },
+  {
+   "nume": "Palazzo Ignazio",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 225,
+   "pret_noapte": 229,
+   "lat": 35.898129399999995,
+   "lng": 14.515537899999998
+  },
+  {
+   "nume": "Valletta Lucente",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 137,
+   "pret_noapte": 254,
+   "lat": 35.897252099999996,
+   "lng": 14.5135307
+  },
+  {
+   "nume": "1926 Le Parisot Boutique Suites, Valletta Malta",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 101,
+   "pret_noapte": 323,
+   "lat": 35.8974037,
+   "lng": 14.514149
+  }
+ ]
+}

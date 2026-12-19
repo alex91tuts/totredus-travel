@@ -1,0 +1,157 @@
+{
+ "hotels in St Julian's Malta": [
+  {
+   "nume": "Radisson Blu Resort, Malta St. Julian's",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 6931,
+   "pret_noapte": 99,
+   "lat": 35.9298791,
+   "lng": 14.490506599999998
+  },
+  {
+   "nume": "Hotel Valentina",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1389,
+   "pret_noapte": 88,
+   "lat": 35.922612199999996,
+   "lng": 14.491384399999998
+  },
+  {
+   "nume": "Mercure St. Julian's Malta",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1622,
+   "pret_noapte": 107,
+   "lat": 35.920843700000006,
+   "lng": 14.489785000000001
+  },
+  {
+   "nume": "IKYK Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 814,
+   "pret_noapte": 72,
+   "lat": 35.9236454,
+   "lng": 14.490117499999998
+  },
+  {
+   "nume": "Holiday Inn Express Malta by IHG",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 2304,
+   "pret_noapte": 94,
+   "lat": 35.924272099999996,
+   "lng": 14.488347899999999
+  },
+  {
+   "nume": "St Julian's Bay Hotel",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 1680,
+   "pret_noapte": 76,
+   "lat": 35.9150631,
+   "lng": 14.492975799999998
+  },
+  {
+   "nume": "Alexandra Hotel Malta",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 2956,
+   "pret_noapte": 93,
+   "lat": 35.922924,
+   "lng": 14.491765
+  },
+  {
+   "nume": "VITA Hotel & Rooftop",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 364,
+   "pret_noapte": 73,
+   "lat": 35.9233878,
+   "lng": 14.4897429
+  },
+  {
+   "nume": "SOCITY HOTEL",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 374,
+   "pret_noapte": 77,
+   "lat": 35.923860999999995,
+   "lng": 14.4891642
+  },
+  {
+   "nume": "Carlton Hotel",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 938,
+   "pret_noapte": 81,
+   "lat": 35.9145296,
+   "lng": 14.496717799999999
+  },
+  {
+   "nume": "Hugo's Boutique Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 937,
+   "pret_noapte": 102,
+   "lat": 35.924361399999995,
+   "lng": 14.488831900000001
+  },
+  {
+   "nume": "Plaza Regency Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 2471,
+   "pret_noapte": 84,
+   "lat": 35.91466,
+   "lng": 14.497484600000002
+  },
+  {
+   "nume": "The Londoner Hotel St. Julian's",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 161,
+   "pret_noapte": 91,
+   "lat": 35.9232055,
+   "lng": 14.489840800000001
+  },
+  {
+   "nume": "The Howard Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 421,
+   "pret_noapte": 81,
+   "lat": 35.9152505,
+   "lng": 14.4997221
+  },
+  {
+   "nume": "Vivaldi Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 3991,
+   "pret_noapte": 112,
+   "lat": 35.9241167,
+   "lng": 14.4916083
+  },
+  {
+   "nume": "Dean Hamlet Hotel",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 380,
+   "pret_noapte": 61,
+   "lat": 35.9205166,
+   "lng": 14.489471100000001
+  },
+  {
+   "nume": "Hotel Scirocco St. Julian's, Affiliated by Meliá",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 137,
+   "pret_noapte": 94,
+   "lat": 35.9212462,
+   "lng": 14.490072699999999
+  }
+ ]
+}

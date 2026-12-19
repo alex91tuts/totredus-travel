@@ -1,0 +1,166 @@
+{
+ "AX hotels Sliema Malta": [
+  {
+   "nume": "Preluna Hotel - Malta",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 2773,
+   "pret_noapte": 115,
+   "lat": 35.9136001,
+   "lng": 14.5065977
+  },
+  {
+   "nume": "Plaza Regency Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 2471,
+   "pret_noapte": 84,
+   "lat": 35.91466,
+   "lng": 14.497484600000002
+  },
+  {
+   "nume": "Sliema Marina Hotel",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 1611,
+   "pret_noapte": 89,
+   "lat": 35.908467699999996,
+   "lng": 14.506495099999997
+  },
+  {
+   "nume": "The Howard Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 421,
+   "pret_noapte": 81,
+   "lat": 35.9152505,
+   "lng": 14.4997221
+  },
+  {
+   "nume": "Barceló Fortina Malta",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 613,
+   "pret_noapte": 159,
+   "lat": 35.9071922,
+   "lng": 14.509236300000001
+  },
+  {
+   "nume": "Courtyard by Marriott Sliema",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 533,
+   "pret_noapte": 167,
+   "lat": 35.914070599999995,
+   "lng": 14.506005199999999
+  },
+  {
+   "nume": "Azur Hotel by ST Hotels",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 2415,
+   "pret_noapte": 96,
+   "lat": 35.907005,
+   "lng": 14.4973944
+  },
+  {
+   "nume": "Carlton Hotel",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 938,
+   "pret_noapte": 90,
+   "lat": 35.9145296,
+   "lng": 14.496717799999999
+  },
+  {
+   "nume": "The Londoner Hotel Sliema",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 317,
+   "pret_noapte": 125,
+   "lat": 35.9083527,
+   "lng": 14.501113400000001
+  },
+  {
+   "nume": "Marea Boutique Hotels - Sliema",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 124,
+   "pret_noapte": 124,
+   "lat": 35.9115733,
+   "lng": 14.499635
+  },
+  {
+   "nume": "1926 Le Soleil Hotel & Spa, Sliema Malta",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1857,
+   "pret_noapte": 165,
+   "lat": 35.909596799999996,
+   "lng": 14.508749
+  },
+  {
+   "nume": "AX The Palace Malta",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 3101,
+   "pret_noapte": 0,
+   "lat": 35.9122695,
+   "lng": 14.503716100000002
+  },
+  {
+   "nume": "Strand Suites",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 268,
+   "pret_noapte": 89,
+   "lat": 35.907145299999996,
+   "lng": 14.4971625
+  },
+  {
+   "nume": "East Sliema Suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 108,
+   "pret_noapte": 90,
+   "lat": 35.9086913,
+   "lng": 14.507368000000001
+  },
+  {
+   "nume": "Europa",
+   "stele": 2,
+   "nota": 3.5,
+   "recenzii": 1416,
+   "pret_noapte": 72,
+   "lat": 35.9144064,
+   "lng": 14.506265099999998
+  },
+  {
+   "nume": "Ta' Tereża in Manwel Dimech",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 901,
+   "pret_noapte": 82,
+   "lat": 35.9100116,
+   "lng": 14.498028800000002
+  },
+  {
+   "nume": "Palazzo Violetta",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 458,
+   "pret_noapte": 112,
+   "lat": 35.9104902,
+   "lng": 14.4953633
+  },
+  {
+   "nume": "Eleven by Warren Collection",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 114,
+   "pret_noapte": 95,
+   "lat": 35.908008599999995,
+   "lng": 14.508518299999999
+  }
+ ]
+}

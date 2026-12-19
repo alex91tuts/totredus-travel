@@ -1,0 +1,166 @@
+{
+ "hotels in Valletta Malta": [
+  {
+   "nume": "Palazzo Sant Ursula",
+   "stele": 0,
+   "nota": 3.8,
+   "recenzii": 90,
+   "pret_noapte": 46,
+   "lat": 35.8974071,
+   "lng": 14.5151477
+  },
+  {
+   "nume": "Tritoni Harbour Suites - Valletta",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 114,
+   "pret_noapte": 112,
+   "lat": 35.896848899999995,
+   "lng": 14.5142849
+  },
+  {
+   "nume": "Bed in Valletta",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 61,
+   "lat": 35.897486,
+   "lng": 14.5154266
+  },
+  {
+   "nume": "Castille Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 619,
+   "pret_noapte": 135,
+   "lat": 35.895590999999996,
+   "lng": 14.511705
+  },
+  {
+   "nume": "The Embassy Valletta Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1343,
+   "pret_noapte": 250,
+   "lat": 35.8987622,
+   "lng": 14.512534800000001
+  },
+  {
+   "nume": "Mandera's Boutique Suites & Dorms",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 201,
+   "pret_noapte": 142,
+   "lat": 35.8991459,
+   "lng": 14.510381199999998
+  },
+  {
+   "nume": "Battery House",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 29,
+   "pret_noapte": 161,
+   "lat": 35.895628599999995,
+   "lng": 14.512768900000001
+  },
+  {
+   "nume": "Valletta Suites",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 10,
+   "pret_noapte": 153,
+   "lat": 35.899991899999996,
+   "lng": 14.510931500000002
+  },
+  {
+   "nume": "Palais Le Brun",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 445,
+   "pret_noapte": 242,
+   "lat": 35.9005915,
+   "lng": 14.514210799999999
+  },
+  {
+   "nume": "Capital Suites",
+   "stele": 2,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 120,
+   "lat": 35.8989593,
+   "lng": 14.5098139
+  },
+  {
+   "nume": "Valletta City Suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 7,
+   "pret_noapte": 154,
+   "lat": 35.9000664,
+   "lng": 14.511516799999999
+  },
+  {
+   "nume": "Osborne Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1217,
+   "pret_noapte": 168,
+   "lat": 35.8985663,
+   "lng": 14.508766
+  },
+  {
+   "nume": "Ursulino Valletta",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 219,
+   "pret_noapte": 210,
+   "lat": 35.8975436,
+   "lng": 14.515332499999998
+  },
+  {
+   "nume": "The Gomerino Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 338,
+   "pret_noapte": 262,
+   "lat": 35.8977034,
+   "lng": 14.514870900000002
+  },
+  {
+   "nume": "Iniala Valletta",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 217,
+   "pret_noapte": 521,
+   "lat": 35.8962596,
+   "lng": 14.514270299999998
+  },
+  {
+   "nume": "The Melior Boutique Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 181,
+   "pret_noapte": 156,
+   "lat": 35.8970586,
+   "lng": 14.510512199999997
+  },
+  {
+   "nume": "Casa Asti",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 243,
+   "pret_noapte": 156,
+   "lat": 35.8957234,
+   "lng": 14.5125754
+  },
+  {
+   "nume": "ALTANA by Valletta Vintage",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 44,
+   "pret_noapte": 195,
+   "lat": 35.901258899999995,
+   "lng": 14.5172391
+  }
+ ]
+}

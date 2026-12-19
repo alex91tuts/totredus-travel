@@ -1,0 +1,166 @@
+{
+ "hotels in Sliema Malta": [
+  {
+   "nume": "Preluna Hotel - Malta",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 2773,
+   "pret_noapte": 107,
+   "lat": 35.9136001,
+   "lng": 14.5065977
+  },
+  {
+   "nume": "Azur Hotel by ST Hotels",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 2415,
+   "pret_noapte": 83,
+   "lat": 35.907005,
+   "lng": 14.4973944
+  },
+  {
+   "nume": "Plaza Regency Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 2471,
+   "pret_noapte": 79,
+   "lat": 35.91466,
+   "lng": 14.497484600000002
+  },
+  {
+   "nume": "Barceló Fortina Malta",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 613,
+   "pret_noapte": 149,
+   "lat": 35.9071922,
+   "lng": 14.509236300000001
+  },
+  {
+   "nume": "Carlton Hotel",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 938,
+   "pret_noapte": 76,
+   "lat": 35.9145296,
+   "lng": 14.496717799999999
+  },
+  {
+   "nume": "Ta' Tereża in Manwel Dimech",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 901,
+   "pret_noapte": 77,
+   "lat": 35.9100116,
+   "lng": 14.498028800000002
+  },
+  {
+   "nume": "115 The Strand Hotel by NEU Collective",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 3083,
+   "pret_noapte": 82,
+   "lat": 35.9071421,
+   "lng": 14.4982778
+  },
+  {
+   "nume": "Palazzo Violetta",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 458,
+   "pret_noapte": 105,
+   "lat": 35.9104902,
+   "lng": 14.4953633
+  },
+  {
+   "nume": "Marea Boutique Hotels - Sliema",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 124,
+   "pret_noapte": 98,
+   "lat": 35.9115733,
+   "lng": 14.499635
+  },
+  {
+   "nume": "The Howard Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 421,
+   "pret_noapte": 76,
+   "lat": 35.9152505,
+   "lng": 14.4997221
+  },
+  {
+   "nume": "Land's End Boutique Hotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 455,
+   "pret_noapte": 140,
+   "lat": 35.9076038,
+   "lng": 14.5076247
+  },
+  {
+   "nume": "1926 Le Soleil Hotel & Spa, Sliema Malta",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1857,
+   "pret_noapte": 149,
+   "lat": 35.909596799999996,
+   "lng": 14.508749
+  },
+  {
+   "nume": "Courtyard by Marriott Sliema",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 533,
+   "pret_noapte": 155,
+   "lat": 35.914070599999995,
+   "lng": 14.506005199999999
+  },
+  {
+   "nume": "The Waterfront Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2760,
+   "pret_noapte": 209,
+   "lat": 35.907579,
+   "lng": 14.498766999999999
+  },
+  {
+   "nume": "The Londoner Hotel Sliema",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 317,
+   "pret_noapte": 117,
+   "lat": 35.9083527,
+   "lng": 14.501113400000001
+  },
+  {
+   "nume": "Two Pillows Boutique Hostel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 690,
+   "pret_noapte": 78,
+   "lat": 35.910274,
+   "lng": 14.503271100000001
+  },
+  {
+   "nume": "St Julian's Bay Hotel",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 1680,
+   "pret_noapte": 69,
+   "lat": 35.9150631,
+   "lng": 14.492975799999998
+  },
+  {
+   "nume": "Urban Rooms by NEU Collective",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 181,
+   "pret_noapte": 83,
+   "lat": 35.9076843,
+   "lng": 14.4977989
+  }
+ ]
+}
