@@ -1,0 +1,99 @@
+{
+"sursa": "Booking.com (pagina hotelului), EUR, 2 adulti, 15-18.04.2027 (3 nopti, joi-duminica), cel mai mic tarif afisat pentru o camera de 2 persoane (data-hotel-rounded-price), sesiune nelogata, fara Genius; verificat 20.12.2026; nota/recenzii = Booking (JSON-LD), 20.12.2026. Blanq Carmen si Cantagua nu aveau tarife deschise pentru aprilie 2027: Blanq Carmen 18-21.01.2027 = 282, 08-11.02.2027 = 401; Cantagua 08-11.02.2027 = 71 (pat/camera hostel). min = total 3 nopti; pe_noapte = min/3.",
+"hoteluri": {
+"venecia": {
+"min": 644,
+"pe_noapte": 215,
+"booking": "9.2/9847"
+},
+"myr-plaza-mercado-and-spa": {
+"min": 735,
+"pe_noapte": 245,
+"booking": "9.4/2631"
+},
+"only-you-valencia": {
+"min": 907,
+"pe_noapte": 302,
+"booking": "9.4/4930"
+},
+"home-youth-hostel": {
+"min": 165,
+"pe_noapte": 55,
+"booking": "8.6/1564",
+"nota": "hostel, tipul de pat/camera neverificat"
+},
+"del-carmen-valencia": {
+"min": null,
+"pe_noapte": null,
+"feb": 401,
+"ian": 282,
+"booking": "8.6/2282"
+},
+"caro": {
+"min": 770,
+"pe_noapte": 257,
+"booking": "9.3/762"
+},
+"vincci-palace": {
+"min": 927,
+"pe_noapte": 309,
+"booking": "8.6/4205"
+},
+"petitpalacegermanias": {
+"min": 617,
+"pe_noapte": 206,
+"booking": "8.6/1711"
+},
+"yours-boutique": {
+"min": 770,
+"pe_noapte": 257,
+"booking": "9.4/675"
+},
+"sweet-sohotel": {
+"min": 656,
+"pe_noapte": 219,
+"booking": "9.0/2902",
+"nota": "doar 2 tarife disponibile; 19-22.04.2027 = 460"
+},
+"cantagua-hostel": {
+"min": null,
+"feb": 71,
+"booking": "8.5/554"
+},
+"dimar": {
+"min": 534,
+"pe_noapte": 178,
+"booking": "9.0/2895"
+},
+"hospes-palau-de-la-mar": {
+"min": 1016,
+"pe_noapte": 339,
+"booking": "8.8/710"
+},
+"balneariolasarenas": {
+"min": 1332,
+"pe_noapte": 444,
+"booking": "9.0/2610"
+},
+"balandret": {
+"min": 644,
+"pe_noapte": 215,
+"booking": "8.6/1046"
+},
+"neptunovalencia": {
+"min": 778,
+"pe_noapte": 259,
+"booking": "8.4/1276"
+},
+"barcelo-valencia": {
+"min": 504,
+"pe_noapte": 168,
+"booking": "8.8/1884"
+},
+"hotelmalcomandbarret": {
+"min": 499,
+"pe_noapte": 166,
+"booking": "8.7/11309"
+}
+}
+}

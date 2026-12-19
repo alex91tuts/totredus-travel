@@ -1,0 +1,166 @@
+{
+ "hotels in El Carmen Valencia": [
+  {
+   "nume": "Living Valencia Apartments",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 272,
+   "pret_noapte": 141,
+   "lat": 39.472687799999996,
+   "lng": -0.3777406
+  },
+  {
+   "nume": "The Central House Valencia Mercado Central",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 174,
+   "pret_noapte": 42,
+   "lat": 39.4734367,
+   "lng": -0.38090009999999996
+  },
+  {
+   "nume": "Blanq Carmen Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1209,
+   "pret_noapte": 0,
+   "lat": 39.480052,
+   "lng": -0.37739
+  },
+  {
+   "nume": "Axel Hotel Valencia",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 328,
+   "pret_noapte": 206,
+   "lat": 39.478986299999995,
+   "lng": -0.3781362
+  },
+  {
+   "nume": "Hotel Ad Hoc Carmen",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 464,
+   "pret_noapte": 160,
+   "lat": 39.477533,
+   "lng": -0.37621899999999997
+  },
+  {
+   "nume": "Numa Valencia Sant Agustí",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 104,
+   "pret_noapte": 149,
+   "lat": 39.4734085,
+   "lng": -0.38414119999999996
+  },
+  {
+   "nume": "Red Nest Hostel Valencia",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 969,
+   "pret_noapte": 62,
+   "lat": 39.472991,
+   "lng": -0.3719664
+  },
+  {
+   "nume": "Room Valencia",
+   "stele": 1,
+   "nota": 4.2,
+   "recenzii": 445,
+   "pret_noapte": 57,
+   "lat": 39.4776338,
+   "lng": -0.37623399999999996
+  },
+  {
+   "nume": "Hostal Antigua Morellana",
+   "stele": 1,
+   "nota": 4.8,
+   "recenzii": 575,
+   "pret_noapte": 133,
+   "lat": 39.4746528,
+   "lng": -0.3771854
+  },
+  {
+   "nume": "Hotel Puerta Serranos",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 667,
+   "pret_noapte": 234,
+   "lat": 39.4794201,
+   "lng": -0.3767065
+  },
+  {
+   "nume": "Hospederia del Pilar",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 814,
+   "pret_noapte": 96,
+   "lat": 39.4750705,
+   "lng": -0.3797201
+  },
+  {
+   "nume": "Serranos Towers",
+   "stele": 1,
+   "nota": 4.6,
+   "recenzii": 222,
+   "pret_noapte": 0,
+   "lat": 39.478611799999996,
+   "lng": -0.3764513
+  },
+  {
+   "nume": "Boutique El Carmen -Apartamentos- Valencia Luxury",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 39.4780271,
+   "lng": -0.3787501
+  },
+  {
+   "nume": "Mythic Valencia",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 264,
+   "pret_noapte": 160,
+   "lat": 39.4829832,
+   "lng": -0.3766562
+  },
+  {
+   "nume": "Caro Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 579,
+   "pret_noapte": 231,
+   "lat": 39.475855700000004,
+   "lng": -0.3718595
+  },
+  {
+   "nume": "Numa València El Carme",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 104,
+   "pret_noapte": 205,
+   "lat": 39.4780295,
+   "lng": -0.3818568
+  },
+  {
+   "nume": "San Lorenzo Hotel Boutique",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 848,
+   "pret_noapte": 168,
+   "lat": 39.4780849,
+   "lng": -0.37488830000000006
+  },
+  {
+   "nume": "L'Esplai Valencia",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 209,
+   "pret_noapte": 191,
+   "lat": 39.473821,
+   "lng": -0.37471129999999997
+  }
+ ]
+}

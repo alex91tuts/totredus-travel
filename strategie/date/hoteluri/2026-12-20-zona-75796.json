@@ -1,0 +1,166 @@
+{
+ "hotels near Mercado de Colon Valencia": [
+  {
+   "nume": "Hotel Primus Valencia",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 4885,
+   "pret_noapte": 111,
+   "lat": 39.457977799999995,
+   "lng": -0.3451568
+  },
+  {
+   "nume": "Meliá Valencia",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 5983,
+   "pret_noapte": 150,
+   "lat": 39.49465,
+   "lng": -0.401122
+  },
+  {
+   "nume": "You & Co. Saler Beach Boutique",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 884,
+   "pret_noapte": 112,
+   "lat": 39.383224399999996,
+   "lng": -0.3326168
+  },
+  {
+   "nume": "Hotel Dimar",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2897,
+   "pret_noapte": 160,
+   "lat": 39.468357399999995,
+   "lng": -0.3650019
+  },
+  {
+   "nume": "Living Valencia Apartments",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 272,
+   "pret_noapte": 141,
+   "lat": 39.472687799999996,
+   "lng": -0.3777406
+  },
+  {
+   "nume": "Parador de El Saler",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 3432,
+   "pret_noapte": 147,
+   "lat": 39.3207526,
+   "lng": -0.30191419999999997
+  },
+  {
+   "nume": "Mon Suites Jardín de Ayora",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 190,
+   "pret_noapte": 132,
+   "lat": 39.464921499999996,
+   "lng": -0.3446394
+  },
+  {
+   "nume": "SH Valencia Palace",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 3959,
+   "pret_noapte": 197,
+   "lat": 39.4675619,
+   "lng": -0.3600268
+  },
+  {
+   "nume": "Numa Valencia Sant Agustí",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 104,
+   "pret_noapte": 149,
+   "lat": 39.4734085,
+   "lng": -0.38414119999999996
+  },
+  {
+   "nume": "El Coso",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 9029,
+   "pret_noapte": 144,
+   "lat": 39.463734699999996,
+   "lng": -0.32330929999999997
+  },
+  {
+   "nume": "La Novieta Boutique Hotel",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 181,
+   "pret_noapte": 193,
+   "lat": 39.4580522,
+   "lng": -0.370117
+  },
+  {
+   "nume": "Casa Del Patriarca",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 356,
+   "pret_noapte": 144,
+   "lat": 39.471611100000004,
+   "lng": -0.37306809999999996
+  },
+  {
+   "nume": "Hotel Eurostars Gran Valencia",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2600,
+   "pret_noapte": 141,
+   "lat": 39.4915713,
+   "lng": -0.398184
+  },
+  {
+   "nume": "Bob W Valencia Patraix",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 176,
+   "pret_noapte": 121,
+   "lat": 39.4508268,
+   "lng": -0.3944232
+  },
+  {
+   "nume": "Sercotel Sorolla Palace",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 6492,
+   "pret_noapte": 132,
+   "lat": 39.495731299999996,
+   "lng": -0.4011246
+  },
+  {
+   "nume": "Casual Natura Valencia",
+   "stele": 1,
+   "nota": 4.7,
+   "recenzii": 324,
+   "pret_noapte": 105,
+   "lat": 39.470209499999996,
+   "lng": -0.3898712
+  },
+  {
+   "nume": "SH Colón Valencia Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 514,
+   "pret_noapte": 201,
+   "lat": 39.4673048,
+   "lng": -0.3743516
+  },
+  {
+   "nume": "SAMAN HOTEL BOUTIQUE",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 490,
+   "pret_noapte": 152,
+   "lat": 39.4639818,
+   "lng": -0.343592
+  }
+ ]
+}

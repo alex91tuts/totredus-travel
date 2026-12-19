@@ -1,0 +1,116 @@
+{
+ "Only YOU Hotel Valencia": [],
+ "Caro Hotel Valencia": [],
+ "Hotel Venecia Plaza Centro Valencia": [
+  {
+   "nume": "Venecia Plaza Centro",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 2701,
+   "pret_noapte": 191,
+   "lat": 39.4709083,
+   "lng": -0.37705249999999996
+  }
+ ],
+ "MYR Plaza Mercado Spa Valencia": [],
+ "Blanq Carmen Hotel Valencia": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Vincci Palace Valencia": [
+  {
+   "nume": "Hotel Vincci Lys",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2016,
+   "pret_noapte": 327,
+   "lat": 39.4683327,
+   "lng": -0.37478269999999997
+  }
+ ],
+ "Home Youth Hostel Valencia": [],
+ "Petit Palace Ruzafa Valencia": [],
+ "YOURS Boutique Stay Valencia": [
+  {
+   "nume": "YOURS Boutique Hotel",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 182,
+   "pret_noapte": 285,
+   "lat": 39.4620089,
+   "lng": -0.37697939999999996
+  }
+ ],
+ "Senator Parque Central Valencia": [],
+ "Cantagua Hostel Valencia": [],
+ "Hospes Palau de la Mar Valencia": [],
+ "SH Colon Valencia": [],
+ "Las Arenas Balneario Resort Valencia": [
+  {
+   "nume": "Las Arenas Balneario Resort",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 10819,
+   "pret_noapte": 345,
+   "lat": 39.4664455,
+   "lng": -0.32456589999999996
+  }
+ ],
+ "Hotel Neptuno Valencia": [
+  {
+   "nume": "Meliá Valencia",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 5983,
+   "pret_noapte": 143,
+   "lat": 39.49465,
+   "lng": -0.401122
+  }
+ ],
+ "Hotel Sol Playa Valencia": [
+  {
+   "nume": "Hotel SolPlaya",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 1217,
+   "pret_noapte": 172,
+   "lat": 39.4650758,
+   "lng": -0.323688
+  }
+ ],
+ "Hotel Boutique Balandret Valencia": [],
+ "Barcelo Valencia": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "NH Valencia Las Artes": [],
+ "Hotel Malcom and Barret Valencia": [],
+ "Hotel Medium Valencia": [],
+ "Catalonia Excelsior Valencia": [],
+ "Meliá Plaza Valencia": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Casual Vintage Valencia": []
+}

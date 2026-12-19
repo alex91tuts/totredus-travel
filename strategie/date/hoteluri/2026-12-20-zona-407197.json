@@ -1,0 +1,166 @@
+{
+ "hotels in Ruzafa Valencia": [
+  {
+   "nume": "Hotel One Shot Puerta Ruzafa",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 288,
+   "pret_noapte": 161,
+   "lat": 39.4670558,
+   "lng": -0.37462039999999996
+  },
+  {
+   "nume": "Sercotel Valencia Ruzafa",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 67,
+   "pret_noapte": 165,
+   "lat": 39.462862,
+   "lng": -0.3778201
+  },
+  {
+   "nume": "Petit Palace Ruzafa",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1519,
+   "pret_noapte": 159,
+   "lat": 39.462736299999996,
+   "lng": -0.3761296
+  },
+  {
+   "nume": "Líbere Valencia Ruzafa",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 63,
+   "pret_noapte": 239,
+   "lat": 39.4615738,
+   "lng": -0.3769375
+  },
+  {
+   "nume": "La Novieta Boutique Hotel",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 181,
+   "pret_noapte": 175,
+   "lat": 39.4580522,
+   "lng": -0.370117
+  },
+  {
+   "nume": "Blanq Ruzafa",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 137,
+   "pret_noapte": 149,
+   "lat": 39.4633247,
+   "lng": -0.3734609
+  },
+  {
+   "nume": "SH Valencia Palace",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 3959,
+   "pret_noapte": 179,
+   "lat": 39.4675619,
+   "lng": -0.3600268
+  },
+  {
+   "nume": "Hotel Dimar",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2897,
+   "pret_noapte": 145,
+   "lat": 39.468357399999995,
+   "lng": -0.3650019
+  },
+  {
+   "nume": "SH Colón Valencia Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 514,
+   "pret_noapte": 183,
+   "lat": 39.4673048,
+   "lng": -0.3743516
+  },
+  {
+   "nume": "Nalu Ruzafa Boutique Rooms",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 35,
+   "pret_noapte": 159,
+   "lat": 39.4652986,
+   "lng": -0.37667819999999996
+  },
+  {
+   "nume": "Hotel One Shot Reina Victoria",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1179,
+   "pret_noapte": 167,
+   "lat": 39.4702826,
+   "lng": -0.3753561
+  },
+  {
+   "nume": "OASIS SUITES RUZAFA",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 20,
+   "pret_noapte": 0,
+   "lat": 39.462750799999995,
+   "lng": -0.37048899999999996
+  },
+  {
+   "nume": "B&B Hi València Cánovas",
+   "stele": 1,
+   "nota": 3.9,
+   "recenzii": 645,
+   "pret_noapte": 85,
+   "lat": 39.4693776,
+   "lng": -0.3662958
+  },
+  {
+   "nume": "Senator Parque Central",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 4674,
+   "pret_noapte": 134,
+   "lat": 39.4576104,
+   "lng": -0.375463
+  },
+  {
+   "nume": "Hotel NH Collection Valencia Colón",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1282,
+   "pret_noapte": 213,
+   "lat": 39.4684923,
+   "lng": -0.3726162
+  },
+  {
+   "nume": "Hotel Blanq Gran Vía",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 146,
+   "pret_noapte": 180,
+   "lat": 39.466113199999995,
+   "lng": -0.3725862
+  },
+  {
+   "nume": "Grand Hotel Centenari, Valencia, Autograph Collection",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 205,
+   "pret_noapte": 327,
+   "lat": 39.4690555,
+   "lng": -0.37597569999999997
+  },
+  {
+   "nume": "Soho Valencia, Ruzafa",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 983,
+   "pret_noapte": 214,
+   "lat": 39.463754,
+   "lng": -0.37711629999999996
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "hotels near Malvarrosa beach Valencia": [
+  {
+   "nume": "El Coso",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 9029,
+   "pret_noapte": 156,
+   "lat": 39.463734699999996,
+   "lng": -0.32330929999999997
+  },
+  {
+   "nume": "Hotel Miramar Valencia",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 1238,
+   "pret_noapte": 172,
+   "lat": 39.4642981,
+   "lng": -0.3236137
+  },
+  {
+   "nume": "Parador de El Saler",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 3432,
+   "pret_noapte": 158,
+   "lat": 39.3207526,
+   "lng": -0.30191419999999997
+  },
+  {
+   "nume": "Las Arenas Balneario Resort",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 10819,
+   "pret_noapte": 444,
+   "lat": 39.4664455,
+   "lng": -0.32456589999999996
+  },
+  {
+   "nume": "Hotel Neptuno",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1473,
+   "pret_noapte": 232,
+   "lat": 39.4631739,
+   "lng": -0.32341359999999997
+  },
+  {
+   "nume": "Hotel Boutique Sabbia Valencia",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1214,
+   "pret_noapte": 199,
+   "lat": 39.4641738,
+   "lng": -0.3233684
+  },
+  {
+   "nume": "Malvarrosa Beach Rooms",
+   "stele": 2,
+   "nota": 2.5,
+   "recenzii": 291,
+   "pret_noapte": 162,
+   "lat": 39.4645422,
+   "lng": -0.3233195
+  },
+  {
+   "nume": "Hotel SolPlaya",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 1217,
+   "pret_noapte": 166,
+   "lat": 39.4650758,
+   "lng": -0.323688
+  },
+  {
+   "nume": "La Chipirona Boutique Rooms",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 183,
+   "lat": 39.4855333,
+   "lng": -0.3255669
+  },
+  {
+   "nume": "Hostal La Barraca",
+   "stele": 1,
+   "nota": 3.1,
+   "recenzii": 359,
+   "pret_noapte": 0,
+   "lat": 39.4645584,
+   "lng": -0.3236243
+  }
+ ]
+}

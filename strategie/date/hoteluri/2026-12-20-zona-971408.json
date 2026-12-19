@@ -1,0 +1,166 @@
+{
+ "hotels in Ciutat Vella Valencia": [
+  {
+   "nume": "The Central House Valencia Mercado Central",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 174,
+   "pret_noapte": 42,
+   "lat": 39.4734367,
+   "lng": -0.38090009999999996
+  },
+  {
+   "nume": "B&B Hi València Cánovas",
+   "stele": 1,
+   "nota": 3.9,
+   "recenzii": 645,
+   "pret_noapte": 92,
+   "lat": 39.4693776,
+   "lng": -0.3662958
+  },
+  {
+   "nume": "Axel Hotel Valencia",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 328,
+   "pret_noapte": 174,
+   "lat": 39.478986299999995,
+   "lng": -0.3781362
+  },
+  {
+   "nume": "Room Valencia",
+   "stele": 1,
+   "nota": 4.2,
+   "recenzii": 445,
+   "pret_noapte": 57,
+   "lat": 39.4776338,
+   "lng": -0.37623399999999996
+  },
+  {
+   "nume": "Numa Valencia Sant Agustí",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 104,
+   "pret_noapte": 149,
+   "lat": 39.4734085,
+   "lng": -0.38414119999999996
+  },
+  {
+   "nume": "River Hostel",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 1991,
+   "pret_noapte": 65,
+   "lat": 39.4761613,
+   "lng": -0.3708161
+  },
+  {
+   "nume": "Hotel Valencia Suits You",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 900,
+   "pret_noapte": 119,
+   "lat": 39.473867999999996,
+   "lng": -0.36809569999999997
+  },
+  {
+   "nume": "Living Valencia Apartments",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 272,
+   "pret_noapte": 141,
+   "lat": 39.472687799999996,
+   "lng": -0.3777406
+  },
+  {
+   "nume": "Hotel RH Sorolla Centro",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1149,
+   "pret_noapte": 0,
+   "lat": 39.468214499999995,
+   "lng": -0.37569159999999996
+  },
+  {
+   "nume": "Hospederia del Pilar",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 814,
+   "pret_noapte": 96,
+   "lat": 39.4750705,
+   "lng": -0.3797201
+  },
+  {
+   "nume": "Hostal Antigua Morellana",
+   "stele": 1,
+   "nota": 4.8,
+   "recenzii": 575,
+   "pret_noapte": 117,
+   "lat": 39.4746528,
+   "lng": -0.3771854
+  },
+  {
+   "nume": "Red Nest Hostel Valencia",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 969,
+   "pret_noapte": 60,
+   "lat": 39.472991,
+   "lng": -0.3719664
+  },
+  {
+   "nume": "Sweet Hoteles",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 29,
+   "pret_noapte": 0,
+   "lat": 39.4716976,
+   "lng": -0.3748998
+  },
+  {
+   "nume": "Voghe Premium Flats",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 302,
+   "pret_noapte": 135,
+   "lat": 39.4693453,
+   "lng": -0.38015079999999996
+  },
+  {
+   "nume": "B&B Hi Valencia Boutique",
+   "stele": 1,
+   "nota": 3.9,
+   "recenzii": 343,
+   "pret_noapte": 127,
+   "lat": 39.472896899999995,
+   "lng": -0.370693
+  },
+  {
+   "nume": "Casual Valencia Vintage",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 2427,
+   "pret_noapte": 157,
+   "lat": 39.4713583,
+   "lng": -0.37634170000000006
+  },
+  {
+   "nume": "Hotel One Shot Reina Victoria",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1179,
+   "pret_noapte": 184,
+   "lat": 39.4702826,
+   "lng": -0.3753561
+  },
+  {
+   "nume": "Mythic Valencia",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 264,
+   "pret_noapte": 129,
+   "lat": 39.4829832,
+   "lng": -0.3766562
+  }
+ ]
+}

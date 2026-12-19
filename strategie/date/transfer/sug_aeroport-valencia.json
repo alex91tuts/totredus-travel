@@ -1,0 +1,224 @@
+{
+"valencia aeroport": {
+"vol": 1900,
+"cpc": 1.85,
+"kd": 7,
+"intent": "navigational"
+},
+"aeroport valencia plecari": {
+"vol": 90,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+"aeroport valencia sosiri": {
+"vol": 70,
+"cpc": 0.06,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport de valencia": {
+"vol": 70,
+"cpc": 1.28,
+"kd": 12,
+"intent": "navigational"
+},
+"castellon valencia aeroport": {
+"vol": 50,
+"cpc": 0.02,
+"kd": null,
+"intent": "navigational"
+},
+"transport aeroport castellón valencia": {
+"vol": 40,
+"cpc": 0.73,
+"kd": null,
+"intent": "informational"
+},
+"plecari aeroport valencia": {
+"vol": 40,
+"cpc": 0.02,
+"kd": null,
+"intent": "navigational"
+},
+"transport aeroport castellón-valencia": {
+"vol": 40,
+"cpc": 0.73,
+"kd": null,
+"intent": "informational"
+},
+"aeroport valencia castellón": {
+"vol": 40,
+"cpc": 0.42,
+"kd": null,
+"intent": "navigational"
+},
+"sosiri aeroport valencia": {
+"vol": 30,
+"cpc": 0.21,
+"kd": null,
+"intent": "navigational"
+},
+"castellón valencia aeroport": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport valencia centru": {
+"vol": 20,
+"cpc": 0.16,
+"kd": null,
+"intent": "navigational"
+},
+"inchirieri auto valencia aeroport": {
+"vol": 20,
+"cpc": 1.74,
+"kd": null,
+"intent": "transactional"
+},
+"transfer aeroport castellon valencia": {
+"vol": 20,
+"cpc": 1.16,
+"kd": null,
+"intent": "transactional"
+},
+"aeroport valencia spania": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport valencia centru": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport valencia vlc": {
+"vol": 20,
+"cpc": 1.24,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport castellón valencia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport valencia benidorm": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport valencia manises": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transfer aeroport valencia benidorm": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"transport valencia aeroport castellon": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta aeroport castellon valencia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport valencia benidorm": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "navigational"
+},
+"metrou valencia aeroport": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"transport valencia aeroport": {
+"vol": 10,
+"cpc": 0.74,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport valencia departures": {
+"vol": 10,
+"cpc": null,
+"kd": 43,
+"intent": "informational"
+},
+"distanta aeroport castellón valencia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport valencia centru": {
+"vol": 10,
+"cpc": 0.42,
+"kd": null,
+"intent": "informational"
+},
+"bus aeroport valencia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport valencia transport": {
+"vol": 10,
+"cpc": 2.35,
+"kd": null,
+"intent": "navigational"
+},
+"metro valencia aeroport centre ville": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"transfer valencia aeroport benidorm": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"harta aeroport valencia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport valencia nume": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport valencia harta": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport langa valencia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}
