@@ -1,0 +1,166 @@
+{
+ "Macedon Hotel Thassos": [
+  {
+   "nume": "Azure luxury suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 67,
+   "pret_noapte": 79,
+   "lat": 40.609778299999995,
+   "lng": 24.6124475
+  },
+  {
+   "nume": "INSPIRA STUDIOS THASSOS",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 9,
+   "pret_noapte": 61,
+   "lat": 40.731182499999996,
+   "lng": 24.5520368
+  },
+  {
+   "nume": "Meli Boutique Apartments Thassos",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 87,
+   "pret_noapte": 105,
+   "lat": 40.6242553,
+   "lng": 24.538082199999998
+  },
+  {
+   "nume": "Thassian Riviera Hotel",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 241,
+   "pret_noapte": 72,
+   "lat": 40.757263099999996,
+   "lng": 24.5772227
+  },
+  {
+   "nume": "Maranton Beach Hotel",
+   "stele": 4,
+   "nota": 3.6,
+   "recenzii": 706,
+   "pret_noapte": 86,
+   "lat": 40.674464,
+   "lng": 24.761492999999998
+  },
+  {
+   "nume": "Olea Thassos",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 44,
+   "pret_noapte": 78,
+   "lat": 40.6352827,
+   "lng": 24.573507
+  },
+  {
+   "nume": "Lavender Apartments",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 15,
+   "pret_noapte": 70,
+   "lat": 40.707676899999996,
+   "lng": 24.760729899999998
+  },
+  {
+   "nume": "Vereya Beach Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 105,
+   "pret_noapte": 115,
+   "lat": 40.7200286,
+   "lng": 24.7552193
+  },
+  {
+   "nume": "Astris Sun",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 476,
+   "pret_noapte": 77,
+   "lat": 40.5833934,
+   "lng": 24.641930499999997
+  },
+  {
+   "nume": "Hotel Natasa",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 392,
+   "pret_noapte": 53,
+   "lat": 40.713930999999995,
+   "lng": 24.744111999999998
+  },
+  {
+   "nume": "Lido Thassos Hotel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 191,
+   "pret_noapte": 99,
+   "lat": 40.777967,
+   "lng": 24.7101975
+  },
+  {
+   "nume": "The Mini Resort Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 168,
+   "pret_noapte": 107,
+   "lat": 40.747481,
+   "lng": 24.574109099999998
+  },
+  {
+   "nume": "Ilio Mare Hotel & Resort by GHH I Thassos",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 2259,
+   "pret_noapte": 166,
+   "lat": 40.7554544,
+   "lng": 24.562049899999998
+  },
+  {
+   "nume": "Alexandra Beach Thassos Spa Resort",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2891,
+   "pret_noapte": 206,
+   "lat": 40.6142665,
+   "lng": 24.6031218
+  },
+  {
+   "nume": "ETHÉREAL Thassos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 57,
+   "pret_noapte": 62,
+   "lat": 40.7736965,
+   "lng": 24.696561
+  },
+  {
+   "nume": "Mario's house Thassos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 40.6934268,
+   "lng": 24.5546123
+  },
+  {
+   "nume": "Aethria",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 499,
+   "pret_noapte": 88,
+   "lat": 40.7767799,
+   "lng": 24.705722599999998
+  },
+  {
+   "nume": "Aelia Villa Thasos",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 281,
+   "pret_noapte": 120,
+   "lat": 40.7760256,
+   "lng": 24.6956825
+  }
+ ]
+}

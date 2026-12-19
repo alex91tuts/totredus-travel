@@ -1,0 +1,157 @@
+{
+ "hotels in Limenaria Thassos": [
+  {
+   "nume": "Villa Oasis",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 83,
+   "pret_noapte": 71,
+   "lat": 40.6274458,
+   "lng": 24.5721272
+  },
+  {
+   "nume": "Thassos Hotel Grand Beach",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 649,
+   "pret_noapte": 155,
+   "lat": 40.6260938,
+   "lng": 24.5617254
+  },
+  {
+   "nume": "Hotel Asterias",
+   "stele": 1,
+   "nota": 4.3,
+   "recenzii": 310,
+   "pret_noapte": 75,
+   "lat": 40.626066099999996,
+   "lng": 24.5738922
+  },
+  {
+   "nume": "Villa Lithi",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 48,
+   "pret_noapte": 47,
+   "lat": 40.6302787,
+   "lng": 24.5782818
+  },
+  {
+   "nume": "Thalassies Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 819,
+   "pret_noapte": 105,
+   "lat": 40.6260626,
+   "lng": 24.5722214
+  },
+  {
+   "nume": "Ξενοδοχείο Παπαγεωργίου",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 96,
+   "pret_noapte": 65,
+   "lat": 40.6263199,
+   "lng": 24.5774018
+  },
+  {
+   "nume": "Star Bay Luxury",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 10,
+   "pret_noapte": 59,
+   "lat": 40.6258029,
+   "lng": 24.5789321
+  },
+  {
+   "nume": "The Dome Luxury Hotel Thassos",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 480,
+   "pret_noapte": 118,
+   "lat": 40.6271437,
+   "lng": 24.5678382
+  },
+  {
+   "nume": "SALTARIS, JOHN, TOURISTIKI - EMPORIKI S.A.",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 176,
+   "pret_noapte": 135,
+   "lat": 40.6259409,
+   "lng": 24.5661283
+  },
+  {
+   "nume": "Blue View Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 369,
+   "pret_noapte": 151,
+   "lat": 40.6258139,
+   "lng": 24.565724
+  },
+  {
+   "nume": "Studios Christos",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 186,
+   "pret_noapte": 67,
+   "lat": 40.6265576,
+   "lng": 24.5700061
+  },
+  {
+   "nume": "The Rose of Limenaria",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 6,
+   "pret_noapte": 80,
+   "lat": 40.6296505,
+   "lng": 24.566722499999997
+  },
+  {
+   "nume": "Grecian Sea",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 93,
+   "pret_noapte": 86,
+   "lat": 40.627233499999996,
+   "lng": 24.5708687
+  },
+  {
+   "nume": "Villa Anthelion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 213,
+   "pret_noapte": 102,
+   "lat": 40.6269006,
+   "lng": 24.5718322
+  },
+  {
+   "nume": "Olive Boutique Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 48,
+   "pret_noapte": 92,
+   "lat": 40.626587099999995,
+   "lng": 24.5717143
+  },
+  {
+   "nume": "Reverie Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 186,
+   "pret_noapte": 172,
+   "lat": 40.6261675,
+   "lng": 24.569881499999997
+  },
+  {
+   "nume": "Hotel Ralitsa",
+   "stele": 0,
+   "nota": 3.6,
+   "recenzii": 100,
+   "pret_noapte": 94,
+   "lat": 40.6260792,
+   "lng": 24.5728381
+  }
+ ]
+}

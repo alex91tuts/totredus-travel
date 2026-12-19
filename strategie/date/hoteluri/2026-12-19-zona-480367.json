@@ -1,0 +1,328 @@
+{
+ "Enavlion Hotel Thassos": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 405,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 106,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Dana",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1383,
+   "pret_noapte": 19,
+   "lat": 43.8467878,
+   "lng": 28.5906687
+  },
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3518,
+   "pret_noapte": 112,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  },
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 63,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  },
+  {
+   "nume": "Biotour Ghimeș-Făget",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 363,
+   "pret_noapte": 30,
+   "lat": 46.571320199999995,
+   "lng": 26.079953200000002
+  },
+  {
+   "nume": "Sanda",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 899,
+   "pret_noapte": 25,
+   "lat": 43.847448199999995,
+   "lng": 28.5927036
+  },
+  {
+   "nume": "Hotel Bicaz Pirates Resort",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2173,
+   "pret_noapte": 29,
+   "lat": 44.256226999999996,
+   "lng": 28.6207966
+  },
+  {
+   "nume": "ibis Styles Venus",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 382,
+   "pret_noapte": 25,
+   "lat": 43.847086,
+   "lng": 28.598007799999998
+  },
+  {
+   "nume": "Kastély Panzió",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 816,
+   "pret_noapte": 30,
+   "lat": 46.74691310000001,
+   "lng": 25.527464499999997
+  },
+  {
+   "nume": "Hotel 2D Resort and Spa",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 373,
+   "pret_noapte": 23,
+   "lat": 43.8679395,
+   "lng": 28.599537800000004
+  },
+  {
+   "nume": "Gama House & Garden official",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 266,
+   "pret_noapte": 30,
+   "lat": 47.6752843,
+   "lng": 24.4570327
+  },
+  {
+   "nume": "Grand Hotel Astoria",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 1506,
+   "pret_noapte": 27,
+   "lat": 44.240168499999996,
+   "lng": 28.622825400000004
+  },
+  {
+   "nume": "Anemona Boutique Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 108,
+   "pret_noapte": 68,
+   "lat": 44.3131621,
+   "lng": 23.8049498
+  },
+  {
+   "nume": "Cabana Harțagu - Hartagel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 280,
+   "pret_noapte": 49,
+   "lat": 45.5739409,
+   "lng": 26.196157799999998
+  },
+  {
+   "nume": "Brătescu Mansion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 744,
+   "pret_noapte": 143,
+   "lat": 45.5126552,
+   "lng": 25.3735882
+  },
+  {
+   "nume": "Blue Bay Hotel",
+   "stele": 0,
+   "nota": 4.95,
+   "recenzii": 8,
+   "pret_noapte": 117,
+   "lat": 40.70930862426758,
+   "lng": 24.754390716552734
+  },
+  {
+   "nume": "Nadia's Beach House - Three-Bedroom House",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 4,
+   "pret_noapte": 129,
+   "lat": 40.61753845214844,
+   "lng": 24.598939895629883
+  },
+  {
+   "nume": "One-Bedroom Villa with a private, heated, infinity pool",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 14,
+   "pret_noapte": 379,
+   "lat": 40.70610046386719,
+   "lng": 24.756860733032227
+  },
+  {
+   "nume": "Wave Sound Apartments - Beach View",
+   "stele": 0,
+   "nota": 4.747059,
+   "recenzii": 34,
+   "pret_noapte": 112,
+   "lat": 40.64353561401367,
+   "lng": 24.51612663269043
+  },
+  {
+   "nume": "Petra Houses",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 16,
+   "pret_noapte": 73,
+   "lat": 40.61048889160156,
+   "lng": 24.613189697265625
+  },
+  {
+   "nume": "The Mini Resort Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 168,
+   "pret_noapte": 107,
+   "lat": 40.747481,
+   "lng": 24.574109099999998
+  },
+  {
+   "nume": "Aethria",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 499,
+   "pret_noapte": 81,
+   "lat": 40.7767799,
+   "lng": 24.705722599999998
+  },
+  {
+   "nume": "Blue View Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 369,
+   "pret_noapte": 146,
+   "lat": 40.6258139,
+   "lng": 24.565724
+  },
+  {
+   "nume": "Aphrodite of Thassos",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 77,
+   "pret_noapte": 75,
+   "lat": 40.6431213,
+   "lng": 24.518228999999998
+  },
+  {
+   "nume": "Thassos Grand Resort",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1778,
+   "pret_noapte": 282,
+   "lat": 40.6197164,
+   "lng": 24.7613855
+  },
+  {
+   "nume": "Thassian Riviera Hotel",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 241,
+   "pret_noapte": 64,
+   "lat": 40.7572622,
+   "lng": 24.577231100000002
+  },
+  {
+   "nume": "Endless Blue Sea Resort Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 338,
+   "pret_noapte": 169,
+   "lat": 40.7159389,
+   "lng": 24.757248399999998
+  },
+  {
+   "nume": "Lido Thassos Hotel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 191,
+   "pret_noapte": 85,
+   "lat": 40.77796250000001,
+   "lng": 24.7102051
+  },
+  {
+   "nume": "Ntinas Filoxenia Hotel & Spa",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 823,
+   "pret_noapte": 184,
+   "lat": 40.7071234,
+   "lng": 24.760909599999998
+  },
+  {
+   "nume": "Hotel Pegasus - Adult Friendly",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 323,
+   "pret_noapte": 86,
+   "lat": 40.778115799999995,
+   "lng": 24.707478
+  },
+  {
+   "nume": "Alexandra Golden Family All Inclusive Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 683,
+   "pret_noapte": 323,
+   "lat": 40.722630099999996,
+   "lng": 24.756321399999997
+  },
+  {
+   "nume": "Rachoni Beach Hotel",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 1143,
+   "pret_noapte": 109,
+   "lat": 40.7788214,
+   "lng": 24.610816999999997
+  },
+  {
+   "nume": "Thassos Hotel Grand Beach",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 649,
+   "pret_noapte": 145,
+   "lat": 40.6260938,
+   "lng": 24.5617254
+  },
+  {
+   "nume": "Tarsanas Luxurious Studios",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1403,
+   "pret_noapte": 88,
+   "lat": 40.7776901,
+   "lng": 24.6913441
+  },
+  {
+   "nume": "Epicentrum Suites",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 100,
+   "pret_noapte": 100,
+   "lat": 40.6307377,
+   "lng": 24.5742712
+  }
+ ]
+}

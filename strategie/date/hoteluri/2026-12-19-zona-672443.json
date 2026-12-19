@@ -1,0 +1,157 @@
+{
+ "A for Art Hotel Thassos": [
+  {
+   "nume": "Billion Stars Glamping in Thymonia Valley",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 9,
+   "pret_noapte": 71,
+   "lat": 40.613486,
+   "lng": 24.724045399999998
+  },
+  {
+   "nume": "Soho Exclusive Suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 143,
+   "pret_noapte": 127,
+   "lat": 40.7100462,
+   "lng": 24.7562855
+  },
+  {
+   "nume": "Mario's house Thassos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 40.6934268,
+   "lng": 24.5546123
+  },
+  {
+   "nume": "Menta Studios",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 24,
+   "pret_noapte": 59,
+   "lat": 40.711933099999996,
+   "lng": 24.757107599999998
+  },
+  {
+   "nume": "Aelia Villa Thasos",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 281,
+   "pret_noapte": 120,
+   "lat": 40.7760256,
+   "lng": 24.6956825
+  },
+  {
+   "nume": "Aethria",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 499,
+   "pret_noapte": 88,
+   "lat": 40.7767799,
+   "lng": 24.705722599999998
+  },
+  {
+   "nume": "Ester Luxury Rooms",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 58,
+   "pret_noapte": 97,
+   "lat": 40.7106694,
+   "lng": 24.7589957
+  },
+  {
+   "nume": "Azure luxury suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 67,
+   "pret_noapte": 79,
+   "lat": 40.609778299999995,
+   "lng": 24.6124475
+  },
+  {
+   "nume": "Vereya Beach Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 105,
+   "pret_noapte": 115,
+   "lat": 40.7200286,
+   "lng": 24.7552193
+  },
+  {
+   "nume": "Lido Thassos Hotel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 191,
+   "pret_noapte": 99,
+   "lat": 40.777967,
+   "lng": 24.7101975
+  },
+  {
+   "nume": "MOTIVO THASSOS",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 118,
+   "pret_noapte": 96,
+   "lat": 40.713478099999996,
+   "lng": 24.7564596
+  },
+  {
+   "nume": "Essentia Vita Comfy Suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 118,
+   "pret_noapte": 96,
+   "lat": 40.7756855,
+   "lng": 24.698272499999998
+  },
+  {
+   "nume": "Tarsanas Luxurious Studios",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1403,
+   "pret_noapte": 102,
+   "lat": 40.77768100000001,
+   "lng": 24.691324899999998
+  },
+  {
+   "nume": "Esperides by milimoi",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 504,
+   "pret_noapte": 77,
+   "lat": 40.7859949,
+   "lng": 24.6648455
+  },
+  {
+   "nume": "The Dome Luxury Hotel Thassos",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 480,
+   "pret_noapte": 118,
+   "lat": 40.6271437,
+   "lng": 24.5678382
+  },
+  {
+   "nume": "Aphrodite of Thassos",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 77,
+   "pret_noapte": 87,
+   "lat": 40.6431213,
+   "lng": 24.518228999999998
+  },
+  {
+   "nume": "Hotel Timoleon",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 230,
+   "pret_noapte": 94,
+   "lat": 40.7797151,
+   "lng": 24.709499200000003
+  }
+ ]
+}

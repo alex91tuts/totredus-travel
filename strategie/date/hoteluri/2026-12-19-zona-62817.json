@@ -1,0 +1,157 @@
+{
+ "hotels in Skala Potamia Thassos": [
+  {
+   "nume": "Vereya Beach Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 105,
+   "pret_noapte": 100,
+   "lat": 40.7200286,
+   "lng": 24.7552193
+  },
+  {
+   "nume": "Ipsario Garden Hotel",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 123,
+   "pret_noapte": 123,
+   "lat": 40.717222299999996,
+   "lng": 24.7390129
+  },
+  {
+   "nume": "Perla Beach Thassos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 107,
+   "pret_noapte": 112,
+   "lat": 40.7189706,
+   "lng": 24.7553436
+  },
+  {
+   "nume": "Rastoni Thassos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 157,
+   "pret_noapte": 115,
+   "lat": 40.7102964,
+   "lng": 24.7556463
+  },
+  {
+   "nume": "Oli Terra",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 319,
+   "pret_noapte": 106,
+   "lat": 40.7100249,
+   "lng": 24.7556154
+  },
+  {
+   "nume": "Theros luxury suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 165,
+   "pret_noapte": 247,
+   "lat": 40.719521799999995,
+   "lng": 24.7547057
+  },
+  {
+   "nume": "Sole Mare",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 80,
+   "pret_noapte": 94,
+   "lat": 40.7175668,
+   "lng": 24.7557983
+  },
+  {
+   "nume": "Tereza Golden",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 72,
+   "pret_noapte": 108,
+   "lat": 40.718909,
+   "lng": 24.754115499999997
+  },
+  {
+   "nume": "Kladis Club Holidays",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 149,
+   "pret_noapte": 99,
+   "lat": 40.7187231,
+   "lng": 24.754253
+  },
+  {
+   "nume": "Hotel Natasa",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 392,
+   "pret_noapte": 51,
+   "lat": 40.713930999999995,
+   "lng": 24.744111999999998
+  },
+  {
+   "nume": "Mare Monte Small Boutique Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 135,
+   "pret_noapte": 0,
+   "lat": 40.728638,
+   "lng": 24.755672999999998
+  },
+  {
+   "nume": "Ocean Beach Hotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 432,
+   "pret_noapte": 0,
+   "lat": 40.7130989,
+   "lng": 24.7538332
+  },
+  {
+   "nume": "Ariadni Hotel Bungalows",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 211,
+   "pret_noapte": 149,
+   "lat": 40.7121153,
+   "lng": 24.7493256
+  },
+  {
+   "nume": "La Isola Verde",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 82,
+   "pret_noapte": 131,
+   "lat": 40.7104377,
+   "lng": 24.7556752
+  },
+  {
+   "nume": "Aneton Hotel",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 162,
+   "pret_noapte": 67,
+   "lat": 40.7258567,
+   "lng": 24.7511692
+  },
+  {
+   "nume": "Hotel Korina",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 479,
+   "pret_noapte": 0,
+   "lat": 40.713902499999996,
+   "lng": 24.751348699999998
+  },
+  {
+   "nume": "Pietra e Mare Thassos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 162,
+   "pret_noapte": 0,
+   "lat": 40.709378,
+   "lng": 24.753101899999997
+  }
+ ]
+}

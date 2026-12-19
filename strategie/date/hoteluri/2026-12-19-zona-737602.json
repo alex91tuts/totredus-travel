@@ -1,0 +1,328 @@
+{
+ "Enavlion Hotel Chrysi Ammoudia": [
+  {
+   "nume": "Enavlion Elegance Seaside Luxury",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 10,
+   "pret_noapte": 127,
+   "lat": 40.730911299999995,
+   "lng": 24.760442599999998
+  },
+  {
+   "nume": "Enavlion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 517,
+   "pret_noapte": 0,
+   "lat": 40.729112199999996,
+   "lng": 24.757829100000002
+  },
+  {
+   "nume": "Hotel Thassos Ellinas",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 27,
+   "pret_noapte": 0,
+   "lat": 40.731975999999996,
+   "lng": 24.7610901
+  },
+  {
+   "nume": "Princess Golden Beach Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 621,
+   "pret_noapte": 116,
+   "lat": 40.727551999999996,
+   "lng": 24.7561924
+  },
+  {
+   "nume": "Synthea Suites",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 30,
+   "pret_noapte": 112,
+   "lat": 40.7321593,
+   "lng": 24.7609617
+  },
+  {
+   "nume": "Hotel Emerald & Suites",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 290,
+   "pret_noapte": 0,
+   "lat": 40.7318426,
+   "lng": 24.757441399999998
+  },
+  {
+   "nume": "Liberty Hotel",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 144,
+   "pret_noapte": 0,
+   "lat": 40.7308442,
+   "lng": 24.7591376
+  },
+  {
+   "nume": "Golden Sand Hotel & Resort",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 805,
+   "pret_noapte": 0,
+   "lat": 40.7308107,
+   "lng": 24.760309799999998
+  },
+  {
+   "nume": "Sunny Hotel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 204,
+   "pret_noapte": 0,
+   "lat": 40.7332925,
+   "lng": 24.7613931
+  },
+  {
+   "nume": "Quintessina Luxury Stay",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 22,
+   "pret_noapte": 186,
+   "lat": 40.7308679,
+   "lng": 24.7575868
+  },
+  {
+   "nume": "Semiramis Luxury Suites",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 135,
+   "pret_noapte": 127,
+   "lat": 40.730975099999995,
+   "lng": 24.758468099999998
+  },
+  {
+   "nume": "Hotel Dionysos",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 238,
+   "pret_noapte": 0,
+   "lat": 40.7340424,
+   "lng": 24.7647753
+  },
+  {
+   "nume": "Doma by Kristina",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 32,
+   "pret_noapte": 0,
+   "lat": 40.7311666,
+   "lng": 24.7588573
+  },
+  {
+   "nume": "Golden Beach Inn",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 206,
+   "pret_noapte": 0,
+   "lat": 40.7313741,
+   "lng": 24.7571536
+  },
+  {
+   "nume": "Dimitris Hotel",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 144,
+   "pret_noapte": 0,
+   "lat": 40.727371399999996,
+   "lng": 24.7530327
+  },
+  {
+   "nume": "Euphoria Boutique Hotel",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 88,
+   "pret_noapte": 0,
+   "lat": 40.728074,
+   "lng": 24.7562458
+  },
+  {
+   "nume": "Dimitrious Boutique",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 11,
+   "pret_noapte": 96,
+   "lat": 40.7280477,
+   "lng": 24.7555299
+  },
+  {
+   "nume": "Alexandra Golden Family All Inclusive Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 683,
+   "pret_noapte": 398,
+   "lat": 40.722630099999996,
+   "lng": 24.756321399999997
+  },
+  {
+   "nume": "Hotel Stefanos",
+   "stele": 2,
+   "nota": 5,
+   "recenzii": 11,
+   "pret_noapte": 0,
+   "lat": 40.7265978,
+   "lng": 24.7565471
+  },
+  {
+   "nume": "Aurea Mare Thassos | Luxury Sea-View Suites Collection",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 22,
+   "pret_noapte": 0,
+   "lat": 40.733101999999995,
+   "lng": 24.7637683
+  },
+  {
+   "nume": "PAVLOS ROOMS-GOLDEN BEACH THASSOS",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 60,
+   "pret_noapte": 0,
+   "lat": 40.7269253,
+   "lng": 24.756226100000003
+  },
+  {
+   "nume": "Vereya Beach Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 105,
+   "pret_noapte": 124,
+   "lat": 40.7200139,
+   "lng": 24.755561699999998
+  },
+  {
+   "nume": "La Santa",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 111,
+   "pret_noapte": 0,
+   "lat": 40.7285788,
+   "lng": 24.7571658
+  },
+  {
+   "nume": "Alexandra Golden Boutique Hotel",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 40.7319716,
+   "lng": 24.761445
+  },
+  {
+   "nume": "Corali Studios",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 157,
+   "pret_noapte": 77,
+   "lat": 40.7269856,
+   "lng": 24.751974999999998
+  },
+  {
+   "nume": "Anna Apartments",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 54,
+   "pret_noapte": 0,
+   "lat": 40.7323689,
+   "lng": 24.7605832
+  },
+  {
+   "nume": "Aneton Hotel",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 162,
+   "pret_noapte": 0,
+   "lat": 40.7258567,
+   "lng": 24.7511692
+  },
+  {
+   "nume": "Beach Side Terrace",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 40.731808199999996,
+   "lng": 24.7612997
+  },
+  {
+   "nume": "Villa IBIS",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 6,
+   "pret_noapte": 0,
+   "lat": 40.728048799999996,
+   "lng": 24.751330000000003
+  },
+  {
+   "nume": "Smaragdi Apartments",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 41,
+   "pret_noapte": 0,
+   "lat": 40.7318224,
+   "lng": 24.75836
+  },
+  {
+   "nume": "Ilias Apartaments",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 47,
+   "pret_noapte": 97,
+   "lat": 40.7326613,
+   "lng": 24.759914199999997
+  },
+  {
+   "nume": "ladikas apartments",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 77,
+   "pret_noapte": 0,
+   "lat": 40.7282594,
+   "lng": 24.756444
+  },
+  {
+   "nume": "Anastasia Studios",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 162,
+   "pret_noapte": 0,
+   "lat": 40.723094800000005,
+   "lng": 24.7557762
+  },
+  {
+   "nume": "Studios Apollon",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 144,
+   "pret_noapte": 0,
+   "lat": 40.732948799999996,
+   "lng": 24.762534199999997
+  },
+  {
+   "nume": "Astral Apartments",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 24,
+   "pret_noapte": 123,
+   "lat": 40.72944641113281,
+   "lng": 24.755203247070312
+  },
+  {
+   "nume": "Astral Apartments - Two-Bedroom Apartment",
+   "stele": 0,
+   "nota": 4.75,
+   "recenzii": 6,
+   "pret_noapte": 123,
+   "lat": 40.72945022583008,
+   "lng": 24.755199432373047
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "Trypiti Resort Blue Dream Palace Thassos": [
+  {
+   "nume": "Blue Dream Palace",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1707,
+   "pret_noapte": 226,
+   "lat": 40.6235412,
+   "lng": 24.5411516
+  },
+  {
+   "nume": "Endless Blue Sea Resort Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 338,
+   "pret_noapte": 169,
+   "lat": 40.7159389,
+   "lng": 24.757248399999998
+  },
+  {
+   "nume": "Alexandra Beach Thassos Spa Resort",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2891,
+   "pret_noapte": 204,
+   "lat": 40.6142665,
+   "lng": 24.6031218
+  },
+  {
+   "nume": "Thassos Grand Resort",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1778,
+   "pret_noapte": 317,
+   "lat": 40.6197164,
+   "lng": 24.7613855
+  },
+  {
+   "nume": "Ilio Mare Hotel & Resort by GHH I Thassos",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 2259,
+   "pret_noapte": 165,
+   "lat": 40.7554544,
+   "lng": 24.562049899999998
+  },
+  {
+   "nume": "Royal Paradise Beach Resort & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1314,
+   "pret_noapte": 147,
+   "lat": 40.5954307,
+   "lng": 24.6210457
+  },
+  {
+   "nume": "Enavlion Elegance Seaside Luxury",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 10,
+   "pret_noapte": 101,
+   "lat": 40.730911299999995,
+   "lng": 24.760442599999998
+  },
+  {
+   "nume": "Alexandra Golden Family All Inclusive Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 683,
+   "pret_noapte": 326,
+   "lat": 40.722630099999996,
+   "lng": 24.756321399999997
+  },
+  {
+   "nume": "The Mini Resort Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 168,
+   "pret_noapte": 107,
+   "lat": 40.747481,
+   "lng": 24.574109099999998
+  },
+  {
+   "nume": "Blue Sea Beach Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 388,
+   "pret_noapte": 88,
+   "lat": 40.71052900000001,
+   "lng": 24.758965
+  },
+  {
+   "nume": "Olivia Resort",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 204,
+   "pret_noapte": 122,
+   "lat": 40.6102737,
+   "lng": 24.6133648
+  },
+  {
+   "nume": "Vereya Beach Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 105,
+   "pret_noapte": 115,
+   "lat": 40.7200286,
+   "lng": 24.7552193
+  },
+  {
+   "nume": "Thassos Hotel Grand Beach",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 649,
+   "pret_noapte": 155,
+   "lat": 40.6260938,
+   "lng": 24.5617254
+  },
+  {
+   "nume": "Lido Thassos Hotel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 191,
+   "pret_noapte": 99,
+   "lat": 40.777967,
+   "lng": 24.7101975
+  },
+  {
+   "nume": "Blue Sea Beach Resort",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 89,
+   "lat": 40.710393599999996,
+   "lng": 24.758269799999997
+  },
+  {
+   "nume": "Vathi Cove Luxury Resort & Spa (Adults Friendly 12+)",
+   "stele": 5,
+   "nota": 4,
+   "recenzii": 518,
+   "pret_noapte": 259,
+   "lat": 40.7438481,
+   "lng": 24.767853799999997
+  },
+  {
+   "nume": "Aelia Villa Thasos",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 281,
+   "pret_noapte": 120,
+   "lat": 40.7760256,
+   "lng": 24.6956825
+  },
+  {
+   "nume": "Essentia Luxury",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 31,
+   "pret_noapte": 135,
+   "lat": 40.6641578,
+   "lng": 24.7635915
+  }
+ ]
+}

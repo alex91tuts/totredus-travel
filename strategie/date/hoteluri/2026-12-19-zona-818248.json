@@ -1,0 +1,328 @@
+{
+ "hotels in Chrysi Ammoudia Thassos Greece": [
+  {
+   "nume": "Enavlion Elegance Seaside Luxury",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 10,
+   "pret_noapte": 96,
+   "lat": 40.730911299999995,
+   "lng": 24.760442599999998
+  },
+  {
+   "nume": "Brothers Seaview",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 33,
+   "pret_noapte": 106,
+   "lat": 40.7294373,
+   "lng": 24.75435
+  },
+  {
+   "nume": "Hotel Thassos Ellinas",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 27,
+   "pret_noapte": 0,
+   "lat": 40.731975999999996,
+   "lng": 24.7610901
+  },
+  {
+   "nume": "Synthea Suites",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 30,
+   "pret_noapte": 97,
+   "lat": 40.7321593,
+   "lng": 24.7609617
+  },
+  {
+   "nume": "Princess Golden Beach Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 621,
+   "pret_noapte": 116,
+   "lat": 40.727551999999996,
+   "lng": 24.7561924
+  },
+  {
+   "nume": "Sunny Hotel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 204,
+   "pret_noapte": 88,
+   "lat": 40.7332925,
+   "lng": 24.7613931
+  },
+  {
+   "nume": "Quintessina Luxury Stay",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 22,
+   "pret_noapte": 163,
+   "lat": 40.7308679,
+   "lng": 24.7575868
+  },
+  {
+   "nume": "Semiramis Luxury Suites",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 135,
+   "pret_noapte": 75,
+   "lat": 40.730975099999995,
+   "lng": 24.758468099999998
+  },
+  {
+   "nume": "Aneton Hotel",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 162,
+   "pret_noapte": 67,
+   "lat": 40.7258567,
+   "lng": 24.7511692
+  },
+  {
+   "nume": "Tereza Golden",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 72,
+   "pret_noapte": 108,
+   "lat": 40.718909,
+   "lng": 24.754115499999997
+  },
+  {
+   "nume": "Vereya Beach Thassos",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 105,
+   "pret_noapte": 100,
+   "lat": 40.7200286,
+   "lng": 24.7552193
+  },
+  {
+   "nume": "Perla Beach Thassos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 107,
+   "pret_noapte": 112,
+   "lat": 40.7189706,
+   "lng": 24.7553436
+  },
+  {
+   "nume": "Amo Golden Suites",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 88,
+   "pret_noapte": 121,
+   "lat": 40.7217066,
+   "lng": 24.7560424
+  },
+  {
+   "nume": "Caffe Nikolas",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 200,
+   "pret_noapte": 70,
+   "lat": 40.7259506,
+   "lng": 24.756484000000004
+  },
+  {
+   "nume": "Doma by Kristina",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 32,
+   "pret_noapte": 0,
+   "lat": 40.7311666,
+   "lng": 24.7588573
+  },
+  {
+   "nume": "Corali Studios",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 157,
+   "pret_noapte": 66,
+   "lat": 40.7270164,
+   "lng": 24.752067
+  },
+  {
+   "nume": "PAVLOS ROOMS-GOLDEN BEACH THASSOS",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 60,
+   "pret_noapte": 0,
+   "lat": 40.7269253,
+   "lng": 24.756226100000003
+  },
+  {
+   "nume": "Beach Side Terrace",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 40.731808199999996,
+   "lng": 24.7612997
+  },
+  {
+   "nume": "Golden Sand Hotel & Resort",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 805,
+   "pret_noapte": 0,
+   "lat": 40.7308107,
+   "lng": 24.760309799999998
+  },
+  {
+   "nume": "Ilias Apartaments",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 47,
+   "pret_noapte": 84,
+   "lat": 40.7326613,
+   "lng": 24.759914199999997
+  },
+  {
+   "nume": "Hotel Dionysos",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 238,
+   "pret_noapte": 0,
+   "lat": 40.734164799999995,
+   "lng": 24.7647054
+  },
+  {
+   "nume": "Alexandra Golden Family All Inclusive Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 683,
+   "pret_noapte": 323,
+   "lat": 40.722630099999996,
+   "lng": 24.756321399999997
+  },
+  {
+   "nume": "Liberty Hotel",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 144,
+   "pret_noapte": 0,
+   "lat": 40.7308442,
+   "lng": 24.7591376
+  },
+  {
+   "nume": "Aurea Mare Thassos | Luxury Sea-View Suites Collection",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 22,
+   "pret_noapte": 0,
+   "lat": 40.733101999999995,
+   "lng": 24.7637683
+  },
+  {
+   "nume": "Rani Thassos Apartments",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 100,
+   "pret_noapte": 0,
+   "lat": 40.7306451,
+   "lng": 24.7573589
+  },
+  {
+   "nume": "Villa IBIS",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 6,
+   "pret_noapte": 0,
+   "lat": 40.728048799999996,
+   "lng": 24.751330000000003
+  },
+  {
+   "nume": "Golden Beach Inn",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 206,
+   "pret_noapte": 0,
+   "lat": 40.7313741,
+   "lng": 24.7571536
+  },
+  {
+   "nume": "Enavlion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 517,
+   "pret_noapte": 0,
+   "lat": 40.729112199999996,
+   "lng": 24.757829100000002
+  },
+  {
+   "nume": "Villa Sofia",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 0,
+   "lat": 40.73055,
+   "lng": 24.7566715
+  },
+  {
+   "nume": "Toska Tower",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 71,
+   "pret_noapte": 0,
+   "lat": 40.7256347,
+   "lng": 24.749345899999998
+  },
+  {
+   "nume": "Antheon Villas",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 111,
+   "pret_noapte": 62,
+   "lat": 40.7278078,
+   "lng": 24.7531885
+  },
+  {
+   "nume": "Villa STEPI",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 18,
+   "pret_noapte": 0,
+   "lat": 40.7281536,
+   "lng": 24.753207
+  },
+  {
+   "nume": "Hotel Emerald & Suites",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 290,
+   "pret_noapte": 0,
+   "lat": 40.7318426,
+   "lng": 24.757441399999998
+  },
+  {
+   "nume": "Alexandra Golden Boutique Hotel",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 40.7319716,
+   "lng": 24.761445
+  },
+  {
+   "nume": "Antheon Villas",
+   "stele": 0,
+   "nota": 4.423846,
+   "recenzii": 65,
+   "pret_noapte": 64,
+   "lat": 40.72774887084961,
+   "lng": 24.75333023071289
+  },
+  {
+   "nume": "Mythodea Prive Luxury Suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 171,
+   "lat": 40.731449127197266,
+   "lng": 24.757389068603516
+  }
+ ]
+}

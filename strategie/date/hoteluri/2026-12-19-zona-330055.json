@@ -1,0 +1,166 @@
+{
+ "hotels in Skala Prinos Thassos": [
+  {
+   "nume": "Elektra Comfort Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 493,
+   "pret_noapte": 79,
+   "lat": 40.758770999999996,
+   "lng": 24.574405
+  },
+  {
+   "nume": "Ilio Mare Hotel & Resort by GHH I Thassos",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 2259,
+   "pret_noapte": 176,
+   "lat": 40.7554544,
+   "lng": 24.562049899999998
+  },
+  {
+   "nume": "Thassian Riviera Hotel",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 241,
+   "pret_noapte": 72,
+   "lat": 40.757263099999996,
+   "lng": 24.5772227
+  },
+  {
+   "nume": "Hotel Pegasus - Adult Friendly",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 323,
+   "pret_noapte": 104,
+   "lat": 40.7780822,
+   "lng": 24.7075677
+  },
+  {
+   "nume": "Blue Sea Beach Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 388,
+   "pret_noapte": 88,
+   "lat": 40.71052900000001,
+   "lng": 24.758965
+  },
+  {
+   "nume": "Maranton Beach Hotel",
+   "stele": 4,
+   "nota": 3.6,
+   "recenzii": 706,
+   "pret_noapte": 86,
+   "lat": 40.674464,
+   "lng": 24.761492999999998
+  },
+  {
+   "nume": "Aethria",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 499,
+   "pret_noapte": 88,
+   "lat": 40.7767799,
+   "lng": 24.705722599999998
+  },
+  {
+   "nume": "Astris Sun",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 476,
+   "pret_noapte": 77,
+   "lat": 40.5833934,
+   "lng": 24.641930499999997
+  },
+  {
+   "nume": "Blue View Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 369,
+   "pret_noapte": 151,
+   "lat": 40.6258139,
+   "lng": 24.565724
+  },
+  {
+   "nume": "Hotel Eleani",
+   "stele": 1,
+   "nota": 4.5,
+   "recenzii": 121,
+   "pret_noapte": 65,
+   "lat": 40.759580199999995,
+   "lng": 24.569439199999998
+  },
+  {
+   "nume": "Inspira Boutique Hotel - Adults Only",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 246,
+   "pret_noapte": 94,
+   "lat": 40.7596187,
+   "lng": 24.5701289
+  },
+  {
+   "nume": "Hotel Kavala",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 111,
+   "pret_noapte": 98,
+   "lat": 40.758710199999996,
+   "lng": 24.5621554
+  },
+  {
+   "nume": "Acron Seaside Suites",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 139,
+   "pret_noapte": 132,
+   "lat": 40.625584499999995,
+   "lng": 24.5628147
+  },
+  {
+   "nume": "Alea Hotel & Suites",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1337,
+   "pret_noapte": 236,
+   "lat": 40.758661,
+   "lng": 24.586824
+  },
+  {
+   "nume": "Nikoleta Hotel & Villas",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 371,
+   "pret_noapte": 156,
+   "lat": 40.7756742,
+   "lng": 24.6934506
+  },
+  {
+   "nume": "Ester Luxury Rooms",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 58,
+   "pret_noapte": 97,
+   "lat": 40.7106694,
+   "lng": 24.7589957
+  },
+  {
+   "nume": "Anny Residences & Suites",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 386,
+   "pret_noapte": 92,
+   "lat": 40.7081368,
+   "lng": 24.535702399999998
+  },
+  {
+   "nume": "Makryammos Hotel",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1362,
+   "pret_noapte": 249,
+   "lat": 40.770882400000005,
+   "lng": 24.7253418
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "hotels in Limenas Thassos": [
+  {
+   "nume": "Aethria",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 499,
+   "pret_noapte": 88,
+   "lat": 40.7767799,
+   "lng": 24.705722599999998
+  },
+  {
+   "nume": "ETHÉREAL Thassos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 57,
+   "pret_noapte": 62,
+   "lat": 40.7736965,
+   "lng": 24.696561
+  },
+  {
+   "nume": "Albatros",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 142,
+   "pret_noapte": 72,
+   "lat": 40.7760819,
+   "lng": 24.693655399999997
+  },
+  {
+   "nume": "Ninemia Studios",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 83,
+   "pret_noapte": 67,
+   "lat": 40.775824799999995,
+   "lng": 24.702433199999998
+  },
+  {
+   "nume": "Hotel Pegasus - Adult Friendly",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 323,
+   "pret_noapte": 104,
+   "lat": 40.7780822,
+   "lng": 24.7075677
+  },
+  {
+   "nume": "Lido Thassos Hotel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 191,
+   "pret_noapte": 99,
+   "lat": 40.777967,
+   "lng": 24.7101975
+  },
+  {
+   "nume": "Hotel George Limenas",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 133,
+   "pret_noapte": 67,
+   "lat": 40.777293799999995,
+   "lng": 24.7103213
+  },
+  {
+   "nume": "Essentia Vita Comfy Suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 118,
+   "pret_noapte": 96,
+   "lat": 40.7756855,
+   "lng": 24.698272499999998
+  },
+  {
+   "nume": "Hotel Timoleon",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 230,
+   "pret_noapte": 110,
+   "lat": 40.7797151,
+   "lng": 24.709499200000003
+  },
+  {
+   "nume": "Acropolis Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 161,
+   "pret_noapte": 79,
+   "lat": 40.7777503,
+   "lng": 24.709709099999998
+  },
+  {
+   "nume": "Vanta Hotel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 248,
+   "pret_noapte": 57,
+   "lat": 40.776463,
+   "lng": 24.708733
+  },
+  {
+   "nume": "Finikes studios",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 81,
+   "pret_noapte": 60,
+   "lat": 40.7761942,
+   "lng": 24.706979
+  },
+  {
+   "nume": "Aelia Villa Thasos",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 281,
+   "pret_noapte": 120,
+   "lat": 40.7760256,
+   "lng": 24.6956825
+  },
+  {
+   "nume": "Tarsanas Luxurious Studios",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1403,
+   "pret_noapte": 102,
+   "lat": 40.77768100000001,
+   "lng": 24.691324899999998
+  },
+  {
+   "nume": "Villa Roxani",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 122,
+   "pret_noapte": 59,
+   "lat": 40.77616400000001,
+   "lng": 24.6934675
+  },
+  {
+   "nume": "Hotel Angelica",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 756,
+   "pret_noapte": 123,
+   "lat": 40.780651,
+   "lng": 24.7108879
+  },
+  {
+   "nume": "Anthos Apartments",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 83,
+   "pret_noapte": 62,
+   "lat": 40.77435,
+   "lng": 24.707544
+  }
+ ]
+}

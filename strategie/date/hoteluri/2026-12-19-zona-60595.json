@@ -1,0 +1,157 @@
+{
+ "hotels in Aliki Thassos": [
+  {
+   "nume": "Aliki Bay View",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 27,
+   "pret_noapte": 80,
+   "lat": 40.6070825,
+   "lng": 24.7419467
+  },
+  {
+   "nume": "Royal Paradise Beach Resort & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1314,
+   "pret_noapte": 147,
+   "lat": 40.5954307,
+   "lng": 24.6210457
+  },
+  {
+   "nume": "Billion Stars Glamping in Thymonia Valley",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 9,
+   "pret_noapte": 63,
+   "lat": 40.613486,
+   "lng": 24.724045399999998
+  },
+  {
+   "nume": "East Coast Aliki",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 47,
+   "pret_noapte": 0,
+   "lat": 40.6067219,
+   "lng": 24.7438942
+  },
+  {
+   "nume": "Helia All Seasons Apartments",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 86,
+   "pret_noapte": 85,
+   "lat": 40.589267899999996,
+   "lng": 24.656021
+  },
+  {
+   "nume": "Maranton Beach Hotel",
+   "stele": 4,
+   "nota": 3.6,
+   "recenzii": 706,
+   "pret_noapte": 77,
+   "lat": 40.674464,
+   "lng": 24.761492999999998
+  },
+  {
+   "nume": "Ariadne's garden",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 21,
+   "pret_noapte": 89,
+   "lat": 40.587283299999996,
+   "lng": 24.6591156
+  },
+  {
+   "nume": "Hotel Maraki",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 100,
+   "pret_noapte": 0,
+   "lat": 40.6039619,
+   "lng": 24.7171433
+  },
+  {
+   "nume": "Studios Ntina",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 17,
+   "pret_noapte": 69,
+   "lat": 40.6064521,
+   "lng": 24.741896099999998
+  },
+  {
+   "nume": "Alfa Boutique",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 54,
+   "pret_noapte": 0,
+   "lat": 40.657562299999995,
+   "lng": 24.7632525
+  },
+  {
+   "nume": "Aliki Houses Beach Residence",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 290,
+   "pret_noapte": 0,
+   "lat": 40.6052378,
+   "lng": 24.740929899999998
+  },
+  {
+   "nume": "Essentia Luxury",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 31,
+   "pret_noapte": 135,
+   "lat": 40.6641578,
+   "lng": 24.7635915
+  },
+  {
+   "nume": "Thassos Grand Resort",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1778,
+   "pret_noapte": 282,
+   "lat": 40.6197164,
+   "lng": 24.7613855
+  },
+  {
+   "nume": "Kinira Beach Hotel",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 259,
+   "pret_noapte": 102,
+   "lat": 40.667854,
+   "lng": 24.759137
+  },
+  {
+   "nume": "Astris Sun",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 476,
+   "pret_noapte": 66,
+   "lat": 40.5833934,
+   "lng": 24.641930499999997
+  },
+  {
+   "nume": "Loutrou Beach Bungalows",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 389,
+   "pret_noapte": 0,
+   "lat": 40.658847699999995,
+   "lng": 24.7658167
+  },
+  {
+   "nume": "Studios Gagos",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 165,
+   "pret_noapte": 70,
+   "lat": 40.5826206,
+   "lng": 24.6432588
+  }
+ ]
+}

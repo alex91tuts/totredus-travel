@@ -1,0 +1,157 @@
+{
+ "hotels in Golden Beach Thassos": [
+  {
+   "nume": "Splendid & New Splendid Hotel (Adults only 16+)",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1688,
+   "pret_noapte": 91,
+   "lat": 44.2538889,
+   "lng": 28.6186111
+  },
+  {
+   "nume": "Mera Resort Venus",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2999,
+   "pret_noapte": 132,
+   "lat": 43.8449374,
+   "lng": 28.592071699999998
+  },
+  {
+   "nume": "Aqvatonic Med Spa - Steaua De Mare",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 3525,
+   "pret_noapte": 138,
+   "lat": 44.076592399999996,
+   "lng": 28.6371686
+  },
+  {
+   "nume": "Hotel Panoramic",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 191,
+   "pret_noapte": 72,
+   "lat": 44.231978399999996,
+   "lng": 28.624915299999998
+  },
+  {
+   "nume": "Onal Boutique Hotelier",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 153,
+   "pret_noapte": 118,
+   "lat": 44.235535399999996,
+   "lng": 28.6245461
+  },
+  {
+   "nume": "Mera Onix",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3713,
+   "pret_noapte": 156,
+   "lat": 43.8495673,
+   "lng": 28.6028724
+  },
+  {
+   "nume": "Ana Hotels Europa",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2071,
+   "pret_noapte": 136,
+   "lat": 44.062255,
+   "lng": 28.636511
+  },
+  {
+   "nume": "Phoenicia Blue View Resort",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 2167,
+   "pret_noapte": 129,
+   "lat": 43.883828,
+   "lng": 28.605821000000002
+  },
+  {
+   "nume": "Iaki Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4335,
+   "pret_noapte": 126,
+   "lat": 44.243729900000005,
+   "lng": 28.622010699999997
+  },
+  {
+   "nume": "Black Sea View",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 135,
+   "pret_noapte": 0,
+   "lat": 43.963886099999996,
+   "lng": 28.648716599999997
+  },
+  {
+   "nume": "Hotel Cometa",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1846,
+   "pret_noapte": 41,
+   "lat": 43.8561005,
+   "lng": 28.606620999999997
+  },
+  {
+   "nume": "Hotel Continental Forum Constanta",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1610,
+   "pret_noapte": 75,
+   "lat": 44.17761,
+   "lng": 28.654716199999996
+  },
+  {
+   "nume": "Tomis Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1217,
+   "pret_noapte": 57,
+   "lat": 44.241233099999995,
+   "lng": 28.622160299999997
+  },
+  {
+   "nume": "Casa Chintoan - Adult Only",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 76,
+   "pret_noapte": 0,
+   "lat": 44.1842687,
+   "lng": 28.6528496
+  },
+  {
+   "nume": "Sea Sky Villa",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 237,
+   "pret_noapte": 79,
+   "lat": 43.9645539,
+   "lng": 28.6505452
+  },
+  {
+   "nume": "Mera Brise Mangalia",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1072,
+   "pret_noapte": 94,
+   "lat": 43.8126713,
+   "lng": 28.5852651
+  },
+  {
+   "nume": "Aproape de Mare by Iubesc Marea",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 308,
+   "pret_noapte": 45,
+   "lat": 43.9587735,
+   "lng": 28.6414358
+  }
+ ]
+}

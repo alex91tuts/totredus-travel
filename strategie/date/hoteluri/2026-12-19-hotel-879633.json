@@ -1,0 +1,59 @@
+{
+ "A for Art Design Hotel Limenas": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Meli Suites Skala Potamia": [],
+ "Meli Suites Isle Thassos": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 351,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  }
+ ],
+ "Enavlion Hotel Golden Beach Thassos": [
+  {
+   "nume": "Aqvatonic Med Spa - Steaua De Mare",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 3525,
+   "pret_noapte": 43,
+   "lat": 44.076592399999996,
+   "lng": 28.6371686
+  }
+ ],
+ "Hotel Macedon Limenas": [
+  {
+   "nume": "HOTEL MACEDON",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 416,
+   "pret_noapte": 114,
+   "lat": 40.776474799999995,
+   "lng": 24.7032757
+  }
+ ],
+ "Makryammos Bungalows": [],
+ "Royal Paradise Beach Resort Thassos": [
+  {
+   "nume": "Royal Paradise Beach Resort & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1314,
+   "pret_noapte": 0,
+   "lat": 40.5954307,
+   "lng": 24.6210457
+  }
+ ]
+}
