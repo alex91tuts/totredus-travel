@@ -1,0 +1,1202 @@
+{
+"salonic": {
+"vol": 12100,
+"cpc": 0.84,
+"kd": 3,
+"intent": "informational"
+},
+"paok salonic": {
+"vol": 5400,
+"cpc": null,
+"kd": 15,
+"intent": "navigational"
+},
+"vreme salonic": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"vremea salonic": {
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"salonic grecia": {
+"vol": 2400,
+"cpc": 0.72,
+"kd": 0,
+"intent": "informational"
+},
+"salonic beach": {
+"vol": 880,
+"cpc": 0.07,
+"kd": 0,
+"intent": "informational"
+},
+"peraia salonic": {
+"vol": 880,
+"cpc": 0.6,
+"kd": 0,
+"intent": "navigational"
+},
+"salonic plaje": {
+"vol": 880,
+"cpc": 0.68,
+"kd": 0,
+"intent": "informational"
+},
+"bucurești salonic": {
+"vol": 880,
+"cpc": 0.66,
+"kd": 0,
+"intent": "navigational"
+},
+"bucuresti salonic": {
+"vol": 880,
+"cpc": 0.66,
+"kd": 0,
+"intent": "navigational"
+},
+"salonic plaja": {
+"vol": 880,
+"cpc": 0.68,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti salonic avion": {
+"vol": 880,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja salonic": {
+"vol": 720,
+"cpc": 0.75,
+"kd": 0,
+"intent": "informational"
+},
+"plaje salonic": {
+"vol": 720,
+"cpc": 0.75,
+"kd": 0,
+"intent": "informational"
+},
+"zbor bucuresti salonic": {
+"vol": 720,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"perea beach salonic": {
+"vol": 720,
+"cpc": 0.71,
+"kd": 0,
+"intent": "navigational"
+},
+"rent car salonic": {
+"vol": 590,
+"cpc": 2.38,
+"kd": 0,
+"intent": "transactional"
+},
+"salonic car rental": {
+"vol": 590,
+"cpc": 2.38,
+"kd": 0,
+"intent": "commercial"
+},
+"bilete avion bucuresti salonic": {
+"vol": 590,
+"cpc": 0.45,
+"kd": 0,
+"intent": "transactional"
+},
+"bilet avion bucuresti salonic": {
+"vol": 590,
+"cpc": 0.45,
+"kd": 0,
+"intent": "transactional"
+},
+"car rental salonic": {
+"vol": 590,
+"cpc": 2.38,
+"kd": 0,
+"intent": "commercial"
+},
+"rent a car salonic": {
+"vol": 590,
+"cpc": 2.38,
+"kd": 0,
+"intent": "transactional"
+},
+"avion bucuresti salonic": {
+"vol": 480,
+"cpc": 0.54,
+"kd": 0,
+"intent": "informational"
+},
+"vremea salonic grecia": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"salonic vremea": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeroportul internațional macedonia din salonic": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"salonic vreme": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"meteo salonic": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion salonic": {
+"vol": 320,
+"cpc": 0.27,
+"kd": 0,
+"intent": "commercial"
+},
+"electra palace salonic": {
+"vol": 320,
+"cpc": 1.14,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare salonic grecia": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"turnul alb din salonic": {
+"vol": 320,
+"cpc": 0.04,
+"kd": 0,
+"intent": "informational"
+},
+"zbor cluj salonic": {
+"vol": 320,
+"cpc": 0.16,
+"kd": 0,
+"intent": "transactional"
+},
+"electra salonic": {
+"vol": 320,
+"cpc": 1.14,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in salonic": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"makedonia palace salonic": {
+"vol": 320,
+"cpc": 0.46,
+"kd": 7,
+"intent": "informational"
+},
+"zbor salonic": {
+"vol": 260,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+"grecia salonic": {
+"vol": 260,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"hotel salonic": {
+"vol": 260,
+"cpc": 1.26,
+"kd": 0,
+"intent": "navigational"
+},
+"iasi salonic avion": {
+"vol": 260,
+"cpc": 0.2,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare salonic plaja": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri salonic": {
+"vol": 260,
+"cpc": 0.3,
+"kd": 0,
+"intent": "commercial"
+},
+"zboruri salonic bucuresti": {
+"vol": 210,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"salonic cazare": {
+"vol": 210,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"turnul alb salonic": {
+"vol": 210,
+"cpc": 0.03,
+"kd": 0,
+"intent": "navigational"
+},
+"aris salonic": {
+"vol": 210,
+"cpc": null,
+"kd": 16,
+"intent": "informational"
+},
+"zboruri către salonic": {
+"vol": 210,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"mediterranean cosmos salonic": {
+"vol": 210,
+"cpc": 0.72,
+"kd": 17,
+"intent": "navigational"
+},
+"salonic harta": {
+"vol": 210,
+"cpc": 0.03,
+"kd": 4,
+"intent": "navigational"
+},
+"zbor salonic bucuresti": {
+"vol": 210,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"cluj salonic avion": {
+"vol": 210,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta salonic halkidiki": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"booking salonic": {
+"vol": 170,
+"cpc": 0.62,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel egnatia salonic": {
+"vol": 170,
+"cpc": 0.6,
+"kd": 0,
+"intent": "navigational"
+},
+"paok salonic lyon": {
+"vol": 170,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"salonic obiective turistice": {
+"vol": 170,
+"cpc": 0.87,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare salonic cu parcare": {
+"vol": 170,
+"cpc": 0.44,
+"kd": 0,
+"intent": "commercial"
+},
+"iasi salonic": {
+"vol": 170,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+"water park salonic": {
+"vol": 140,
+"cpc": 1.64,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja salonic grecia": {
+"vol": 140,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"anatolia hotel salonic": {
+"vol": 140,
+"cpc": 0.57,
+"kd": 1,
+"intent": "navigational"
+},
+"obiective turistice salonic": {
+"vol": 140,
+"cpc": 0.62,
+"kd": 0,
+"intent": "informational"
+},
+"salonic grecia plaja": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel capsis salonic": {
+"vol": 140,
+"cpc": 0.58,
+"kd": 0,
+"intent": "informational"
+},
+"mall salonic": {
+"vol": 140,
+"cpc": 1.55,
+"kd": 0,
+"intent": "navigational"
+},
+"avion cluj salonic": {
+"vol": 140,
+"cpc": 0.13,
+"kd": 0,
+"intent": "navigational"
+},
+"wellness santa hotel salonic": {
+"vol": 140,
+"cpc": 0.77,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete avion salonic bucuresti": {
+"vol": 140,
+"cpc": 0.49,
+"kd": 0,
+"intent": "transactional"
+},
+"zboruri iasi salonic": {
+"vol": 140,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"distanta salonic meteora": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"salonic grecia plaje": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zbor iasi salonic": {
+"vol": 140,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"aqua park salonic": {
+"vol": 140,
+"cpc": 1.64,
+"kd": 0,
+"intent": "navigational"
+},
+"bilet avion salonic bucuresti": {
+"vol": 140,
+"cpc": 0.49,
+"kd": 0,
+"intent": "transactional"
+},
+"vremea salonic 30 zile": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaje in salonic": {
+"vol": 140,
+"cpc": 1.58,
+"kd": 0,
+"intent": "informational"
+},
+"tren bucuresti salonic": {
+"vol": 140,
+"cpc": 0.7,
+"kd": 0,
+"intent": "navigational"
+},
+"salonic bucuresti": {
+"vol": 140,
+"cpc": 0.97,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja in salonic": {
+"vol": 140,
+"cpc": 1.58,
+"kd": 0,
+"intent": "informational"
+},
+"plaje salonic grecia": {
+"vol": 140,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"distanta salonic lefkada": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"zbor timisoara salonic": {
+"vol": 110,
+"cpc": 0.08,
+"kd": 0,
+"intent": "navigational"
+},
+"biserica sf dumitru salonic": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"plaja langa salonic": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaja perea salonic": {
+"vol": 110,
+"cpc": 0.17,
+"kd": 0,
+"intent": "navigational"
+},
+"bilete de avion bucuresti salonic": {
+"vol": 110,
+"cpc": 0.53,
+"kd": 0,
+"intent": "transactional"
+},
+"biserica sfântul dumitru din salonic": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"plaje langa salonic": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sf dimitrie salonic": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bucuresti salonic ryanair": {
+"vol": 110,
+"cpc": 0.54,
+"kd": 0,
+"intent": "navigational"
+},
+"cluj salonic": {
+"vol": 110,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"grand hotel palace salonic": {
+"vol": 110,
+"cpc": 0.62,
+"kd": 0,
+"intent": "navigational"
+},
+"avion salonic": {
+"vol": 110,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+"biserica sf dimitrie salonic": {
+"vol": 110,
+"cpc": 0.13,
+"kd": 0,
+"intent": "navigational"
+},
+"sfantul dimitrie salonic": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"avion salonic bucuresti": {
+"vol": 110,
+"cpc": 0.51,
+"kd": 0,
+"intent": "navigational"
+},
+"piata aristotel salonic": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"salonic aeroport": {
+"vol": 110,
+"cpc": 0.2,
+"kd": 12,
+"intent": "navigational"
+},
+"hagia sofia salonic": {
+"vol": 110,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"biserica sfantul dumitru salonic": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"inchiriere masina salonic": {
+"vol": 110,
+"cpc": 2.79,
+"kd": 0,
+"intent": "commercial"
+},
+"salonic lefkada distanta": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"tren bucuresti salonic 2026": {
+"vol": 90,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+"salonic maps": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"statiuni langa salonic": {
+"vol": 90,
+"cpc": 0.66,
+"kd": 0,
+"intent": "navigational"
+},
+"vremea in salonic grecia": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"craiova salonic distanta": {
+"vol": 90,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel astoria salonic": {
+"vol": 90,
+"cpc": 0.66,
+"kd": null,
+"intent": "navigational"
+},
+"timisoara salonic": {
+"vol": 90,
+"cpc": 0.13,
+"kd": 0,
+"intent": "navigational"
+},
+"salonic port": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta bucuresti salonic cu masina": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"avion iasi salonic": {
+"vol": 90,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"rotonda salonic": {
+"vol": 90,
+"cpc": 0.64,
+"kd": 0,
+"intent": "navigational"
+},
+"vergina hotel salonic": {
+"vol": 90,
+"cpc": 0.25,
+"kd": 0,
+"intent": "informational"
+},
+"accuweather salonic": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"salonic halkidiki": {
+"vol": 90,
+"cpc": 0.24,
+"kd": 0,
+"intent": "informational"
+},
+"plaja agia triada salonic": {
+"vol": 90,
+"cpc": 0.65,
+"kd": 0,
+"intent": "informational"
+},
+"timisoara salonic avion": {
+"vol": 90,
+"cpc": 0.11,
+"kd": 0,
+"intent": "navigational"
+},
+"autocar bucuresti salonic": {
+"vol": 90,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"rent a car salonic airport": {
+"vol": 90,
+"cpc": 2.93,
+"kd": 0,
+"intent": "transactional"
+},
+"salonic meteora distanta": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare grecia salonic": {
+"vol": 70,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"de vizitat in salonic": {
+"vol": 70,
+"cpc": 1.83,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion cluj salonic": {
+"vol": 70,
+"cpc": 0.24,
+"kd": null,
+"intent": "transactional"
+},
+"populatie salonic": {
+"vol": 70,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"airbnb salonic": {
+"vol": 70,
+"cpc": 1.92,
+"kd": 0,
+"intent": "navigational"
+},
+"salonic grecia harta": {
+"vol": 70,
+"cpc": 0.03,
+"kd": 38,
+"intent": "informational"
+},
+"metrou salonic": {
+"vol": 70,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"distanta salonic kavala": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"parcare salonic": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"harta salonic": {
+"vol": 70,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"distanta kavala salonic": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"inchiriere auto salonic": {
+"vol": 70,
+"cpc": 2.08,
+"kd": null,
+"intent": "commercial"
+},
+"hotel santa beach salonic": {
+"vol": 70,
+"cpc": 0.3,
+"kd": 0,
+"intent": "navigational"
+},
+"poziții aris salonic fc vs paok": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"salonic booking": {
+"vol": 70,
+"cpc": 0.61,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta craiova salonic": {
+"vol": 70,
+"cpc": null,
+"kd": 37,
+"intent": "informational"
+},
+"salonic populatie": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hoteluri salonic": {
+"vol": 70,
+"cpc": 0.88,
+"kd": 0,
+"intent": "commercial"
+},
+"distanta sofia salonic": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vremea salonic 14 zile": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta turistica salonic": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"salonic rent a car": {
+"vol": 70,
+"cpc": 2.73,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare perea salonic": {
+"vol": 70,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"inchirieri auto salonic": {
+"vol": 70,
+"cpc": 2.08,
+"kd": null,
+"intent": "commercial"
+},
+"avion timisoara salonic": {
+"vol": 70,
+"cpc": 0.12,
+"kd": null,
+"intent": "navigational"
+},
+"zbor direct cluj salonic": {
+"vol": 70,
+"cpc": 0.23,
+"kd": null,
+"intent": "navigational"
+},
+"agia triada salonic": {
+"vol": 70,
+"cpc": 1.08,
+"kd": null,
+"intent": "navigational"
+},
+"vremea salonic 10 zile": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"salonic halkidiki distanta": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"ce poti vizita in salonic": {
+"vol": 70,
+"cpc": 1.58,
+"kd": null,
+"intent": "informational"
+},
+"distanta salonic paralia katerini": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta salonic bucuresti": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel telioni salonic": {
+"vol": 70,
+"cpc": 0.29,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice salonic si imprejurimi": {
+"vol": 50,
+"cpc": 1.03,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti salonic zbor": {
+"vol": 50,
+"cpc": 0.75,
+"kd": null,
+"intent": "informational"
+},
+"outlet salonic": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+"bucuresti salonic tren": {
+"vol": 50,
+"cpc": 0.7,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri de la bucurești spre salonic": {
+"vol": 50,
+"cpc": 0.32,
+"kd": null,
+"intent": "commercial"
+},
+"cosmos mall salonic": {
+"vol": 50,
+"cpc": 0.07,
+"kd": null,
+"intent": "navigational"
+},
+"salonic de vizitat": {
+"vol": 50,
+"cpc": 1.62,
+"kd": 0,
+"intent": "informational"
+},
+"sfantul dumitru salonic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroportul salonic": {
+"vol": 50,
+"cpc": null,
+"kd": 12,
+"intent": "navigational"
+},
+"distanta constanta salonic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bucuresti salonic km": {
+"vol": 50,
+"cpc": null,
+"kd": 37,
+"intent": "navigational"
+},
+"activități în salonic": {
+"vol": 50,
+"cpc": 2.61,
+"kd": 0,
+"intent": "informational"
+},
+"noa hotel salonic": {
+"vol": 50,
+"cpc": 1.71,
+"kd": null,
+"intent": "navigational"
+},
+"craiova salonic": {
+"vol": 50,
+"cpc": 0.12,
+"kd": 0,
+"intent": "navigational"
+},
+"distanta salonic thassos": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"salonic atena": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"faleza salonic": {
+"vol": 50,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"mall salonic cosmos": {
+"vol": 50,
+"cpc": 0.07,
+"kd": null,
+"intent": "navigational"
+},
+"plaja salonic harta": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta atena salonic": {
+"vol": 50,
+"cpc": null,
+"kd": 10,
+"intent": "navigational"
+},
+"sofia salonic distanta": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"mediterranean palace salonic": {
+"vol": 50,
+"cpc": 0.64,
+"kd": null,
+"intent": "navigational"
+},
+"magic park salonic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"ladadika salonic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"distanta salonic parga": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare in salonic": {
+"vol": 50,
+"cpc": 0.36,
+"kd": null,
+"intent": "navigational"
+},
+"sf dumitru salonic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete de avion salonic": {
+"vol": 50,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"ano poli salonic": {
+"vol": 50,
+"cpc": 0.47,
+"kd": null,
+"intent": "navigational"
+},
+"salonic sau tesalonic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"timisoara salonic distanta rutiera": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"salonic bucuresti distanta": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"incendiu salonic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"plaje salonic harta": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"antrenor paok salonic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel rotonda salonic": {
+"vol": 50,
+"cpc": 0.37,
+"kd": null,
+"intent": "navigational"
+},
+"cazare peraia salonic": {
+"vol": 50,
+"cpc": 0.36,
+"kd": null,
+"intent": "transactional"
+},
+"bucuresti salonic cu masina": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bucuresti salonic autocar": {
+"vol": 50,
+"cpc": 0.54,
+"kd": 0,
+"intent": "navigational"
+},
+"lidl salonic": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"restaurante salonic": {
+"vol": 50,
+"cpc": null,
+"kd": 36,
+"intent": "navigational"
+},
+"salonic cazare plaja": {
+"vol": 50,
+"cpc": 0.28,
+"kd": null,
+"intent": "navigational"
+},
+"accident paok salonic": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"plaja salonic pareri": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"salonic thassos": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"perea salonic": {
+"vol": 40,
+"cpc": 0.24,
+"kd": 0,
+"intent": "navigational"
+}
+}

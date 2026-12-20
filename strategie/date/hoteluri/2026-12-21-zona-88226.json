@@ -1,0 +1,166 @@
+{
+ "boutique hotels Thessaloniki center": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 424,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  },
+  {
+   "nume": "Pensiunea Yry's House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 46,
+   "pret_noapte": 0,
+   "lat": 44.665551099999995,
+   "lng": 22.3035952
+  },
+  {
+   "nume": "Relax Eaza - Casa cu Hamac",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 236,
+   "pret_noapte": 26,
+   "lat": 44.1930164,
+   "lng": 28.614827299999998
+  },
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 74,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  },
+  {
+   "nume": "Casa Moldovan",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 175,
+   "pret_noapte": 34,
+   "lat": 46.623306199999995,
+   "lng": 25.061274599999997
+  },
+  {
+   "nume": "Nest Boutique Hostel",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 393,
+   "pret_noapte": 27,
+   "lat": 44.424876499999996,
+   "lng": 26.096443999999998
+  },
+  {
+   "nume": "Brătescu Mansion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 744,
+   "pret_noapte": 143,
+   "lat": 45.5126552,
+   "lng": 25.3735882
+  },
+  {
+   "nume": "Cabana Stânca Căprioarei",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 26,
+   "pret_noapte": 30,
+   "lat": 46.449706,
+   "lng": 22.819277
+  },
+  {
+   "nume": "MONARC Boutique ApartHotel - SELF CHECK-IN",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 247,
+   "pret_noapte": 38,
+   "lat": 47.1241868,
+   "lng": 27.6014311
+  },
+  {
+   "nume": "Pensiunea Elphin",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 274,
+   "pret_noapte": 27,
+   "lat": 46.5310864,
+   "lng": 24.540512099999997
+  },
+  {
+   "nume": "Colț de Rai Hârtoape",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 130,
+   "pret_noapte": 47,
+   "lat": 47.3147996,
+   "lng": 26.7273857
+  },
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3519,
+   "pret_noapte": 0,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  },
+  {
+   "nume": "Pensiunea Dorina",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 113,
+   "pret_noapte": 32,
+   "lat": 46.5540048,
+   "lng": 25.1268888
+  },
+  {
+   "nume": "Conacul Bernady Gyorgy",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 28,
+   "pret_noapte": 0,
+   "lat": 46.60372650000001,
+   "lng": 25.0897941
+  },
+  {
+   "nume": "Casa Barocă",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 226,
+   "pret_noapte": 28,
+   "lat": 46.2188753,
+   "lng": 24.7921476
+  },
+  {
+   "nume": "Casa Hărăbor - pensiune/casa traditionala in vecinatatea Valea Jiului, Castru Roman, Transvalcan, Lainici, Targu - Jiu",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 30,
+   "pret_noapte": 0,
+   "lat": 45.1746639,
+   "lng": 23.303983199999998
+  },
+  {
+   "nume": "RED HOUSE",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 317,
+   "pret_noapte": 33,
+   "lat": 44.7441372,
+   "lng": 22.398970499999997
+  }
+ ]
+}

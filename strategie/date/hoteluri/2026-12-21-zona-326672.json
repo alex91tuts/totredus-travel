@@ -1,0 +1,166 @@
+{
+ "hotels Ladadika Thessaloniki": [
+  {
+   "nume": "Colors Ladadika Central",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 467,
+   "pret_noapte": 72,
+   "lat": 40.634656899999996,
+   "lng": 22.9373923
+  },
+  {
+   "nume": "ON Residence, Small Luxury Hotels of the World",
+   "stele": 5,
+   "nota": 4.9,
+   "recenzii": 888,
+   "pret_noapte": 159,
+   "lat": 40.633066400000004,
+   "lng": 22.938698199999997
+  },
+  {
+   "nume": "NYX Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 475,
+   "pret_noapte": 140,
+   "lat": 40.635628,
+   "lng": 22.938045
+  },
+  {
+   "nume": "Noa Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1115,
+   "pret_noapte": 95,
+   "lat": 40.6349961,
+   "lng": 22.935655099999998
+  },
+  {
+   "nume": "COLORS Urban Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1701,
+   "pret_noapte": 76,
+   "lat": 40.6350346,
+   "lng": 22.9391411
+  },
+  {
+   "nume": "Sola Urban Thessaloniki",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 61,
+   "pret_noapte": 64,
+   "lat": 40.638214,
+   "lng": 22.9387072
+  },
+  {
+   "nume": "Electra Palace Thessaloniki",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 5743,
+   "pret_noapte": 175,
+   "lat": 40.633215799999995,
+   "lng": 22.941072300000002
+  },
+  {
+   "nume": "S Hotel Boutique Thessaloniki | Luxury Hotel",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 640,
+   "pret_noapte": 187,
+   "lat": 40.6336054,
+   "lng": 22.939239
+  },
+  {
+   "nume": "Plaza",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1529,
+   "pret_noapte": 91,
+   "lat": 40.635314799999996,
+   "lng": 22.9361855
+  },
+  {
+   "nume": "The Excelsior Thessaloniki, Small Luxury Hotels of the World",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1003,
+   "pret_noapte": 183,
+   "lat": 40.6335735,
+   "lng": 22.9400595
+  },
+  {
+   "nume": "Imperial Plus | Urban Smart Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1471,
+   "pret_noapte": 85,
+   "lat": 40.6394307,
+   "lng": 22.937061
+  },
+  {
+   "nume": "Le Palace Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 1500,
+   "pret_noapte": 70,
+   "lat": 40.6344689,
+   "lng": 22.9396451
+  },
+  {
+   "nume": "Mediterranean Palace",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 3431,
+   "pret_noapte": 156,
+   "lat": 40.6359391,
+   "lng": 22.9355223
+  },
+  {
+   "nume": "Binome Suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 19,
+   "pret_noapte": 70,
+   "lat": 40.6368059,
+   "lng": 22.937255
+  },
+  {
+   "nume": "City Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2511,
+   "pret_noapte": 115,
+   "lat": 40.6339125,
+   "lng": 22.939961999999998
+  },
+  {
+   "nume": "Bahar Boutique Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 542,
+   "pret_noapte": 115,
+   "lat": 40.6360107,
+   "lng": 22.9381325
+  },
+  {
+   "nume": "Marabou Unique Stay",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 61,
+   "pret_noapte": 68,
+   "lat": 40.638632699999995,
+   "lng": 22.9377572
+  },
+  {
+   "nume": "Hebrard Industrial Suites",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 181,
+   "pret_noapte": 0,
+   "lat": 40.636710699999995,
+   "lng": 22.9373559
+  }
+ ]
+}

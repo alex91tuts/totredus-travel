@@ -1,0 +1,166 @@
+{
+ "hotels near Aristotelous Square Thessaloniki": [
+  {
+   "nume": "SIGMA Suites Hotel",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 600,
+   "pret_noapte": 89,
+   "lat": 40.6474581,
+   "lng": 22.948171799999997
+  },
+  {
+   "nume": "THIRTYNINE",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 246,
+   "pret_noapte": 105,
+   "lat": 40.6382693,
+   "lng": 22.939896299999997
+  },
+  {
+   "nume": "Imperial Palace | Classical Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1758,
+   "pret_noapte": 75,
+   "lat": 40.6397193,
+   "lng": 22.9393876
+  },
+  {
+   "nume": "The Mavili Urban Stay",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 716,
+   "pret_noapte": 87,
+   "lat": 40.641034499999996,
+   "lng": 22.9383245
+  },
+  {
+   "nume": "Taskou Luxury Suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 93,
+   "pret_noapte": 78,
+   "lat": 40.6393572,
+   "lng": 22.9451226
+  },
+  {
+   "nume": "Binome Suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 19,
+   "pret_noapte": 70,
+   "lat": 40.6368059,
+   "lng": 22.937255
+  },
+  {
+   "nume": "Colors Ladadika Central",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 467,
+   "pret_noapte": 74,
+   "lat": 40.634656899999996,
+   "lng": 22.9373923
+  },
+  {
+   "nume": "Urban Elephant Suites",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 321,
+   "pret_noapte": 60,
+   "lat": 40.6414823,
+   "lng": 22.9274478
+  },
+  {
+   "nume": "Noa Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1115,
+   "pret_noapte": 99,
+   "lat": 40.6349961,
+   "lng": 22.935655099999998
+  },
+  {
+   "nume": "Domotel Olympia",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 2091,
+   "pret_noapte": 68,
+   "lat": 40.639103399999996,
+   "lng": 22.9449723
+  },
+  {
+   "nume": "AEONS - Modern Apartments in Central Thessaloniki",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 179,
+   "pret_noapte": 71,
+   "lat": 40.6425847,
+   "lng": 22.9359343
+  },
+  {
+   "nume": "Thess Residences",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 779,
+   "pret_noapte": 93,
+   "lat": 40.6416682,
+   "lng": 22.9388091
+  },
+  {
+   "nume": "SERENE Thessaloniki",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 24,
+   "pret_noapte": 97,
+   "lat": 40.6389324,
+   "lng": 22.9353783
+  },
+  {
+   "nume": "Thess Living Suites",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 39,
+   "pret_noapte": 86,
+   "lat": 40.6421931,
+   "lng": 22.9338932
+  },
+  {
+   "nume": "Metropolitan Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1466,
+   "pret_noapte": 85,
+   "lat": 40.611261999999996,
+   "lng": 22.953930999999997
+  },
+  {
+   "nume": "Le Palace Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 1500,
+   "pret_noapte": 82,
+   "lat": 40.6344689,
+   "lng": 22.9396451
+  },
+  {
+   "nume": "Sola Urban Thessaloniki",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 61,
+   "pret_noapte": 64,
+   "lat": 40.638214,
+   "lng": 22.9387072
+  },
+  {
+   "nume": "White Lotus apts by halu!",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 55,
+   "pret_noapte": 87,
+   "lat": 40.6356264,
+   "lng": 22.9480816
+  }
+ ]
+}

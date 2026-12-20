@@ -1,0 +1,166 @@
+{
+ "hotels Nikis Avenue waterfront Thessaloniki": [
+  {
+   "nume": "SIGMA Suites Hotel",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 600,
+   "pret_noapte": 89,
+   "lat": 40.6474581,
+   "lng": 22.948171799999997
+  },
+  {
+   "nume": "El Greco Hotel Thessaloniki",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2023,
+   "pret_noapte": 67,
+   "lat": 40.6391454,
+   "lng": 22.938214199999997
+  },
+  {
+   "nume": "Colors Ladadika Central",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 467,
+   "pret_noapte": 74,
+   "lat": 40.634656899999996,
+   "lng": 22.9373923
+  },
+  {
+   "nume": "Imperial Palace | Classical Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1758,
+   "pret_noapte": 81,
+   "lat": 40.6397193,
+   "lng": 22.9393876
+  },
+  {
+   "nume": "The Mavili Urban Stay",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 716,
+   "pret_noapte": 87,
+   "lat": 40.641034499999996,
+   "lng": 22.9383245
+  },
+  {
+   "nume": "THIRTYNINE",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 246,
+   "pret_noapte": 105,
+   "lat": 40.6382693,
+   "lng": 22.939896299999997
+  },
+  {
+   "nume": "Queen Olga",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 1914,
+   "pret_noapte": 80,
+   "lat": 40.612401899999995,
+   "lng": 22.953935299999998
+  },
+  {
+   "nume": "Le Palace Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 1500,
+   "pret_noapte": 82,
+   "lat": 40.6344689,
+   "lng": 22.9396451
+  },
+  {
+   "nume": "Domotel Olympia",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 2091,
+   "pret_noapte": 72,
+   "lat": 40.639103399999996,
+   "lng": 22.9449723
+  },
+  {
+   "nume": "Park Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1669,
+   "pret_noapte": 104,
+   "lat": 40.640066399999995,
+   "lng": 22.9433477
+  },
+  {
+   "nume": "Verde Premium Apartments by halu!",
+   "stele": 0,
+   "nota": 3.7,
+   "recenzii": 12,
+   "pret_noapte": 79,
+   "lat": 40.6448161,
+   "lng": 22.9218092
+  },
+  {
+   "nume": "Noa Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1115,
+   "pret_noapte": 99,
+   "lat": 40.6349961,
+   "lng": 22.935655099999998
+  },
+  {
+   "nume": "Metropolitan Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1466,
+   "pret_noapte": 85,
+   "lat": 40.611261999999996,
+   "lng": 22.953930999999997
+  },
+  {
+   "nume": "Plaza",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1529,
+   "pret_noapte": 116,
+   "lat": 40.635314799999996,
+   "lng": 22.9361855
+  },
+  {
+   "nume": "City Plaza Apartments & Rooms",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 191,
+   "pret_noapte": 58,
+   "lat": 40.6425013,
+   "lng": 22.940377200000004
+  },
+  {
+   "nume": "Taskou Luxury Suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 93,
+   "pret_noapte": 78,
+   "lat": 40.6393572,
+   "lng": 22.9451226
+  },
+  {
+   "nume": "Urban Elephant Suites",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 321,
+   "pret_noapte": 60,
+   "lat": 40.6414823,
+   "lng": 22.9274478
+  },
+  {
+   "nume": "COLORS Urban Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1701,
+   "pret_noapte": 92,
+   "lat": 40.6350346,
+   "lng": 22.9391411
+  }
+ ]
+}

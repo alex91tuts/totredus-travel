@@ -1,0 +1,200 @@
+{
+"cazare salonic grecia": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare salonic plaja": {
+"vol": 260,
+"cpc": 0.29,
+"kd": 0,
+"intent": "navigational"
+},
+"salonic cazare": {
+"vol": 210,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare salonic cu parcare": {
+"vol": 170,
+"cpc": 0.44,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare grecia salonic": {
+"vol": 70,
+"cpc": 0.44,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare perea salonic": {
+"vol": 70,
+"cpc": 0.21,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare in salonic": {
+"vol": 50,
+"cpc": 0.36,
+"kd": null,
+"intent": "navigational"
+},
+"cazare peraia salonic": {
+"vol": 50,
+"cpc": 0.36,
+"kd": null,
+"intent": "transactional"
+},
+"salonic cazare plaja": {
+"vol": 50,
+"cpc": 0.28,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina salonic grecia": {
+"vol": 30,
+"cpc": 0.33,
+"kd": null,
+"intent": "commercial"
+},
+"cazare salonic centru": {
+"vol": 30,
+"cpc": 0.55,
+"kd": null,
+"intent": "navigational"
+},
+"cazare salonic langa plaja": {
+"vol": 20,
+"cpc": 0.09,
+"kd": null,
+"intent": "commercial"
+},
+"cazare salonic booking": {
+"vol": 20,
+"cpc": 0.49,
+"kd": null,
+"intent": "transactional"
+},
+"cazare salonic am fost acolo": {
+"vol": 20,
+"cpc": 0.44,
+"kd": null,
+"intent": "informational"
+},
+"cazare langa salonic": {
+"vol": 20,
+"cpc": 0.6,
+"kd": null,
+"intent": "navigational"
+},
+"salonic grecia cazare": {
+"vol": 20,
+"cpc": 0.08,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare plaja salonic": {
+"vol": 20,
+"cpc": 0.17,
+"kd": 14,
+"intent": "commercial"
+},
+"cazare apartamente salonic": {
+"vol": 10,
+"cpc": 0.11,
+"kd": null,
+"intent": "navigational"
+},
+"oferte cazare salonic": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare in apropiere de salonic": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare salonic in drum spre lefkada": {
+"vol": 10,
+"cpc": 0.42,
+"kd": null,
+"intent": "transactional"
+},
+"cazare salonic la mare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare salonic ieftina": {
+"vol": 10,
+"cpc": 0.69,
+"kd": null,
+"intent": "commercial"
+},
+"salonic cazare all inclusive": {
+"vol": 10,
+"cpc": 0.61,
+"kd": null,
+"intent": "commercial"
+},
+"cazare salonic aproape de plaja": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare apartament salonic": {
+"vol": 10,
+"cpc": 0.11,
+"kd": null,
+"intent": "transactional"
+},
+"cazare salonic airbnb": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "transactional"
+},
+"cazare salonic langa autostrada": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare langa salonic grecia": {
+"vol": 10,
+"cpc": 0.03,
+"kd": null,
+"intent": "commercial"
+},
+"cazare grecia pe plaja salonic": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"forum cazare salonic": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare salonic trivago": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare salonic forum": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}

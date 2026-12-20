@@ -1,0 +1,166 @@
+{
+ "hotels in Thessaloniki city center": [
+  {
+   "nume": "Holiday Inn Thessaloniki by IHG",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 2903,
+   "pret_noapte": 90,
+   "lat": 40.6415663,
+   "lng": 22.9336329
+  },
+  {
+   "nume": "Imperial Palace | Classical Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1758,
+   "pret_noapte": 66,
+   "lat": 40.6397193,
+   "lng": 22.9393876
+  },
+  {
+   "nume": "Teight Hotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 667,
+   "pret_noapte": 120,
+   "lat": 40.629503,
+   "lng": 22.945518099999997
+  },
+  {
+   "nume": "El Greco Hotel Thessaloniki",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2023,
+   "pret_noapte": 62,
+   "lat": 40.6391454,
+   "lng": 22.938214199999997
+  },
+  {
+   "nume": "The Mavili Urban Stay",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 716,
+   "pret_noapte": 87,
+   "lat": 40.641034499999996,
+   "lng": 22.9383245
+  },
+  {
+   "nume": "THIRTYNINE",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 246,
+   "pret_noapte": 105,
+   "lat": 40.6382693,
+   "lng": 22.939896299999997
+  },
+  {
+   "nume": "Luxembourg Hotel Thessaloniki",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 907,
+   "pret_noapte": 90,
+   "lat": 40.63323700000001,
+   "lng": 22.939734899999998
+  },
+  {
+   "nume": "Metropolitan Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1466,
+   "pret_noapte": 71,
+   "lat": 40.611261999999996,
+   "lng": 22.953930999999997
+  },
+  {
+   "nume": "Park Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1669,
+   "pret_noapte": 87,
+   "lat": 40.640066399999995,
+   "lng": 22.9433477
+  },
+  {
+   "nume": "The Excelsior Thessaloniki, Small Luxury Hotels of the World",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1003,
+   "pret_noapte": 183,
+   "lat": 40.6335735,
+   "lng": 22.9400595
+  },
+  {
+   "nume": "ABC Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1767,
+   "pret_noapte": 82,
+   "lat": 40.6305842,
+   "lng": 22.953184399999998
+  },
+  {
+   "nume": "COLORS Urban Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1701,
+   "pret_noapte": 76,
+   "lat": 40.6350346,
+   "lng": 22.9391411
+  },
+  {
+   "nume": "Colors Ladadika Central",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 467,
+   "pret_noapte": 72,
+   "lat": 40.634656899999996,
+   "lng": 22.9373923
+  },
+  {
+   "nume": "Domotel Olympia",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 2091,
+   "pret_noapte": 60,
+   "lat": 40.639103399999996,
+   "lng": 22.9449723
+  },
+  {
+   "nume": "Le Palace Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 1500,
+   "pret_noapte": 73,
+   "lat": 40.6344689,
+   "lng": 22.9396451
+  },
+  {
+   "nume": "Plaza",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1529,
+   "pret_noapte": 91,
+   "lat": 40.635314799999996,
+   "lng": 22.9361855
+  },
+  {
+   "nume": "The Oscar Olympic Hotel",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 342,
+   "pret_noapte": 99,
+   "lat": 40.639111,
+   "lng": 22.938316
+  },
+  {
+   "nume": "Diamond Suites Thessaloniki",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 354,
+   "pret_noapte": 110,
+   "lat": 40.6352299,
+   "lng": 22.935982
+  }
+ ]
+}

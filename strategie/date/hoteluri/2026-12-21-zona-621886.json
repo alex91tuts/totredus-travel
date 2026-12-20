@@ -1,0 +1,166 @@
+{
+ "hotels Ano Poli Thessaloniki": [
+  {
+   "nume": "Park Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1669,
+   "pret_noapte": 87,
+   "lat": 40.640066399999995,
+   "lng": 22.9433477
+  },
+  {
+   "nume": "Domotel Olympia",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 2091,
+   "pret_noapte": 60,
+   "lat": 40.639103399999996,
+   "lng": 22.9449723
+  },
+  {
+   "nume": "The Mavili Urban Stay",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 716,
+   "pret_noapte": 87,
+   "lat": 40.641034499999996,
+   "lng": 22.9383245
+  },
+  {
+   "nume": "Taskou Luxury Suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 93,
+   "pret_noapte": 78,
+   "lat": 40.6393572,
+   "lng": 22.9451226
+  },
+  {
+   "nume": "72 AD Suites",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 228,
+   "pret_noapte": 92,
+   "lat": 40.6395713,
+   "lng": 22.945152699999998
+  },
+  {
+   "nume": "The Tobacco Hotel",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 884,
+   "pret_noapte": 79,
+   "lat": 40.6424756,
+   "lng": 22.939843
+  },
+  {
+   "nume": "City Plaza Apartments & Rooms",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 191,
+   "pret_noapte": 49,
+   "lat": 40.6425013,
+   "lng": 22.940377200000004
+  },
+  {
+   "nume": "AEONS - Modern Apartments in Central Thessaloniki",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 179,
+   "pret_noapte": 69,
+   "lat": 40.6425847,
+   "lng": 22.9359343
+  },
+  {
+   "nume": "Thess Residences",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 779,
+   "pret_noapte": 81,
+   "lat": 40.6416682,
+   "lng": 22.9388091
+  },
+  {
+   "nume": "Telioni Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2924,
+   "pret_noapte": 67,
+   "lat": 40.6427527,
+   "lng": 22.9388808
+  },
+  {
+   "nume": "Arabas Studios",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 319,
+   "pret_noapte": 38,
+   "lat": 40.6441435,
+   "lng": 22.9442705
+  },
+  {
+   "nume": "Orestias Kastorias",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 963,
+   "pret_noapte": 66,
+   "lat": 40.6379091,
+   "lng": 22.947312099999998
+  },
+  {
+   "nume": "The 4 Travellers",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 22,
+   "pret_noapte": 113,
+   "lat": 40.6386287,
+   "lng": 22.945078400000003
+  },
+  {
+   "nume": "Art_Partment",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 0,
+   "lat": 40.6414116,
+   "lng": 22.943288199999998
+  },
+  {
+   "nume": "Central Luxury Apartment in Thessaloniki",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 10,
+   "pret_noapte": 0,
+   "lat": 40.639426,
+   "lng": 22.950427599999998
+  },
+  {
+   "nume": "Acrootel athena pallas Halkidiki",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 40.6400629,
+   "lng": 22.944419099999998
+  },
+  {
+   "nume": "Urban Donkey Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 399,
+   "pret_noapte": 0,
+   "lat": 40.6444867,
+   "lng": 22.937400399999998
+  },
+  {
+   "nume": "Kripis Studio and Aparments Thessaloniki",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 124,
+   "pret_noapte": 0,
+   "lat": 40.6400882,
+   "lng": 22.956066699999997
+  }
+ ]
+}

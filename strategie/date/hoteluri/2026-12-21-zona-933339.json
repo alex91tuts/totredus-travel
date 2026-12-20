@@ -1,0 +1,157 @@
+{
+ "hotels in Kalamaria Thessaloniki": [
+  {
+   "nume": "Agora Luxury Studios Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 147,
+   "pret_noapte": 65,
+   "lat": 40.5557722,
+   "lng": 22.9800263
+  },
+  {
+   "nume": "Bright Apartment steps from the Sea",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 19,
+   "pret_noapte": 0,
+   "lat": 40.577346899999995,
+   "lng": 22.9460439
+  },
+  {
+   "nume": "Apartment Nikos",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 7,
+   "pret_noapte": 0,
+   "lat": 40.577520899999996,
+   "lng": 22.951376399999997
+  },
+  {
+   "nume": "Miramare Hotel – Neos Marmaras",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 0,
+   "lat": 40.589653,
+   "lng": 22.959107799999998
+  },
+  {
+   "nume": "Delmare Dion Apartment",
+   "stele": 0,
+   "nota": 3.7,
+   "recenzii": 3,
+   "pret_noapte": 0,
+   "lat": 40.577143899999996,
+   "lng": 22.964433099999997
+  },
+  {
+   "nume": "VIlla Clio",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 134,
+   "pret_noapte": 82,
+   "lat": 40.6054496,
+   "lng": 22.956505399999998
+  },
+  {
+   "nume": "Oceanis Hotel",
+   "stele": 2,
+   "nota": 3.5,
+   "recenzii": 352,
+   "pret_noapte": 92,
+   "lat": 40.5755185,
+   "lng": 22.948036899999998
+  },
+  {
+   "nume": "Ourania Loft and Suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 9,
+   "pret_noapte": 82,
+   "lat": 40.6018243,
+   "lng": 22.9654779
+  },
+  {
+   "nume": "Leone Suites",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 167,
+   "pret_noapte": 65,
+   "lat": 40.618275,
+   "lng": 22.9583337
+  },
+  {
+   "nume": "RentRooms Thessaloniki",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 840,
+   "pret_noapte": 50,
+   "lat": 40.6324313,
+   "lng": 22.9536286
+  },
+  {
+   "nume": "Athlos Hotel",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 613,
+   "pret_noapte": 118,
+   "lat": 40.565168299999996,
+   "lng": 22.967649800000004
+  },
+  {
+   "nume": "Boat / House",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 46,
+   "pret_noapte": 61,
+   "lat": 40.618898400000006,
+   "lng": 22.9598822
+  },
+  {
+   "nume": "Metropolitan Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1466,
+   "pret_noapte": 85,
+   "lat": 40.611261999999996,
+   "lng": 22.953930999999997
+  },
+  {
+   "nume": "Delmare Posidonio Apartment",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 0,
+   "lat": 40.5987189,
+   "lng": 22.9521753
+  },
+  {
+   "nume": "Pillow by the Sea",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 49,
+   "pret_noapte": 96,
+   "lat": 40.6280653,
+   "lng": 22.9469885
+  },
+  {
+   "nume": "Poseidon Rooms Thessaloniki",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 85,
+   "lat": 40.615102799999995,
+   "lng": 22.954401
+  },
+  {
+   "nume": "September Hotel Thessaloniki",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 613,
+   "pret_noapte": 127,
+   "lat": 40.5493678,
+   "lng": 22.9899912
+  }
+ ]
+}

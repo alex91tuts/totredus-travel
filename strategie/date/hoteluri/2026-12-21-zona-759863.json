@@ -1,0 +1,166 @@
+{
+ "5 star hotels Thessaloniki": [
+  {
+   "nume": "ON Residence, Small Luxury Hotels of the World",
+   "stele": 5,
+   "nota": 4.9,
+   "recenzii": 888,
+   "pret_noapte": 186,
+   "lat": 40.633066400000004,
+   "lng": 22.938698199999997
+  },
+  {
+   "nume": "Makedonia Palace Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 13162,
+   "pret_noapte": 221,
+   "lat": 40.6185445,
+   "lng": 22.9525817
+  },
+  {
+   "nume": "Electra Palace Thessaloniki",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 5743,
+   "pret_noapte": 203,
+   "lat": 40.633215799999995,
+   "lng": 22.941072300000002
+  },
+  {
+   "nume": "Grand Hotel Palace",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 6633,
+   "pret_noapte": 163,
+   "lat": 40.6534092,
+   "lng": 22.9079795
+  },
+  {
+   "nume": "Daios Luxury Living Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1437,
+   "pret_noapte": 188,
+   "lat": 40.628679399999996,
+   "lng": 22.9456859
+  },
+  {
+   "nume": "Mediterranean Palace",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 3431,
+   "pret_noapte": 181,
+   "lat": 40.6359391,
+   "lng": 22.9355223
+  },
+  {
+   "nume": "The Excelsior Thessaloniki, Small Luxury Hotels of the World",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1003,
+   "pret_noapte": 209,
+   "lat": 40.6335735,
+   "lng": 22.9400595
+  },
+  {
+   "nume": "Porto Palace Hotel Thessaloniki",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 4592,
+   "pret_noapte": 186,
+   "lat": 40.643334800000005,
+   "lng": 22.9103295
+  },
+  {
+   "nume": "S Hotel Boutique Thessaloniki | Luxury Hotel",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 640,
+   "pret_noapte": 198,
+   "lat": 40.6336054,
+   "lng": 22.939239
+  },
+  {
+   "nume": "The Met Hotel",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 5927,
+   "pret_noapte": 190,
+   "lat": 40.640644699999996,
+   "lng": 22.920287599999998
+  },
+  {
+   "nume": "Holiday Inn Thessaloniki by IHG",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 2903,
+   "pret_noapte": 127,
+   "lat": 40.6415663,
+   "lng": 22.9336329
+  },
+  {
+   "nume": "MonAsty, Thessaloniki, Autograph Collection",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1183,
+   "pret_noapte": 236,
+   "lat": 40.6338732,
+   "lng": 22.943124299999997
+  },
+  {
+   "nume": "Antigon Urban Chic Hotel",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 996,
+   "pret_noapte": 172,
+   "lat": 40.639804500000004,
+   "lng": 22.9395243
+  },
+  {
+   "nume": "Vanoro Hotel",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1066,
+   "pret_noapte": 216,
+   "lat": 40.6394035,
+   "lng": 22.9357878
+  },
+  {
+   "nume": "ONOMA Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 2091,
+   "pret_noapte": 202,
+   "lat": 40.642497399999996,
+   "lng": 22.9317533
+  },
+  {
+   "nume": "No 15 Ermou Hotel",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 474,
+   "pret_noapte": 135,
+   "lat": 40.6363669,
+   "lng": 22.9403926
+  },
+  {
+   "nume": "Andromeda Hotel",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 767,
+   "pret_noapte": 116,
+   "lat": 40.6332051,
+   "lng": 22.9392641
+  },
+  {
+   "nume": "Bristol Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 431,
+   "pret_noapte": 179,
+   "lat": 40.6345488,
+   "lng": 22.937310399999998
+  }
+ ]
+}
