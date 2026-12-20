@@ -1,0 +1,140 @@
+{
+"cazare bari": {
+"vol": 1900,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bari italia": {
+"vol": 1600,
+"cpc": 0.31,
+"kd": 0,
+"intent": "commercial"
+},
+"bari cazare": {
+"vol": 320,
+"cpc": 0.36,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bari booking": {
+"vol": 170,
+"cpc": 0.29,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare in bari": {
+"vol": 140,
+"cpc": 0.56,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare bari airbnb": {
+"vol": 110,
+"cpc": 0.62,
+"kd": 20,
+"intent": "commercial"
+},
+"cazare in bari italia": {
+"vol": 90,
+"cpc": 0.41,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bari centru": {
+"vol": 50,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"bari italia cazare": {
+"vol": 50,
+"cpc": 0.24,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare bari plaja": {
+"vol": 50,
+"cpc": 0.41,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare bari am fost acolo": {
+"vol": 50,
+"cpc": 0.4,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina bari italia": {
+"vol": 40,
+"cpc": 0.29,
+"kd": null,
+"intent": "commercial"
+},
+"bari cazare ieftina": {
+"vol": 40,
+"cpc": 0.3,
+"kd": null,
+"intent": "commercial"
+},
+"bari cazare booking": {
+"vol": 40,
+"cpc": 0.51,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bari langa gara": {
+"vol": 30,
+"cpc": 0.26,
+"kd": null,
+"intent": "navigational"
+},
+"cazare bari italia airbnb": {
+"vol": 20,
+"cpc": 0.47,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bari recomandari": {
+"vol": 10,
+"cpc": 1.14,
+"kd": null,
+"intent": "commercial"
+},
+"cazare bari ieftina": {
+"vol": 10,
+"cpc": 0.5,
+"kd": null,
+"intent": "commercial"
+},
+"cazare bari puglia": {
+"vol": 10,
+"cpc": 0.16,
+"kd": null,
+"intent": "transactional"
+},
+"cazare bari la mare": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "commercial"
+},
+"cazare bari pareri": {
+"vol": 10,
+"cpc": 0.33,
+"kd": null,
+"intent": "informational"
+},
+"bari cazare apartament": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"recomandare cazare bari": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}
