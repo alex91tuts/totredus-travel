@@ -2,6 +2,7 @@
   "cities": [
     "AGAPIA",
     "BARCELONA",
+    "BARI",
     "BICAZ",
     "BRASOV",
     "BUCHAREST",
@@ -14,6 +15,7 @@
     "GRECIA",
     "HARGHITA",
     "ISTANBUL",
+    "LACUL GARDA",
     "LISABONA",
     "MALTA",
     "MILANO",
@@ -25,7 +27,9 @@
     "ROMA",
     "SOVATA",
     "TARGU NEAMT",
+    "THASSOS",
     "TIMISOARA",
+    "VALENCIA",
     "VIENA",
     "ZARNESTI"
   ],
@@ -67,6 +71,10 @@
       "tara": "SPANIA",
       "oras": "BARCELONA"
     },
+    "ITALIA_BARI": {
+      "tara": "ITALIA",
+      "oras": "BARI"
+    },
     "UNGARIA_BUDAPESTA": {
       "tara": "UNGARIA",
       "oras": "BUDAPESTA"
@@ -107,6 +115,14 @@
       "tara": "ITALIA",
       "oras": "ROMA"
     },
+    "GRECIA_THASSOS": {
+      "tara": "GRECIA",
+      "oras": "THASSOS"
+    },
+    "SPANIA_VALENCIA": {
+      "tara": "SPANIA",
+      "oras": "VALENCIA"
+    },
     "AUSTRIA_VIENA": {
       "tara": "AUSTRIA",
       "oras": "VIENA"
@@ -114,6 +130,10 @@
     "CEHIA_CESKY KRUMLOV": {
       "tara": "CEHIA",
       "oras": "CESKY KRUMLOV"
+    },
+    "ITALIA_LACUL GARDA": {
+      "tara": "ITALIA",
+      "oras": "LACUL GARDA"
     },
     "ROMANIA_HARGHITA": {
       "tara": "ROMANIA",

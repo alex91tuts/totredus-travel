@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lacul Garda: întrebări pentru articol</title>
+<meta name="claude:search" content="Formular cu întrebări despre o călătorie la Lacul Garda, pentru un articol de călătorie. Fiecare întrebare are un câmp de text, iar răspunsurile se salvează cu un buton. Pagină simplă, cu o bandă albastră sus și câmpuri pe fundal deschis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@700&family=Oxygen:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f8f7,#0f1a1f);--card:light-dark(#fff,#16252c);--ink:light-dark(#13232a,#e8f0f2);--mute:light-dark(#5a6b72,#9fb2b8);--line:light-dark(#d7e0e2,#2a3d45);--lake:#1d6f8c;--accent:#e2733b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Oxygen,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--lake);color:#fff;padding:40px 16px 34px}
+header div,main{max-width:760px;margin:0 auto}
+h1{font:700 clamp(32px,6vw,46px)/1.05 'Encode Sans Condensed','Arial Narrow',sans-serif;margin:0 0 10px}
+header p{margin:0;max-width:60ch;opacity:.92}
+main{padding:24px 16px 120px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+h2{font:700 22px/1.15 'Encode Sans Condensed','Arial Narrow',sans-serif;margin:0 0 4px}
+section>p{margin:0 0 14px;color:var(--mute);font-size:14px}
+label{display:block;font-weight:700;margin:14px 0 6px}
+small{display:block;font-weight:400;color:var(--mute);font-size:13px;margin-top:2px}
+textarea,input[type=text]{width:100%;font:16px/1.5 Oxygen,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+textarea{min-height:84px;resize:vertical}
+textarea:focus,input:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.choice{display:flex;flex-wrap:wrap;gap:8px}
+.choice label{display:inline-flex;align-items:center;gap:8px;margin:0;font-weight:400;border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;background:var(--bg)}
+.choice input{accent-color:var(--lake);width:18px;height:18px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:12px 16px}
+.bar div{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+button{font:700 16px Oxygen,system-ui,sans-serif;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:12px 26px;min-height:46px;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+#st{color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Lacul Garda, iulie 2025</h1>
+<p>Câteva întrebări pentru articolele despre Lacul Garda și Gardaland. Răspundeți cât de scurt vreți; ce nu știți, lăsați gol. Apăsați „Salvează” la final și eu citesc răspunsurile direct de aici.</p>
+</div></header>
+
+<main>
+<section>
+<h2>Drumul și cazarea</h2>
+<p>12–15 iulie 2025, după poze.</p>
+<label for="drum">Cum ați ajuns la Lacul Garda?</label>
+<div class="choice">
+<label><input type="radio" name="drum" id="drum-masina" value="Cu mașina din România">Cu mașina din România</label>
+<label><input type="radio" name="drum" id="drum-avion" value="Cu avionul + mașină închiriată">Cu avionul + mașină închiriată</label>
+<label><input type="radio" name="drum" id="drum-altfel" value="Altfel (scriu mai jos)">Altfel</label>
+</div>
+<label for="drum_detalii">Detalii despre drum<small>Pe unde ați trecut, cât a durat, aeroportul (Verona, Bergamo, Milano?), taxe de drum, vignete.</small></label>
+<textarea id="drum_detalii"></textarea>
+<label for="evai">Mașina electrică E-Vai din poze: ce e povestea?<small>Ați închiriat-o acolo? Cât a costat, cum ați încărcat-o, ați recomanda?</small></label>
+<textarea id="evai"></textarea>
+<label for="cazare">Unde ați stat?<small>Localitatea, numele hotelului sau apartamentului, cam cât pe noapte, ce v-a plăcut și ce nu.</small></label>
+<textarea id="cazare"></textarea>
+</section>
+
+<section>
+<h2>Localitățile</h2>
+<p>Ce ați văzut, unde ați parcat, cât de aglomerat a fost.</p>
+<label for="sirmione">Sirmione<small>Ați intrat în castel? Cât a costat biletul? Unde ați lăsat mașina? Ați fost și la Grottele di Catullo sau la plajă?</small></label>
+<textarea id="sirmione"></textarea>
+<label for="peschiera">Peschiera del Garda<small>Ce ați făcut, unde ați mâncat (pizza din poze), parcarea.</small></label>
+<textarea id="peschiera"></textarea>
+<label for="bardolino">Bardolino<small>Plaja, faleza, vin, ceva de reținut.</small></label>
+<textarea id="bardolino"></textarea>
+<label for="riva">Plaja de lângă Riva del Garda (cu iarbă și munții în spate)<small>Știți cum se numește? Cum e apa, cum se ajunge, se plătește ceva?</small></label>
+<textarea id="riva"></textarea>
+</section>
+
+<section>
+<h2>Gardaland și Parco Natura Viva</h2>
+<label for="gardaland">Gardaland<small>Cât ați dat pe bilete (online sau la casă?), parcarea, cât ați stat la cozi, ce atracții merită, ce ați evita.</small></label>
+<textarea id="gardaland"></textarea>
+<label for="naturaviva">Parco Natura Viva (safari-ul de la Bussolengo)<small>Preț, cât durează safari-ul cu mașina plus partea pe jos, merită?</small></label>
+<textarea id="naturaviva"></textarea>
+</section>
+
+<section>
+<h2>Pe scurt</h2>
+<label for="top">Ce v-a plăcut cel mai mult?</label>
+<textarea id="top"></textarea>
+<label for="altfel">Ce ați face altfel data viitoare? Ce sfat i-ați da cuiva care merge prima dată?</label>
+<textarea id="altfel"></textarea>
+<label for="buget">Buget total aproximativ (opțional)<small>Pentru câte zile și câte persoane, fără detalii pe care nu vreți să le publicăm.</small></label>
+<input type="text" id="buget">
+<label for="poze">Pozele cu voi<small>Am ales doar două: selfie-ul de la Bardolino și Mariana pe faleza din Peschiera (plus una cu Mariana la zidurile din Sirmione, de rezervă). Matei nu apare în nicio poză.</small></label>
+<div class="choice">
+<label><input type="radio" name="poze" id="poze-da" value="Da, sunt ok">Da, sunt ok</label>
+<label><input type="radio" name="poze" id="poze-nu" value="Fără poze cu noi">Fără poze cu noi</label>
+</div>
+<label for="altceva">Altceva ce vreți să apară în articol</label>
+<textarea id="altceva"></textarea>
+</section>
+</main>
+
+<div class="bar"><div><button id="save" type="button">Salvează răspunsurile</button><span id="st" aria-live="polite">Nesalvat</span></div></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const text=['drum_detalii','evai','cazare','sirmione','peschiera','bardolino','riva','gardaland','naturaviva','top','altfel','buget','altceva'];
+const radios=['drum','poze'];
+const st=$('st'),btn=$('save');
+let db=null,ref=null;
+const collect=()=>{const o={};text.forEach(k=>o[k]=$(k).value.trim());radios.forEach(n=>{const r=document.querySelector(`input[name=${n}]:checked`);o[n]=r?r.value:''});o.salvat=new Date().toLocaleString('ro-RO');return o};
+const fill=d=>{text.forEach(k=>{if(typeof d[k]==='string'&&!$(k).value)$(k).value=d[k]});radios.forEach(n=>{document.querySelectorAll(`input[name=${n}]`).forEach(r=>{if(r.value===d[n])r.checked=true})})};
+btn.addEventListener('click',async()=>{
+  if(!ref){st.textContent='Nu mă pot conecta la salvare. Copiază textul și trimite-mi-l în chat.';return}
+  btn.disabled=true;st.textContent='Se salvează…';
+  try{await ref.set(collect());st.textContent='Salvat. Mulțumesc!'}catch(e){st.textContent='Nu s-a salvat: '+(e&&e.message||'eroare')}
+  btn.disabled=false;
+});
+document.addEventListener('input',()=>{st.textContent='Modificări nesalvate'});
+(async()=>{
+  try{db=await window.claude?.use?.('db')}catch(e){db=null}
+  if(!db){st.textContent='Salvarea nu e disponibilă în această vizualizare';return}
+  ref=db.doc('raspunsuri/garda');
+  try{const s=await ref.get();if(s.exists){fill(s.data());st.textContent='Răspunsuri salvate anterior încărcate'}}catch(e){}
+})();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

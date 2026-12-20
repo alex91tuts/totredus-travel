@@ -11,7 +11,7 @@ import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowRight, BookOpen, ChevronDown, MapPin, Plane } from 'lucide-react'
+import { ArrowRight, BookOpen, Camera, ChevronDown, MapPin, Plane } from 'lucide-react'
 import AuthorBox from '@/components/AuthorBox'
 import Breadcrumb from '@/components/Breadcrumb'
 import { getCategoryName } from '@/lib/categoryMap'
@@ -86,6 +86,8 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
   const pricesChecked = typeof frontmatter['preturi-verificate'] === 'string'
     ? getDisplayDate(frontmatter['preturi-verificate'], locale)
     : null
+  // Articole scrise din călătoriile autorilor (frontmatter `calatorie: "iulie 2025"`), cu pozele lor.
+  const trip = typeof frontmatter.calatorie === 'string' && frontmatter.calatorie.trim() ? frontmatter.calatorie.trim() : null
   const categories = Array.from(new Set([
     frontmatter['categorie-generata-1'],
     frontmatter['categorie-generata-2'],
@@ -131,6 +133,12 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
             </h1>
             {frontmatter.excerpt && <p className={styles.deck}>{frontmatter.excerpt}</p>}
 
+            {trip && (
+              <a className={styles.trip} href={ro ? '/about' : '/en/about'}>
+                <Camera size={15} aria-hidden="true" />
+                {ro ? `Am fost aici în ${trip}. Pozele sunt ale noastre.` : `We were here in ${trip}. The photos are ours.`}
+              </a>
+            )}
             {(author || date || showUpdate || pricesChecked) && (
               <div className={styles.meta}>
                 {author && <a className={styles.byline} href={ro ? '/about' : '/en/about'} rel="author">{author}</a>}

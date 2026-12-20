@@ -589,3 +589,8 @@
 .prose :global(.tl-flights) { scroll-margin-top: 1rem; }
 .byline { font-weight: 700; color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: .2em; }
 .byline:hover { text-decoration-color: currentColor; }
+
+/* Articole din călătoriile autorilor (frontmatter `calatorie`) */
+.trip { display: inline-flex; align-items: center; gap: .45rem; margin-top: .9rem; padding: .35rem .85rem; border-radius: 999px; background: #16382e; color: #ffdea6; font-size: .85rem; font-weight: 700; text-decoration: none; }
+.trip:hover { filter: brightness(1.08); }
+.trip svg { flex: 0 0 auto; }

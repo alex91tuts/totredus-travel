@@ -10,6 +10,7 @@ export const locations = {
   "cities": [
     "AGAPIA",
     "BARCELONA",
+    "BARI",
     "BICAZ",
     "BRASOV",
     "BUCHAREST",
@@ -22,6 +23,7 @@ export const locations = {
     "GRECIA",
     "HARGHITA",
     "ISTANBUL",
+    "LACUL GARDA",
     "LISABONA",
     "MALTA",
     "MILANO",
@@ -33,7 +35,9 @@ export const locations = {
     "ROMA",
     "SOVATA",
     "TARGU NEAMT",
+    "THASSOS",
     "TIMISOARA",
+    "VALENCIA",
     "VIENA",
     "ZARNESTI"
   ],
@@ -75,6 +79,10 @@ export const locations = {
       "tara": "SPANIA",
       "oras": "BARCELONA"
     },
+    "ITALIA_BARI": {
+      "tara": "ITALIA",
+      "oras": "BARI"
+    },
     "UNGARIA_BUDAPESTA": {
       "tara": "UNGARIA",
       "oras": "BUDAPESTA"
@@ -115,6 +123,14 @@ export const locations = {
       "tara": "ITALIA",
       "oras": "ROMA"
     },
+    "GRECIA_THASSOS": {
+      "tara": "GRECIA",
+      "oras": "THASSOS"
+    },
+    "SPANIA_VALENCIA": {
+      "tara": "SPANIA",
+      "oras": "VALENCIA"
+    },
     "AUSTRIA_VIENA": {
       "tara": "AUSTRIA",
       "oras": "VIENA"
@@ -122,6 +138,10 @@ export const locations = {
     "CEHIA_CESKY KRUMLOV": {
       "tara": "CEHIA",
       "oras": "CESKY KRUMLOV"
+    },
+    "ITALIA_LACUL GARDA": {
+      "tara": "ITALIA",
+      "oras": "LACUL GARDA"
     },
     "ROMANIA_HARGHITA": {
       "tara": "ROMANIA",
