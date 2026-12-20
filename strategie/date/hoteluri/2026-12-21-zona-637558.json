@@ -1,0 +1,157 @@
+{
+ "Afitis Boutique Hotel Afitos": [
+  {
+   "nume": "Afitis Boutique Hotel",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 392,
+   "pret_noapte": 0,
+   "lat": 40.099741,
+   "lng": 23.440268
+  },
+  {
+   "nume": "Rigas Boutique Hotel & Spa",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 594,
+   "pret_noapte": 0,
+   "lat": 40.1017085,
+   "lng": 23.4352588
+  },
+  {
+   "nume": "SAMARI Afitos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 182,
+   "pret_noapte": 101,
+   "lat": 40.098451399999995,
+   "lng": 23.4340928
+  },
+  {
+   "nume": "King’s & Queen’s Suites Afitos",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 130,
+   "pret_noapte": 0,
+   "lat": 40.1041354,
+   "lng": 23.4324247
+  },
+  {
+   "nume": "Meli Boutique Afytos",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 43,
+   "pret_noapte": 0,
+   "lat": 40.100575899999995,
+   "lng": 23.4326476
+  },
+  {
+   "nume": "Afitos Studios",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 154,
+   "pret_noapte": 92,
+   "lat": 40.0957833,
+   "lng": 23.440188000000003
+  },
+  {
+   "nume": "Suel Suites Afitos",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 53,
+   "pret_noapte": 95,
+   "lat": 40.091446999999995,
+   "lng": 23.436816399999998
+  },
+  {
+   "nume": "Elies 33",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 126,
+   "pret_noapte": 122,
+   "lat": 40.114392099999996,
+   "lng": 23.425123199999998
+  },
+  {
+   "nume": "Verano Afytos Hotel",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 222,
+   "pret_noapte": 131,
+   "lat": 40.0931767,
+   "lng": 23.4366358
+  },
+  {
+   "nume": "Petrino Suites Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 330,
+   "pret_noapte": 119,
+   "lat": 40.1073982,
+   "lng": 23.4262472
+  },
+  {
+   "nume": "The Beach House Afitos",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 103,
+   "pret_noapte": 0,
+   "lat": 40.100751599999995,
+   "lng": 23.4381333
+  },
+  {
+   "nume": "VagAthan - Lux Holidays",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 241,
+   "pret_noapte": 120,
+   "lat": 40.0954512,
+   "lng": 23.4352475
+  },
+  {
+   "nume": "Casa Afytos - Adults Only",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 221,
+   "pret_noapte": 233,
+   "lat": 40.0950215,
+   "lng": 23.4372035
+  },
+  {
+   "nume": "White Suites Resort",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 248,
+   "pret_noapte": 288,
+   "lat": 40.096896699999995,
+   "lng": 23.440574899999998
+  },
+  {
+   "nume": "ACHTIS HOTEL",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 364,
+   "pret_noapte": 0,
+   "lat": 40.095388,
+   "lng": 23.4349262
+  },
+  {
+   "nume": "BLUE BAY HOTEL",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 507,
+   "pret_noapte": 0,
+   "lat": 40.0911786,
+   "lng": 23.4404151
+  },
+  {
+   "nume": "\"Four Olives\" Luxury Rooms",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 51,
+   "pret_noapte": 0,
+   "lat": 40.092603,
+   "lng": 23.43883
+  }
+ ]
+}

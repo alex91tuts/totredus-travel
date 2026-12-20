@@ -1,0 +1,166 @@
+{
+ "Miraggio Thermal Spa Resort": [
+  {
+   "nume": "Balvanyos Resort",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 3547,
+   "pret_noapte": 130,
+   "lat": 46.1166704,
+   "lng": 25.944185899999997
+  },
+  {
+   "nume": "Lotus Therm Spa&Luxury Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 3933,
+   "pret_noapte": 233,
+   "lat": 46.9896245,
+   "lng": 21.9759751
+  },
+  {
+   "nume": "Nedei Hotel & Spa",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 1659,
+   "pret_noapte": 84,
+   "lat": 45.806539699999995,
+   "lng": 23.623261
+  },
+  {
+   "nume": "Daniel Castle",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1094,
+   "pret_noapte": 129,
+   "lat": 46.1037999,
+   "lng": 25.586534500000003
+  },
+  {
+   "nume": "Hotel Roser House Colibita",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2259,
+   "pret_noapte": 160,
+   "lat": 47.170609999999996,
+   "lng": 24.8871705
+  },
+  {
+   "nume": "Castelnor Hotel & SPA",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 750,
+   "pret_noapte": 161,
+   "lat": 45.6842744,
+   "lng": 23.9592876
+  },
+  {
+   "nume": "Hotel Crystal",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 780,
+   "pret_noapte": 104,
+   "lat": 46.597581,
+   "lng": 25.0822596
+  },
+  {
+   "nume": "Epoque Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1265,
+   "pret_noapte": 157,
+   "lat": 44.4368267,
+   "lng": 26.0868979
+  },
+  {
+   "nume": "Castel Transilvania",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2176,
+   "pret_noapte": 131,
+   "lat": 47.6372686,
+   "lng": 23.5956956
+  },
+  {
+   "nume": "SunGarden",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 3908,
+   "pret_noapte": 156,
+   "lat": 46.8108691,
+   "lng": 23.4856338
+  },
+  {
+   "nume": "Ensana Sovata",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2760,
+   "pret_noapte": 124,
+   "lat": 46.602089799999995,
+   "lng": 25.0877666
+  },
+  {
+   "nume": "Euforia Retreat & Spa",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 244,
+   "pret_noapte": 159,
+   "lat": 44.0494944,
+   "lng": 28.643401899999997
+  },
+  {
+   "nume": "ZET Hotel Timișoara",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 334,
+   "pret_noapte": 137,
+   "lat": 45.7307821,
+   "lng": 21.2490605
+  },
+  {
+   "nume": "Hotel Posada Vidraru",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3239,
+   "pret_noapte": 99,
+   "lat": 45.364957,
+   "lng": 24.635982799999997
+  },
+  {
+   "nume": "Casa Timiş - Wellness & Spa Resort",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1890,
+   "pret_noapte": 142,
+   "lat": 44.9810648,
+   "lng": 26.1226081
+  },
+  {
+   "nume": "Alma Health & Spa Retreat",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 760,
+   "pret_noapte": 94,
+   "lat": 45.2157032,
+   "lng": 27.9185643
+  },
+  {
+   "nume": "Country Spa Retreat",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 411,
+   "pret_noapte": 152,
+   "lat": 44.6762936,
+   "lng": 26.103660899999998
+  },
+  {
+   "nume": "Silver Mountain RESORT & SPA",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 3909,
+   "pret_noapte": 73,
+   "lat": 45.6044189,
+   "lng": 25.5430521
+  }
+ ]
+}

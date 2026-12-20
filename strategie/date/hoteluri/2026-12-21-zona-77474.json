@@ -1,0 +1,157 @@
+{
+ "hotels in Kallithea Halkidiki Greece": [
+  {
+   "nume": "Centrum Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 83,
+   "pret_noapte": 73,
+   "lat": 40.075274199999996,
+   "lng": 23.446836800000003
+  },
+  {
+   "nume": "Panorama Studios",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 64,
+   "pret_noapte": 69,
+   "lat": 40.0785394,
+   "lng": 23.4437849
+  },
+  {
+   "nume": "Orchidea Quality Stay - Adults Only 18+",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 110,
+   "pret_noapte": 94,
+   "lat": 40.0762589,
+   "lng": 23.4450936
+  },
+  {
+   "nume": "Melis Studios",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 184,
+   "pret_noapte": 111,
+   "lat": 40.0775308,
+   "lng": 23.4446765
+  },
+  {
+   "nume": "Maya Bay Hotel - Kallithea",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 259,
+   "pret_noapte": 0,
+   "lat": 40.0722431,
+   "lng": 23.4495334
+  },
+  {
+   "nume": "Olvion Luxury Living",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 201,
+   "pret_noapte": 131,
+   "lat": 40.0762807,
+   "lng": 23.4422121
+  },
+  {
+   "nume": "Tania",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 40.070858,
+   "lng": 23.446234
+  },
+  {
+   "nume": "Verano Afytos Hotel",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 222,
+   "pret_noapte": 131,
+   "lat": 40.0931767,
+   "lng": 23.4366358
+  },
+  {
+   "nume": "Anastasia Eleni Rooms & Apartments",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 308,
+   "pret_noapte": 122,
+   "lat": 40.07306,
+   "lng": 23.4431893
+  },
+  {
+   "nume": "Afrodite Seaside Rooms",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 98,
+   "pret_noapte": 0,
+   "lat": 40.078495,
+   "lng": 23.448192799999998
+  },
+  {
+   "nume": "Ammon Zeus Hotel",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1768,
+   "pret_noapte": 0,
+   "lat": 40.0760992,
+   "lng": 23.4497307
+  },
+  {
+   "nume": "Elizabeth Hotel",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 196,
+   "pret_noapte": 0,
+   "lat": 40.0763676,
+   "lng": 23.446700999999997
+  },
+  {
+   "nume": "Oceanis",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 7,
+   "pret_noapte": 0,
+   "lat": 40.0732447,
+   "lng": 23.448158199999998
+  },
+  {
+   "nume": "Agni Hotel",
+   "stele": 0,
+   "nota": 3.9,
+   "recenzii": 52,
+   "pret_noapte": 0,
+   "lat": 40.0752392,
+   "lng": 23.4463476
+  },
+  {
+   "nume": "Margarita Sea Side Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 667,
+   "pret_noapte": 220,
+   "lat": 40.0790934,
+   "lng": 23.4479054
+  },
+  {
+   "nume": "Poseidon Kallithea",
+   "stele": 0,
+   "nota": 3.4,
+   "recenzii": 57,
+   "pret_noapte": 0,
+   "lat": 40.078921,
+   "lng": 23.4479602
+  },
+  {
+   "nume": "Country Inn Hotel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 222,
+   "pret_noapte": 128,
+   "lat": 40.0818023,
+   "lng": 23.4456424
+  }
+ ]
+}

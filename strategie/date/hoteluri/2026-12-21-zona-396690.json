@@ -1,0 +1,157 @@
+{
+ "hotels in Ouranoupoli Halkidiki Greece": [
+  {
+   "nume": "Pyrgos",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 265,
+   "pret_noapte": 79,
+   "lat": 40.3287798,
+   "lng": 23.9805746
+  },
+  {
+   "nume": "Ouranoupolis Princess Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 303,
+   "pret_noapte": 0,
+   "lat": 40.3334924,
+   "lng": 23.976253999999997
+  },
+  {
+   "nume": "Pension Antonakis",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 246,
+   "pret_noapte": 94,
+   "lat": 40.327325599999995,
+   "lng": 23.9798811
+  },
+  {
+   "nume": "Akrogiali Hotel Ouranoupoli",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 287,
+   "pret_noapte": 89,
+   "lat": 40.3247499,
+   "lng": 23.9813457
+  },
+  {
+   "nume": "AKTI OURANOUPOLI BEACH RESORT",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1233,
+   "pret_noapte": 0,
+   "lat": 40.34759,
+   "lng": 23.9636998
+  },
+  {
+   "nume": "Hotel Sunset",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 609,
+   "pret_noapte": 0,
+   "lat": 40.331668,
+   "lng": 23.978175999999998
+  },
+  {
+   "nume": "Hotel Ismini",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 90,
+   "pret_noapte": 64,
+   "lat": 40.330703199999995,
+   "lng": 23.9204835
+  },
+  {
+   "nume": "Mple boutique suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 7,
+   "pret_noapte": 97,
+   "lat": 40.332867799999995,
+   "lng": 23.975890900000003
+  },
+  {
+   "nume": "ARXONTARIKI SUITES",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 102,
+   "pret_noapte": 0,
+   "lat": 40.3261725,
+   "lng": 23.9813874
+  },
+  {
+   "nume": "Akrathos Beach Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2209,
+   "pret_noapte": 162,
+   "lat": 40.3460099,
+   "lng": 23.966777699999998
+  },
+  {
+   "nume": "Skites Hotel Bungalows",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 120,
+   "pret_noapte": 136,
+   "lat": 40.320891599999996,
+   "lng": 23.993483299999998
+  },
+  {
+   "nume": "Aristoteles Holiday Resort & Spa",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2714,
+   "pret_noapte": 198,
+   "lat": 40.3487744,
+   "lng": 23.9632476
+  },
+  {
+   "nume": "Pansion Fani",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 73,
+   "pret_noapte": 81,
+   "lat": 40.3332671,
+   "lng": 23.975538399999998
+  },
+  {
+   "nume": "Hotel Konaki Ouranoupolis",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 190,
+   "pret_noapte": 0,
+   "lat": 40.3275599,
+   "lng": 23.981182
+  },
+  {
+   "nume": "Xenios Zeus Hotel",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 229,
+   "pret_noapte": 0,
+   "lat": 40.325959399999995,
+   "lng": 23.9803557
+  },
+  {
+   "nume": "Viva Hotel Ouranoupoli",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 68,
+   "pret_noapte": 0,
+   "lat": 40.3335735,
+   "lng": 23.9760492
+  },
+  {
+   "nume": "Nissos Rooms",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 98,
+   "pret_noapte": 84,
+   "lat": 40.3334823,
+   "lng": 23.922206499999998
+  }
+ ]
+}

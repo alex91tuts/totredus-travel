@@ -1,0 +1,157 @@
+{
+ "Ammon Zeus Hotel Kallithea": [
+  {
+   "nume": "Ammon Zeus Hotel",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1768,
+   "pret_noapte": 0,
+   "lat": 40.0760992,
+   "lng": 23.4497307
+  },
+  {
+   "nume": "Olvion Luxury Living",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 201,
+   "pret_noapte": 110,
+   "lat": 40.0762807,
+   "lng": 23.4422121
+  },
+  {
+   "nume": "Panorama Studios",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 64,
+   "pret_noapte": 59,
+   "lat": 40.0785394,
+   "lng": 23.4437849
+  },
+  {
+   "nume": "Margarita Sea Side Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 667,
+   "pret_noapte": 220,
+   "lat": 40.0790934,
+   "lng": 23.4479054
+  },
+  {
+   "nume": "VagAthan - Lux Holidays",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 241,
+   "pret_noapte": 104,
+   "lat": 40.0954512,
+   "lng": 23.4352475
+  },
+  {
+   "nume": "Maya Bay Hotel - Kallithea",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 259,
+   "pret_noapte": 0,
+   "lat": 40.0722431,
+   "lng": 23.4495334
+  },
+  {
+   "nume": "Phaethon Studios",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 183,
+   "pret_noapte": 0,
+   "lat": 40.074574600000005,
+   "lng": 23.445922799999998
+  },
+  {
+   "nume": "Ellin Hotel & Spa",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 217,
+   "pret_noapte": 123,
+   "lat": 40.073344399999996,
+   "lng": 23.4452371
+  },
+  {
+   "nume": "Erato-Studios",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 151,
+   "pret_noapte": 0,
+   "lat": 40.0750406,
+   "lng": 23.445555499999998
+  },
+  {
+   "nume": "BLUE BAY HOTEL",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 507,
+   "pret_noapte": 0,
+   "lat": 40.0911786,
+   "lng": 23.4404151
+  },
+  {
+   "nume": "Sante Studios",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 77,
+   "pret_noapte": 0,
+   "lat": 40.0745516,
+   "lng": 23.4456447
+  },
+  {
+   "nume": "Orchidea Quality Stay - Adults Only 18+",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 110,
+   "pret_noapte": 83,
+   "lat": 40.0762589,
+   "lng": 23.4450936
+  },
+  {
+   "nume": "Centrum Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 83,
+   "pret_noapte": 73,
+   "lat": 40.075274199999996,
+   "lng": 23.446836800000003
+  },
+  {
+   "nume": "Kallithea Village Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 266,
+   "pret_noapte": 215,
+   "lat": 40.0771294,
+   "lng": 23.441119800000003
+  },
+  {
+   "nume": "Poseidon Seaview Studios",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 115,
+   "pret_noapte": 0,
+   "lat": 40.0937481,
+   "lng": 23.4401706
+  },
+  {
+   "nume": "Nostos Hotel",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 501,
+   "pret_noapte": 0,
+   "lat": 40.0822011,
+   "lng": 23.4447348
+  },
+  {
+   "nume": "Aegean Melathron Thalasso Spa Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1895,
+   "pret_noapte": 162,
+   "lat": 40.0586702,
+   "lng": 23.4601644
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "hotels in Sarti Halkidiki Greece": [
+  {
+   "nume": "Hotel Sarti Plaza",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 269,
+   "pret_noapte": 0,
+   "lat": 40.0938771,
+   "lng": 23.9777038
+  },
+  {
+   "nume": "Cocoon Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 60,
+   "pret_noapte": 139,
+   "lat": 40.0888638,
+   "lng": 23.978617
+  },
+  {
+   "nume": "House Kostas On The Beach",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 290,
+   "pret_noapte": 0,
+   "lat": 40.0917421,
+   "lng": 23.978993799999998
+  },
+  {
+   "nume": "Hotel George",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 138,
+   "pret_noapte": 0,
+   "lat": 40.0902987,
+   "lng": 23.9784021
+  },
+  {
+   "nume": "oasis luxury rooms sarti",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 219,
+   "pret_noapte": 0,
+   "lat": 40.098580899999995,
+   "lng": 23.9787335
+  },
+  {
+   "nume": "Hotel Viky",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 216,
+   "pret_noapte": 0,
+   "lat": 40.0926234,
+   "lng": 23.9784635
+  },
+  {
+   "nume": "Sarti inn",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 366,
+   "pret_noapte": 0,
+   "lat": 40.0955657,
+   "lng": 23.977639099999998
+  },
+  {
+   "nume": "9 Ennea Luxury Rooms",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 36,
+   "pret_noapte": 130,
+   "lat": 40.0991286,
+   "lng": 23.977812099999998
+  },
+  {
+   "nume": "Sarti-katerina",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 146,
+   "pret_noapte": 0,
+   "lat": 40.0916042,
+   "lng": 23.978921399999997
+  },
+  {
+   "nume": "Almare Seaside Studios & Suites - Sarti Sithonia",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 118,
+   "pret_noapte": 0,
+   "lat": 40.0981281,
+   "lng": 23.981227999999998
+  },
+  {
+   "nume": "Hotel Vrahakia",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 288,
+   "pret_noapte": 0,
+   "lat": 40.087351399999996,
+   "lng": 23.977910899999998
+  },
+  {
+   "nume": "Fotini House",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 299,
+   "pret_noapte": 0,
+   "lat": 40.09792420000001,
+   "lng": 23.9779657
+  },
+  {
+   "nume": "Hotel Apollon",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 190,
+   "pret_noapte": 0,
+   "lat": 40.0899886,
+   "lng": 23.9780564
+  },
+  {
+   "nume": "Panorama Hotel Sarti Halkidiki Inmair ΠΑΝΟΡΑΜΑ ΙΝΜΑΙΡ ΣΑΡΤΗ ΧΑΛΚΙΔΙΚΗ",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 154,
+   "pret_noapte": 0,
+   "lat": 40.0989803,
+   "lng": 23.9789012
+  },
+  {
+   "nume": "New Horizon Sarti",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 189,
+   "lat": 40.0912418,
+   "lng": 23.9781669
+  },
+  {
+   "nume": "Vamvini Hotel",
+   "stele": 1,
+   "nota": 4.2,
+   "recenzii": 333,
+   "pret_noapte": 0,
+   "lat": 40.091485,
+   "lng": 23.9761313
+  },
+  {
+   "nume": "SARTI CENTER Studios",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 110,
+   "pret_noapte": 0,
+   "lat": 40.0952398,
+   "lng": 23.978813499999998
+  },
+  {
+   "nume": "Alexandrion Appartements Down Town",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 25,
+   "pret_noapte": 155,
+   "lat": 40.098149299999996,
+   "lng": 23.9789042
+  }
+ ]
+}

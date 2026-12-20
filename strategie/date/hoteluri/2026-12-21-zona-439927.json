@@ -1,0 +1,166 @@
+{
+ "hotels in Elia Nikiti Sithonia Greece": [
+  {
+   "nume": "Lagomandra Beach Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4023,
+   "pret_noapte": 216,
+   "lat": 40.1371302,
+   "lng": 23.7473472
+  },
+  {
+   "nume": "ACROTEL Athena Pallas",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1905,
+   "pret_noapte": 148,
+   "lat": 40.162182,
+   "lng": 23.7268758
+  },
+  {
+   "nume": "Lagomandra Hotel & SPA",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 318,
+   "pret_noapte": 137,
+   "lat": 40.136851500000006,
+   "lng": 23.7486106
+  },
+  {
+   "nume": "Casa Bloo Adults Only",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 241,
+   "pret_noapte": 190,
+   "lat": 40.1411144,
+   "lng": 23.7414182
+  },
+  {
+   "nume": "Anthemus Sea Beach Hotel & Spa",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1520,
+   "pret_noapte": 0,
+   "lat": 40.1449643,
+   "lng": 23.736188199999997
+  },
+  {
+   "nume": "Hotel Casa Panorama Sithonia Chalkidiki Greece",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 130,
+   "pret_noapte": 133,
+   "lat": 40.144521999999995,
+   "lng": 23.740067
+  },
+  {
+   "nume": "Acrotel Elea Beach",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1373,
+   "pret_noapte": 275,
+   "lat": 40.1493527,
+   "lng": 23.7319209
+  },
+  {
+   "nume": "Miramare Hotel Bungalows",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 271,
+   "pret_noapte": 115,
+   "lat": 40.1030928,
+   "lng": 23.7762115
+  },
+  {
+   "nume": "Acrotel Lily Ann Boutique Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 658,
+   "pret_noapte": 490,
+   "lat": 40.165328599999995,
+   "lng": 23.726105800000003
+  },
+  {
+   "nume": "Hotel Areti",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 395,
+   "pret_noapte": 160,
+   "lat": 40.1020058,
+   "lng": 23.7759651
+  },
+  {
+   "nume": "Amyntas Seafront Hotel",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 69,
+   "pret_noapte": 203,
+   "lat": 40.1033954,
+   "lng": 23.776099499999997
+  },
+  {
+   "nume": "Studios Anna",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 284,
+   "pret_noapte": 129,
+   "lat": 40.1902173,
+   "lng": 23.7732885
+  },
+  {
+   "nume": "Vista Luxury Suites Paradisos, Neos Marmaras",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 88,
+   "pret_noapte": 205,
+   "lat": 40.1021468,
+   "lng": 23.7776292
+  },
+  {
+   "nume": "Athena Pallas Village",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 216,
+   "pret_noapte": 0,
+   "lat": 40.1627813,
+   "lng": 23.7277792
+  },
+  {
+   "nume": "Fillis House Vourvourou",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 143,
+   "pret_noapte": 130,
+   "lat": 40.1864778,
+   "lng": 23.785403
+  },
+  {
+   "nume": "Aria Seaside Retreat - 3 Stars Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 241,
+   "pret_noapte": 135,
+   "lat": 40.1024307,
+   "lng": 23.776073099999998
+  },
+  {
+   "nume": "Ta Petrina Boutique Villas",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 146,
+   "pret_noapte": 0,
+   "lat": 40.1869249,
+   "lng": 23.778004
+  },
+  {
+   "nume": "ACROTEL Athena Villa",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 32,
+   "pret_noapte": 0,
+   "lat": 40.1537231,
+   "lng": 23.7301596
+  }
+ ]
+}

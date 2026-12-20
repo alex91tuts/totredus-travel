@@ -1,0 +1,166 @@
+{
+ "hotels in Vourvourou Halkidiki Greece": [
+  {
+   "nume": "Vergos Hotel",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 755,
+   "pret_noapte": 121,
+   "lat": 40.188082400000006,
+   "lng": 23.800656999999998
+  },
+  {
+   "nume": "Mediterraneo Luxury Suites Halkidiki",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 173,
+   "pret_noapte": 197,
+   "lat": 40.1844731,
+   "lng": 23.804641399999998
+  },
+  {
+   "nume": "Villa Vasilliadi",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 328,
+   "pret_noapte": 118,
+   "lat": 40.1888765,
+   "lng": 23.802865999999998
+  },
+  {
+   "nume": "Studios Anna",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 284,
+   "pret_noapte": 129,
+   "lat": 40.1902173,
+   "lng": 23.7732885
+  },
+  {
+   "nume": "Ekies All Senses Resort, a Member of Design Hotels",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1336,
+   "pret_noapte": 292,
+   "lat": 40.1912042,
+   "lng": 23.804435700000003
+  },
+  {
+   "nume": "Anna Karra Studios",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 201,
+   "pret_noapte": 0,
+   "lat": 40.1872724,
+   "lng": 23.789553500000004
+  },
+  {
+   "nume": "Fillis House Vourvourou",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 143,
+   "pret_noapte": 130,
+   "lat": 40.1864778,
+   "lng": 23.785403
+  },
+  {
+   "nume": "Hotel Rema",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 493,
+   "pret_noapte": 146,
+   "lat": 40.186799799999996,
+   "lng": 23.791546600000004
+  },
+  {
+   "nume": "Vourvourou",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 541,
+   "pret_noapte": 0,
+   "lat": 40.1873207,
+   "lng": 23.7925853
+  },
+  {
+   "nume": "Alexandros Hotel Apartments",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 298,
+   "pret_noapte": 130,
+   "lat": 40.187887499999995,
+   "lng": 23.8076263
+  },
+  {
+   "nume": "Lazaros Beachfront Apartments",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 88,
+   "pret_noapte": 0,
+   "lat": 40.1880242,
+   "lng": 23.7979482
+  },
+  {
+   "nume": "Rokka Rooms",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 108,
+   "pret_noapte": 72,
+   "lat": 40.187042399999996,
+   "lng": 23.7746159
+  },
+  {
+   "nume": "Simon King",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 277,
+   "pret_noapte": 154,
+   "lat": 40.182378899999996,
+   "lng": 23.7942428
+  },
+  {
+   "nume": "Castella Apartments",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 123,
+   "pret_noapte": 0,
+   "lat": 40.1849873,
+   "lng": 23.7801863
+  },
+  {
+   "nume": "Anmian Suites",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 67,
+   "pret_noapte": 0,
+   "lat": 40.1828313,
+   "lng": 23.7923428
+  },
+  {
+   "nume": "4Elies",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 78,
+   "pret_noapte": 0,
+   "lat": 40.1873481,
+   "lng": 23.7885763
+  },
+  {
+   "nume": "Apartments Christaras",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 118,
+   "pret_noapte": 0,
+   "lat": 40.1893162,
+   "lng": 23.802716099999998
+  },
+  {
+   "nume": "Ta Petrina Boutique Villas",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 146,
+   "pret_noapte": 0,
+   "lat": 40.1869249,
+   "lng": 23.778004
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "hotels in Paliouri Halkidiki": [
+  {
+   "nume": "Pnoes Luxury Suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 144,
+   "pret_noapte": 122,
+   "lat": 39.941215,
+   "lng": 23.666286799999998
+  },
+  {
+   "nume": "Seven Rocks",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 104,
+   "pret_noapte": 169,
+   "lat": 39.9423532,
+   "lng": 23.665286
+  },
+  {
+   "nume": "Chrousso Village Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2007,
+   "pret_noapte": 180,
+   "lat": 39.952602399999996,
+   "lng": 23.6740207
+  },
+  {
+   "nume": "Terra Olivia Luxury Villas & Suites",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 149,
+   "pret_noapte": 180,
+   "lat": 39.9459945,
+   "lng": 23.6662361
+  },
+  {
+   "nume": "Porto Valitsa Resort",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 748,
+   "pret_noapte": 163,
+   "lat": 39.954516999999996,
+   "lng": 23.684108
+  },
+  {
+   "nume": "Melite Luxury Rooms & Apartments",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 173,
+   "pret_noapte": 83,
+   "lat": 39.9423999,
+   "lng": 23.6660576
+  },
+  {
+   "nume": "ZEUS Eleva Ajul",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 1015,
+   "pret_noapte": 279,
+   "lat": 39.9266423,
+   "lng": 23.605932799999998
+  },
+  {
+   "nume": "Anese Vacation Feelings",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 23,
+   "pret_noapte": 51,
+   "lat": 39.9417389,
+   "lng": 23.668662599999998
+  },
+  {
+   "nume": "Kappa Resort",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 540,
+   "pret_noapte": 172,
+   "lat": 39.9310901,
+   "lng": 23.691205
+  },
+  {
+   "nume": "Theramvos Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 111,
+   "pret_noapte": 0,
+   "lat": 39.944501699999996,
+   "lng": 23.673474799999997
+  },
+  {
+   "nume": "MARITINA Studios Pefkohori",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 117,
+   "pret_noapte": 119,
+   "lat": 39.9881355,
+   "lng": 23.608154700000004
+  },
+  {
+   "nume": "Alia Palace",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1972,
+   "pret_noapte": 149,
+   "lat": 39.9837603,
+   "lng": 23.614046899999998
+  },
+  {
+   "nume": "Xenios Port Marina",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 871,
+   "pret_noapte": 0,
+   "lat": 39.976741,
+   "lng": 23.655455
+  },
+  {
+   "nume": "Adonis Village",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 245,
+   "pret_noapte": 101,
+   "lat": 39.988239799999995,
+   "lng": 23.6123211
+  },
+  {
+   "nume": "Kassandra Village Resort",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 266,
+   "pret_noapte": 256,
+   "lat": 39.985442899999995,
+   "lng": 23.6141299
+  },
+  {
+   "nume": "Hotel Olympia",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 284,
+   "pret_noapte": 50,
+   "lat": 39.98616990000001,
+   "lng": 23.614873
+  },
+  {
+   "nume": "Adonis Hotel",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 98,
+   "pret_noapte": 73,
+   "lat": 39.9894409,
+   "lng": 23.613578
+  }
+ ]
+}

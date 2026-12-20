@@ -1,0 +1,157 @@
+{
+ "Ammon Zeus Kallithea Halkidiki Greece": [
+  {
+   "nume": "Biotour Ghimeș-Făget",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 363,
+   "pret_noapte": 30,
+   "lat": 46.571320199999995,
+   "lng": 26.079953200000002
+  },
+  {
+   "nume": "Nest Boutique Hostel",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 393,
+   "pret_noapte": 26,
+   "lat": 44.424876499999996,
+   "lng": 26.096443999999998
+  },
+  {
+   "nume": "Vidra Dacica",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 79,
+   "pret_noapte": 30,
+   "lat": 46.36852,
+   "lng": 22.8900546
+  },
+  {
+   "nume": "Hotel Coral Eforie Nord",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 413,
+   "pret_noapte": 30,
+   "lat": 44.0707758,
+   "lng": 28.6342721
+  },
+  {
+   "nume": "Hotel Sara",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 664,
+   "pret_noapte": 32,
+   "lat": 43.863253799999995,
+   "lng": 28.5990467
+  },
+  {
+   "nume": "Pensiunea Tihuța",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 159,
+   "pret_noapte": 28,
+   "lat": 47.2321064,
+   "lng": 24.9650137
+  },
+  {
+   "nume": "Pensiunea Simina",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 295,
+   "pret_noapte": 30,
+   "lat": 45.440014399999995,
+   "lng": 22.192815799999998
+  },
+  {
+   "nume": "First Hostel",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 700,
+   "pret_noapte": 25,
+   "lat": 44.4221563,
+   "lng": 26.1075214
+  },
+  {
+   "nume": "Pensiunea Fenyő",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 71,
+   "pret_noapte": 30,
+   "lat": 46.474192699999996,
+   "lng": 25.1808946
+  },
+  {
+   "nume": "Casa Andreea",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 91,
+   "pret_noapte": 34,
+   "lat": 45.1806653,
+   "lng": 23.676955
+  },
+  {
+   "nume": "HOTEL BAVARIA",
+   "stele": 0,
+   "nota": 3.2,
+   "recenzii": 46,
+   "pret_noapte": 30,
+   "lat": 47.650460599999995,
+   "lng": 26.223502
+  },
+  {
+   "nume": "Hostel Afitos",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 94,
+   "pret_noapte": 26,
+   "lat": 44.638900799999995,
+   "lng": 22.64398
+  },
+  {
+   "nume": "Casa Debora",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 100,
+   "pret_noapte": 34,
+   "lat": 45.6141437,
+   "lng": 22.9526736
+  },
+  {
+   "nume": "Hotel Holiday",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 168,
+   "pret_noapte": 30,
+   "lat": 44.0690838,
+   "lng": 28.6322162
+  },
+  {
+   "nume": "Zaivan Retreat",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 101,
+   "pret_noapte": 34,
+   "lat": 45.17463430000001,
+   "lng": 25.669202499999997
+  },
+  {
+   "nume": "Pension Saphir",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 163,
+   "pret_noapte": 34,
+   "lat": 47.1457915,
+   "lng": 24.510645399999998
+  },
+  {
+   "nume": "Roman Villa Costinesti",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 123,
+   "pret_noapte": 34,
+   "lat": 43.9424693,
+   "lng": 28.623691100000002
+  }
+ ]
+}

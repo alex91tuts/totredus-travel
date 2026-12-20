@@ -1,0 +1,166 @@
+{
+ "Sani Beach Hotel": [
+  {
+   "nume": "Mera Resort Venus",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2999,
+   "pret_noapte": 132,
+   "lat": 43.8449374,
+   "lng": 28.592071699999998
+  },
+  {
+   "nume": "Mera Onix",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3713,
+   "pret_noapte": 156,
+   "lat": 43.8495673,
+   "lng": 28.6028724
+  },
+  {
+   "nume": "Phoenicia Blue View Resort",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 2167,
+   "pret_noapte": 122,
+   "lat": 43.883828,
+   "lng": 28.605821000000002
+  },
+  {
+   "nume": "Tomis Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1217,
+   "pret_noapte": 59,
+   "lat": 44.241233099999995,
+   "lng": 28.622160299999997
+  },
+  {
+   "nume": "Complex Hotelier Steaua de Mare - Hotel Delfinul",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 4556,
+   "pret_noapte": 58,
+   "lat": 44.0749213,
+   "lng": 28.6369974
+  },
+  {
+   "nume": "Hotel Oltenia",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 568,
+   "pret_noapte": 137,
+   "lat": 43.8865997,
+   "lng": 28.609076899999998
+  },
+  {
+   "nume": "Hotel Aurora Mamaia",
+   "stele": 2,
+   "nota": 3.9,
+   "recenzii": 3675,
+   "pret_noapte": 36,
+   "lat": 44.223152,
+   "lng": 28.631368
+  },
+  {
+   "nume": "Phoenicia Luxury Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1495,
+   "pret_noapte": 135,
+   "lat": 44.2800429,
+   "lng": 28.6198543
+  },
+  {
+   "nume": "Splendid & New Splendid Hotel (Adults only 16+)",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1688,
+   "pret_noapte": 75,
+   "lat": 44.2538889,
+   "lng": 28.6186111
+  },
+  {
+   "nume": "Hotel Astoria",
+   "stele": 2,
+   "nota": 3.2,
+   "recenzii": 705,
+   "pret_noapte": 22,
+   "lat": 44.067755,
+   "lng": 28.637683
+  },
+  {
+   "nume": "Hotel Panoramic",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 191,
+   "pret_noapte": 72,
+   "lat": 44.231978399999996,
+   "lng": 28.624915299999998
+  },
+  {
+   "nume": "Phoenicia Holiday Resort",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 4539,
+   "pret_noapte": 121,
+   "lat": 44.2792333,
+   "lng": 28.6185221
+  },
+  {
+   "nume": "PERLA Costinesti",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 487,
+   "pret_noapte": 56,
+   "lat": 43.9448073,
+   "lng": 28.6362195
+  },
+  {
+   "nume": "Alezzi Beach Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 4204,
+   "pret_noapte": 73,
+   "lat": 44.302089699999996,
+   "lng": 28.625975999999998
+  },
+  {
+   "nume": "Hotel Promenada",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 314,
+   "pret_noapte": 51,
+   "lat": 44.2196201,
+   "lng": 28.6363551
+  },
+  {
+   "nume": "Hotel Cometa",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1846,
+   "pret_noapte": 39,
+   "lat": 43.8561005,
+   "lng": 28.606620999999997
+  },
+  {
+   "nume": "Euforia Retreat & Spa",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 244,
+   "pret_noapte": 159,
+   "lat": 44.0494944,
+   "lng": 28.643401899999997
+  },
+  {
+   "nume": "Bacolux Koralio, Eforie Nord",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 782,
+   "pret_noapte": 59,
+   "lat": 44.061893399999995,
+   "lng": 28.632479
+  }
+ ]
+}

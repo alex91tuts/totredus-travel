@@ -1,0 +1,166 @@
+{
+ "hotels in Agia Triada Thessaloniki": [
+  {
+   "nume": "Golden Star City Resort",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1660,
+   "pret_noapte": 80,
+   "lat": 40.5087034,
+   "lng": 22.9234792
+  },
+  {
+   "nume": "Almira Hotel",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 570,
+   "pret_noapte": 79,
+   "lat": 40.5001672,
+   "lng": 22.8691195
+  },
+  {
+   "nume": "Sun Beach Hotel",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 1290,
+   "pret_noapte": 0,
+   "lat": 40.499006699999995,
+   "lng": 22.8817652
+  },
+  {
+   "nume": "Ammos Seaside Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 472,
+   "pret_noapte": 82,
+   "lat": 40.5012866,
+   "lng": 22.886199800000004
+  },
+  {
+   "nume": "Royal Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1592,
+   "pret_noapte": 107,
+   "lat": 40.495528,
+   "lng": 22.957743999999998
+  },
+  {
+   "nume": "Stratis",
+   "stele": 1,
+   "nota": 4.3,
+   "recenzii": 116,
+   "pret_noapte": 40,
+   "lat": 40.461459600000005,
+   "lng": 22.860321199999998
+  },
+  {
+   "nume": "Grand Agia Triada - Apart Hotel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 307,
+   "pret_noapte": 0,
+   "lat": 40.5000244,
+   "lng": 22.8730816
+  },
+  {
+   "nume": "EONA BEACH RESORT by Greek Pride",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 411,
+   "pret_noapte": 0,
+   "lat": 40.502534999999995,
+   "lng": 22.895991
+  },
+  {
+   "nume": "Four Seasons Hotel",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 892,
+   "pret_noapte": 74,
+   "lat": 40.4928849,
+   "lng": 22.969777699999998
+  },
+  {
+   "nume": "Trinity Apartments",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 27,
+   "pret_noapte": 0,
+   "lat": 40.5001442,
+   "lng": 22.8774616
+  },
+  {
+   "nume": "Luxury Plateia Rooms",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 39,
+   "pret_noapte": 72,
+   "lat": 40.5092706,
+   "lng": 22.925792599999998
+  },
+  {
+   "nume": "Avalon Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1899,
+   "pret_noapte": 80,
+   "lat": 40.533029,
+   "lng": 23.009947
+  },
+  {
+   "nume": "Wellness Santa Hotel - Thessaloniki",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 1514,
+   "pret_noapte": 0,
+   "lat": 40.5021827,
+   "lng": 22.8967165
+  },
+  {
+   "nume": "Sunset view Rooms",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 75,
+   "pret_noapte": 0,
+   "lat": 40.500705599999996,
+   "lng": 22.876893
+  },
+  {
+   "nume": "Dodo's Luxury Seaview Studios",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 222,
+   "pret_noapte": 0,
+   "lat": 40.5007035,
+   "lng": 22.873831199999998
+  },
+  {
+   "nume": "Aegeon Hotel",
+   "stele": 1,
+   "nota": 4.2,
+   "recenzii": 112,
+   "pret_noapte": 0,
+   "lat": 40.5007028,
+   "lng": 22.8763577
+  },
+  {
+   "nume": "Santa Beach Hotel",
+   "stele": 0,
+   "nota": 3.7,
+   "recenzii": 212,
+   "pret_noapte": 0,
+   "lat": 40.5023323,
+   "lng": 22.8960005
+  },
+  {
+   "nume": "Perea Hotel",
+   "stele": 1,
+   "nota": 4.1,
+   "recenzii": 474,
+   "pret_noapte": 71,
+   "lat": 40.511540800000006,
+   "lng": 22.936561299999997
+  }
+ ]
+}

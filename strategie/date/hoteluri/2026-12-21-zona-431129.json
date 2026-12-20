@@ -1,0 +1,166 @@
+{
+ "Naias Beach Hotel Hanioti": [
+  {
+   "nume": "Naias",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 867,
+   "pret_noapte": 83,
+   "lat": 40.002374599999996,
+   "lng": 23.5711515
+  },
+  {
+   "nume": "Adriana Beach",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 343,
+   "pret_noapte": 106,
+   "lat": 39.9912683,
+   "lng": 23.6121829
+  },
+  {
+   "nume": "Flegra Palace",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 664,
+   "pret_noapte": 109,
+   "lat": 39.992546399999995,
+   "lng": 23.5990912
+  },
+  {
+   "nume": "Laguna Resort",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 419,
+   "pret_noapte": 225,
+   "lat": 40.0087013,
+   "lng": 23.5545002
+  },
+  {
+   "nume": "Hanioti Village Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 372,
+   "pret_noapte": 61,
+   "lat": 39.99592,
+   "lng": 23.583403999999998
+  },
+  {
+   "nume": "Ostria Sea Side Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 421,
+   "pret_noapte": 228,
+   "lat": 40.002115499999995,
+   "lng": 23.5719855
+  },
+  {
+   "nume": "Sousouras Hotel Halkidiki",
+   "stele": 4,
+   "nota": 3.7,
+   "recenzii": 573,
+   "pret_noapte": 0,
+   "lat": 40.002444,
+   "lng": 23.573249
+  },
+  {
+   "nume": "Hanioti Grand Otel",
+   "stele": 4,
+   "nota": 3.6,
+   "recenzii": 1023,
+   "pret_noapte": 83,
+   "lat": 40.002184299999996,
+   "lng": 23.5739317
+  },
+  {
+   "nume": "Blue Carpet Luxury Suites",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1451,
+   "pret_noapte": 271,
+   "lat": 39.993718199999996,
+   "lng": 23.600951199999997
+  },
+  {
+   "nume": "Halkidiki Palace",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 628,
+   "pret_noapte": 70,
+   "lat": 40.0079772,
+   "lng": 23.5526148
+  },
+  {
+   "nume": "ZEUS Eleva Kassandra Lagoon",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 80,
+   "pret_noapte": 209,
+   "lat": 39.9969951,
+   "lng": 23.584685399999998
+  },
+  {
+   "nume": "Elinotel Apolamare",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 921,
+   "pret_noapte": 0,
+   "lat": 40.003136999999995,
+   "lng": 23.569357999999998
+  },
+  {
+   "nume": "Hanioti Hotel",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 521,
+   "pret_noapte": 0,
+   "lat": 40.001311099999995,
+   "lng": 23.5742576
+  },
+  {
+   "nume": "Anna Maria Paradise",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 651,
+   "pret_noapte": 0,
+   "lat": 39.9930349,
+   "lng": 23.5975953
+  },
+  {
+   "nume": "Dionysos Hotel & Studios",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 833,
+   "pret_noapte": 0,
+   "lat": 39.998175599999996,
+   "lng": 23.5777116
+  },
+  {
+   "nume": "Hotel Rigakis",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 1074,
+   "pret_noapte": 0,
+   "lat": 39.992639,
+   "lng": 23.6055937
+  },
+  {
+   "nume": "Plaza Hotel",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 320,
+   "pret_noapte": 0,
+   "lat": 40.0007701,
+   "lng": 23.574839800000003
+  },
+  {
+   "nume": "Marabou Hotel",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 391,
+   "pret_noapte": 0,
+   "lat": 39.990420199999996,
+   "lng": 23.613386
+  }
+ ]
+}

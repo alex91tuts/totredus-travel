@@ -1,0 +1,92 @@
+{
+"salonic plaje": {
+"vol": 880,
+"cpc": 0.68,
+"kd": 0,
+"intent": "informational"
+},
+"plaje salonic": {
+"vol": 720,
+"cpc": 0.75,
+"kd": 0,
+"intent": "informational"
+},
+"salonic grecia plaje": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaje in salonic": {
+"vol": 140,
+"cpc": 1.58,
+"kd": 0,
+"intent": "informational"
+},
+"plaje salonic grecia": {
+"vol": 140,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+"plaje langa salonic": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaje salonic harta": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"plaje salonic pareri": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"plaje aproape de salonic": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"salonic plaje frumoase": {
+"vol": 30,
+"cpc": 0.96,
+"kd": null,
+"intent": "informational"
+},
+"top plaje salonic": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"plaje frumoase pe langa salonic": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cele mai frumoase plaje salonic": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cele mai frumoase plaje langa salonic": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta plaje salonic": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

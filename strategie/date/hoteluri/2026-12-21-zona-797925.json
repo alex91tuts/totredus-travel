@@ -1,0 +1,166 @@
+{
+ "hotels in Neos Marmaras Halkidiki Greece": [
+  {
+   "nume": "glaros",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 240,
+   "pret_noapte": 49,
+   "lat": 40.0949502,
+   "lng": 23.782058199999998
+  },
+  {
+   "nume": "G Mare Boutique Hotel",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 157,
+   "pret_noapte": 94,
+   "lat": 40.0932871,
+   "lng": 23.786065500000003
+  },
+  {
+   "nume": "Akrotiri Hotel",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 248,
+   "pret_noapte": 72,
+   "lat": 40.0949178,
+   "lng": 23.777530799999997
+  },
+  {
+   "nume": "Naias Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 120,
+   "pret_noapte": 63,
+   "lat": 40.0946741,
+   "lng": 23.7863525
+  },
+  {
+   "nume": "Hotel Papagalos (est. 2004)",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 255,
+   "pret_noapte": 100,
+   "lat": 40.0950019,
+   "lng": 23.7825648
+  },
+  {
+   "nume": "Aegean Blue Studios N.Marmaras",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 73,
+   "pret_noapte": 105,
+   "lat": 40.0942146,
+   "lng": 23.7865413
+  },
+  {
+   "nume": "PortoDream Studios & Appartments",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 18,
+   "pret_noapte": 72,
+   "lat": 40.0948505,
+   "lng": 23.781924
+  },
+  {
+   "nume": "La Mira House",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 34,
+   "pret_noapte": 73,
+   "lat": 40.0950716,
+   "lng": 23.7801607
+  },
+  {
+   "nume": "ACROPOL GOLDEN SUITES",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 48,
+   "pret_noapte": 105,
+   "lat": 40.096602999999995,
+   "lng": 23.7802567
+  },
+  {
+   "nume": "Sunshine Apartments",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 121,
+   "pret_noapte": 99,
+   "lat": 40.0945478,
+   "lng": 23.785117
+  },
+  {
+   "nume": "Ariadni Blue",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 286,
+   "pret_noapte": 0,
+   "lat": 40.0890656,
+   "lng": 23.793149600000003
+  },
+  {
+   "nume": "Thetis Boutique Apartments",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 172,
+   "pret_noapte": 116,
+   "lat": 40.091876899999995,
+   "lng": 23.7896936
+  },
+  {
+   "nume": "Hotel Sweet Home",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 174,
+   "pret_noapte": 103,
+   "lat": 40.095789499999995,
+   "lng": 23.7831565
+  },
+  {
+   "nume": "La Luna studios Neos Marmaras",
+   "stele": 5,
+   "nota": 4.9,
+   "recenzii": 90,
+   "pret_noapte": 0,
+   "lat": 40.0915514,
+   "lng": 23.788647299999997
+  },
+  {
+   "nume": "PELLA HOTEL",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 74,
+   "pret_noapte": 92,
+   "lat": 40.0957376,
+   "lng": 23.7789356
+  },
+  {
+   "nume": "Aria's House Studios & Apartments",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 265,
+   "pret_noapte": 0,
+   "lat": 40.0933937,
+   "lng": 23.7877367
+  },
+  {
+   "nume": "Hotel marmaras",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 39,
+   "pret_noapte": 152,
+   "lat": 40.0949001,
+   "lng": 23.776967499999998
+  },
+  {
+   "nume": "Magda Rooms ΄΄Sea View΄΄",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 89,
+   "pret_noapte": 0,
+   "lat": 40.0904707,
+   "lng": 23.788086
+  }
+ ]
+}

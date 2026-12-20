@@ -1,0 +1,166 @@
+{
+ "Gkeea Boutique Hotel Ierissos": [
+  {
+   "nume": "GKEEA Boutique Hotel",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 408,
+   "pret_noapte": 111,
+   "lat": 40.4006195,
+   "lng": 23.877468099999998
+  },
+  {
+   "nume": "DALLAS BOUTIQUE HOUSES",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 22,
+   "pret_noapte": 0,
+   "lat": 40.397444,
+   "lng": 23.8814826
+  },
+  {
+   "nume": "Aisthisis Suites Ierissos",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 13,
+   "pret_noapte": 0,
+   "lat": 40.3983391,
+   "lng": 23.8802454
+  },
+  {
+   "nume": "Kynara (Kυνάρα) Elegant Living",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 292,
+   "pret_noapte": 100,
+   "lat": 40.3964351,
+   "lng": 23.872364899999997
+  },
+  {
+   "nume": "Maison Elea",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 75,
+   "pret_noapte": 0,
+   "lat": 40.3992648,
+   "lng": 23.880131
+  },
+  {
+   "nume": "Bloom Garden Apartments",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 76,
+   "pret_noapte": 0,
+   "lat": 40.4012305,
+   "lng": 23.8781224
+  },
+  {
+   "nume": "Candelas Suites & Nature",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 45,
+   "pret_noapte": 0,
+   "lat": 40.3875852,
+   "lng": 23.8934975
+  },
+  {
+   "nume": "Vigla Ierissos",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 104,
+   "pret_noapte": 0,
+   "lat": 40.3954455,
+   "lng": 23.8785791
+  },
+  {
+   "nume": "Casa Al Mare Halkidiki - Luxurious Beach Houses",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 32,
+   "pret_noapte": 0,
+   "lat": 40.36261450000001,
+   "lng": 23.9273328
+  },
+  {
+   "nume": "Oasis Beach House",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 50,
+   "pret_noapte": 0,
+   "lat": 40.4078047,
+   "lng": 23.870140799999998
+  },
+  {
+   "nume": "Salud Luxury Rooms",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 130,
+   "pret_noapte": 152,
+   "lat": 40.4007153,
+   "lng": 23.8775625
+  },
+  {
+   "nume": "Sunrise Villas",
+   "stele": 2,
+   "nota": 5,
+   "recenzii": 33,
+   "pret_noapte": 246,
+   "lat": 40.3372022,
+   "lng": 23.9112483
+  },
+  {
+   "nume": "Blue Whisper Luxury Living Suites",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 87,
+   "pret_noapte": 161,
+   "lat": 40.3802428,
+   "lng": 23.9326936
+  },
+  {
+   "nume": "Villa Evi",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 20,
+   "pret_noapte": 0,
+   "lat": 40.329872,
+   "lng": 23.923157699999997
+  },
+  {
+   "nume": "Nissos Rooms",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 98,
+   "pret_noapte": 84,
+   "lat": 40.3334823,
+   "lng": 23.922206499999998
+  },
+  {
+   "nume": "Melia Villas Ierissos",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 77,
+   "pret_noapte": 0,
+   "lat": 40.396647099999996,
+   "lng": 23.8840641
+  },
+  {
+   "nume": "Villaggio",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 23,
+   "pret_noapte": 0,
+   "lat": 40.397061,
+   "lng": 23.879611399999998
+  },
+  {
+   "nume": "Trinity The Hotel",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 81,
+   "pret_noapte": 121,
+   "lat": 40.3315471,
+   "lng": 23.919936999999997
+  }
+ ]
+}

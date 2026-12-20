@@ -1,0 +1,166 @@
+{
+ "Avaton Luxury Villas Resort": [
+  {
+   "nume": "Hotel Roser House Colibita",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2259,
+   "pret_noapte": 160,
+   "lat": 47.170609999999996,
+   "lng": 24.8871705
+  },
+  {
+   "nume": "Euforia Retreat & Spa",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 244,
+   "pret_noapte": 159,
+   "lat": 44.0494944,
+   "lng": 28.643401899999997
+  },
+  {
+   "nume": "ZET Hotel Timișoara",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 334,
+   "pret_noapte": 137,
+   "lat": 45.7307821,
+   "lng": 21.2490605
+  },
+  {
+   "nume": "Razelm Luxury Resort",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 378,
+   "pret_noapte": 221,
+   "lat": 44.7350026,
+   "lng": 28.818070499999997
+  },
+  {
+   "nume": "Conacul Archia",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2112,
+   "pret_noapte": 100,
+   "lat": 45.845639899999995,
+   "lng": 22.9054534
+  },
+  {
+   "nume": "Roots Villas Brasov | Cazare cu ciubar",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 234,
+   "pret_noapte": 547,
+   "lat": 45.7057511,
+   "lng": 25.574702499999997
+  },
+  {
+   "nume": "Lotus Therm Spa&Luxury Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 3933,
+   "pret_noapte": 253,
+   "lat": 46.9896245,
+   "lng": 21.9759751
+  },
+  {
+   "nume": "Atra Doftana",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 1974,
+   "pret_noapte": 121,
+   "lat": 45.2753888,
+   "lng": 25.729022399999998
+  },
+  {
+   "nume": "Castelnor Hotel & SPA",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 750,
+   "pret_noapte": 166,
+   "lat": 45.6842744,
+   "lng": 23.9592876
+  },
+  {
+   "nume": "Castel Transilvania",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2176,
+   "pret_noapte": 131,
+   "lat": 47.6372686,
+   "lng": 23.5956956
+  },
+  {
+   "nume": "Country Spa Retreat",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 411,
+   "pret_noapte": 168,
+   "lat": 44.6762936,
+   "lng": 26.103660899999998
+  },
+  {
+   "nume": "Stein Collection Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 213,
+   "pret_noapte": 1995,
+   "lat": 45.7916695,
+   "lng": 21.241032399999998
+  },
+  {
+   "nume": "Alma Health & Spa Retreat",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 760,
+   "pret_noapte": 106,
+   "lat": 45.2157032,
+   "lng": 27.9185643
+  },
+  {
+   "nume": "ELANIA Resort & Spa",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 212,
+   "pret_noapte": 112,
+   "lat": 46.7258692,
+   "lng": 23.5810942
+  },
+  {
+   "nume": "Balvanyos Resort",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 3547,
+   "pret_noapte": 145,
+   "lat": 46.1166704,
+   "lng": 25.944185899999997
+  },
+  {
+   "nume": "Hotel Moldavia",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 593,
+   "pret_noapte": 75,
+   "lat": 46.2062685,
+   "lng": 26.4355129
+  },
+  {
+   "nume": "Hotel Lebada Luxury Resort & Spa",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 2871,
+   "pret_noapte": 108,
+   "lat": 45.1768139,
+   "lng": 29.3528633
+  },
+  {
+   "nume": "SunGarden",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 3908,
+   "pret_noapte": 175,
+   "lat": 46.8108691,
+   "lng": 23.4856338
+  }
+ ]
+}

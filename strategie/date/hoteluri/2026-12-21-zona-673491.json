@@ -1,0 +1,166 @@
+{
+ "hotels in Nikiti Halkidiki Greece": [
+  {
+   "nume": "Finikas Garden Beach Resort",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 219,
+   "pret_noapte": 110,
+   "lat": 40.2229153,
+   "lng": 23.657982699999998
+  },
+  {
+   "nume": "Aquarius Nikiti",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 62,
+   "pret_noapte": 94,
+   "lat": 40.2138066,
+   "lng": 23.672452699999997
+  },
+  {
+   "nume": "Pine in the sea II boutique apartment Nikiti",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 6,
+   "pret_noapte": 110,
+   "lat": 40.2189725,
+   "lng": 23.6681828
+  },
+  {
+   "nume": "Serenity Suites 4 Keys",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 299,
+   "pret_noapte": 95,
+   "lat": 40.2184939,
+   "lng": 23.6687124
+  },
+  {
+   "nume": "Atlantis Suites & Rooms",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 15,
+   "pret_noapte": 132,
+   "lat": 40.209872399999995,
+   "lng": 23.6767739
+  },
+  {
+   "nume": "Nikiti Comfort",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 181,
+   "pret_noapte": 118,
+   "lat": 40.2158204,
+   "lng": 23.6704191
+  },
+  {
+   "nume": "Maison de Gigi",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 19,
+   "pret_noapte": 79,
+   "lat": 40.222019499999995,
+   "lng": 23.6667982
+  },
+  {
+   "nume": "Royalty Suites Seaside",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 297,
+   "pret_noapte": 123,
+   "lat": 40.220276,
+   "lng": 23.660228
+  },
+  {
+   "nume": "Anore Luxury Suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 36,
+   "pret_noapte": 192,
+   "lat": 40.222424,
+   "lng": 23.673731999999998
+  },
+  {
+   "nume": "Villa Sara",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 178,
+   "pret_noapte": 97,
+   "lat": 40.225528499999996,
+   "lng": 23.6571808
+  },
+  {
+   "nume": "Kseynasa Suites",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 153,
+   "pret_noapte": 139,
+   "lat": 40.2158459,
+   "lng": 23.675637299999998
+  },
+  {
+   "nume": "Dandelion Suites",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 208,
+   "pret_noapte": 152,
+   "lat": 40.2171604,
+   "lng": 23.675343299999998
+  },
+  {
+   "nume": "Summer House Nikiti Studios & Apartments",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 216,
+   "pret_noapte": 80,
+   "lat": 40.2206224,
+   "lng": 23.6606234
+  },
+  {
+   "nume": "ERGON Beach House Nikiti",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1126,
+   "pret_noapte": 0,
+   "lat": 40.2036538,
+   "lng": 23.679871199999997
+  },
+  {
+   "nume": "etheres living in nature",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 138,
+   "pret_noapte": 244,
+   "lat": 40.230259100000005,
+   "lng": 23.676171699999998
+  },
+  {
+   "nume": "Xenios Zeus",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 187,
+   "pret_noapte": 0,
+   "lat": 40.213273199999996,
+   "lng": 23.6702871
+  },
+  {
+   "nume": "Royalty Suites Loft",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 93,
+   "pret_noapte": 165,
+   "lat": 40.220776699999995,
+   "lng": 23.6611229
+  },
+  {
+   "nume": "Amaryllis Nikiti",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 313,
+   "pret_noapte": 0,
+   "lat": 40.212066899999996,
+   "lng": 23.674765600000004
+  }
+ ]
+}

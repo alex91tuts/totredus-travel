@@ -1,0 +1,310 @@
+{
+ "hotels in Nea Kallikratia": [
+  {
+   "nume": "Secret Paradise Hotel & Spa",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1462,
+   "pret_noapte": 96,
+   "lat": 40.3101074,
+   "lng": 23.0683342
+  },
+  {
+   "nume": "Aegean Blue Ξενοδοχείο",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 846,
+   "pret_noapte": 80,
+   "lat": 40.309992199999996,
+   "lng": 23.065999599999998
+  },
+  {
+   "nume": "Alkyonis Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 631,
+   "pret_noapte": 80,
+   "lat": 40.3113667,
+   "lng": 23.0657079
+  },
+  {
+   "nume": "GEORGALAS SUN BEACH RESORT",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1932,
+   "pret_noapte": 88,
+   "lat": 40.29927,
+   "lng": 23.10286
+  },
+  {
+   "nume": "Hotel Mallas",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 370,
+   "pret_noapte": 73,
+   "lat": 40.3114,
+   "lng": 23.06239
+  },
+  {
+   "nume": "HOTEL EPAVLI",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 556,
+   "pret_noapte": 66,
+   "lat": 40.310831,
+   "lng": 23.064327
+  },
+  {
+   "nume": "Light Blue Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 214,
+   "pret_noapte": 82,
+   "lat": 40.3115068,
+   "lng": 23.0686837
+  },
+  {
+   "nume": "HERACLEA LUXURY SUITES",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 62,
+   "pret_noapte": 75,
+   "lat": 40.3357278,
+   "lng": 23.0231303
+  },
+  {
+   "nume": "Dora Apartments",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 121,
+   "pret_noapte": 0,
+   "lat": 40.30867610000001,
+   "lng": 23.0785908
+  },
+  {
+   "nume": "Aqua Mare Sea Side",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 70,
+   "pret_noapte": 0,
+   "lat": 40.3106053,
+   "lng": 23.064197399999998
+  },
+  {
+   "nume": "Aqua Mare Hotel",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 455,
+   "pret_noapte": 0,
+   "lat": 40.3116193,
+   "lng": 23.061785
+  },
+  {
+   "nume": "Halkidiki",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 5,
+   "pret_noapte": 0,
+   "lat": 40.3131226,
+   "lng": 23.063222699999997
+  },
+  {
+   "nume": "Theasea Luxury Suites Kallikrateia Halkidiki",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 54,
+   "pret_noapte": 0,
+   "lat": 40.325842699999995,
+   "lng": 23.026521
+  },
+  {
+   "nume": "Villa Athina 1st floor",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 59,
+   "pret_noapte": 0,
+   "lat": 40.3126038,
+   "lng": 23.059186399999998
+  },
+  {
+   "nume": "Kallikratia Artemis Studio-Apartments",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 147,
+   "pret_noapte": 0,
+   "lat": 40.310366099999996,
+   "lng": 23.0704223
+  },
+  {
+   "nume": "ONLY ONE STUDIOS AND SUITES",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 33,
+   "pret_noapte": 0,
+   "lat": 40.3126258,
+   "lng": 23.0602754
+  },
+  {
+   "nume": "Pleiada Boutique Hotel & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2732,
+   "pret_noapte": 97,
+   "lat": 47.134860599999996,
+   "lng": 27.6075074
+  },
+  {
+   "nume": "Aqvatonic Med Spa - Steaua De Mare",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 3525,
+   "pret_noapte": 146,
+   "lat": 44.076592399999996,
+   "lng": 28.6371686
+  },
+  {
+   "nume": "Spring Holiday Orange Resort Neptun",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 679,
+   "pret_noapte": 26,
+   "lat": 43.8640611,
+   "lng": 28.5972527
+  },
+  {
+   "nume": "Voila Holiday Mamaia",
+   "stele": 3,
+   "nota": 3,
+   "recenzii": 1294,
+   "pret_noapte": 27,
+   "lat": 44.264653599999995,
+   "lng": 28.617770699999998
+  },
+  {
+   "nume": "Acasă în Bicaz-Chei - Cazare Cheile Bicazului",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 150,
+   "pret_noapte": 25,
+   "lat": 46.824219199999995,
+   "lng": 25.8646891
+  },
+  {
+   "nume": "Calea Victoriei 54",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 122,
+   "pret_noapte": 21,
+   "lat": 44.4366753,
+   "lng": 26.0981268
+  },
+  {
+   "nume": "Hotel Sara",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 664,
+   "pret_noapte": 26,
+   "lat": 43.863253799999995,
+   "lng": 28.5990467
+  },
+  {
+   "nume": "Hotel Neptun",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 877,
+   "pret_noapte": 26,
+   "lat": 44.069157499999996,
+   "lng": 28.636943499999997
+  },
+  {
+   "nume": "Cabana Ciresarii",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 59,
+   "pret_noapte": 46,
+   "lat": 45.5287077,
+   "lng": 25.3777929
+  },
+  {
+   "nume": "Roua Bucovinei",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 139,
+   "pret_noapte": 31,
+   "lat": 47.5845972,
+   "lng": 25.426306699999998
+  },
+  {
+   "nume": "Agora Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 753,
+   "pret_noapte": 29,
+   "lat": 43.8710235,
+   "lng": 28.596565899999998
+  },
+  {
+   "nume": "Camelia",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 284,
+   "pret_noapte": 25,
+   "lat": 43.8554445,
+   "lng": 28.605016
+  },
+  {
+   "nume": "Nest Boutique Hostel",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 393,
+   "pret_noapte": 26,
+   "lat": 44.424876499999996,
+   "lng": 26.096443999999998
+  },
+  {
+   "nume": "Hotel Evia",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 938,
+   "pret_noapte": 27,
+   "lat": 44.0658244,
+   "lng": 28.6370365
+  },
+  {
+   "nume": "Biotour Ghimeș-Făget",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 363,
+   "pret_noapte": 30,
+   "lat": 46.5712334,
+   "lng": 26.0799231
+  },
+  {
+   "nume": "Hotel Romantic",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 307,
+   "pret_noapte": 24,
+   "lat": 44.2524507,
+   "lng": 28.618278699999998
+  },
+  {
+   "nume": "Castelnor Hotel & SPA",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 750,
+   "pret_noapte": 161,
+   "lat": 45.6842744,
+   "lng": 23.9592876
+  },
+  {
+   "nume": "Cerna Hotel Saturn",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 791,
+   "pret_noapte": 30,
+   "lat": 43.8295337,
+   "lng": 28.5911127
+  }
+ ]
+}

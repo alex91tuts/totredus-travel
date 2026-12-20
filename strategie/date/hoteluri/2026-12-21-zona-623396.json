@@ -1,0 +1,157 @@
+{
+ "hotels in Kalamitsi Sithonia Greece": [
+  {
+   "nume": "Ermioni Hotel Kalamitsi",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 178,
+   "pret_noapte": 91,
+   "lat": 39.991037,
+   "lng": 23.987312
+  },
+  {
+   "nume": "Toroni Blue Sea Hotel",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 1305,
+   "pret_noapte": 125,
+   "lat": 39.9817398,
+   "lng": 23.904904600000002
+  },
+  {
+   "nume": "Camping Pitsoni",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 496,
+   "pret_noapte": 52,
+   "lat": 40.046388,
+   "lng": 23.984334
+  },
+  {
+   "nume": "Eco Green Residences & Suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 153,
+   "pret_noapte": 109,
+   "lat": 39.9859094,
+   "lng": 23.904956199999997
+  },
+  {
+   "nume": "Akti Toroni Boutique Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 714,
+   "pret_noapte": 184,
+   "lat": 39.9811823,
+   "lng": 23.904817599999998
+  },
+  {
+   "nume": "TSITRELI Camping - Caravans - Rooms - Maisonette",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 531,
+   "pret_noapte": 0,
+   "lat": 39.992734600000006,
+   "lng": 23.9921695
+  },
+  {
+   "nume": "House Meltemi Kalamitsi",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 110,
+   "pret_noapte": 0,
+   "lat": 39.9925731,
+   "lng": 23.991219299999997
+  },
+  {
+   "nume": "HOTEL PALLADIUM SITHONIA",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 200,
+   "pret_noapte": 0,
+   "lat": 39.9933223,
+   "lng": 23.9910237
+  },
+  {
+   "nume": "Chronos Hotel",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 41,
+   "pret_noapte": 141,
+   "lat": 39.969438,
+   "lng": 23.9157408
+  },
+  {
+   "nume": "Porto Kalamitsi",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 86,
+   "pret_noapte": 0,
+   "lat": 39.9927387,
+   "lng": 23.9917074
+  },
+  {
+   "nume": "Oniro Boutique Hotel",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 106,
+   "pret_noapte": 227,
+   "lat": 39.982824,
+   "lng": 23.904546999999997
+  },
+  {
+   "nume": "Hotel Asterias",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 282,
+   "pret_noapte": 0,
+   "lat": 39.9623979,
+   "lng": 23.928315899999998
+  },
+  {
+   "nume": "Thalatta Kalamitsi Village Camp",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 4036,
+   "pret_noapte": 0,
+   "lat": 39.987659799999996,
+   "lng": 23.987129
+  },
+  {
+   "nume": "Irene's House Apartments",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 142,
+   "pret_noapte": 0,
+   "lat": 39.991575999999995,
+   "lng": 23.991863
+  },
+  {
+   "nume": "Mare Kalamitsi",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 20,
+   "pret_noapte": 0,
+   "lat": 39.990785599999995,
+   "lng": 23.988061599999998
+  },
+  {
+   "nume": "Arroyo Suites Kalamitsi",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 15,
+   "pret_noapte": 0,
+   "lat": 39.9908766,
+   "lng": 23.987824
+  },
+  {
+   "nume": "Black Pearl",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 39,
+   "pret_noapte": 0,
+   "lat": 39.991868200000006,
+   "lng": 23.992746399999998
+  }
+ ]
+}

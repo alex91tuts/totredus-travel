@@ -1,0 +1,157 @@
+{
+ "Ammon Zeus Kallithea Halkidiki Greece": [
+  {
+   "nume": "Vidra Dacica",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 79,
+   "pret_noapte": 30,
+   "lat": 46.36852,
+   "lng": 22.8900546
+  },
+  {
+   "nume": "Hotel Diana",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 686,
+   "pret_noapte": 20,
+   "lat": 44.069854799999995,
+   "lng": 28.637576300000003
+  },
+  {
+   "nume": "Casa Teonia Tasnad",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 22,
+   "lat": 47.4577287,
+   "lng": 22.5506948
+  },
+  {
+   "nume": "Camera de la Bunici",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 41,
+   "pret_noapte": 34,
+   "lat": 44.196219899999996,
+   "lng": 23.8596212
+  },
+  {
+   "nume": "Pensiunea El Ryo",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 402,
+   "pret_noapte": 33,
+   "lat": 45.2395086,
+   "lng": 24.341250499999997
+  },
+  {
+   "nume": "Pensiunea Rednic Lenuta",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 66,
+   "pret_noapte": 28,
+   "lat": 47.8163694,
+   "lng": 23.923617
+  },
+  {
+   "nume": "Zaivan Retreat",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 101,
+   "pret_noapte": 34,
+   "lat": 45.17463430000001,
+   "lng": 25.669202499999997
+  },
+  {
+   "nume": "Hotel Romantic",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 307,
+   "pret_noapte": 19,
+   "lat": 44.2524507,
+   "lng": 28.618278699999998
+  },
+  {
+   "nume": "Vila Natalia",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 202,
+   "pret_noapte": 27,
+   "lat": 44.0693023,
+   "lng": 28.6377356
+  },
+  {
+   "nume": "DMC House",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 104,
+   "pret_noapte": 26,
+   "lat": 47.6171954,
+   "lng": 25.614143799999997
+  },
+  {
+   "nume": "Pensiunea Iris",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 123,
+   "pret_noapte": 26,
+   "lat": 46.5521573,
+   "lng": 25.1182514
+  },
+  {
+   "nume": "Casa Crăciun",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 7,
+   "pret_noapte": 23,
+   "lat": 47.478218299999995,
+   "lng": 25.269282999999998
+  },
+  {
+   "nume": "Hazanéző Panzió",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 67,
+   "pret_noapte": 30,
+   "lat": 46.47503280000001,
+   "lng": 25.1807823
+  },
+  {
+   "nume": "Hotel 2D Resort and Spa",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 373,
+   "pret_noapte": 28,
+   "lat": 43.8679395,
+   "lng": 28.599537800000004
+  },
+  {
+   "nume": "Tropical Tourist Complex",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 187,
+   "pret_noapte": 32,
+   "lat": 44.0595741,
+   "lng": 28.632576
+  },
+  {
+   "nume": "Casa Edi",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 157,
+   "pret_noapte": 24,
+   "lat": 47.315027,
+   "lng": 25.2165753
+  },
+  {
+   "nume": "Blue Sky Hotel Eforie Nord",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 290,
+   "pret_noapte": 32,
+   "lat": 44.075165899999995,
+   "lng": 28.629355699999998
+  }
+ ]
+}

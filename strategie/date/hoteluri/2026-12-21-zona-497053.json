@@ -1,0 +1,166 @@
+{
+ "hotels in Perea Thessaloniki": [
+  {
+   "nume": "Golden Star City Resort",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1660,
+   "pret_noapte": 80,
+   "lat": 40.5087034,
+   "lng": 22.9234792
+  },
+  {
+   "nume": "Luxury Plateia Rooms",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 39,
+   "pret_noapte": 72,
+   "lat": 40.5092706,
+   "lng": 22.925792599999998
+  },
+  {
+   "nume": "Stratis",
+   "stele": 1,
+   "nota": 4.3,
+   "recenzii": 116,
+   "pret_noapte": 40,
+   "lat": 40.461459600000005,
+   "lng": 22.860321199999998
+  },
+  {
+   "nume": "Hotel Avra",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 545,
+   "pret_noapte": 83,
+   "lat": 40.509154599999995,
+   "lng": 22.9260776
+  },
+  {
+   "nume": "Perea Hotel",
+   "stele": 1,
+   "nota": 4.1,
+   "recenzii": 474,
+   "pret_noapte": 71,
+   "lat": 40.511540800000006,
+   "lng": 22.936561299999997
+  },
+  {
+   "nume": "Four Seasons Hotel",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 892,
+   "pret_noapte": 74,
+   "lat": 40.4928849,
+   "lng": 22.969777699999998
+  },
+  {
+   "nume": "Royal Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1592,
+   "pret_noapte": 107,
+   "lat": 40.495528,
+   "lng": 22.957743999999998
+  },
+  {
+   "nume": "Almira Hotel",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 570,
+   "pret_noapte": 79,
+   "lat": 40.5001672,
+   "lng": 22.8691195
+  },
+  {
+   "nume": "Vento Di Mare",
+   "stele": 1,
+   "nota": 4.6,
+   "recenzii": 220,
+   "pret_noapte": 104,
+   "lat": 40.509235499999996,
+   "lng": 22.9257584
+  },
+  {
+   "nume": "Ammos Seaside Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 472,
+   "pret_noapte": 82,
+   "lat": 40.5012866,
+   "lng": 22.886199800000004
+  },
+  {
+   "nume": "Avalon Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1899,
+   "pret_noapte": 80,
+   "lat": 40.533029,
+   "lng": 23.009947
+  },
+  {
+   "nume": "Wellness Santa Hotel - Thessaloniki",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 1514,
+   "pret_noapte": 0,
+   "lat": 40.5021827,
+   "lng": 22.8967165
+  },
+  {
+   "nume": "Aigli Hotel by the sea",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 800,
+   "pret_noapte": 0,
+   "lat": 40.5089782,
+   "lng": 22.9244475
+  },
+  {
+   "nume": "HEAVEN HOTEL THESSALONIKI AIRPORT",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1157,
+   "pret_noapte": 104,
+   "lat": 40.4884141,
+   "lng": 23.0321975
+  },
+  {
+   "nume": "Sky Boutique Hotel",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 298,
+   "pret_noapte": 237,
+   "lat": 40.510614,
+   "lng": 22.9325558
+  },
+  {
+   "nume": "September Hotel Thessaloniki",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 613,
+   "pret_noapte": 129,
+   "lat": 40.5493678,
+   "lng": 22.9899912
+  },
+  {
+   "nume": "Hotel STAVROS",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 82,
+   "pret_noapte": 0,
+   "lat": 40.5101255,
+   "lng": 22.9284034
+  },
+  {
+   "nume": "Agora Luxury Studios Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 147,
+   "pret_noapte": 86,
+   "lat": 40.5557722,
+   "lng": 22.9800263
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "Thalassokipos hotel Halkidiki Greece": [
+  {
+   "nume": "Palma Village Hotel by Greek Pride",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 194,
+   "pret_noapte": 78,
+   "lat": 39.9852983,
+   "lng": 23.3910158
+  },
+  {
+   "nume": "Core Hotels Polychrono",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 224,
+   "pret_noapte": 69,
+   "lat": 40.0164541,
+   "lng": 23.5279568
+  },
+  {
+   "nume": "Aegean Blue Ξενοδοχείο",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 846,
+   "pret_noapte": 80,
+   "lat": 40.309992199999996,
+   "lng": 23.065999599999998
+  },
+  {
+   "nume": "Koumaros Apartment Hotel",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 40,
+   "pret_noapte": 61,
+   "lat": 39.9340518,
+   "lng": 23.58025
+  },
+  {
+   "nume": "Olympic Kosmas Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 495,
+   "pret_noapte": 69,
+   "lat": 39.9971938,
+   "lng": 23.5808361
+  },
+  {
+   "nume": "Calives Premium Stay",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 78,
+   "pret_noapte": 78,
+   "lat": 40.2828393,
+   "lng": 23.392486299999998
+  },
+  {
+   "nume": "Asteris Village Boutique Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1055,
+   "pret_noapte": 62,
+   "lat": 40.2660294,
+   "lng": 23.4602829
+  },
+  {
+   "nume": "Four Seasons Hotel",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 892,
+   "pret_noapte": 72,
+   "lat": 40.4928849,
+   "lng": 22.969777699999998
+  },
+  {
+   "nume": "Sueño beach hotel",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 90,
+   "pret_noapte": 86,
+   "lat": 40.0197104,
+   "lng": 23.5211327
+  },
+  {
+   "nume": "Luuks Luxury Accommodation",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 173,
+   "pret_noapte": 85,
+   "lat": 39.998897899999996,
+   "lng": 23.5719457
+  },
+  {
+   "nume": "glaros",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 240,
+   "pret_noapte": 49,
+   "lat": 40.0949502,
+   "lng": 23.782058199999998
+  },
+  {
+   "nume": "Aristotelis Hotel",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 245,
+   "pret_noapte": 52,
+   "lat": 39.9998772,
+   "lng": 23.3860383
+  },
+  {
+   "nume": "Royal Hotel Thessaloniki",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1592,
+   "pret_noapte": 101,
+   "lat": 40.495528,
+   "lng": 22.957743999999998
+  },
+  {
+   "nume": "Halkidiki Palace",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 5,
+   "pret_noapte": 110,
+   "lat": 40.0159373,
+   "lng": 23.5268805
+  },
+  {
+   "nume": "Plagia Relax Hotel",
+   "stele": 1,
+   "nota": 4.8,
+   "recenzii": 136,
+   "pret_noapte": 67,
+   "lat": 40.258567899999996,
+   "lng": 23.205911099999998
+  },
+  {
+   "nume": "Golden Star City Resort",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1660,
+   "pret_noapte": 80,
+   "lat": 40.5087034,
+   "lng": 22.9234792
+  },
+  {
+   "nume": "Hotel Alkioni by the Sea",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 348,
+   "pret_noapte": 86,
+   "lat": 40.0378628,
+   "lng": 23.359149600000002
+  },
+  {
+   "nume": "Aphrodite Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 222,
+   "pret_noapte": 80,
+   "lat": 39.925689,
+   "lng": 23.590477
+  }
+ ]
+}

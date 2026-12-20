@@ -1,0 +1,166 @@
+{
+ "Avaton Resort Halkidiki Greece": [
+  {
+   "nume": "Avaton Luxury Beach Resort - Relais & Châteaux",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 703,
+   "pret_noapte": 212,
+   "lat": 40.3761623,
+   "lng": 23.9684453
+  },
+  {
+   "nume": "Kassandra Palace Seaside Resort",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 2489,
+   "pret_noapte": 137,
+   "lat": 40.030699899999995,
+   "lng": 23.495584899999997
+  },
+  {
+   "nume": "Aegean Melathron Thalasso Spa Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1895,
+   "pret_noapte": 162,
+   "lat": 40.0586702,
+   "lng": 23.4601644
+  },
+  {
+   "nume": "Aristoteles Holiday Resort & Spa",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2714,
+   "pret_noapte": 172,
+   "lat": 40.3487744,
+   "lng": 23.9632476
+  },
+  {
+   "nume": "ACROTEL Athena Pallas",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1905,
+   "pret_noapte": 148,
+   "lat": 40.162182,
+   "lng": 23.7268758
+  },
+  {
+   "nume": "Eagles Palace, Small Luxury Hotels of the World",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1130,
+   "pret_noapte": 310,
+   "lat": 40.354188199999996,
+   "lng": 23.9511905
+  },
+  {
+   "nume": "Antigoni Seaside Resort",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 741,
+   "pret_noapte": 258,
+   "lat": 40.2404,
+   "lng": 23.7257455
+  },
+  {
+   "nume": "Domes Noruz Kassandra",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1155,
+   "pret_noapte": 240,
+   "lat": 39.9997751,
+   "lng": 23.5788095
+  },
+  {
+   "nume": "Mount Athos Resort",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 676,
+   "pret_noapte": 245,
+   "lat": 40.3930691,
+   "lng": 23.8942142
+  },
+  {
+   "nume": "Porto Carras Meliton",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 4145,
+   "pret_noapte": 178,
+   "lat": 40.0771199,
+   "lng": 23.7935043
+  },
+  {
+   "nume": "Poseidon Sea Resort",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1834,
+   "pret_noapte": 284,
+   "lat": 40.024849499999995,
+   "lng": 23.8324457
+  },
+  {
+   "nume": "TUI BLUE Lagoon Princess",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1474,
+   "pret_noapte": 222,
+   "lat": 40.2764968,
+   "lng": 23.3852348
+  },
+  {
+   "nume": "Bianco Olympico Beach Resort by Anayia All Inclusive Resorts",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 1260,
+   "pret_noapte": 103,
+   "lat": 40.2370574,
+   "lng": 23.5574792
+  },
+  {
+   "nume": "Mediterraneo Luxury Suites Halkidiki",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 173,
+   "pret_noapte": 172,
+   "lat": 40.1844731,
+   "lng": 23.804641399999998
+  },
+  {
+   "nume": "Ammoa Luxury Hotel & Spa Resort",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 1029,
+   "pret_noapte": 298,
+   "lat": 40.1942052,
+   "lng": 23.6957329
+  },
+  {
+   "nume": "SEA COAST RESORT HALKIDIKI",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 454,
+   "pret_noapte": 0,
+   "lat": 40.2722529,
+   "lng": 23.4361228
+  },
+  {
+   "nume": "Lagomandra Beach Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4023,
+   "pret_noapte": 216,
+   "lat": 40.1371302,
+   "lng": 23.7473472
+  },
+  {
+   "nume": "Pomegranate Wellness Spa Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1716,
+   "pret_noapte": 327,
+   "lat": 40.2068204,
+   "lng": 23.322381999999998
+  }
+ ]
+}

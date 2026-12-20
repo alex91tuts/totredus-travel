@@ -1,0 +1,166 @@
+{
+ "Antigoni Seaside Resort Ormos Panagias": [
+  {
+   "nume": "Antigoni Seaside Resort",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 741,
+   "pret_noapte": 258,
+   "lat": 40.2404,
+   "lng": 23.7257455
+  },
+  {
+   "nume": "Bay View Suites",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 81,
+   "pret_noapte": 133,
+   "lat": 40.25152990000001,
+   "lng": 23.7176464
+  },
+  {
+   "nume": "Meltemi Rooms (Meltemi Livrohio)",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 164,
+   "pret_noapte": 0,
+   "lat": 40.240035,
+   "lng": 23.726285999999998
+  },
+  {
+   "nume": "Pine in the sea II boutique apartment Nikiti",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 6,
+   "pret_noapte": 110,
+   "lat": 40.2189725,
+   "lng": 23.6681828
+  },
+  {
+   "nume": "Linari Sea & Suites",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 302,
+   "pret_noapte": 0,
+   "lat": 40.2376535,
+   "lng": 23.7287005
+  },
+  {
+   "nume": "Angelina Hotel",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 232,
+   "pret_noapte": 84,
+   "lat": 40.233603599999995,
+   "lng": 23.731773099999998
+  },
+  {
+   "nume": "Lagonisi vista paese",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 3610,
+   "pret_noapte": 0,
+   "lat": 40.2302813,
+   "lng": 23.7451124
+  },
+  {
+   "nume": "ERGON Beach House Nikiti",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1126,
+   "pret_noapte": 0,
+   "lat": 40.2036538,
+   "lng": 23.679871199999997
+  },
+  {
+   "nume": "Pure Villas",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 106,
+   "pret_noapte": 288,
+   "lat": 40.225854999999996,
+   "lng": 23.743762
+  },
+  {
+   "nume": "Sonia Studios",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 62,
+   "pret_noapte": 0,
+   "lat": 40.233658999999996,
+   "lng": 23.7304969
+  },
+  {
+   "nume": "Atlantis Suites & Rooms",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 15,
+   "pret_noapte": 132,
+   "lat": 40.209872399999995,
+   "lng": 23.6767739
+  },
+  {
+   "nume": "Hotel Alexandros",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 103,
+   "pret_noapte": 0,
+   "lat": 40.234466499999996,
+   "lng": 23.730792599999997
+  },
+  {
+   "nume": "Assano Sea Front Luxury",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 189,
+   "pret_noapte": 0,
+   "lat": 40.210904299999996,
+   "lng": 23.673530900000003
+  },
+  {
+   "nume": "Kseynasa Suites",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 153,
+   "pret_noapte": 139,
+   "lat": 40.2158459,
+   "lng": 23.675637299999998
+  },
+  {
+   "nume": "Xenios Zeus",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 187,
+   "pret_noapte": 0,
+   "lat": 40.213273199999996,
+   "lng": 23.6702871
+  },
+  {
+   "nume": "Amaryllis Nikiti",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 313,
+   "pret_noapte": 0,
+   "lat": 40.212066899999996,
+   "lng": 23.674765600000004
+  },
+  {
+   "nume": "VILLA MARIA",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 23,
+   "pret_noapte": 70,
+   "lat": 40.2478823,
+   "lng": 23.6913898
+  },
+  {
+   "nume": "Sand Resort",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 24,
+   "pret_noapte": 0,
+   "lat": 40.219113,
+   "lng": 23.759273999999998
+  }
+ ]
+}

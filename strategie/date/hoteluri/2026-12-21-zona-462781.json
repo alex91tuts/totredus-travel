@@ -1,0 +1,157 @@
+{
+ "hotels in Sani Kassandra Halkidiki": [
+  {
+   "nume": "Sani Beach",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 3242,
+   "pret_noapte": 0,
+   "lat": 40.1005587,
+   "lng": 23.3071178
+  },
+  {
+   "nume": "Simantro Resort",
+   "stele": 5,
+   "nota": 4,
+   "recenzii": 2768,
+   "pret_noapte": 116,
+   "lat": 40.0716858,
+   "lng": 23.3368809
+  },
+  {
+   "nume": "Zélia Halkidiki, a Destination by Hyatt Hotel",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 294,
+   "pret_noapte": 290,
+   "lat": 40.138525099999995,
+   "lng": 23.3201412
+  },
+  {
+   "nume": "Sani Dunes",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 751,
+   "pret_noapte": 0,
+   "lat": 40.0963897,
+   "lng": 23.3131523
+  },
+  {
+   "nume": "Oikos Sani Suites & Villas",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 50,
+   "pret_noapte": 200,
+   "lat": 40.0968295,
+   "lng": 23.334783599999998
+  },
+  {
+   "nume": "Hotel Alkioni by the Sea",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 348,
+   "pret_noapte": 97,
+   "lat": 40.0378628,
+   "lng": 23.359149600000002
+  },
+  {
+   "nume": "SANIMAR",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 165,
+   "pret_noapte": 191,
+   "lat": 40.1152393,
+   "lng": 23.348318600000002
+  },
+  {
+   "nume": "Sani Polyastron Hotel & Spa",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 251,
+   "pret_noapte": 184,
+   "lat": 40.0882311,
+   "lng": 23.322180799999998
+  },
+  {
+   "nume": "Sani Club",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1312,
+   "pret_noapte": 0,
+   "lat": 40.0905456,
+   "lng": 23.3122574
+  },
+  {
+   "nume": "Sani Asterias",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 153,
+   "pret_noapte": 0,
+   "lat": 40.098949,
+   "lng": 23.3090552
+  },
+  {
+   "nume": "Sani More & Sani Woods",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 176,
+   "pret_noapte": 228,
+   "lat": 40.0859265,
+   "lng": 23.3282399
+  },
+  {
+   "nume": "Calas Sani Villas",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 44,
+   "pret_noapte": 0,
+   "lat": 40.1228784,
+   "lng": 23.3597339
+  },
+  {
+   "nume": "Sani Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 2686,
+   "pret_noapte": 0,
+   "lat": 40.097687500000006,
+   "lng": 23.311964099999997
+  },
+  {
+   "nume": "SANI BEVERLY HILLS",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 96,
+   "pret_noapte": 0,
+   "lat": 40.0926657,
+   "lng": 23.3648529
+  },
+  {
+   "nume": "Sani Beach Gallery Villa",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 44,
+   "pret_noapte": 0,
+   "lat": 40.0878041,
+   "lng": 23.310561800000002
+  },
+  {
+   "nume": "Sani Aquatic Villa with private garden",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 10,
+   "pret_noapte": 0,
+   "lat": 40.088339999999995,
+   "lng": 23.3450222
+  },
+  {
+   "nume": "Sanidiamonds Apartments & Studios",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 132,
+   "pret_noapte": 88,
+   "lat": 40.093713099999995,
+   "lng": 23.3193876
+  }
+ ]
+}

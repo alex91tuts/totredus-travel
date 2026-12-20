@@ -1,0 +1,166 @@
+{
+ "Ekies All Senses Resort Vourvourou": [
+  {
+   "nume": "Dana",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1383,
+   "pret_noapte": 21,
+   "lat": 43.8467878,
+   "lng": 28.5906687
+  },
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3519,
+   "pret_noapte": 112,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  },
+  {
+   "nume": "SUNSET RESORT",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 21,
+   "pret_noapte": 0,
+   "lat": 45.073678799999996,
+   "lng": 29.2240499
+  },
+  {
+   "nume": "Enpi Lake Resort",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 402,
+   "pret_noapte": 40,
+   "lat": 47.230466799999995,
+   "lng": 27.5881406
+  },
+  {
+   "nume": "Hotel Bicaz Pirates Resort",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2173,
+   "pret_noapte": 41,
+   "lat": 44.256226999999996,
+   "lng": 28.6207966
+  },
+  {
+   "nume": "Popas Turistic Transfagarasan",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 153,
+   "pret_noapte": 0,
+   "lat": 45.6768516,
+   "lng": 24.5783687
+  },
+  {
+   "nume": "TREND - Guest house & Pool",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 158,
+   "pret_noapte": 60,
+   "lat": 46.1796515,
+   "lng": 21.3073759
+  },
+  {
+   "nume": "Hotel 2D Resort and Spa",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 373,
+   "pret_noapte": 28,
+   "lat": 43.8679395,
+   "lng": 28.599537800000004
+  },
+  {
+   "nume": "Resort EuroPark Fundata",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 2158,
+   "pret_noapte": 67,
+   "lat": 45.433255599999995,
+   "lng": 25.2978521
+  },
+  {
+   "nume": "Hotel Posada",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 512,
+   "pret_noapte": 42,
+   "lat": 45.0758781,
+   "lng": 24.3457813
+  },
+  {
+   "nume": "Hotel Piscul Negru - Transfagarasan",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1817,
+   "pret_noapte": 67,
+   "lat": 45.5545686,
+   "lng": 24.6008769
+  },
+  {
+   "nume": "Cabana The One",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 52,
+   "pret_noapte": 0,
+   "lat": 46.6803288,
+   "lng": 23.045835099999998
+  },
+  {
+   "nume": "Szellő-Szálló",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 88,
+   "pret_noapte": 0,
+   "lat": 46.3925838,
+   "lng": 25.8598046
+  },
+  {
+   "nume": "Vila Natalia",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 202,
+   "pret_noapte": 35,
+   "lat": 44.0693023,
+   "lng": 28.6377356
+  },
+  {
+   "nume": "The Sky Deva",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 36,
+   "pret_noapte": 0,
+   "lat": 45.8636665,
+   "lng": 22.91143
+  },
+  {
+   "nume": "Livadie Resort",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 24,
+   "pret_noapte": 0,
+   "lat": 45.2454233,
+   "lng": 25.060629499999997
+  },
+  {
+   "nume": "Colț de Rai Hârtoape",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 130,
+   "pret_noapte": 47,
+   "lat": 47.3147996,
+   "lng": 26.7273857
+  },
+  {
+   "nume": "Casa Hărăbor - pensiune/casa traditionala in vecinatatea Valea Jiului, Castru Roman, Transvalcan, Lainici, Targu - Jiu",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 30,
+   "pret_noapte": 0,
+   "lat": 45.1746639,
+   "lng": 23.303983199999998
+  }
+ ]
+}

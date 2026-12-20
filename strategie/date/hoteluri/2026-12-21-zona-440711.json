@@ -1,0 +1,310 @@
+{
+ "hotels in Siviri Halkidiki Greece": [
+  {
+   "nume": "Greek Pride Seafront Hotel",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 645,
+   "pret_noapte": 67,
+   "lat": 40.003768,
+   "lng": 23.381844899999997
+  },
+  {
+   "nume": "Samel Hotel",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 434,
+   "pret_noapte": 109,
+   "lat": 40.0360132,
+   "lng": 23.361344799999998
+  },
+  {
+   "nume": "Hotel Alkioni by the Sea",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 348,
+   "pret_noapte": 71,
+   "lat": 40.0378628,
+   "lng": 23.359149600000002
+  },
+  {
+   "nume": "Jenny",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 477,
+   "pret_noapte": 143,
+   "lat": 40.0368375,
+   "lng": 23.362666599999997
+  },
+  {
+   "nume": "Iris Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 787,
+   "pret_noapte": 97,
+   "lat": 40.041444,
+   "lng": 23.364323499999998
+  },
+  {
+   "nume": "Simantro Resort",
+   "stele": 5,
+   "nota": 4,
+   "recenzii": 2768,
+   "pret_noapte": 91,
+   "lat": 40.0716858,
+   "lng": 23.3368809
+  },
+  {
+   "nume": "Julia Hotel - Fourka, Chalkidiki",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 286,
+   "pret_noapte": 50,
+   "lat": 40.004154799999995,
+   "lng": 23.385889199999998
+  },
+  {
+   "nume": "Olympion Sunset Halkidiki | 5-Star Luxury Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 818,
+   "pret_noapte": 206,
+   "lat": 40.0070991,
+   "lng": 23.3814217
+  },
+  {
+   "nume": "Stathis",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 326,
+   "pret_noapte": 0,
+   "lat": 40.0387993,
+   "lng": 23.358889599999998
+  },
+  {
+   "nume": "TOPAZ",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 47,
+   "pret_noapte": 88,
+   "lat": 40.0410772,
+   "lng": 23.3702021
+  },
+  {
+   "nume": "Aristotelis Hotel",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 245,
+   "pret_noapte": 44,
+   "lat": 39.9998772,
+   "lng": 23.3860383
+  },
+  {
+   "nume": "Hotel Argo",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 333,
+   "pret_noapte": 0,
+   "lat": 40.0382677,
+   "lng": 23.3630212
+  },
+  {
+   "nume": "Castello Studios",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 178,
+   "pret_noapte": 0,
+   "lat": 40.0385013,
+   "lng": 23.358737700000002
+  },
+  {
+   "nume": "Greek Pride Villa Beach",
+   "stele": 0,
+   "nota": 3.3,
+   "recenzii": 13,
+   "pret_noapte": 113,
+   "lat": 39.9976817,
+   "lng": 23.3826596
+  },
+  {
+   "nume": "Calypso Siviri Hotel",
+   "stele": 3,
+   "nota": 3.4,
+   "recenzii": 116,
+   "pret_noapte": 0,
+   "lat": 40.0375264,
+   "lng": 23.3653105
+  },
+  {
+   "nume": "Hotel Kassandros",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 110,
+   "pret_noapte": 0,
+   "lat": 40.032866,
+   "lng": 23.3619155
+  },
+  {
+   "nume": "Estia, Cosy & Stylish Vila, Elani",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 3,
+   "pret_noapte": 0,
+   "lat": 40.058067699999995,
+   "lng": 23.346822
+  },
+  {
+   "nume": "Panthea Studios - Fourka",
+   "stele": 1,
+   "nota": 3.5,
+   "recenzii": 40,
+   "pret_noapte": 82,
+   "lat": 39.9966706,
+   "lng": 23.384051
+  },
+  {
+   "nume": "Anastasia Villas",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 0,
+   "lat": 40.0389518,
+   "lng": 23.3606609
+  },
+  {
+   "nume": "By the Sea with Great View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 36,
+   "pret_noapte": 0,
+   "lat": 40.0305827,
+   "lng": 23.3608251
+  },
+  {
+   "nume": "Kasimidis",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 35,
+   "pret_noapte": 0,
+   "lat": 40.038964899999996,
+   "lng": 23.3670147
+  },
+  {
+   "nume": "Theros Cottage Siviri",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 19,
+   "pret_noapte": 0,
+   "lat": 40.046833899999996,
+   "lng": 23.382441099999998
+  },
+  {
+   "nume": "Elani Bay Resort",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1023,
+   "pret_noapte": 0,
+   "lat": 40.0511601,
+   "lng": 23.3488641
+  },
+  {
+   "nume": "Halkidiki Royal Hotel Fourka",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 57,
+   "pret_noapte": 0,
+   "lat": 40.003638599999995,
+   "lng": 23.3827912
+  },
+  {
+   "nume": "Siviri - The Beautiful Sunset",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 36,
+   "pret_noapte": 0,
+   "lat": 40.0302778,
+   "lng": 23.3608555
+  },
+  {
+   "nume": "Panorama Siviris",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 86,
+   "pret_noapte": 0,
+   "lat": 40.042412,
+   "lng": 23.3632921
+  },
+  {
+   "nume": "Villa Alex",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 5,
+   "pret_noapte": 0,
+   "lat": 40.0403838,
+   "lng": 23.3632706
+  },
+  {
+   "nume": "Dryades Hotel",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 134,
+   "pret_noapte": 0,
+   "lat": 40.0266442,
+   "lng": 23.3633575
+  },
+  {
+   "nume": "Rahona Villas",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 44,
+   "pret_noapte": 0,
+   "lat": 40.0481464,
+   "lng": 23.3662673
+  },
+  {
+   "nume": "Evlogia Hotel ANEX",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 430,
+   "pret_noapte": 0,
+   "lat": 39.998861999999995,
+   "lng": 23.3866136
+  },
+  {
+   "nume": "ELiELani Oasis",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 11,
+   "pret_noapte": 0,
+   "lat": 40.0483088,
+   "lng": 23.3540098
+  },
+  {
+   "nume": "Agapi Apartments",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 116,
+   "pret_noapte": 0,
+   "lat": 40.0405692,
+   "lng": 23.3635485
+  },
+  {
+   "nume": "Rigas S.A.",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 40.0356063,
+   "lng": 23.360832499999997
+  },
+  {
+   "nume": "Cocoons Luxury Suites & Villas",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 244,
+   "pret_noapte": 0,
+   "lat": 39.9991282,
+   "lng": 23.3860211
+  }
+ ]
+}

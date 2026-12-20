@@ -1,0 +1,166 @@
+{
+ "Porto Carras Meliton": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 364,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 94,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Camelia",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 284,
+   "pret_noapte": 25,
+   "lat": 43.85544,
+   "lng": 28.6048485
+  },
+  {
+   "nume": "Casa Gore",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 108,
+   "pret_noapte": 31,
+   "lat": 43.953383599999995,
+   "lng": 28.6322622
+  },
+  {
+   "nume": "Popas Turistic Transfagarasan",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 153,
+   "pret_noapte": 0,
+   "lat": 45.6768516,
+   "lng": 24.5783687
+  },
+  {
+   "nume": "ibis Styles Venus",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 382,
+   "pret_noapte": 25,
+   "lat": 43.847086,
+   "lng": 28.598007799999998
+  },
+  {
+   "nume": "Castelul Ugron din Filiaș",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 174,
+   "pret_noapte": 122,
+   "lat": 46.2694955,
+   "lng": 25.0121693
+  },
+  {
+   "nume": "SUNSET RESORT",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 21,
+   "pret_noapte": 0,
+   "lat": 45.073678799999996,
+   "lng": 29.2240499
+  },
+  {
+   "nume": "Tabără Costinești - Hostel Sea Breeze Costinești",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 29,
+   "pret_noapte": 28,
+   "lat": 43.9448685,
+   "lng": 28.627090199999998
+  },
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3519,
+   "pret_noapte": 112,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  },
+  {
+   "nume": "Farmhouse Rosehip Flower Romania Brasov Rasnov",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 251,
+   "lat": 45.524608,
+   "lng": 25.441368999999998
+  },
+  {
+   "nume": "Hotel Arta",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 176,
+   "pret_noapte": 66,
+   "lat": 44.0654633,
+   "lng": 28.6363608
+  },
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 63,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  },
+  {
+   "nume": "Gyimesi Panorama",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 7,
+   "pret_noapte": 0,
+   "lat": 46.587180100000005,
+   "lng": 26.037062199999998
+  },
+  {
+   "nume": "Biotour Ghimeș-Făget",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 363,
+   "pret_noapte": 30,
+   "lat": 46.571320199999995,
+   "lng": 26.079953200000002
+  },
+  {
+   "nume": "Szellő-Szálló",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 88,
+   "pret_noapte": 0,
+   "lat": 46.3925838,
+   "lng": 25.8598046
+  },
+  {
+   "nume": "Pensiunea Jazmin",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 34,
+   "pret_noapte": 24,
+   "lat": 45.8234389,
+   "lng": 26.166601300000004
+  },
+  {
+   "nume": "Casa Kaya",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 10,
+   "pret_noapte": 30,
+   "lat": 43.957792999999995,
+   "lng": 28.6403902
+  }
+ ]
+}

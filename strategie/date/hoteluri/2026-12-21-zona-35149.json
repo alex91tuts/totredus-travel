@@ -1,0 +1,166 @@
+{
+ "Sani Dunes": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 94,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3519,
+   "pret_noapte": 112,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  },
+  {
+   "nume": "Castelul Ugron din Filiaș",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 174,
+   "pret_noapte": 122,
+   "lat": 46.2694955,
+   "lng": 25.0121693
+  },
+  {
+   "nume": "Dana",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1383,
+   "pret_noapte": 21,
+   "lat": 43.8467878,
+   "lng": 28.5906687
+  },
+  {
+   "nume": "Camelia",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 284,
+   "pret_noapte": 25,
+   "lat": 43.85544,
+   "lng": 28.6048485
+  },
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 439,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  },
+  {
+   "nume": "Colina Farm",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 59,
+   "pret_noapte": 33,
+   "lat": 45.028827899999996,
+   "lng": 25.9490995
+  },
+  {
+   "nume": "Szellő-Szálló",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 88,
+   "pret_noapte": 0,
+   "lat": 46.3925838,
+   "lng": 25.8598046
+  },
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 70,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  },
+  {
+   "nume": "SUNSET RESORT",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 21,
+   "pret_noapte": 0,
+   "lat": 45.073678799999996,
+   "lng": 29.2240499
+  },
+  {
+   "nume": "Vila Silva I",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 392,
+   "pret_noapte": 32,
+   "lat": 45.6038495,
+   "lng": 22.952139
+  },
+  {
+   "nume": "Casa Teonia Tasnad",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 22,
+   "lat": 47.4577287,
+   "lng": 22.5506948
+  },
+  {
+   "nume": "Calea Moșilor nr 111",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 45,
+   "pret_noapte": 94,
+   "lat": 44.4369385,
+   "lng": 26.1123756
+  },
+  {
+   "nume": "Roua Muntelui",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 356,
+   "pret_noapte": 28,
+   "lat": 46.3786968,
+   "lng": 23.277825
+  },
+  {
+   "nume": "Camera de la Bunici",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 41,
+   "pret_noapte": 34,
+   "lat": 44.196219899999996,
+   "lng": 23.8596212
+  },
+  {
+   "nume": "Acasă în Bicaz-Chei - Cazare Cheile Bicazului",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 150,
+   "pret_noapte": 25,
+   "lat": 46.824219,
+   "lng": 25.8646876
+  },
+  {
+   "nume": "Bradul. Cazare Sângeorz-Băi",
+   "stele": 0,
+   "nota": 3.7,
+   "recenzii": 13,
+   "pret_noapte": 28,
+   "lat": 47.3746108,
+   "lng": 24.6620562
+  },
+  {
+   "nume": "Roata Panoramică Praid",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 173,
+   "pret_noapte": 28,
+   "lat": 46.55151,
+   "lng": 25.127218
+  }
+ ]
+}

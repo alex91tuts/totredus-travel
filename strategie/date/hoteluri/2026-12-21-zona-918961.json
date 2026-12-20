@@ -1,0 +1,157 @@
+{
+ "Porfi Beach Hotel Nikiti": [
+  {
+   "nume": "Porfi Beach Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1190,
+   "pret_noapte": 102,
+   "lat": 40.2272222,
+   "lng": 23.6327778
+  },
+  {
+   "nume": "Finikas Garden Beach Resort",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 219,
+   "pret_noapte": 110,
+   "lat": 40.2229153,
+   "lng": 23.657982699999998
+  },
+  {
+   "nume": "Royalty Suites Seaside",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 297,
+   "pret_noapte": 123,
+   "lat": 40.220276,
+   "lng": 23.660228
+  },
+  {
+   "nume": "Summer House Nikiti Studios & Apartments",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 216,
+   "pret_noapte": 80,
+   "lat": 40.2206224,
+   "lng": 23.6606234
+  },
+  {
+   "nume": "Bay View Suites",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 81,
+   "pret_noapte": 133,
+   "lat": 40.25152990000001,
+   "lng": 23.7176464
+  },
+  {
+   "nume": "Antigoni Seaside Resort",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 741,
+   "pret_noapte": 258,
+   "lat": 40.2404,
+   "lng": 23.7257455
+  },
+  {
+   "nume": "Xenios Zeus",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 187,
+   "pret_noapte": 0,
+   "lat": 40.213273199999996,
+   "lng": 23.6702871
+  },
+  {
+   "nume": "Ammoa Luxury Hotel & Spa Resort",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 1029,
+   "pret_noapte": 298,
+   "lat": 40.1942052,
+   "lng": 23.6957329
+  },
+  {
+   "nume": "Studio Nikiti Beach",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 266,
+   "pret_noapte": 0,
+   "lat": 40.2166871,
+   "lng": 23.6660129
+  },
+  {
+   "nume": "SAPFO BEACH",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 148,
+   "pret_noapte": 0,
+   "lat": 40.2020137,
+   "lng": 23.6807593
+  },
+  {
+   "nume": "Nikiti Comfort",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 181,
+   "pret_noapte": 118,
+   "lat": 40.2158204,
+   "lng": 23.6704191
+  },
+  {
+   "nume": "Assano Sea Front Luxury",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 189,
+   "pret_noapte": 0,
+   "lat": 40.210904299999996,
+   "lng": 23.673530900000003
+  },
+  {
+   "nume": "THE DANAI",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 366,
+   "pret_noapte": 832,
+   "lat": 40.227974499999995,
+   "lng": 23.6291165
+  },
+  {
+   "nume": "Filippos Apartments & Studios",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 147,
+   "pret_noapte": 0,
+   "lat": 40.208757,
+   "lng": 23.675801099999997
+  },
+  {
+   "nume": "Marina Taverna",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 2583,
+   "pret_noapte": 0,
+   "lat": 40.2177095,
+   "lng": 23.6645291
+  },
+  {
+   "nume": "Koviou Holiday Village",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 523,
+   "pret_noapte": 0,
+   "lat": 40.1829251,
+   "lng": 23.7142409
+  },
+  {
+   "nume": "Hotel Makednos",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 793,
+   "pret_noapte": 0,
+   "lat": 40.1826019,
+   "lng": 23.7113819
+  }
+ ]
+}

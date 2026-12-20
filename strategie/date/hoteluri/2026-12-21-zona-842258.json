@@ -1,0 +1,166 @@
+{
+ "Miraggio Thermal Spa Resort Halkidiki Greece": [
+  {
+   "nume": "Kassandra Palace Seaside Resort",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 2489,
+   "pret_noapte": 158,
+   "lat": 40.030699899999995,
+   "lng": 23.495584899999997
+  },
+  {
+   "nume": "Aristoteles Holiday Resort & Spa",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2714,
+   "pret_noapte": 198,
+   "lat": 40.3487744,
+   "lng": 23.9632476
+  },
+  {
+   "nume": "Sani Beach",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 3242,
+   "pret_noapte": 0,
+   "lat": 40.1005587,
+   "lng": 23.3071178
+  },
+  {
+   "nume": "Eagles Palace, Small Luxury Hotels of the World",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1130,
+   "pret_noapte": 239,
+   "lat": 40.354188199999996,
+   "lng": 23.9511905
+  },
+  {
+   "nume": "Golden Star City Resort",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1660,
+   "pret_noapte": 80,
+   "lat": 40.5087034,
+   "lng": 22.9234792
+  },
+  {
+   "nume": "Alia Palace",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1972,
+   "pret_noapte": 184,
+   "lat": 39.9837603,
+   "lng": 23.614046899999998
+  },
+  {
+   "nume": "Aegean Melathron Thalasso Spa Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1895,
+   "pret_noapte": 192,
+   "lat": 40.0586702,
+   "lng": 23.4601644
+  },
+  {
+   "nume": "Ikos Oceania",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1989,
+   "pret_noapte": 0,
+   "lat": 40.2457217,
+   "lng": 23.267878
+  },
+  {
+   "nume": "TUI BLUE Lagoon Palace",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 407,
+   "pret_noapte": 484,
+   "lat": 40.272797499999996,
+   "lng": 23.3837996
+  },
+  {
+   "nume": "ZEUS Eleva Ajul",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 1015,
+   "pret_noapte": 329,
+   "lat": 39.9266423,
+   "lng": 23.605932799999998
+  },
+  {
+   "nume": "Ammoa Luxury Hotel & Spa Resort",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 1029,
+   "pret_noapte": 337,
+   "lat": 40.1942052,
+   "lng": 23.6957329
+  },
+  {
+   "nume": "Lagomandra Beach Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4023,
+   "pret_noapte": 216,
+   "lat": 40.1371302,
+   "lng": 23.7473472
+  },
+  {
+   "nume": "Sani Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 2686,
+   "pret_noapte": 0,
+   "lat": 40.097687500000006,
+   "lng": 23.311964099999997
+  },
+  {
+   "nume": "Blue Lagoon Queen",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 434,
+   "pret_noapte": 214,
+   "lat": 40.2777844,
+   "lng": 23.386077999999998
+  },
+  {
+   "nume": "Antigoni Seaside Resort",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 741,
+   "pret_noapte": 251,
+   "lat": 40.2404,
+   "lng": 23.7257455
+  },
+  {
+   "nume": "Secret Paradise Hotel & Spa",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1462,
+   "pret_noapte": 125,
+   "lat": 40.3101074,
+   "lng": 23.0683342
+  },
+  {
+   "nume": "Pomegranate Wellness Spa Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1716,
+   "pret_noapte": 319,
+   "lat": 40.2068204,
+   "lng": 23.322381999999998
+  },
+  {
+   "nume": "SEA COAST RESORT HALKIDIKI",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 454,
+   "pret_noapte": 0,
+   "lat": 40.2722529,
+   "lng": 23.4361228
+  }
+ ]
+}

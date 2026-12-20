@@ -1,0 +1,166 @@
+{
+ "Rigas Boutique Hotel Afitos": [
+  {
+   "nume": "Absolut Residence Hateg",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 167,
+   "pret_noapte": 38,
+   "lat": 45.591262799999996,
+   "lng": 22.9299337
+  },
+  {
+   "nume": "Brătescu Mansion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 744,
+   "pret_noapte": 143,
+   "lat": 45.5126552,
+   "lng": 25.3735882
+  },
+  {
+   "nume": "Pleiada Boutique Hotel & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2732,
+   "pret_noapte": 108,
+   "lat": 47.1349267,
+   "lng": 27.607415
+  },
+  {
+   "nume": "Calea Moșilor nr 111",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 45,
+   "pret_noapte": 94,
+   "lat": 44.4369385,
+   "lng": 26.1123756
+  },
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3519,
+   "pret_noapte": 112,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  },
+  {
+   "nume": "David House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 36,
+   "pret_noapte": 0,
+   "lat": 45.0888353,
+   "lng": 25.285973600000002
+  },
+  {
+   "nume": "SUNSET RESORT",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 21,
+   "pret_noapte": 0,
+   "lat": 45.073678799999996,
+   "lng": 29.2240499
+  },
+  {
+   "nume": "Anemona Boutique Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 109,
+   "pret_noapte": 76,
+   "lat": 44.3131621,
+   "lng": 23.8049498
+  },
+  {
+   "nume": "Casa Hărăbor - pensiune/casa traditionala in vecinatatea Valea Jiului, Castru Roman, Transvalcan, Lainici, Targu - Jiu",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 30,
+   "pret_noapte": 0,
+   "lat": 45.1746639,
+   "lng": 23.303983199999998
+  },
+  {
+   "nume": "Urusos Sziklakert",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 38,
+   "pret_noapte": 69,
+   "lat": 46.3959185,
+   "lng": 25.3039557
+  },
+  {
+   "nume": "Dana",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1383,
+   "pret_noapte": 21,
+   "lat": 43.8467878,
+   "lng": 28.5906687
+  },
+  {
+   "nume": "The wolf creek",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 12,
+   "pret_noapte": 0,
+   "lat": 45.907778199999996,
+   "lng": 22.3684571
+  },
+  {
+   "nume": "Conacul Bernady Gyorgy",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 28,
+   "pret_noapte": 0,
+   "lat": 46.60372650000001,
+   "lng": 25.0897941
+  },
+  {
+   "nume": "Hotel Pasha",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 598,
+   "pret_noapte": 38,
+   "lat": 44.0638085,
+   "lng": 28.6391804
+  },
+  {
+   "nume": "Pensiunea Viena",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 19,
+   "pret_noapte": 36,
+   "lat": 44.4295501,
+   "lng": 24.3667946
+  },
+  {
+   "nume": "MONARC Boutique ApartHotel - SELF CHECK-IN",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 247,
+   "pret_noapte": 37,
+   "lat": 47.1241868,
+   "lng": 27.6014311
+  },
+  {
+   "nume": "DARIM Boutique Complex Craiova",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 41,
+   "pret_noapte": 33,
+   "lat": 44.286150299999996,
+   "lng": 23.8312287
+  },
+  {
+   "nume": "Hotel Poarta Transilvaniei",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 978,
+   "pret_noapte": 32,
+   "lat": 47.1628559,
+   "lng": 24.530809599999998
+  }
+ ]
+}

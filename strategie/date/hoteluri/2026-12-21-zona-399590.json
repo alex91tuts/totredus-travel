@@ -1,0 +1,166 @@
+{
+ "hotels in Hanioti Halkidiki Greece": [
+  {
+   "nume": "Luuks Luxury Accommodation",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 173,
+   "pret_noapte": 85,
+   "lat": 39.998897899999996,
+   "lng": 23.5719457
+  },
+  {
+   "nume": "Olympic Kosmas Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 495,
+   "pret_noapte": 69,
+   "lat": 39.9971938,
+   "lng": 23.5808361
+  },
+  {
+   "nume": "Hanioti Village Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 372,
+   "pret_noapte": 72,
+   "lat": 39.99592,
+   "lng": 23.583403999999998
+  },
+  {
+   "nume": "Evitel Luxury Living",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 150,
+   "pret_noapte": 123,
+   "lat": 40.0001592,
+   "lng": 23.5752108
+  },
+  {
+   "nume": "Minthi Boutique Apartments",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 139,
+   "pret_noapte": 98,
+   "lat": 39.998305599999995,
+   "lng": 23.5737024
+  },
+  {
+   "nume": "Naias",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 867,
+   "pret_noapte": 97,
+   "lat": 40.002374599999996,
+   "lng": 23.5711515
+  },
+  {
+   "nume": "Hanioti Central Hotel",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 128,
+   "pret_noapte": 0,
+   "lat": 40.0013742,
+   "lng": 23.5701996
+  },
+  {
+   "nume": "Maya Apartments",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 98,
+   "pret_noapte": 90,
+   "lat": 40.0001519,
+   "lng": 23.5718814
+  },
+  {
+   "nume": "Renaissance Hanioti Resort",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 378,
+   "pret_noapte": 155,
+   "lat": 40.0016782,
+   "lng": 23.570751899999998
+  },
+  {
+   "nume": "Bella Grecia",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 289,
+   "pret_noapte": 73,
+   "lat": 40.0059854,
+   "lng": 23.558297399999997
+  },
+  {
+   "nume": "Lefko Suites",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 93,
+   "pret_noapte": 117,
+   "lat": 39.998994499999995,
+   "lng": 23.5786253
+  },
+  {
+   "nume": "Hilltop Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 560,
+   "pret_noapte": 83,
+   "lat": 39.994425,
+   "lng": 23.574883
+  },
+  {
+   "nume": "Hanioti Grand Otel",
+   "stele": 4,
+   "nota": 3.6,
+   "recenzii": 1023,
+   "pret_noapte": 122,
+   "lat": 40.002184299999996,
+   "lng": 23.5739317
+  },
+  {
+   "nume": "Hotel Tropical",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 576,
+   "pret_noapte": 138,
+   "lat": 39.9970955,
+   "lng": 23.5773399
+  },
+  {
+   "nume": "Hotel Calypso",
+   "stele": 2,
+   "nota": 3.7,
+   "recenzii": 559,
+   "pret_noapte": 94,
+   "lat": 40.0001229,
+   "lng": 23.572777199999997
+  },
+  {
+   "nume": "Hanioti Grand Victoria",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 186,
+   "pret_noapte": 78,
+   "lat": 39.996784100000006,
+   "lng": 23.5798262
+  },
+  {
+   "nume": "Arya Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 189,
+   "pret_noapte": 107,
+   "lat": 39.994448999999996,
+   "lng": 23.578326200000003
+  },
+  {
+   "nume": "Pegasus",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 251,
+   "pret_noapte": 94,
+   "lat": 39.997413699999996,
+   "lng": 23.5800755
+  }
+ ]
+}

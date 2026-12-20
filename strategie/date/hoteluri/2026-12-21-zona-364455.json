@@ -1,0 +1,166 @@
+{
+ "hotels in Pefkochori Halkidiki Greece": [
+  {
+   "nume": "Hotel Olympia",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 284,
+   "pret_noapte": 52,
+   "lat": 39.98616990000001,
+   "lng": 23.614873
+  },
+  {
+   "nume": "Ioli Village",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 413,
+   "pret_noapte": 65,
+   "lat": 39.9886756,
+   "lng": 23.6090944
+  },
+  {
+   "nume": "Palm Residences",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 140,
+   "pret_noapte": 72,
+   "lat": 39.986930099999995,
+   "lng": 23.611829999999998
+  },
+  {
+   "nume": "Central Sea Studios",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 5,
+   "pret_noapte": 78,
+   "lat": 39.989075799999995,
+   "lng": 23.6156862
+  },
+  {
+   "nume": "Blue Tree Suites",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 48,
+   "pret_noapte": 96,
+   "lat": 39.989359799999995,
+   "lng": 23.6165758
+  },
+  {
+   "nume": "Noemie Premium Holidays Apartments",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 23,
+   "pret_noapte": 97,
+   "lat": 39.98703630000001,
+   "lng": 23.6107825
+  },
+  {
+   "nume": "Mirablue Luxury Residences",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 194,
+   "pret_noapte": 97,
+   "lat": 39.986341499999995,
+   "lng": 23.6089867
+  },
+  {
+   "nume": "Akritas Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 271,
+   "pret_noapte": 93,
+   "lat": 39.9862707,
+   "lng": 23.6171294
+  },
+  {
+   "nume": "Adonis Hotel",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 98,
+   "pret_noapte": 100,
+   "lat": 39.9894409,
+   "lng": 23.613578
+  },
+  {
+   "nume": "Hotel Magdalena",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 185,
+   "pret_noapte": 65,
+   "lat": 39.9906942,
+   "lng": 23.6102669
+  },
+  {
+   "nume": "Adonis Village",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 245,
+   "pret_noapte": 117,
+   "lat": 39.988239799999995,
+   "lng": 23.6123211
+  },
+  {
+   "nume": "Kima Premium Apartments",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 24,
+   "pret_noapte": 112,
+   "lat": 39.9899251,
+   "lng": 23.614737599999998
+  },
+  {
+   "nume": "Pefki Deluxe Residences",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 245,
+   "pret_noapte": 109,
+   "lat": 39.9903665,
+   "lng": 23.6072065
+  },
+  {
+   "nume": "Adriana Beach",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 343,
+   "pret_noapte": 121,
+   "lat": 39.9912683,
+   "lng": 23.6121829
+  },
+  {
+   "nume": "Agnes Deluxe Hotel",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 245,
+   "pret_noapte": 112,
+   "lat": 39.9909573,
+   "lng": 23.6081273
+  },
+  {
+   "nume": "MARITINA Studios Pefkohori",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 117,
+   "pret_noapte": 152,
+   "lat": 39.9881355,
+   "lng": 23.608154700000004
+  },
+  {
+   "nume": "Aloni Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 90,
+   "pret_noapte": 113,
+   "lat": 39.9874179,
+   "lng": 23.608335699999998
+  },
+  {
+   "nume": "Palm Boutique Suites",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 78,
+   "pret_noapte": 109,
+   "lat": 39.9871479,
+   "lng": 23.6112334
+  }
+ ]
+}
