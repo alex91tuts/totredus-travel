@@ -67,7 +67,7 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
   const { frontmatter, tableOfContents, attractionContacts } = post
   const t = getTranslations(locale)
   const ro = locale === 'ro'
-  const author = authorName(frontmatter.author)
+  const author = authorName(frontmatter.author, locale)
   const prefix = ro ? '' : '/en'
   const country = getPlace(frontmatter.tara || frontmatter.country)
   const city = getPlace(ro

@@ -140,7 +140,7 @@
     box-shadow: 0 0 0 1.5px var(--nav-surface);
     color: white;
     font-size: .57rem;
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: var(--font-heading), 'Arial Narrow', sans-serif;
   font-weight: 600;
     font-variant-numeric: tabular-nums;
   }
@@ -189,7 +189,7 @@
 }
 
 .sheetHeading h2 {
-  font: 600 clamp(1.2rem, 5vw, 1.4rem)/1.2 Georgia, serif;
+  font: 600 clamp(1.2rem, 5vw, 1.4rem)/1.2 var(--font-heading), 'Arial Narrow', sans-serif;
   letter-spacing: -.035em;
 }
 

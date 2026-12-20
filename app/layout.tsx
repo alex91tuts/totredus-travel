@@ -1,11 +1,6 @@
 import type { Metadata, Viewport } from 'next'
-import '@fontsource/montserrat/300.css'
-import '@fontsource/montserrat/400.css'
-import '@fontsource/montserrat/500.css'
-import '@fontsource/montserrat/600.css'
-import '@fontsource/montserrat/700.css'
-import '@fontsource/montserrat/800.css'
 import './globals.css'
+import { Encode_Sans_Condensed, Oxygen } from 'next/font/google'
 import ThemeProvider from '@/components/ThemeProvider'
 
 export const metadata: Metadata = {
@@ -22,6 +17,10 @@ export const metadata: Metadata = {
     apple: { url: '/apple-touch-icon.png', sizes: '180x180' },
   },
 }
+
+// Aceleași fonturi ca pe totredus.ro (20.12.2026): Oxygen pentru text, Encode Sans Condensed pentru titluri.
+const oxygen = Oxygen({ weight: ['400', '700'], subsets: ['latin', 'latin-ext'], display: 'swap', variable: '--font-body', fallback: ['system-ui', 'arial'] })
+const encodeCondensed = Encode_Sans_Condensed({ weight: ['600', '700'], subsets: ['latin', 'latin-ext'], display: 'swap', variable: '--font-heading', fallback: ['Arial Narrow', 'system-ui', 'arial'] })
 
 export const viewport: Viewport = { viewportFit: 'cover' }
 
@@ -73,7 +72,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="ro" suppressHydrationWarning>
+    <html lang="ro" className={`${oxygen.variable} ${encodeCondensed.variable}`} suppressHydrationWarning>
       <head>
         <script data-cfasync="false" data-cmp-ab="2" dangerouslySetInnerHTML={{ __html: travelpayoutsDrive }}/>
         <script dangerouslySetInnerHTML={{ __html: affiliateClicks }}/>

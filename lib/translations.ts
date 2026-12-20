@@ -122,24 +122,20 @@ export const translations = {
       },
       team: {
         title: 'Echipa Noastră',
-        subtitle: 'Fabrica de amintiri',
-        content: 'Suntem o echipă pasionată de călătorii și de crearea de conținut autentic despre destinațiile din întreaga lume. Împreună, transformăm experiențele de călătorie în povești și ghiduri care te vor inspira să explorezi lumea.',
+        subtitle: 'Alex și Mariana',
+        content: 'Scriem despre locurile prin care am fost și pregătim ghiduri bine documentate pentru locurile în care urmează să ajungem.',
         members: [
           {
-            name: 'Damian',
+            name: 'Alex',
             role: 'Co-fondator',
-            bio: 'Pasiunea pentru călătorii și pentru crearea de amintiri durabile îl motivează pe Damian să exploreze și să documenteze destinații din întreaga lume.',
+            bio: 'Coautor al ghidurilor de pe TopLocuri.',
           },
           {
-            name: 'Simina',
+            name: 'Mariana',
             role: 'Co-fondator',
-            bio: 'Simina aduce creativitate și atenție la detalii în fiecare proiect, transformând fiecare călătorie într-o poveste autentică și memorabilă.',
+            bio: 'Coautoare a ghidurilor de pe TopLocuri.',
           },
         ],
-        image: {
-          src: '/fabrica de amintiri.jpg',
-          alt: 'Fabrica de amintiri - Damian și Simina',
-        },
       },
       cta: {
         title: 'Gata să planifici următoarea evadare?',
@@ -412,24 +408,20 @@ export const translations = {
       },
       team: {
         title: 'Our Team',
-        subtitle: 'Fabrica de amintiri',
-        content: 'We are a team passionate about travel and creating authentic content about destinations around the world. Together, we transform travel experiences into stories and guides that will inspire you to explore the world.',
+        subtitle: 'Alex and Mariana',
+        content: 'We write about the places we have been to and prepare well-researched guides to the places we are heading next.',
         members: [
           {
-            name: 'Damian',
+            name: 'Alex',
             role: 'Co-founder',
-            bio: 'Damian\'s passion for travel and creating lasting memories drives him to explore and document destinations around the world.',
+            bio: 'Co-author of the TopLocuri guides.',
           },
           {
-            name: 'Simina',
+            name: 'Mariana',
             role: 'Co-founder',
-            bio: 'Simina brings creativity and attention to detail to every project, turning each journey into an authentic and memorable story.',
+            bio: 'Co-author of the TopLocuri guides.',
           },
         ],
-        image: {
-          src: '/fabrica de amintiri.jpg',
-          alt: 'Fabrica de amintiri - Damian and Simina',
-        },
       },
       cta: {
         title: 'Ready to plan your next escape?',

@@ -1,0 +1,73 @@
+/* Pagina „Despre noi” (20.12.2026), în stilul primei pagini. */
+.page{padding-bottom:3.5rem}
+.wrap{width:min(100% - 7rem,72rem);margin-inline:auto}
+
+/* Deschidere */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;padding-top:clamp(2.2rem,5vw,4.5rem)}
+.eyebrow{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#b2561f}
+.hero h1{margin-top:.7rem;font:700 clamp(2.4rem,5.6vw,4.4rem)/1.02 var(--font-heading),'Arial Narrow',sans-serif;letter-spacing:-.02em;color:hsl(var(--foreground))}
+.lead{margin-top:1.2rem;font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.7;color:hsl(var(--muted-foreground));max-width:36rem}
+.people{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.people a{display:inline-flex;align-items:center;gap:.55rem;min-height:2.75rem;padding:.4rem 1.1rem .4rem .45rem;border:1px solid hsl(var(--border));border-radius:999px;background:hsl(var(--card));font-weight:700;font-size:.92rem;color:hsl(var(--foreground));transition:border-color .2s}
+.people a:hover{border-color:#1877f2}
+.people b{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:#16382e;color:#ffdea6;font:700 .95rem var(--font-heading),sans-serif}
+.people svg{color:#1877f2}
+
+.collage{position:relative;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:.8rem;aspect-ratio:1.05}
+.collage figure{position:relative;margin:0;overflow:hidden;border-radius:1.3rem;background:hsl(var(--muted))}
+.collage figure:first-child{grid-row:span 2}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage figcaption{position:absolute;left:.7rem;bottom:.7rem;padding:.25rem .6rem;border-radius:999px;background:#08201ab3;backdrop-filter:blur(4px);color:#fff;font-size:.72rem;font-weight:700}
+
+/* Secțiuni */
+.section{padding-top:clamp(3rem,6vw,5.5rem)}
+.section h2{font:700 clamp(1.7rem,3.2vw,2.6rem)/1.1 var(--font-heading),'Arial Narrow',sans-serif;letter-spacing:-.01em}
+.intro{margin-top:.7rem;max-width:44rem;font-size:1.02rem;line-height:1.7;color:hsl(var(--muted-foreground))}
+
+.kinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin-top:1.8rem}
+.kind{position:relative;padding:clamp(1.5rem,3vw,2.2rem);border-radius:1.4rem;border:1px solid hsl(var(--border));background:hsl(var(--card))}
+.kind.dark{background:#16382e;border-color:#16382e;color:#fbfaf4}
+.kind svg{width:30px;height:30px;color:#b2561f}
+.kind.dark svg{color:#ffb767}
+.kind h3{margin-top:1rem;font:700 1.45rem/1.15 var(--font-heading),'Arial Narrow',sans-serif}
+.kind p{margin-top:.6rem;font-size:.97rem;line-height:1.7;opacity:.88}
+.kind ul{margin:1rem 0 0;padding:0;list-style:none;display:grid;gap:.5rem}
+.kind li{display:flex;gap:.55rem;font-size:.92rem;line-height:1.5}
+.kind li:before{content:'';flex:0 0 auto;width:.45rem;height:.45rem;margin-top:.5rem;border-radius:50%;background:#b2561f}
+.kind.dark li:before{background:#ffb767}
+
+/* Pe scurt, în cifre */
+.facts{list-style:none;margin:2rem 0 0;padding:1.3rem 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;border-block:1px solid hsl(var(--border))}
+.facts li{font-size:.9rem;line-height:1.4;color:hsl(var(--muted-foreground))}
+.facts b{display:block;font:700 2rem/1.1 var(--font-heading),sans-serif;color:hsl(var(--foreground))}
+
+/* Bani */
+.money{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.2rem;align-items:start;margin-top:1.8rem;padding:clamp(1.4rem,3vw,2rem);border-radius:1.4rem;background:hsl(var(--muted)/.55)}
+.money svg{width:30px;height:30px;color:#16382e}
+.money p{font-size:.98rem;line-height:1.7;color:hsl(var(--muted-foreground))}
+.money p+p{margin-top:.6rem}
+
+/* Final */
+.end{margin-top:clamp(3rem,6vw,5rem);padding:clamp(1.8rem,4vw,3rem);border-radius:1.6rem;background:#16382e;color:#fbfaf4;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem}
+.end h2{font:700 clamp(1.5rem,2.8vw,2.2rem)/1.15 var(--font-heading),'Arial Narrow',sans-serif;max-width:30rem}
+.end p{margin-top:.5rem;opacity:.85;font-size:.95rem;line-height:1.6;max-width:32rem}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.actions a{display:inline-flex;align-items:center;gap:.45rem;min-height:2.9rem;padding:.5rem 1.3rem;border-radius:999px;font-weight:700;font-size:.92rem}
+.primary{background:#ffb767;color:#16382e}
+.ghost{border:1px solid #ffffff59;color:#fbfaf4}
+.actions a:hover{filter:brightness(1.06)}
+
+.people a:focus-visible,.actions a:focus-visible{outline:2px solid hsl(var(--primary));outline-offset:3px}
+
+@media(max-width:960px){
+  .wrap{width:calc(100% - 3.5rem)}
+  .hero{grid-template-columns:1fr}
+  .collage{aspect-ratio:1.4}
+  .kinds{grid-template-columns:1fr}
+}
+@media(width < 768px){
+  .wrap{width:calc(100% - 2.25rem)}
+  .facts{grid-template-columns:1fr;gap:.8rem}
+  .money{grid-template-columns:1fr}
+  .end{flex-direction:column;align-items:flex-start}
+}

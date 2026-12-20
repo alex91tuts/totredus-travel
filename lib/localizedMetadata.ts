@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { faqFromMarkdown } from './commercial-includes'
 import type { Post } from './posts'
 import { getTranslations, type Locale } from './translations'
-import { AUTHOR_YOUTUBE, authorName, isMainAuthor } from './author'
+import { AUTHORS, authorName, isMainAuthor } from './author'
 import { absoluteUrl, localizedPath, SITE_NAME, type LocalizedPaths } from './localizedPaths'
 
 export function languageAlternates(paths: LocalizedPaths) {
@@ -71,7 +71,7 @@ function articleDetails(post: Post, locale: Locale, slug: string) {
     title: frontmatter.title,
     description: pickDescription(frontmatter.description, frontmatter.excerpt, frontmatter.descriere),
     image: absoluteUrl(frontmatter.featuredImage || '/images/posts/default.jpg'),
-    author: authorName(frontmatter.author),
+    author: authorName(frontmatter.author, locale),
     publishedTime,
     modifiedTime: parseContentDate(frontmatter['date-modified'])?.toISOString() || publishedTime,
     keywords: frontmatter.tags?.join(', ') || frontmatter.keyword || '',
@@ -136,7 +136,7 @@ export function postStructuredData(post: Post, locale: Locale, slug: string) {
     datePublished: publishedTime,
     dateModified: modifiedTime,
     author: isMainAuthor(author)
-      ? { '@type': 'Organization', name: author, url: absoluteUrl(locale === 'ro' ? '/about' : '/en/about'), sameAs: [AUTHOR_YOUTUBE] }
+      ? AUTHORS.map(a => ({ '@type': 'Person', name: a.name, url: absoluteUrl(locale === 'ro' ? '/about' : '/en/about'), sameAs: [a.facebook] }))
       : { '@type': 'Person', name: author },
     publisher: {
       '@type': 'Organization',

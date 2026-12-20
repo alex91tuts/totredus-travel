@@ -1,6 +1,6 @@
 import { type Locale, getTranslations } from '@/lib/translations'
 import { User, MapPin } from 'lucide-react'
-import { AUTHOR_NAME, AUTHOR_YOUTUBE, isMainAuthor } from '@/lib/author'
+import { AUTHOR_NAME, AUTHOR_NAME_EN, AUTHORS, isMainAuthor } from '@/lib/author'
 
 interface AuthorBoxProps {
   author: string
@@ -15,12 +15,12 @@ export default function AuthorBox({ author, locale }: AuthorBoxProps) {
   const getAuthorDetails = (name: string) => {
     if (isMainAuthor(name)) {
       return {
-        name: AUTHOR_NAME,
-        role: locale === 'ro' ? 'Damian și Simina' : 'Damian and Simina',
+        name: locale === 'ro' ? AUTHOR_NAME : AUTHOR_NAME_EN,
+        role: locale === 'ro' ? 'Autorii TopLocuri' : 'TopLocuri authors',
         bio: locale === 'ro'
-          ? 'Suntem Damian și Simina. Scriem ghidurile de pe TopLocuri și filmăm călătoriile noastre pe canalul de YouTube Fabrica de amintiri.'
-          : 'We are Damian and Simina. We write the guides on TopLocuri and film our trips for the Fabrica de amintiri YouTube channel.',
-        youtube: AUTHOR_YOUTUBE,
+          ? 'Scriem despre locurile prin care am fost și pregătim, cu aceeași grijă, ghidurile pentru locurile în care urmează să ajungem.'
+          : 'We write about the places we have been to and prepare, with the same care, guides to the places we are heading next.',
+        facebook: true,
       }
     }
     // Try to match with team members from translations
@@ -53,7 +53,7 @@ export default function AuthorBox({ author, locale }: AuthorBoxProps) {
       <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
         <div className="relative h-20 w-20 flex-shrink-0 rounded-full bg-background border-2 border-border shadow-sm flex items-center justify-center overflow-hidden">
            <div className="text-2xl font-bold text-primary">
-              {details.name.charAt(0)}
+              {'facebook' in details ? 'A&M' : details.name.charAt(0)}
            </div>
         </div>
         
@@ -68,11 +68,13 @@ export default function AuthorBox({ author, locale }: AuthorBoxProps) {
           <p className="text-muted-foreground leading-relaxed">
             {details.bio}
           </p>
-          {'youtube' in details && details.youtube && (
+          {'facebook' in details && details.facebook && (
             <p className="mt-3 flex flex-wrap justify-center sm:justify-start gap-x-4 gap-y-1 text-sm font-semibold">
-              <a className="text-primary underline underline-offset-4" href={details.youtube} target="_blank" rel="noopener me">
-                {locale === 'ro' ? 'Canalul de YouTube' : 'YouTube channel'}
-              </a>
+              {AUTHORS.map(a => (
+                <a key={a.name} className="text-primary underline underline-offset-4" href={a.facebook} target="_blank" rel="noopener me">
+                  {locale === 'ro' ? `${a.name} pe Facebook` : `${a.name} on Facebook`}
+                </a>
+              ))}
               <a className="text-primary underline underline-offset-4" href={locale === 'ro' ? '/about' : '/en/about'}>
                 {locale === 'ro' ? 'Despre noi' : 'About us'}
               </a>

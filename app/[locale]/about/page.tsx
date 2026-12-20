@@ -5,7 +5,7 @@ import AboutHero from '@/components/AboutHero'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getTranslations, type Locale, locales } from '@/lib/translations'
-import { AUTHOR_YOUTUBE } from '@/lib/author'
+import { AUTHORS } from '@/lib/author'
 import {
   CheckCircle2,
   Globe2,
@@ -211,9 +211,13 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                 <p className="text-xl text-muted-foreground leading-relaxed border-l-4 border-primary/20 pl-6">
                   {t.about.team.content}
                 </p>
-                <a href={AUTHOR_YOUTUBE} target="_blank" rel="noopener me" className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-semibold text-primary-foreground">
-                  {locale === 'ro' ? 'Canalul nostru de YouTube' : 'Our YouTube channel'}
-                </a>
+                <p className="mt-6 flex flex-wrap gap-3">
+                  {AUTHORS.map(p => (
+                    <a key={p.name} href={p.facebook} target="_blank" rel="noopener me" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-semibold text-primary-foreground">
+                      {locale === 'ro' ? `${p.name} pe Facebook` : `${p.name} on Facebook`}
+                    </a>
+                  ))}
+                </p>
               </div>
 
               <div className="grid gap-6 sm:grid-cols-2">
@@ -239,21 +243,10 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
 
             {/* Image Column - Sticky */}
             <div className="lg:col-span-5 relative lg:sticky lg:top-32">
-              {t.about.team.image && (
-                <div className="relative aspect-[3/4] w-full overflow-hidden rounded-3xl bg-background shadow-2xl ring-1 ring-black/5 transform lg:rotate-2 hover:rotate-0 transition-all duration-500">
-                  <Image
-                    src={t.about.team.image.src}
-                    alt={t.about.team.image.alt}
-                    fill
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80"></div>
-                  <div className="absolute bottom-8 left-8">
-                    <p className="text-white text-lg font-semibold tracking-wide">{t.about.team.image.alt}</p>
-                  </div>
-                </div>
-              )}
+              <div className="relative aspect-[3/4] w-full overflow-hidden rounded-3xl bg-background shadow-2xl ring-1 ring-black/5 transform lg:rotate-2 hover:rotate-0 transition-all duration-500">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/images/travel/malta/cazare-valletta-balcoane.webp" alt="Valletta, Malta" className="h-full w-full object-cover" loading="lazy"/>
+              </div>
               {/* Abstract Shapes */}
               <div className="absolute -z-10 top-20 -right-20 h-64 w-64 rounded-full bg-primary/20 blur-3xl"></div>
             </div>

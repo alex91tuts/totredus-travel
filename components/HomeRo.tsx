@@ -90,7 +90,7 @@ export default function HomeRo() {
       </nav>
 
       {lead && <section id="recomandate" className={h.section} aria-labelledby="t-recomandate">
-        <Head id="recomandate" title="Recomandate de redacție" intro="Ghidurile la care ne întoarcem cel mai des când planificăm o călătorie."/>
+        <Head id="recomandate" title="Recomandate de redacție" intro="Ghidurile la care ne întoarcem cel mai des."/>
         <div className={h.featured}>
           <article className={h.lead}>
             <Link href={'/' + lead.slug} prefetch={false}>
@@ -108,12 +108,12 @@ export default function HomeRo() {
       </section>}
 
       <section id="noutati" className={h.section} aria-labelledby="t-noutati">
-        <Head id="noutati" title="Articole noi" intro="Cele mai recente ghiduri publicate pe TopLocuri, cu data publicării." href="/cauta" more="Caută în toate ghidurile"/>
+        <Head id="noutati" title="Articole noi" intro="Cele mai recente ghiduri de pe TopLocuri." href="/cauta" more="Caută în toate ghidurile"/>
         <div className={h.newsLayout}>
-          <ul className={h.news}>{d.recent.map(item => <li key={item.slug}><Card item={item} showDate showExcerpt/></li>)}</ul>
+          <ul className={h.news}>{d.recent.map(item => <li key={item.slug}><Card item={item} showDate/></li>)}</ul>
           {d.updated.length > 0 && <aside className={h.updated} aria-labelledby="t-actualizate">
             <h3 id="t-actualizate">Actualizate recent</h3>
-            <p>Ghiduri mai vechi pe care le-am rescris și verificat din nou.</p>
+            <p>Ghiduri rescrise de curând.</p>
             <ol>{d.updated.map(item => <li key={item.slug}>
               <Link href={'/' + item.slug} prefetch={false}>{item.short}</Link>
               <time dateTime={item.updated}>actualizat {formatDate(item.updated)}</time>
@@ -123,12 +123,12 @@ export default function HomeRo() {
       </section>
 
       <section id="romania" className={h.section} aria-labelledby="t-romania">
-        <Head id="romania" title="Locuri de vizitat în România" intro="Orașe și zone cu ghiduri complete și fișe pentru fiecare obiectiv: program, acces, ce să nu ratezi." href="/romania" more="Toată România"/>
+        <Head id="romania" title="Locuri de vizitat în România" intro="Orașe și zone cu ghiduri complete." href="/romania" more="Toată România"/>
         <div className={h.places}>{d.romania.map(place => <Place key={place.slug} place={place}/>)}</div>
       </section>
 
       <section id="europa" className={h.section} aria-labelledby="t-europa">
-        <Head id="europa" title="City break în Europa" intro="Pentru fiecare oraș: ce să vizitezi, în ce zonă să stai, cum ajungi din aeroport și ce rezervi dinainte." href="/destinations" more="Toate destinațiile"/>
+        <Head id="europa" title="City break în Europa" intro="Ce vizitezi, unde stai și cum ajungi din aeroport." href="/destinations" more="Toate destinațiile"/>
         <div className={`${h.places} ${h.compact}`}>{d.europe.map(place => <Place key={place.slug} place={place}/>)}</div>
         {d.transport.length > 0 && <div className={h.transport}>
           <span><Plane size={16} aria-hidden="true"/>Din aeroport în oraș:</span>
@@ -137,22 +137,22 @@ export default function HomeRo() {
       </section>
 
       <section id="cazare" className={h.section} aria-labelledby="t-cazare">
-        <Head id="cazare" title="Unde să stai" intro="Zonele comparate și hoteluri alese după note reale de la oaspeți, cu prețuri verificate la data scrierii."/>
+        <Head id="cazare" title="Unde să stai" intro="Cele mai bune zone și hoteluri, oraș cu oraș."/>
         <Rail items={d.stay}/>
       </section>
 
       <section id="inedite" className={`${h.section} ${h.tinted}`} aria-labelledby="t-inedite">
-        <Head id="inedite" title="Cazări inedite în România" intro="Cabane cu ciubăr, A-frame, glamping și camere cu jacuzzi, pentru un weekend altfel." href="/cazari-inedite-romania" more="Ghidul complet"/>
+        <Head id="inedite" title="Cazări inedite în România" intro="Cabane cu ciubăr, A-frame și glamping." href="/cazari-inedite-romania" more="Ghidul complet"/>
         <Rail items={d.unusual}/>
       </section>
 
       <section id="weekend" className={h.section} aria-labelledby="t-weekend">
-        <Head id="weekend" title="Idei de weekend și excursii de o zi" intro="Plecări scurte, aproape de casă, pentru una-trei zile libere."/>
+        <Head id="weekend" title="Idei de weekend și excursii de o zi" intro="Plecări scurte, aproape de casă."/>
         <Rail items={d.weekend}/>
       </section>
 
       <section id="sfaturi" className={h.section} aria-labelledby="t-sfaturi">
-        <Head id="sfaturi" title="Sfaturi practice înainte de plecare" intro="Acte, bani, bagaje, telefon și drepturile tale ca pasager, explicate pe scurt."/>
+        <Head id="sfaturi" title="Sfaturi practice înainte de plecare" intro="Acte, bani, bagaje și drepturile tale ca pasager."/>
         <ul className={h.tips}>{d.practical.map(item => <li key={item.slug}>
           <Link href={'/' + item.slug} prefetch={false}>
             <h3>{item.short}</h3>
@@ -162,12 +162,13 @@ export default function HomeRo() {
       </section>
 
       <section className={h.trust} aria-labelledby="t-cum">
-        <h2 id="t-cum">Cum lucrăm</h2>
+        <h2 id="t-cum">Cine scrie TopLocuri</h2>
+        <p className={h.trustLead}>Suntem Alex și Mariana. Scriem din călătoriile noastre și pregătim ghiduri pentru locurile în care urmează să ajungem.</p>
         <ul>
-          <li><BadgeCheck aria-hidden="true"/><div><h3>Surse verificate</h3><p>Programul, tarifele și accesul le verificăm pe sursele oficiale și scriem data verificării în articol.</p></div></li>
-          <li><ReceiptText aria-hidden="true"/><div><h3>Recomandări transparente</h3><p>Hotelurile și activitățile sunt alese după note și recenzii publice. Când un link este de afiliere, îl marcăm ca atare.</p></div></li>
+          <li><BadgeCheck aria-hidden="true"/><div><h3>Fapte verificate</h3><p>Program, prețuri și acces, cu data la care le-am verificat.</p></div></li>
+          <li><ReceiptText aria-hidden="true"/><div><h3>Recomandări transparente</h3><p>Linkurile de afiliere sunt marcate în fiecare articol.</p></div></li>
         </ul>
-        <Link href="/about" prefetch={false}>Despre TopLocuri<ArrowRight size={16} aria-hidden="true"/></Link>
+        <Link href="/about" prefetch={false}>Despre noi<ArrowRight size={16} aria-hidden="true"/></Link>
       </section>
     </div>
   </div>
