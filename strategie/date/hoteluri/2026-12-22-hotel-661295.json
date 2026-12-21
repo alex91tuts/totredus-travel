@@ -1,0 +1,208 @@
+{
+ "Hotel Molina Lario Malaga": [
+  {
+   "nume": "Hotel Catalonia Molina Lario",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2457,
+   "pret_noapte": 205,
+   "lat": 36.7189852,
+   "lng": -4.4200663
+  }
+ ],
+ "Palacio Solecio Malaga": [],
+ "Vincci Larios Diez Malaga": [],
+ "Dulces Dreams Malaga": [],
+ "Hotel Boutique Teatro Romano Malaga": [
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 74,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  }
+ ],
+ "Room Mate Larios Malaga": [],
+ "AC Hotel Malaga Palacio": [],
+ "Hotel Sur Malaga": [
+  {
+   "nume": "Sur Hotel Malaga",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 1484,
+   "pret_noapte": 146,
+   "lat": 36.717080599999996,
+   "lng": -4.4218639
+  }
+ ],
+ "Room Mate Valeria Malaga": [],
+ "Only YOU Hotel Malaga": [],
+ "Soho Boutique Equitativa Malaga": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 350,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  }
+ ],
+ "The Lights Hostel Malaga": [
+  {
+   "nume": "The Lights Hostel & Rooms",
+   "stele": 1,
+   "nota": 4.3,
+   "recenzii": 1242,
+   "pret_noapte": 73,
+   "lat": 36.717903299999996,
+   "lng": -4.4239147
+  }
+ ],
+ "Gran Hotel Miramar Malaga": [
+  {
+   "nume": "Crowne Plaza Constanta - Mamaia Beach",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 433,
+   "pret_noapte": 134,
+   "lat": 44.2724116,
+   "lng": 28.620519599999998
+  }
+ ],
+ "Hotel MS Maestranza Malaga": [
+  {
+   "nume": "Hotel MS Maestranza Málaga Centro",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1629,
+   "pret_noapte": 154,
+   "lat": 36.7197319,
+   "lng": -4.411413899999999
+  }
+ ],
+ "Petit Palace Las Vegas Malaga": [],
+ "Hotel California Malaga": [
+  {
+   "nume": "BYPILLOW California",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 558,
+   "pret_noapte": 183,
+   "lat": 36.7217547,
+   "lng": -4.4039325
+  }
+ ],
+ "Hotel La Chancla Malaga": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Hotel Elcano Malaga": [
+  {
+   "nume": "Hotel Elcano",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 578,
+   "pret_noapte": 98,
+   "lat": 36.722595999999996,
+   "lng": -4.37006
+  }
+ ],
+ "La Moraga de Poniente Hostel Malaga": [
+  {
+   "nume": "Málaga Hostel Bed & Beachfast",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 255,
+   "pret_noapte": 55,
+   "lat": 36.7224834,
+   "lng": -4.3664054
+  }
+ ],
+ "Medplaya Hotel Pez Espada Torremolinos": [
+  {
+   "nume": "Pez Espada by MedPlaya",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 3244,
+   "pret_noapte": 186,
+   "lat": 36.605915599999996,
+   "lng": -4.5075141
+  }
+ ],
+ "Hotel Isabel Torremolinos": [
+  {
+   "nume": "Hotel Isabel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 869,
+   "pret_noapte": 83,
+   "lat": 36.6279318,
+   "lng": -4.4918371
+  }
+ ],
+ "Hotel Lago Rojo Torremolinos": [
+  {
+   "nume": "Hotel Acapulco",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1356,
+   "pret_noapte": 34,
+   "lat": 44.07071200000001,
+   "lng": 28.6384416
+  }
+ ],
+ "Hotel La Luna Blanca Torremolinos": [
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 74,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  }
+ ],
+ "Hotel Tarik Torremolinos": [
+  {
+   "nume": "Hotel Tarik",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1442,
+   "pret_noapte": 111,
+   "lat": 36.6282867,
+   "lng": -4.4912018
+  }
+ ],
+ "Hotel Tropicana Torremolinos": [
+  {
+   "nume": "BLUESEA Torremolinos Centro",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 1713,
+   "pret_noapte": 61,
+   "lat": 36.6244375,
+   "lng": -4.5011377
+  }
+ ],
+ "Hotel del Pintor Malaga": [
+  {
+   "nume": "Hotel del Pintor by Hoteles con Cultura",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 497,
+   "pret_noapte": 135,
+   "lat": 36.723692,
+   "lng": -4.4192987
+  }
+ ]
+}

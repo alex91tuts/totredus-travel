@@ -1,0 +1,31 @@
+{
+ "hotels in El Palo Malaga beach": [
+  {
+   "nume": "Luxer Holidays",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 22,
+   "pret_noapte": 96,
+   "lat": 36.7193252,
+   "lng": -4.357026600000001
+  },
+  {
+   "nume": "BLUESEA Calabahía",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 1805,
+   "pret_noapte": 46,
+   "lat": 36.7149376,
+   "lng": -4.3104114
+  },
+  {
+   "nume": "Hotel Boutique Chinitas Bellavista",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 72,
+   "pret_noapte": 0,
+   "lat": 36.7233581,
+   "lng": -4.3944285999999995
+  }
+ ]
+}

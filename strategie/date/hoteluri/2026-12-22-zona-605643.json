@@ -1,0 +1,166 @@
+{
+ "hotels in Soho Malaga": [
+  {
+   "nume": "Hotel Soho Boutique Málaga",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 874,
+   "pret_noapte": 145,
+   "lat": 36.716992000000005,
+   "lng": -4.4221146
+  },
+  {
+   "nume": "Be Mate Málaga Soho",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 930,
+   "pret_noapte": 126,
+   "lat": 36.7160649,
+   "lng": -4.4232195999999995
+  },
+  {
+   "nume": "Malabar by Petit Palace",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 846,
+   "pret_noapte": 199,
+   "lat": 36.7160843,
+   "lng": -4.4229534
+  },
+  {
+   "nume": "Petit Palace La Equitativa",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 728,
+   "pret_noapte": 199,
+   "lat": 36.7176441,
+   "lng": -4.421368600000001
+  },
+  {
+   "nume": "Hotel Soho Boutique Urban",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 447,
+   "pret_noapte": 139,
+   "lat": 36.716355899999996,
+   "lng": -4.4225135
+  },
+  {
+   "nume": "Hotel Catalonia Molina Lario",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2457,
+   "pret_noapte": 205,
+   "lat": 36.7189852,
+   "lng": -4.4200663
+  },
+  {
+   "nume": "Petit Palace La Hermosa",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 611,
+   "pret_noapte": 214,
+   "lat": 36.716159,
+   "lng": -4.4248414
+  },
+  {
+   "nume": "Hotel Catalonia Puerta del Mar",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 362,
+   "pret_noapte": 229,
+   "lat": 36.71883,
+   "lng": -4.422830900000001
+  },
+  {
+   "nume": "Only YOU Hotel Málaga",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 2007,
+   "pret_noapte": 327,
+   "lat": 36.71772,
+   "lng": -4.4210658
+  },
+  {
+   "nume": "Room Mate Collection Valeria, Málaga",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1420,
+   "pret_noapte": 231,
+   "lat": 36.717179699999996,
+   "lng": -4.420812499999999
+  },
+  {
+   "nume": "Hotel Castilla Guerrero",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 734,
+   "pret_noapte": 121,
+   "lat": 36.7168545,
+   "lng": -4.4221065
+  },
+  {
+   "nume": "Hotel ILUNION Málaga",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4509,
+   "pret_noapte": 188,
+   "lat": 36.710454999999996,
+   "lng": -4.427495899999999
+  },
+  {
+   "nume": "Mariposa Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1107,
+   "pret_noapte": 0,
+   "lat": 36.7158434,
+   "lng": -4.4236149
+  },
+  {
+   "nume": "Hotel NH Málaga",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 9352,
+   "pret_noapte": 210,
+   "lat": 36.71846300000001,
+   "lng": -4.4263069999999995
+  },
+  {
+   "nume": "Hotel Larios Malaga",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1607,
+   "pret_noapte": 175,
+   "lat": 36.7207073,
+   "lng": -4.421796
+  },
+  {
+   "nume": "Hotel Soho Boutique Bahía Málaga",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 966,
+   "pret_noapte": 222,
+   "lat": 36.7155561,
+   "lng": -4.423596799999999
+  },
+  {
+   "nume": "Hotel Guadalmedina",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1532,
+   "pret_noapte": 135,
+   "lat": 36.7150025,
+   "lng": -4.4264811
+  },
+  {
+   "nume": "Petit Palace Plaza Málaga",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1875,
+   "pret_noapte": 202,
+   "lat": 36.7207558,
+   "lng": -4.4213615
+  }
+ ]
+}

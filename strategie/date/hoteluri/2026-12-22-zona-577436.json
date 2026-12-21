@@ -1,0 +1,310 @@
+{
+ "hotels Paseo Maritimo Pedregalejo": [
+  {
+   "nume": "El Nogal Home",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 431,
+   "pret_noapte": 95,
+   "lat": 36.7222666,
+   "lng": -4.3758017
+  },
+  {
+   "nume": "Be Mate Málaga Playa",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 88,
+   "pret_noapte": 137,
+   "lat": 36.7219289,
+   "lng": -4.3784939
+  },
+  {
+   "nume": "Hotel Elcano",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 578,
+   "pret_noapte": 98,
+   "lat": 36.722595999999996,
+   "lng": -4.37006
+  },
+  {
+   "nume": "Hotel La Chancla",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 43,
+   "pret_noapte": 0,
+   "lat": 36.7207097,
+   "lng": -4.3726142
+  },
+  {
+   "nume": "Hotel Domus",
+   "stele": 1,
+   "nota": 3.7,
+   "recenzii": 495,
+   "pret_noapte": 74,
+   "lat": 36.72338,
+   "lng": -4.3783918
+  },
+  {
+   "nume": "Hotel Castillo De Santa Catalina",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 943,
+   "pret_noapte": 258,
+   "lat": 36.7253806,
+   "lng": -4.3939246
+  },
+  {
+   "nume": "Apart Málaga",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 178,
+   "pret_noapte": 213,
+   "lat": 36.7216445,
+   "lng": -4.3855708
+  },
+  {
+   "nume": "Hotel Miramar",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 5827,
+   "pret_noapte": 304,
+   "lat": 36.7202416,
+   "lng": -4.4075339
+  },
+  {
+   "nume": "Luxer Holidays",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 22,
+   "pret_noapte": 96,
+   "lat": 36.7193252,
+   "lng": -4.357026600000001
+  },
+  {
+   "nume": "HOTEL BRO",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 813,
+   "pret_noapte": 171,
+   "lat": 36.723804799999996,
+   "lng": -4.4160958
+  },
+  {
+   "nume": "LA MODERNA SUITES",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 65,
+   "pret_noapte": 0,
+   "lat": 36.7225855,
+   "lng": -4.3708811
+  },
+  {
+   "nume": "El Jardín de Azahar_Pedregalejo_Malaga",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 57,
+   "pret_noapte": 0,
+   "lat": 36.7227163,
+   "lng": -4.3709489999999995
+  },
+  {
+   "nume": "Villa Jarama Lujo",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 22,
+   "pret_noapte": 64,
+   "lat": 36.724357000000005,
+   "lng": -4.3798436999999995
+  },
+  {
+   "nume": "Futurotel Malagueta",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 965,
+   "pret_noapte": 95,
+   "lat": 36.7195313,
+   "lng": -4.4085778
+  },
+  {
+   "nume": "JW Marriott Bucharest Grand Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 12114,
+   "pret_noapte": 179,
+   "lat": 44.4256044,
+   "lng": 26.0768937
+  },
+  {
+   "nume": "Ana Hotels Sport Poiana Brașov",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 3064,
+   "pret_noapte": 167,
+   "lat": 45.5925218,
+   "lng": 25.5569354
+  },
+  {
+   "nume": "Villa El Capitano",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 156,
+   "pret_noapte": 74,
+   "lat": 44.3056086,
+   "lng": 28.6224179
+  },
+  {
+   "nume": "Complex ALMA Resort & SPA, Furnicosi, AG",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 43,
+   "pret_noapte": 55,
+   "lat": 45.133668199999995,
+   "lng": 25.0012702
+  },
+  {
+   "nume": "Millennium Hub&Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 502,
+   "pret_noapte": 84,
+   "lat": 44.1898664,
+   "lng": 28.650648099999994
+  },
+  {
+   "nume": "Carpentiere Arena Hotel & SPA",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1044,
+   "pret_noapte": 190,
+   "lat": 45.7053589,
+   "lng": 24.0363474
+  },
+  {
+   "nume": "Cabana Tibles Baile Figa Beclean",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 6,
+   "pret_noapte": 0,
+   "lat": 47.1661213,
+   "lng": 24.2054533
+  },
+  {
+   "nume": "Vila MOLDAVIA CLASS - Cazare în Apartamente la Pensiune",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 221,
+   "pret_noapte": 93,
+   "lat": 46.2120132,
+   "lng": 26.4438514
+  },
+  {
+   "nume": "Crowne Plaza Constanta - Mamaia Beach",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 433,
+   "pret_noapte": 134,
+   "lat": 44.2724116,
+   "lng": 28.620519599999998
+  },
+  {
+   "nume": "Corinthia Grand Hotel du Boulevard Bucharest",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 364,
+   "pret_noapte": 334,
+   "lat": 44.4346745,
+   "lng": 26.0978642
+  },
+  {
+   "nume": "Gyimesi Panorama",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 7,
+   "pret_noapte": 0,
+   "lat": 46.5871718,
+   "lng": 26.0370724
+  },
+  {
+   "nume": "Alpin Resort Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 6281,
+   "pret_noapte": 165,
+   "lat": 45.596280799999995,
+   "lng": 25.5512779
+  },
+  {
+   "nume": "Varsági Vendégházak",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 13,
+   "pret_noapte": 0,
+   "lat": 46.496089000000005,
+   "lng": 25.357454
+  },
+  {
+   "nume": "Cascada Hotel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 439,
+   "pret_noapte": 69,
+   "lat": 45.2032751,
+   "lng": 24.242155399999998
+  },
+  {
+   "nume": "Park Luxury",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 145,
+   "pret_noapte": 53,
+   "lat": 45.5051373,
+   "lng": 25.5736858
+  },
+  {
+   "nume": "Complex Lobogó",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 4439,
+   "pret_noapte": 145,
+   "lat": 46.3503944,
+   "lng": 25.473544600000004
+  },
+  {
+   "nume": "Epoque Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1265,
+   "pret_noapte": 170,
+   "lat": 44.4368267,
+   "lng": 26.0868979
+  },
+  {
+   "nume": "Grand Hotel Continental Bucharest",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 2466,
+   "pret_noapte": 144,
+   "lat": 44.4369829,
+   "lng": 26.0978814
+  },
+  {
+   "nume": "Iulia și Alex",
+   "stele": 0,
+   "nota": 4.85,
+   "recenzii": 71,
+   "pret_noapte": 47,
+   "lat": 45.569984436035156,
+   "lng": 25.338552474975586
+  },
+  {
+   "nume": "Excelsior Beach House - Apartment with Sea View",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 37,
+   "lat": 44.29890060424805,
+   "lng": 28.624889373779297
+  }
+ ]
+}

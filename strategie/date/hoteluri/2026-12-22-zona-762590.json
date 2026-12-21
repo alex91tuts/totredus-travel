@@ -1,0 +1,166 @@
+{
+ "hotels in Malaga old town": [
+  {
+   "nume": "Hotel Posadas de España Málaga",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2251,
+   "pret_noapte": 76,
+   "lat": 36.7313597,
+   "lng": -4.5492634999999995
+  },
+  {
+   "nume": "Hotel Plaza del Castillo",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2355,
+   "pret_noapte": 118,
+   "lat": 36.7045868,
+   "lng": -4.5129109
+  },
+  {
+   "nume": "Hotel Málaga Vibes",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 1029,
+   "pret_noapte": 139,
+   "lat": 36.689804900000006,
+   "lng": -4.460793799999999
+  },
+  {
+   "nume": "El Riad Andaluz",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 163,
+   "pret_noapte": 110,
+   "lat": 36.725155099999995,
+   "lng": -4.4186393
+  },
+  {
+   "nume": "Hotel Don Curro Malaga",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2499,
+   "pret_noapte": 0,
+   "lat": 36.7189274,
+   "lng": -4.4207687
+  },
+  {
+   "nume": "Hilton Garden Inn Malaga",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 2385,
+   "pret_noapte": 143,
+   "lat": 36.689256199999996,
+   "lng": -4.459924099999999
+  },
+  {
+   "nume": "Mariposa Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1107,
+   "pret_noapte": 0,
+   "lat": 36.7158434,
+   "lng": -4.4236149
+  },
+  {
+   "nume": "Be Mate Málaga Playa",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 88,
+   "pret_noapte": 137,
+   "lat": 36.7219289,
+   "lng": -4.3784939
+  },
+  {
+   "nume": "The Urban Jungle Hostel",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 483,
+   "pret_noapte": 115,
+   "lat": 36.722468,
+   "lng": -4.419371
+  },
+  {
+   "nume": "Hotel MS Maestranza Málaga Centro",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1629,
+   "pret_noapte": 154,
+   "lat": 36.7197319,
+   "lng": -4.411413899999999
+  },
+  {
+   "nume": "Hotel Catalonia, Málaga oeste",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3369,
+   "pret_noapte": 168,
+   "lat": 36.692159,
+   "lng": -4.4419321
+  },
+  {
+   "nume": "Hotel Travelodge Málaga Airport",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 2160,
+   "pret_noapte": 92,
+   "lat": 36.682389,
+   "lng": -4.468831799999999
+  },
+  {
+   "nume": "Hotel Miramar",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 5827,
+   "pret_noapte": 304,
+   "lat": 36.7202416,
+   "lng": -4.4075339
+  },
+  {
+   "nume": "Hotel Guadalmedina",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1532,
+   "pret_noapte": 149,
+   "lat": 36.7150025,
+   "lng": -4.4264811
+  },
+  {
+   "nume": "La Casa Azul B&B",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 172,
+   "pret_noapte": 150,
+   "lat": 36.7210843,
+   "lng": -4.406306799999999
+  },
+  {
+   "nume": "Naim Guest House Malaga Centro",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 50,
+   "pret_noapte": 61,
+   "lat": 36.728034199999996,
+   "lng": -4.4090016
+  },
+  {
+   "nume": "Casa Miraflores",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 58,
+   "pret_noapte": 121,
+   "lat": 36.721857799999995,
+   "lng": -4.4199572
+  },
+  {
+   "nume": "Hotel Domus",
+   "stele": 1,
+   "nota": 3.7,
+   "recenzii": 495,
+   "pret_noapte": 74,
+   "lat": 36.72338,
+   "lng": -4.3783918
+  }
+ ]
+}

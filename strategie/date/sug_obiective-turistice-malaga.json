@@ -1,0 +1,32 @@
+{
+"malaga obiective turistice": {
+"vol": 320,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice malaga": {
+"vol": 170,
+"cpc": 0.19,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice malaga si imprejurimi": {
+"vol": 50,
+"cpc": 0.26,
+"kd": null,
+"intent": "informational"
+},
+"harta obiective turistice malaga": {
+"vol": 40,
+"cpc": 0.2,
+"kd": null,
+"intent": "informational"
+},
+"malaga spania obiective turistice": {
+"vol": 20,
+"cpc": 0.09,
+"kd": null,
+"intent": "informational"
+}
+}

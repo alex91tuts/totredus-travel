@@ -1,0 +1,166 @@
+{
+ "hotels in La Malagueta Malaga": [
+  {
+   "nume": "Hotel Miramar",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 5827,
+   "pret_noapte": 277,
+   "lat": 36.7202416,
+   "lng": -4.4075339
+  },
+  {
+   "nume": "Hotel MS Maestranza Málaga Centro",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1629,
+   "pret_noapte": 151,
+   "lat": 36.7197319,
+   "lng": -4.411413899999999
+  },
+  {
+   "nume": "Áurea Palacio de la Tinta",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 213,
+   "pret_noapte": 257,
+   "lat": 36.7207429,
+   "lng": -4.4085776
+  },
+  {
+   "nume": "Futurotel Malagueta",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 965,
+   "pret_noapte": 86,
+   "lat": 36.7195313,
+   "lng": -4.4085778
+  },
+  {
+   "nume": "La Casa Azul B&B",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 172,
+   "pret_noapte": 140,
+   "lat": 36.7210843,
+   "lng": -4.406306799999999
+  },
+  {
+   "nume": "HOTEL BRO",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 813,
+   "pret_noapte": 156,
+   "lat": 36.723804799999996,
+   "lng": -4.4160958
+  },
+  {
+   "nume": "PRIES HOMES & ART",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 57,
+   "pret_noapte": 174,
+   "lat": 36.721121499999995,
+   "lng": -4.4060581999999995
+  },
+  {
+   "nume": "Parador de Malaga Gibralfaro",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 4087,
+   "pret_noapte": 218,
+   "lat": 36.7227029,
+   "lng": -4.410160299999999
+  },
+  {
+   "nume": "Malagueta Sea View: Premium Apartment",
+   "stele": 0,
+   "nota": 3.8,
+   "recenzii": 13,
+   "pret_noapte": 0,
+   "lat": 36.719699999999996,
+   "lng": -4.410299999999999
+  },
+  {
+   "nume": "Casa Beatas Hotel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 33,
+   "pret_noapte": 147,
+   "lat": 36.722646399999995,
+   "lng": -4.4191243
+  },
+  {
+   "nume": "ME Malaga by Melia",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 465,
+   "pret_noapte": 341,
+   "lat": 36.7230609,
+   "lng": -4.4166558
+  },
+  {
+   "nume": "Líbere Málaga Teatro Romano",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 218,
+   "pret_noapte": 153,
+   "lat": 36.7221148,
+   "lng": -4.4178168
+  },
+  {
+   "nume": "Cristine Bedfor Guest Houses Málaga",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 200,
+   "pret_noapte": 215,
+   "lat": 36.7219755,
+   "lng": -4.4196156
+  },
+  {
+   "nume": "hotel Malaga City Suites",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 229,
+   "pret_noapte": 92,
+   "lat": 36.7238073,
+   "lng": -4.4198065
+  },
+  {
+   "nume": "Petit Palace Las Vegas",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 2034,
+   "pret_noapte": 163,
+   "lat": 36.721216,
+   "lng": -4.4025786
+  },
+  {
+   "nume": "Hotel Catalonia Puerta del Mar",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 362,
+   "pret_noapte": 229,
+   "lat": 36.71883,
+   "lng": -4.422830900000001
+  },
+  {
+   "nume": "Alux Boutique Hotel",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 152,
+   "pret_noapte": 176,
+   "lat": 36.7223212,
+   "lng": -4.4187916
+  },
+  {
+   "nume": "Hotel Catalonia Molina Lario",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2457,
+   "pret_noapte": 205,
+   "lat": 36.7189852,
+   "lng": -4.4200663
+  }
+ ]
+}

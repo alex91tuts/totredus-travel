@@ -1,0 +1,166 @@
+{
+ "hotels in Torremolinos": [
+  {
+   "nume": "Sol Torremolinos - Don Pablo",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 4154,
+   "pret_noapte": 141,
+   "lat": 36.625813,
+   "lng": -4.494378
+  },
+  {
+   "nume": "Sol Príncipe",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 7349,
+   "pret_noapte": 148,
+   "lat": 36.632505,
+   "lng": -4.491616
+  },
+  {
+   "nume": "Occidental Torremolinos Playa",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 4905,
+   "pret_noapte": 162,
+   "lat": 36.6419412,
+   "lng": -4.4812487
+  },
+  {
+   "nume": "Apartamentos Bajondillo",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 4774,
+   "pret_noapte": 69,
+   "lat": 36.623312,
+   "lng": -4.4949959999999995
+  },
+  {
+   "nume": "BLUESEA Torremolinos Centro",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 1713,
+   "pret_noapte": 61,
+   "lat": 36.6244375,
+   "lng": -4.5011377
+  },
+  {
+   "nume": "Meliá Costa del Sol",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 5436,
+   "pret_noapte": 196,
+   "lat": 36.6212138,
+   "lng": -4.4958654
+  },
+  {
+   "nume": "Hotel Tarik",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1442,
+   "pret_noapte": 111,
+   "lat": 36.6282867,
+   "lng": -4.4912018
+  },
+  {
+   "nume": "Bajondillo Beach Cozy Inns Adults Only",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 339,
+   "pret_noapte": 59,
+   "lat": 36.6230543,
+   "lng": -4.4958873
+  },
+  {
+   "nume": "Hotel Riu Costa del Sol",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 9164,
+   "pret_noapte": 191,
+   "lat": 36.6353082,
+   "lng": -4.486846
+  },
+  {
+   "nume": "Hotel Los Jazmines",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1293,
+   "pret_noapte": 73,
+   "lat": 36.6273409,
+   "lng": -4.4931409
+  },
+  {
+   "nume": "BLUESEA Solaris",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 425,
+   "pret_noapte": 63,
+   "lat": 36.610878,
+   "lng": -4.502945899999999
+  },
+  {
+   "nume": "Hotel Isabel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 869,
+   "pret_noapte": 98,
+   "lat": 36.6279318,
+   "lng": -4.4918371
+  },
+  {
+   "nume": "AluaSun Lago Rojo",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 2185,
+   "pret_noapte": 133,
+   "lat": 36.6111554,
+   "lng": -4.5036173
+  },
+  {
+   "nume": "Carihuela Beach Apartamentos",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 207,
+   "pret_noapte": 85,
+   "lat": 36.6120436,
+   "lng": -4.5023291
+  },
+  {
+   "nume": "Sol Torremolinos - Don Pedro",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2494,
+   "pret_noapte": 167,
+   "lat": 36.6263297,
+   "lng": -4.4936843
+  },
+  {
+   "nume": "Hotel Fénix Torremolinos - Adults Only Recommended",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1539,
+   "pret_noapte": 117,
+   "lat": 36.623807899999996,
+   "lng": -4.496465
+  },
+  {
+   "nume": "Sandos Griego Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 8816,
+   "pret_noapte": 131,
+   "lat": 36.625157099999996,
+   "lng": -4.5033635
+  },
+  {
+   "nume": "Hotel Perla Del Sur",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 491,
+   "pret_noapte": 75,
+   "lat": 36.622217299999996,
+   "lng": -4.4956382999999995
+  }
+ ]
+}

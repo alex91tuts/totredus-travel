@@ -41,3 +41,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/plaje-salonic — [NOU] Plaje Salonic: 7 plaje lângă oraș, de la Perea și Agia Triada la Epanomi, și cum ajungi
 - https://toplocuri.ro/obiective-turistice-halkidiki — [NOU] Obiective turistice Halkidiki: 13 locuri de vizitat, de la Muntele Athos la Peștera Petralona
 - https://toplocuri.ro/plaje-halkidiki — [NOU] Plaje Halkidiki: cele mai frumoase 18 plaje din Sithonia, Kassandra și Ammouliani
+- https://toplocuri.ro/obiective-turistice-malaga — [NOU] Obiective turistice Málaga: 15 locuri de vizitat, cu prețuri, program și bilete
+- https://toplocuri.ro/cazare-malaga — [NOU] Cazare în Málaga: în ce zonă să stai și 15 hoteluri bune pentru fiecare buget

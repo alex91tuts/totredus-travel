@@ -1,0 +1,110 @@
+{
+"cazare malaga": {
+"vol": 1300,
+"cpc": 0.54,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare malaga spania": {
+"vol": 390,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"malaga cazare": {
+"vol": 170,
+"cpc": 0.46,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare malaga am fost acolo": {
+"vol": 70,
+"cpc": 0.46,
+"kd": null,
+"intent": "transactional"
+},
+"cazare in malaga": {
+"vol": 50,
+"cpc": 0.6,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malaga airbnb": {
+"vol": 40,
+"cpc": 0.48,
+"kd": null,
+"intent": "transactional"
+},
+"cazare malaga plaja": {
+"vol": 40,
+"cpc": 0.27,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malaga centru": {
+"vol": 30,
+"cpc": 0.66,
+"kd": null,
+"intent": "navigational"
+},
+"malaga cazare ieftina": {
+"vol": 30,
+"cpc": 0.44,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malaga apartament": {
+"vol": 20,
+"cpc": 0.5,
+"kd": null,
+"intent": "transactional"
+},
+"cazare malaga booking": {
+"vol": 20,
+"cpc": 0.57,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina malaga spania": {
+"vol": 20,
+"cpc": 0.86,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina malaga": {
+"vol": 10,
+"cpc": 0.26,
+"kd": null,
+"intent": "commercial"
+},
+"cazare spania malaga": {
+"vol": 10,
+"cpc": 0.46,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare malaga ieftina": {
+"vol": 10,
+"cpc": 0.72,
+"kd": null,
+"intent": "commercial"
+},
+"recomandari cazare malaga": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare malaga forum": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare apartamente malaga": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}

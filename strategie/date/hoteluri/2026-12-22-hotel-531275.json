@@ -1,0 +1,102 @@
+{
+ "Palacio Solecio": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 350,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  }
+ ],
+ "Dulces Dreams Boutique Hostel": [
+  {
+   "nume": "Nest Boutique Hostel",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 393,
+   "pret_noapte": 27,
+   "lat": 44.424876499999996,
+   "lng": 26.096443999999998
+  }
+ ],
+ "Vincci Seleccion Larios Diez": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 350,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  }
+ ],
+ "La Chancla Hotel Pedregalejo": [
+  {
+   "nume": "Hotel La Chancla",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 43,
+   "pret_noapte": 0,
+   "lat": 36.7207097,
+   "lng": -4.3726142
+  }
+ ],
+ "AC Hotel Malaga Palacio by Marriott": [
+  {
+   "nume": "Courtyard by Marriott",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 361,
+   "pret_noapte": 120,
+   "lat": 46.7668323,
+   "lng": 23.5930632
+  }
+ ],
+ "Room Mate Larios": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 423,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  }
+ ],
+ "La Moraga de Poniente": [
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 74,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  }
+ ],
+ "Hotel Boutique Teatro Romano": [
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 66,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  }
+ ],
+ "The Lights Garden Hostel Malaga": [],
+ "Feel Hostels Soho Malaga": [
+  {
+   "nume": "Roua Muntelui",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 356,
+   "pret_noapte": 21,
+   "lat": 46.3786968,
+   "lng": 23.277825
+  }
+ ]
+}
