@@ -1,0 +1,60 @@
+# TopLocuri: articole noi de trimis la indexare
+
+Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (la final). Rutina `totredus-indexare` (21:30) le trimite de sus în jos, după articolele noi de pe totredus, și șterge ce a fost trimis sau e deja pe Google. Proprietatea din Search Console: `sc-domain:toplocuri.ro`.
+
+- https://toplocuri.ro/lacul-garda-ghid — [NOU] Lacul Garda (Lago di Garda): ce să vezi în 8 localități, cum te deplasezi și unde să stai
+- https://toplocuri.ro/gardaland — [NOU] Gardaland: bilete, prețuri, atracții și sfaturi pentru o zi în parc (2027)
+- https://toplocuri.ro/unde-te-cazezi-in-rasnov — [NOU] Cazare în Râșnov și Zărnești: unde să stai și 12 pensiuni bune pentru fiecare buget
+- https://toplocuri.ro/cazare-roma — [NOU] Cazare în Roma: în ce zonă să stai și 13 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/obiective-turistice-roma — [NOU] Obiective turistice Roma: 13 locuri de vizitat, cu prețuri, program și bilete
+- https://toplocuri.ro/excursii-de-o-zi-din-roma — [NOU] Excursii de o zi din Roma: 10 destinații, cu trenul sau cu tur
+- https://toplocuri.ro/cazari-inedite-romania — [NOU] Cazări inedite în România: 12 locuri unde cazarea e chiar experiența
+- https://toplocuri.ro/bilete-de-avion-ieftine — [NOU] Bilete de avion ieftine: cum le găsești, când să cumperi și ce costuri ascunse să eviți
+- https://toplocuri.ro/cum-planifici-o-calatorie — [NOU] Cum planifici o călătorie în străinătate: pașii, de la buget la bagaj
+- https://toplocuri.ro/bagaj-de-mana — [NOU] Bagajul de mână: dimensiuni la Wizz Air, Ryanair, TAROM, Lufthansa și reguli pentru lichide în 2026
+- https://toplocuri.ro/card-european-de-sanatate — [NOU] Cardul european de sănătate (CEASS): cum îl soliciți online, acte necesare, valabilitate și ce acoperă
+- https://toplocuri.ro/inchiriere-masina-strainatate — [NOU] Închiriere mașină în străinătate: ce trebuie să știi înainte să rezervi (card, asigurare, garanție)
+- https://toplocuri.ro/pasaport — [NOU] Pașaportul în 2026: programare online, acte necesare, cât costă (265 lei) și în cât timp îl primești
+- https://toplocuri.ro/vigneta-europa — [NOU] Vinieta în Austria, Ungaria, Elveția și restul Europei: prețuri 2026–2027 și de unde o cumperi
+- https://toplocuri.ro/zbor-intarziat-despagubire — [NOU] Zbor întârziat sau anulat: ce despăgubire primești (250–600 €) și cum o ceri pas cu pas
+- https://toplocuri.ro/cazare-ieftina — [NOU] Cazare ieftină: cum găsești cazare bună la preț mic (Booking Genius, taxe, hosteluri)
+- https://toplocuri.ro/city-break-ieftin — [NOU] City break ieftin în Europa: destinații cu zbor direct din București și cum îl organizezi
+- https://toplocuri.ro/plata-cu-cardul-in-strainatate — [NOU] Plata cu cardul în străinătate: comisioane, conversie valutară și ce card iei (2026)
+- https://toplocuri.ro/cazare-lacul-rosu — [NOU] Cazare la Lacul Roșu și în Cheile Bicazului: unde să stai și 14 pensiuni și hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/cazare-piatra-neamt — [NOU] Cazare în Piatra Neamț: în ce zonă să stai și 11 hoteluri și pensiuni bune pentru fiecare buget
+- https://toplocuri.ro/cazare-timisoara — [NOU] Cazare în Timișoara: în ce zonă să stai și 9 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/cazare-praga — [NOU] Cazare în Praga: în ce zonă să stai și 15 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/cabane-cu-ciubar — [NOU] Cabane cu ciubăr în România: 15 locuri pe regiuni și cât costă ciubărul
+- https://toplocuri.ro/glamping-romania — [NOU] Glamping în România: 12 locuri pe regiuni și când e deschis fiecare
+- https://toplocuri.ro/cabane-a-frame — [NOU] Cabane A-frame în România: 12 cabane cu note mari, pe regiuni
+- https://toplocuri.ro/cabane-cu-ciubar-brasov — [NOU] Cabane cu ciubăr în Brașov, Bran și Moeciu: 13 locuri cu nota de cel puțin 9,5 pe Booking
+- https://toplocuri.ro/cabane-a-frame-brasov — [NOU] Cabane A-frame lângă Brașov: 15 cabane în Bran, Moieciu, Zărnești și Predeal
+- https://toplocuri.ro/glamping-bucovina — [NOU] Glamping în Bucovina: 12 căsuțe inedite și cabane A-frame, cu sezon și prețuri
+- https://toplocuri.ro/cabane-cu-ciubar-bucovina-maramures — [NOU] Cabane cu ciubăr în Bucovina și Maramureș: 17 locuri cu nota de cel puțin 9,6 pe Booking
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-roma — [NOU] Aeroport Roma: cum ajungi din Fiumicino și Ciampino în centru, cu trenul, autobuzul sau taxiul
+- https://toplocuri.ro/obiective-turistice-budapesta — [NOU] Obiective turistice Budapesta: 15 locuri de vizitat, cu prețuri, program și bilete
+- https://toplocuri.ro/obiective-turistice-barcelona — [NOU] Obiective turistice Barcelona: 15 locuri de vizitat, cu prețuri, program și bilete
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-milano — [NOU] Aeroport Milano: cum ajungi din Bergamo, Malpensa și Linate în centru, cu autobuzul, trenul sau taxiul
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-istanbul — [NOU] Aeroport Istanbul: cum ajungi din IST și Sabiha Gökçen în centru, cu Havaist, metroul sau taxiul
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-praga — [NOU] Aeroport Praga: cum ajungi în centru cu troleibuzul 59, Airport Express sau taxiul, cu prețurile din 2026
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-budapesta — [NOU] Aeroport Budapesta: cum ajungi în centru cu autobuzul 100E, cu 200E și metroul sau cu taxiul, cu prețurile din 2026
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-lisabona — [NOU] Aeroport Lisabona: cum ajungi în centru cu metroul, autobuzul sau taxiul cu preț fix, cu prețurile din 2026
+- https://toplocuri.ro/cazare-malta — [NOU] Cazare în Malta: în ce zonă să stai și 18 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/obiective-turistice-malta — [NOU] Obiective turistice Malta: 13 locuri de vizitat, cu prețuri, program și bilete
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-malta — [NOU] Aeroport Malta: cum ajungi de la Luqa în Valletta, Sliema sau St Julian's, cu autobuzul TD, taxiul sau transferul
+- https://toplocuri.ro/gozo-si-comino — [NOU] Gozo, Comino și Laguna Albastră: feribot, prețuri și ce vezi
+- https://toplocuri.ro/cazare-thassos — [NOU] Cazare în Thassos: în ce zonă să stai și 14 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/obiective-turistice-thassos — [NOU] Obiective turistice Thassos: 12 locuri de vizitat, de la Giola la satele de munte
+- https://toplocuri.ro/obiective-turistice-valencia — [NOU] Obiective turistice Valencia: 14 locuri de vizitat, cu prețuri, program și bilete
+- https://toplocuri.ro/plaje-thassos — [NOU] Plaje Thassos: cele mai frumoase 16 plaje, de la Golden Beach la Aliki și Saliara
+- https://toplocuri.ro/cazare-valencia — [NOU] Cazare în Valencia: în ce zonă să stai și 18 cazări bune pentru fiecare buget
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-valencia — [NOU] Aeroport Valencia: cum ajungi în centru cu metroul L3 și L5, autobuzul 150, taxiul sau transferul
+- https://toplocuri.ro/cazare-bari — [NOU] Cazare în Bari: în ce zonă să stai și 19 cazări bune pentru fiecare buget
+- https://toplocuri.ro/obiective-turistice-bari — [NOU] Obiective turistice Bari: 13 locuri de vizitat, cu prețuri, program și bilete
+- https://toplocuri.ro/excursii-de-o-zi-din-bari — [NOU] Excursii de o zi din Bari: Alberobello, Polignano, Matera
+- https://toplocuri.ro/cazare-salonic — [NOU] Cazare în Salonic: în ce zonă să stai și 14 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/obiective-turistice-salonic — [NOU] Obiective turistice Salonic: 15 locuri de vizitat, cu prețuri, program și bilete
+- https://toplocuri.ro/cazare-halkidiki — [NOU] Cazare în Halkidiki: Kassandra sau Sithonia, stațiunile pe rând și 16 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/plaje-salonic — [NOU] Plaje Salonic: 7 plaje lângă oraș, de la Perea și Agia Triada la Epanomi, și cum ajungi
+- https://toplocuri.ro/obiective-turistice-halkidiki — [NOU] Obiective turistice Halkidiki: 13 locuri de vizitat, de la Muntele Athos la Peștera Petralona
+- https://toplocuri.ro/plaje-halkidiki — [NOU] Plaje Halkidiki: cele mai frumoase 18 plaje din Sithonia, Kassandra și Ammouliani
