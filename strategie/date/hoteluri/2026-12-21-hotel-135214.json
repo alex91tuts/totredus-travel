@@ -1,0 +1,60 @@
+{
+ "Possidi Holidays Resort Halkidiki": [
+  {
+   "nume": "Possidi Holidays Resort & Suites Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1267,
+   "pret_noapte": 0,
+   "lat": 39.9783647,
+   "lng": 23.373908399999998
+  }
+ ],
+ "Akti Toroni Boutique Hotel": [],
+ "Miraggio Thermal Spa Resort Paliouri": [
+  {
+   "nume": "ZEUS Eleva Ajul",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 1015,
+   "pret_noapte": 0,
+   "lat": 39.9266423,
+   "lng": 23.605932799999998
+  }
+ ],
+ "Agionissi Resort Ammouliani": [
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3519,
+   "pret_noapte": 0,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  }
+ ],
+ "Lagomandra Beach Hotel Sithonia": [
+  {
+   "nume": "Lagomandra Beach Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4023,
+   "pret_noapte": 0,
+   "lat": 40.1371302,
+   "lng": 23.7473472
+  }
+ ],
+ "Alexander The Great Beach Hotel Kriopigi": [
+  {
+   "nume": "Ana Hotels Europa",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2072,
+   "pret_noapte": 119,
+   "lat": 44.062255,
+   "lng": 28.636511
+  }
+ ],
+ "Sarti Beach Hotel Sithonia": [],
+ "Kalamitsi Apartments Sithonia": []
+}

@@ -1,0 +1,166 @@
+{
+ "hotels in Ammouliani Greece": [
+  {
+   "nume": "Hotel Sunrise",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 601,
+   "pret_noapte": 108,
+   "lat": 40.3340256,
+   "lng": 23.9225566
+  },
+  {
+   "nume": "Nissos Rooms",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 98,
+   "pret_noapte": 84,
+   "lat": 40.3334823,
+   "lng": 23.922206499999998
+  },
+  {
+   "nume": "Eagles Palace, Small Luxury Hotels of the World",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1130,
+   "pret_noapte": 466,
+   "lat": 40.354188199999996,
+   "lng": 23.9511905
+  },
+  {
+   "nume": "Archontikó",
+   "stele": 2,
+   "nota": 5,
+   "recenzii": 472,
+   "pret_noapte": 97,
+   "lat": 40.3326238,
+   "lng": 23.9204565
+  },
+  {
+   "nume": "Aristoteles Holiday Resort & Spa",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2714,
+   "pret_noapte": 198,
+   "lat": 40.3487744,
+   "lng": 23.9632476
+  },
+  {
+   "nume": "Trinity Suites Ammouliani Hospitality",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 37,
+   "pret_noapte": 167,
+   "lat": 40.331103299999995,
+   "lng": 23.922402899999998
+  },
+  {
+   "nume": "Sunrise Villas",
+   "stele": 2,
+   "nota": 5,
+   "recenzii": 33,
+   "pret_noapte": 246,
+   "lat": 40.3372022,
+   "lng": 23.9112483
+  },
+  {
+   "nume": "Ammouliani Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 287,
+   "pret_noapte": 0,
+   "lat": 40.334669999999996,
+   "lng": 23.922793
+  },
+  {
+   "nume": "Akrathos Beach Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2209,
+   "pret_noapte": 162,
+   "lat": 40.3460099,
+   "lng": 23.966777699999998
+  },
+  {
+   "nume": "Agionissi Resort",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 629,
+   "pret_noapte": 0,
+   "lat": 40.316826,
+   "lng": 23.929216
+  },
+  {
+   "nume": "Alkionari by Anna.",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 219,
+   "pret_noapte": 76,
+   "lat": 40.3318812,
+   "lng": 23.920026
+  },
+  {
+   "nume": "Trinity The Hotel",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 81,
+   "pret_noapte": 121,
+   "lat": 40.3315471,
+   "lng": 23.919936999999997
+  },
+  {
+   "nume": "Sea And Olive Rooms",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 70,
+   "pret_noapte": 137,
+   "lat": 40.3180724,
+   "lng": 23.921222099999998
+  },
+  {
+   "nume": "Hotel Ismini",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 90,
+   "pret_noapte": 64,
+   "lat": 40.330703199999995,
+   "lng": 23.9204835
+  },
+  {
+   "nume": "Alkionari By Maria",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 76,
+   "pret_noapte": 0,
+   "lat": 40.3319364,
+   "lng": 23.9199657
+  },
+  {
+   "nume": "Drenia Studios",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 150,
+   "pret_noapte": 0,
+   "lat": 40.333593799999996,
+   "lng": 23.9229673
+  },
+  {
+   "nume": "Villa Evi",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 20,
+   "pret_noapte": 0,
+   "lat": 40.329872,
+   "lng": 23.923157699999997
+  },
+  {
+   "nume": "Kalntera",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 124,
+   "pret_noapte": 82,
+   "lat": 40.3333106,
+   "lng": 23.9226395
+  }
+ ]
+}
