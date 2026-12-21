@@ -1,0 +1,200 @@
+{
+"aeroport malaga": {
+"vol": 1600,
+"cpc": 1.18,
+"kd": 54,
+"intent": "navigational"
+},
+"aeroport malaga plecari": {
+"vol": 90,
+"cpc": 0.13,
+"kd": null,
+"intent": "informational"
+},
+"aeroport malaga sosiri": {
+"vol": 70,
+"cpc": 0.46,
+"kd": null,
+"intent": "navigational"
+},
+"distanta aeroport malaga marbella": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"inchirieri auto malaga aeroport": {
+"vol": 40,
+"cpc": 1.85,
+"kd": null,
+"intent": "transactional"
+},
+"plecari aeroport malaga": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"inchiriere masina malaga aeroport": {
+"vol": 30,
+"cpc": 2.47,
+"kd": null,
+"intent": "transactional"
+},
+"sosiri aeroport malaga": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"transfer aeroport malaga": {
+"vol": 20,
+"cpc": 1.48,
+"kd": null,
+"intent": "navigational"
+},
+"transport aeroport malaga centru": {
+"vol": 20,
+"cpc": 0.39,
+"kd": null,
+"intent": "informational"
+},
+"aeroport malaga marbella": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport malaga terminal": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport malaga harta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"malaga aeroport centru": {
+"vol": 10,
+"cpc": 0.32,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport malaga spania": {
+"vol": 10,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"inchirieri auto aeroport malaga": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"distanta aeroport malaga torremolinos": {
+"vol": 10,
+"cpc": 0.12,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport malaga marbella": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport malaga bus": {
+"vol": 10,
+"cpc": 1,
+"kd": null,
+"intent": "navigational"
+},
+"webcam aeroport malaga": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport agp malaga": {
+"vol": 10,
+"cpc": 0.64,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport malaga terminal 3": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport malaga departure": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta malaga aeroport marbella": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"transport aeroport malaga torremolinos": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"test pcr aeroport malaga": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"terminal aeroport malaga": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"craiova malaga aeroport": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport malaga wikipedia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport malaga centre": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"centru testare covid aeroport malaga": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"autobuz aeroport malaga": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"informatii aeroport malaga": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

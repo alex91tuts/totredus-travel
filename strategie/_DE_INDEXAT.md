@@ -43,3 +43,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/plaje-halkidiki — [NOU] Plaje Halkidiki: cele mai frumoase 18 plaje din Sithonia, Kassandra și Ammouliani
 - https://toplocuri.ro/obiective-turistice-malaga — [NOU] Obiective turistice Málaga: 15 locuri de vizitat, cu prețuri, program și bilete
 - https://toplocuri.ro/cazare-malaga — [NOU] Cazare în Málaga: în ce zonă să stai și 15 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-malaga — [NOU] Aeroport Málaga: cum ajungi în centru cu trenul C1, autobuzul A, taxiul sau mașina închiriată
+- https://toplocuri.ro/excursii-de-o-zi-din-malaga — [NOU] Excursii de o zi din Málaga: Granada, Ronda, Nerja
