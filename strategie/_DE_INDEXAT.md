@@ -2,23 +2,6 @@
 
 Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (la final). Rutina `totredus-indexare` (21:30) le trimite de sus în jos, după articolele noi de pe totredus, și șterge ce a fost trimis sau e deja pe Google. Proprietatea din Search Console: `sc-domain:toplocuri.ro`.
 
-- https://toplocuri.ro/lacul-garda-ghid — [NOU] Lacul Garda (Lago di Garda): ce să vezi în 8 localități, cum te deplasezi și unde să stai
-- https://toplocuri.ro/gardaland — [NOU] Gardaland: bilete, prețuri, atracții și sfaturi pentru o zi în parc (2027)
-- https://toplocuri.ro/unde-te-cazezi-in-rasnov — [NOU] Cazare în Râșnov și Zărnești: unde să stai și 12 pensiuni bune pentru fiecare buget
-- https://toplocuri.ro/cazare-roma — [NOU] Cazare în Roma: în ce zonă să stai și 13 hoteluri bune pentru fiecare buget
-- https://toplocuri.ro/obiective-turistice-roma — [NOU] Obiective turistice Roma: 13 locuri de vizitat, cu prețuri, program și bilete
-- https://toplocuri.ro/excursii-de-o-zi-din-roma — [NOU] Excursii de o zi din Roma: 10 destinații, cu trenul sau cu tur
-- https://toplocuri.ro/cazari-inedite-romania — [NOU] Cazări inedite în România: 12 locuri unde cazarea e chiar experiența
-- https://toplocuri.ro/bilete-de-avion-ieftine — [NOU] Bilete de avion ieftine: cum le găsești, când să cumperi și ce costuri ascunse să eviți
-- https://toplocuri.ro/cum-planifici-o-calatorie — [NOU] Cum planifici o călătorie în străinătate: pașii, de la buget la bagaj
-- https://toplocuri.ro/bagaj-de-mana — [NOU] Bagajul de mână: dimensiuni la Wizz Air, Ryanair, TAROM, Lufthansa și reguli pentru lichide în 2026
-- https://toplocuri.ro/card-european-de-sanatate — [NOU] Cardul european de sănătate (CEASS): cum îl soliciți online, acte necesare, valabilitate și ce acoperă
-- https://toplocuri.ro/inchiriere-masina-strainatate — [NOU] Închiriere mașină în străinătate: ce trebuie să știi înainte să rezervi (card, asigurare, garanție)
-- https://toplocuri.ro/pasaport — [NOU] Pașaportul în 2026: programare online, acte necesare, cât costă (265 lei) și în cât timp îl primești
-- https://toplocuri.ro/vigneta-europa — [NOU] Vinieta în Austria, Ungaria, Elveția și restul Europei: prețuri 2026–2027 și de unde o cumperi
-- https://toplocuri.ro/zbor-intarziat-despagubire — [NOU] Zbor întârziat sau anulat: ce despăgubire primești (250–600 €) și cum o ceri pas cu pas
-- https://toplocuri.ro/cazare-ieftina — [NOU] Cazare ieftină: cum găsești cazare bună la preț mic (Booking Genius, taxe, hosteluri)
-- https://toplocuri.ro/city-break-ieftin — [NOU] City break ieftin în Europa: destinații cu zbor direct din București și cum îl organizezi
 - https://toplocuri.ro/plata-cu-cardul-in-strainatate — [NOU] Plata cu cardul în străinătate: comisioane, conversie valutară și ce card iei (2026)
 - https://toplocuri.ro/cazare-lacul-rosu — [NOU] Cazare la Lacul Roșu și în Cheile Bicazului: unde să stai și 14 pensiuni și hoteluri bune pentru fiecare buget
 - https://toplocuri.ro/cazare-piatra-neamt — [NOU] Cazare în Piatra Neamț: în ce zonă să stai și 11 hoteluri și pensiuni bune pentru fiecare buget
