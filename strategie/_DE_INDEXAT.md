@@ -47,3 +47,4 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/excursii-de-o-zi-din-malaga — [NOU] Excursii de o zi din Málaga: Granada, Ronda, Nerja
 - https://toplocuri.ro/obiective-turistice-cracovia — [NOU] Obiective turistice Cracovia: 15 locuri de vizitat, cu prețuri, program și bilete
 - https://toplocuri.ro/cazare-cracovia — [NOU] Cazare în Cracovia: în ce zonă să stai și 14 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/auschwitz-si-wieliczka-din-cracovia — [NOU] Auschwitz și Salina Wieliczka din Cracovia: rezervare, transport, tururi
