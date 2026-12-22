@@ -2,14 +2,6 @@
 
 Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (la final). Rutina `totredus-indexare` (21:30) le trimite de sus în jos, după articolele noi de pe totredus, și șterge ce a fost trimis sau e deja pe Google. Proprietatea din Search Console: `sc-domain:toplocuri.ro`.
 
-- https://toplocuri.ro/plata-cu-cardul-in-strainatate — [NOU] Plata cu cardul în străinătate: comisioane, conversie valutară și ce card iei (2026)
-- https://toplocuri.ro/cazare-lacul-rosu — [NOU] Cazare la Lacul Roșu și în Cheile Bicazului: unde să stai și 14 pensiuni și hoteluri bune pentru fiecare buget
-- https://toplocuri.ro/cazare-piatra-neamt — [NOU] Cazare în Piatra Neamț: în ce zonă să stai și 11 hoteluri și pensiuni bune pentru fiecare buget
-- https://toplocuri.ro/cazare-timisoara — [NOU] Cazare în Timișoara: în ce zonă să stai și 9 hoteluri bune pentru fiecare buget
-- https://toplocuri.ro/cazare-praga — [NOU] Cazare în Praga: în ce zonă să stai și 15 hoteluri bune pentru fiecare buget
-- https://toplocuri.ro/cabane-cu-ciubar — [NOU] Cabane cu ciubăr în România: 15 locuri pe regiuni și cât costă ciubărul
-- https://toplocuri.ro/glamping-romania — [NOU] Glamping în România: 12 locuri pe regiuni și când e deschis fiecare
-- https://toplocuri.ro/cabane-a-frame — [NOU] Cabane A-frame în România: 12 cabane cu note mari, pe regiuni
 - https://toplocuri.ro/cabane-cu-ciubar-brasov — [NOU] Cabane cu ciubăr în Brașov, Bran și Moeciu: 13 locuri cu nota de cel puțin 9,5 pe Booking
 - https://toplocuri.ro/cabane-a-frame-brasov — [NOU] Cabane A-frame lângă Brașov: 15 cabane în Bran, Moieciu, Zărnești și Predeal
 - https://toplocuri.ro/glamping-bucovina — [NOU] Glamping în Bucovina: 12 căsuțe inedite și cabane A-frame, cu sezon și prețuri
