@@ -1,0 +1,328 @@
+{
+ "hotels in Sidari Corfu": [
+  {
+   "nume": "Destino Blue Hotel & Spa",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 302,
+   "pret_noapte": 0,
+   "lat": 39.789966899999996,
+   "lng": 19.7052795
+  },
+  {
+   "nume": "Del Mare Beach Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 176,
+   "pret_noapte": 81,
+   "lat": 39.7957572,
+   "lng": 19.700412699999998
+  },
+  {
+   "nume": "Villa Del Sol Corfu",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 84,
+   "pret_noapte": 103,
+   "lat": 39.7862085,
+   "lng": 19.7148617
+  },
+  {
+   "nume": "Hotel Club Maria",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 230,
+   "pret_noapte": 62,
+   "lat": 39.7946886,
+   "lng": 19.6982386
+  },
+  {
+   "nume": "Corfu Palmar hitel",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 62,
+   "lat": 39.792212299999996,
+   "lng": 19.7069227
+  },
+  {
+   "nume": "Panorama Sidari by Smile Hotels",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1058,
+   "pret_noapte": 182,
+   "lat": 39.7897836,
+   "lng": 19.7057517
+  },
+  {
+   "nume": "Paradise Hotel / Apartments",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 225,
+   "pret_noapte": 110,
+   "lat": 39.790210599999995,
+   "lng": 19.7078693
+  },
+  {
+   "nume": "Oceanis Beach Hotel",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 111,
+   "pret_noapte": 0,
+   "lat": 39.7948324,
+   "lng": 19.7006563
+  },
+  {
+   "nume": "ELECTRA APARTMENTS & STUDIOS",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 49,
+   "pret_noapte": 153,
+   "lat": 39.7907155,
+   "lng": 19.708966399999998
+  },
+  {
+   "nume": "CorfuGrace Hotel",
+   "stele": 2,
+   "nota": 4.8,
+   "recenzii": 207,
+   "pret_noapte": 47,
+   "lat": 39.7812767,
+   "lng": 19.7081508
+  },
+  {
+   "nume": "Stemma hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 233,
+   "pret_noapte": 81,
+   "lat": 39.7866108,
+   "lng": 19.7141009
+  },
+  {
+   "nume": "Angelina Hotel & Apartments",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 444,
+   "pret_noapte": 0,
+   "lat": 39.7943974,
+   "lng": 19.699438699999998
+  },
+  {
+   "nume": "Maria's Beach Hotel & Apartments",
+   "stele": 0,
+   "nota": 3.7,
+   "recenzii": 53,
+   "pret_noapte": 0,
+   "lat": 39.794953,
+   "lng": 19.7017867
+  },
+  {
+   "nume": "Seaside central hotel sidari corfu",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 25,
+   "pret_noapte": 0,
+   "lat": 39.7912943,
+   "lng": 19.708471
+  },
+  {
+   "nume": "OSTRIA APARTMENTS",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 62,
+   "pret_noapte": 0,
+   "lat": 39.785032,
+   "lng": 19.7050216
+  },
+  {
+   "nume": "Akron Seascape Resort",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 417,
+   "pret_noapte": 151,
+   "lat": 39.7947261,
+   "lng": 19.6977032
+  },
+  {
+   "nume": "Marina Studios",
+   "stele": 0,
+   "nota": 4.771977,
+   "recenzii": 43,
+   "pret_noapte": 73,
+   "lat": 39.78607177734375,
+   "lng": 19.70305061340332
+  },
+  {
+   "nume": "EKTOR APARTMENTS @SWIMMING POOL",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 8,
+   "pret_noapte": 46,
+   "lat": 39.781429290771484,
+   "lng": 19.706960678100586
+  },
+  {
+   "nume": "Katerina Studios Apartments - Two-Bedroom Apartment with Balcony",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 8,
+   "pret_noapte": 84,
+   "lat": 39.79003143310547,
+   "lng": 19.7069091796875
+  },
+  {
+   "nume": "The 50/50 Luxury Apartments - One-Bedroom House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 5,
+   "pret_noapte": 100,
+   "lat": 39.791500091552734,
+   "lng": 19.701030731201172
+  },
+  {
+   "nume": "The 50/50 Luxury Apartments",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 5,
+   "pret_noapte": 241,
+   "lat": 39.791500091552734,
+   "lng": 19.701032638549805
+  },
+  {
+   "nume": "Sidari Alkyon Hotel",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 413,
+   "pret_noapte": 0,
+   "lat": 39.7912464,
+   "lng": 19.7015912
+  },
+  {
+   "nume": "Seaside central hotel sidari corfu",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 25,
+   "pret_noapte": 0,
+   "lat": 39.7912943,
+   "lng": 19.708471
+  },
+  {
+   "nume": "The Three Little Pigs",
+   "stele": 0,
+   "nota": 3.9,
+   "recenzii": 819,
+   "pret_noapte": 66,
+   "lat": 39.792316899999996,
+   "lng": 19.7024238
+  },
+  {
+   "nume": "OSTRIA APARTMENTS",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 62,
+   "pret_noapte": 0,
+   "lat": 39.785020599999996,
+   "lng": 19.7050081
+  },
+  {
+   "nume": "Three Brothers Hotel",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 202,
+   "pret_noapte": 0,
+   "lat": 39.7917726,
+   "lng": 19.7080905
+  },
+  {
+   "nume": "Hygge en Seahorse Corfu",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 75,
+   "pret_noapte": 44,
+   "lat": 39.7804595,
+   "lng": 19.7092054
+  },
+  {
+   "nume": "Sellas Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 245,
+   "pret_noapte": 146,
+   "lat": 39.7911157,
+   "lng": 19.702685199999998
+  },
+  {
+   "nume": "Amour Holiday Resort",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 588,
+   "pret_noapte": 156,
+   "lat": 39.7936243,
+   "lng": 19.7015471
+  },
+  {
+   "nume": "Hotel Mimosa",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 442,
+   "pret_noapte": 0,
+   "lat": 39.79220610000001,
+   "lng": 19.7057934
+  },
+  {
+   "nume": "Elena Stef Apartments",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 87,
+   "pret_noapte": 0,
+   "lat": 39.7913158,
+   "lng": 19.705181
+  },
+  {
+   "nume": "DelightCorfu Apart Hotel Sidari",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 95,
+   "pret_noapte": 0,
+   "lat": 39.794029599999995,
+   "lng": 19.6966327
+  },
+  {
+   "nume": "Kanali view Hotel",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 145,
+   "pret_noapte": 0,
+   "lat": 39.7961331,
+   "lng": 19.6988625
+  },
+  {
+   "nume": "Old Well Apartments",
+   "stele": 0,
+   "nota": 3.5,
+   "recenzii": 2,
+   "pret_noapte": 106,
+   "lat": 39.789904299999996,
+   "lng": 19.708173199999997
+  },
+  {
+   "nume": "Lagoon Apartments",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 220,
+   "pret_noapte": 0,
+   "lat": 39.791475999999996,
+   "lng": 19.704894799999998
+  },
+  {
+   "nume": "Marina Studios",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 53,
+   "pret_noapte": 73,
+   "lat": 39.7857053,
+   "lng": 19.7025967
+  }
+ ]
+}

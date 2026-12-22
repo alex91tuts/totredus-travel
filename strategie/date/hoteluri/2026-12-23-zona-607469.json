@@ -1,0 +1,166 @@
+{
+ "hotels in Acharavi Corfu": [
+  {
+   "nume": "Acharavi Beach Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1705,
+   "pret_noapte": 179,
+   "lat": 39.797334299999996,
+   "lng": 19.816540699999997
+  },
+  {
+   "nume": "Century Resort Corfu",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 642,
+   "pret_noapte": 66,
+   "lat": 39.7916336,
+   "lng": 19.820176399999998
+  },
+  {
+   "nume": "Mr and Mrs White Corfu Couples Retreat Adults Only",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 228,
+   "pret_noapte": 103,
+   "lat": 39.7913336,
+   "lng": 19.818740899999998
+  },
+  {
+   "nume": "Lena Mare Boutique Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 281,
+   "pret_noapte": 147,
+   "lat": 39.793005799999996,
+   "lng": 19.8203876
+  },
+  {
+   "nume": "Nobilis Hotel Acharavi Corfu",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 129,
+   "pret_noapte": 223,
+   "lat": 39.7950472,
+   "lng": 19.816153999999997
+  },
+  {
+   "nume": "Wyndham Corfu Acharavi",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 565,
+   "pret_noapte": 264,
+   "lat": 39.7920625,
+   "lng": 19.8060625
+  },
+  {
+   "nume": "Villa Tasos",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 347,
+   "pret_noapte": 32,
+   "lat": 39.7958042,
+   "lng": 19.819070099999998
+  },
+  {
+   "nume": "SATORI BOUTIQUE HOTEL",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 72,
+   "pret_noapte": 87,
+   "lat": 39.7961205,
+   "lng": 19.8145992
+  },
+  {
+   "nume": "Unda Hotel Corfu",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 238,
+   "pret_noapte": 218,
+   "lat": 39.7911445,
+   "lng": 19.8004869
+  },
+  {
+   "nume": "Ninos On The Beach",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 256,
+   "pret_noapte": 92,
+   "lat": 39.7899648,
+   "lng": 19.7959668
+  },
+  {
+   "nume": "Villa Pami Almiros Beach Corfu",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 77,
+   "pret_noapte": 129,
+   "lat": 39.8078279,
+   "lng": 19.8360573
+  },
+  {
+   "nume": "Thalassa Suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 449,
+   "pret_noapte": 0,
+   "lat": 39.8037627,
+   "lng": 19.8265881
+  },
+  {
+   "nume": "Balia Suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 8,
+   "pret_noapte": 363,
+   "lat": 39.7943042,
+   "lng": 19.819179
+  },
+  {
+   "nume": "St.George's Bay Country Club & Spa",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 243,
+   "pret_noapte": 481,
+   "lat": 39.7992373,
+   "lng": 19.8187961
+  },
+  {
+   "nume": "Grecotel LUX®ME Costa Botanica",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 710,
+   "pret_noapte": 349,
+   "lat": 39.7958968,
+   "lng": 19.8224972
+  },
+  {
+   "nume": "FILORIAN HOTEL APARTMENTS",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 61,
+   "pret_noapte": 121,
+   "lat": 39.797677199999995,
+   "lng": 19.8169216
+  },
+  {
+   "nume": "Hotel Corfu Member Of Meliá Collection",
+   "stele": 5,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 481,
+   "lat": 39.79879,
+   "lng": 19.819083
+  },
+  {
+   "nume": "Marie Hotel",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 205,
+   "pret_noapte": 62,
+   "lat": 39.7955942,
+   "lng": 19.8195349
+  }
+ ]
+}

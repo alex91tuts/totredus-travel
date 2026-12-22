@@ -1,0 +1,157 @@
+{
+ "hotels in Benitses Corfu": [
+  {
+   "nume": "Potamaki Beach Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1611,
+   "pret_noapte": 71,
+   "lat": 39.5440843,
+   "lng": 19.914295499999998
+  },
+  {
+   "nume": "Aurora Beach Hotel Corfu",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 265,
+   "pret_noapte": 67,
+   "lat": 39.5161218,
+   "lng": 19.923927199999998
+  },
+  {
+   "nume": "Batelo - Adults Only",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 118,
+   "pret_noapte": 68,
+   "lat": 39.5582122,
+   "lng": 19.9110889
+  },
+  {
+   "nume": "Bella Vista hotel & studios Corfu",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 577,
+   "pret_noapte": 94,
+   "lat": 39.5418398,
+   "lng": 19.9141093
+  },
+  {
+   "nume": "St. Nicholas Ranch Corfu",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 44,
+   "pret_noapte": 62,
+   "lat": 39.5483002,
+   "lng": 19.9007364
+  },
+  {
+   "nume": "Art Studios Benitses",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 120,
+   "pret_noapte": 62,
+   "lat": 39.5419458,
+   "lng": 19.9136703
+  },
+  {
+   "nume": "Passas Mare Apartments & Studios",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 191,
+   "pret_noapte": 71,
+   "lat": 39.542170299999995,
+   "lng": 19.912938
+  },
+  {
+   "nume": "Corfu Sun Seaside Apartments - Corfu Benitses",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 35,
+   "pret_noapte": 0,
+   "lat": 39.5405514,
+   "lng": 19.9160795
+  },
+  {
+   "nume": "Avra Budget beach hotel Benitses Corfu",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 129,
+   "pret_noapte": 0,
+   "lat": 39.541317299999996,
+   "lng": 19.9142822
+  },
+  {
+   "nume": "Benitses Bay View Hotel",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 295,
+   "pret_noapte": 0,
+   "lat": 39.5604265,
+   "lng": 19.9055219
+  },
+  {
+   "nume": "Rio Grande Rooms",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 65,
+   "pret_noapte": 0,
+   "lat": 39.541952699999996,
+   "lng": 19.9132566
+  },
+  {
+   "nume": "Argo Studios and Apartments",
+   "stele": 1,
+   "nota": 4.9,
+   "recenzii": 76,
+   "pret_noapte": 0,
+   "lat": 39.545856799999996,
+   "lng": 19.911679799999998
+  },
+  {
+   "nume": "Angsana Corfu",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1169,
+   "pret_noapte": 405,
+   "lat": 39.5523853,
+   "lng": 19.910057
+  },
+  {
+   "nume": "Eros Beach Hotel",
+   "stele": 1,
+   "nota": 4.6,
+   "recenzii": 250,
+   "pret_noapte": 122,
+   "lat": 39.5432608,
+   "lng": 19.9141223
+  },
+  {
+   "nume": "Riviera Seaside Hotel by Estia",
+   "stele": 3,
+   "nota": 3.4,
+   "recenzii": 85,
+   "pret_noapte": 0,
+   "lat": 39.5433179,
+   "lng": 19.9142166
+  },
+  {
+   "nume": "Corfu Maris Hotel",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 392,
+   "pret_noapte": 138,
+   "lat": 39.5399357,
+   "lng": 19.9167989
+  },
+  {
+   "nume": "Hotel Kaiser Bridge",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 592,
+   "pret_noapte": 0,
+   "lat": 39.5615422,
+   "lng": 19.9103448
+  }
+ ]
+}

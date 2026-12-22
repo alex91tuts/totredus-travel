@@ -1,0 +1,166 @@
+{
+ "hotels in Dassia Corfu": [
+  {
+   "nume": "Livadi Nafsika Hotel",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 517,
+   "pret_noapte": 116,
+   "lat": 39.6776875,
+   "lng": 19.8368921
+  },
+  {
+   "nume": "Primavera Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 367,
+   "pret_noapte": 73,
+   "lat": 39.672806699999995,
+   "lng": 19.8397312
+  },
+  {
+   "nume": "Hotel Adamas Corfu",
+   "stele": 3,
+   "nota": 2.6,
+   "recenzii": 87,
+   "pret_noapte": 93,
+   "lat": 39.6725771,
+   "lng": 19.8365024
+  },
+  {
+   "nume": "Elea Beach Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1655,
+   "pret_noapte": 153,
+   "lat": 39.6841662,
+   "lng": 19.8412787
+  },
+  {
+   "nume": "TRYP by Wyndham Corfu Dassia",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 457,
+   "pret_noapte": 160,
+   "lat": 39.680689699999995,
+   "lng": 19.8374657
+  },
+  {
+   "nume": "Apartments Marialice",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 128,
+   "pret_noapte": 79,
+   "lat": 39.6746543,
+   "lng": 19.835601099999998
+  },
+  {
+   "nume": "Dassia Beach",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 1367,
+   "pret_noapte": 0,
+   "lat": 39.6823477,
+   "lng": 19.8411047
+  },
+  {
+   "nume": "Paloma Blanca",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 331,
+   "pret_noapte": 125,
+   "lat": 39.6889738,
+   "lng": 19.8363859
+  },
+  {
+   "nume": "KARDA BEACH CAMPING & BUNGALOWS",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 395,
+   "pret_noapte": 86,
+   "lat": 39.686181,
+   "lng": 19.838376
+  },
+  {
+   "nume": "Iolida Corfu Resort & Spa by Smile Hotels",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 416,
+   "pret_noapte": 227,
+   "lat": 39.6757719,
+   "lng": 19.8382152
+  },
+  {
+   "nume": "Panorama Hideaway",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 149,
+   "pret_noapte": 159,
+   "lat": 39.6826724,
+   "lng": 19.8347917
+  },
+  {
+   "nume": "Emily Apartments Dassia - Adults only",
+   "stele": 2,
+   "nota": 5,
+   "recenzii": 119,
+   "pret_noapte": 140,
+   "lat": 39.6807338,
+   "lng": 19.832897
+  },
+  {
+   "nume": "Ariadni Apartments Dassia",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 11,
+   "pret_noapte": 0,
+   "lat": 39.681365299999996,
+   "lng": 19.8380221
+  },
+  {
+   "nume": "Hotel Tina",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 130,
+   "pret_noapte": 0,
+   "lat": 39.675150099999996,
+   "lng": 19.8380369
+  },
+  {
+   "nume": "Rodostamo Hotel & Spa",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 991,
+   "pret_noapte": 201,
+   "lat": 39.6642935,
+   "lng": 19.846006799999998
+  },
+  {
+   "nume": "Ikos Dassia",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1515,
+   "pret_noapte": 0,
+   "lat": 39.6800565,
+   "lng": 19.8391743
+  },
+  {
+   "nume": "Terpsichore Boutique Appartments",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 134,
+   "pret_noapte": 89,
+   "lat": 39.686454999999995,
+   "lng": 19.8379458
+  },
+  {
+   "nume": "Dassia Holiday Club",
+   "stele": 0,
+   "nota": 3.5,
+   "recenzii": 564,
+   "pret_noapte": 0,
+   "lat": 39.672657699999995,
+   "lng": 19.8360701
+  }
+ ]
+}

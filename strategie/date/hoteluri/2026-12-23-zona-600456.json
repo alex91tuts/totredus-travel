@@ -1,0 +1,166 @@
+{
+ "hotels in Kanoni Corfu": [
+  {
+   "nume": "The Royal Grand Hotel",
+   "stele": 3,
+   "nota": 3.4,
+   "recenzii": 1256,
+   "pret_noapte": 87,
+   "lat": 39.592492899999996,
+   "lng": 19.9175189
+  },
+  {
+   "nume": "Corfu Hellinis Hotel",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 1045,
+   "pret_noapte": 80,
+   "lat": 39.5938509,
+   "lng": 19.916942
+  },
+  {
+   "nume": "Hotel Arion",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 1118,
+   "pret_noapte": 81,
+   "lat": 39.608643,
+   "lng": 19.924818600000002
+  },
+  {
+   "nume": "Ariti Grand Hotel Corfu",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 2078,
+   "pret_noapte": 109,
+   "lat": 39.5933303,
+   "lng": 19.918384500000002
+  },
+  {
+   "nume": "Oasis Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1235,
+   "pret_noapte": 72,
+   "lat": 39.580173699999996,
+   "lng": 19.9136991
+  },
+  {
+   "nume": "Corfu Holiday Palace",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 2197,
+   "pret_noapte": 185,
+   "lat": 39.5920394,
+   "lng": 19.918916799999998
+  },
+  {
+   "nume": "Pontikonisi",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1101,
+   "pret_noapte": 108,
+   "lat": 39.5846719,
+   "lng": 19.9146432
+  },
+  {
+   "nume": "V Luxury Suites Corfu",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 268,
+   "pret_noapte": 103,
+   "lat": 39.5853886,
+   "lng": 19.908514099999998
+  },
+  {
+   "nume": "Hotel Anita Corfu (Perama)",
+   "stele": 1,
+   "nota": 4.5,
+   "recenzii": 711,
+   "pret_noapte": 107,
+   "lat": 39.5859532,
+   "lng": 19.910767099999997
+  },
+  {
+   "nume": "Aegli Hotel",
+   "stele": 2,
+   "nota": 3.4,
+   "recenzii": 449,
+   "pret_noapte": 97,
+   "lat": 39.58572530000001,
+   "lng": 19.9142232
+  },
+  {
+   "nume": "Mouse Island",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 180,
+   "pret_noapte": 0,
+   "lat": 39.584398,
+   "lng": 19.9139707
+  },
+  {
+   "nume": "Hotel Bretagne",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 635,
+   "pret_noapte": 104,
+   "lat": 39.612122299999996,
+   "lng": 19.915401
+  },
+  {
+   "nume": "Hotiday Corfu Kanoni",
+   "stele": 0,
+   "nota": 3.5,
+   "recenzii": 2,
+   "pret_noapte": 0,
+   "lat": 39.593419999999995,
+   "lng": 19.918761
+  },
+  {
+   "nume": "Ionian Luxury Apartments",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 68,
+   "pret_noapte": 85,
+   "lat": 39.5866513,
+   "lng": 19.9092921
+  },
+  {
+   "nume": "Ray Hotel Corfu",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 508,
+   "pret_noapte": 164,
+   "lat": 39.5796913,
+   "lng": 19.913998199999998
+  },
+  {
+   "nume": "Kanoni Garden House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 3,
+   "pret_noapte": 0,
+   "lat": 39.596578699999995,
+   "lng": 19.918424899999998
+  },
+  {
+   "nume": "Corfu Town Luxury Studios",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 26,
+   "pret_noapte": 0,
+   "lat": 39.610575499999996,
+   "lng": 19.9269942
+  },
+  {
+   "nume": "Divani Corfu Palace Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1344,
+   "pret_noapte": 274,
+   "lat": 39.5985946,
+   "lng": 19.9223365
+  }
+ ]
+}

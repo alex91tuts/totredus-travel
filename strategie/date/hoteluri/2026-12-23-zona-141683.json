@@ -1,0 +1,328 @@
+{
+ "hotels in Roda Acharavi Corfu": [
+  {
+   "nume": "Robolla Beach Hotel Roda Corfu",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1162,
+   "pret_noapte": 93,
+   "lat": 39.795118599999995,
+   "lng": 19.7810393
+  },
+  {
+   "nume": "Kosmas Apartments",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 122,
+   "pret_noapte": 71,
+   "lat": 39.7864198,
+   "lng": 19.783045599999998
+  },
+  {
+   "nume": "Aqua Luxury Suite Roda",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 75,
+   "pret_noapte": 120,
+   "lat": 39.7904414,
+   "lng": 19.7899764
+  },
+  {
+   "nume": "Silver Beach Hotel",
+   "stele": 3,
+   "nota": 3.1,
+   "recenzii": 443,
+   "pret_noapte": 71,
+   "lat": 39.7887275,
+   "lng": 19.7880783
+  },
+  {
+   "nume": "Pegasus Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 278,
+   "pret_noapte": 91,
+   "lat": 39.786360599999995,
+   "lng": 19.786911399999997
+  },
+  {
+   "nume": "Roda Oasis Hotel",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 250,
+   "pret_noapte": 0,
+   "lat": 39.7863646,
+   "lng": 19.784127899999998
+  },
+  {
+   "nume": "Aphrodite Beach Hotel Corfu | Family Run Hotel Roda",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 240,
+   "pret_noapte": 0,
+   "lat": 39.7913686,
+   "lng": 19.7867927
+  },
+  {
+   "nume": "Ninos On The Beach",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 256,
+   "pret_noapte": 107,
+   "lat": 39.7899648,
+   "lng": 19.7959668
+  },
+  {
+   "nume": "Tzilios Studios",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 271,
+   "pret_noapte": 55,
+   "lat": 39.788707599999995,
+   "lng": 19.8075413
+  },
+  {
+   "nume": "Theodoros Resort Hotel",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 300,
+   "pret_noapte": 0,
+   "lat": 39.7881382,
+   "lng": 19.7909217
+  },
+  {
+   "nume": "Villa Eleni Apartments",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 42,
+   "pret_noapte": 85,
+   "lat": 39.79051690000001,
+   "lng": 19.7873308
+  },
+  {
+   "nume": "Hotel Coral",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 464,
+   "pret_noapte": 138,
+   "lat": 39.7897703,
+   "lng": 19.793566700000003
+  },
+  {
+   "nume": "Roda Beach Resort Spa",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 3148,
+   "pret_noapte": 272,
+   "lat": 39.7962288,
+   "lng": 19.7791708
+  },
+  {
+   "nume": "Angela Beach Hotel & Apartments",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 3756,
+   "pret_noapte": 0,
+   "lat": 39.793765199999996,
+   "lng": 19.764319099999998
+  },
+  {
+   "nume": "Ibiscus Corfu Hotel",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 629,
+   "pret_noapte": 207,
+   "lat": 39.7963258,
+   "lng": 19.7735041
+  },
+  {
+   "nume": "Hotel Milton",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 116,
+   "pret_noapte": 0,
+   "lat": 39.785396299999995,
+   "lng": 19.789185099999997
+  },
+  {
+   "nume": "Feeloxenia Corfu Apartments - Deluxe Twin Room",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 8,
+   "pret_noapte": 72,
+   "lat": 39.7943000793457,
+   "lng": 19.812580108642578
+  },
+  {
+   "nume": "Dolphin Apt Studios -Near the Beach - Studio Apartment",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 80,
+   "lat": 39.78797149658203,
+   "lng": 19.79631996154785
+  },
+  {
+   "nume": "Tzilios Studios",
+   "stele": 0,
+   "nota": 4.05,
+   "recenzii": 252,
+   "pret_noapte": 65,
+   "lat": 39.788578033447266,
+   "lng": 19.807262420654297
+  },
+  {
+   "nume": "Villa Diana Acharavi corfu",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 6,
+   "pret_noapte": 0,
+   "lat": 39.7922551,
+   "lng": 19.8052462
+  },
+  {
+   "nume": "Marie Hotel",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 205,
+   "pret_noapte": 74,
+   "lat": 39.7955942,
+   "lng": 19.819535
+  },
+  {
+   "nume": "Mr and Mrs White Corfu Couples Retreat Adults Only",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 228,
+   "pret_noapte": 117,
+   "lat": 39.7913336,
+   "lng": 19.818740899999998
+  },
+  {
+   "nume": "Thinalos Hotel Corfu",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 137,
+   "pret_noapte": 113,
+   "lat": 39.7950036,
+   "lng": 19.8148838
+  },
+  {
+   "nume": "SunRose Beach Aparthotel",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 182,
+   "pret_noapte": 0,
+   "lat": 39.792328999999995,
+   "lng": 19.8042359
+  },
+  {
+   "nume": "Thalassa Suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 449,
+   "pret_noapte": 0,
+   "lat": 39.803774,
+   "lng": 19.8265965
+  },
+  {
+   "nume": "SATORI BOUTIQUE HOTEL",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 72,
+   "pret_noapte": 101,
+   "lat": 39.7961385,
+   "lng": 19.8146485
+  },
+  {
+   "nume": "FILORIAN HOTEL APARTMENTS",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 61,
+   "pret_noapte": 140,
+   "lat": 39.797677199999995,
+   "lng": 19.8169216
+  },
+  {
+   "nume": "Bungalows Agathi, Roda",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 24,
+   "pret_noapte": 0,
+   "lat": 39.7875246,
+   "lng": 19.7968901
+  },
+  {
+   "nume": "Villa Violetta",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 91,
+   "pret_noapte": 0,
+   "lat": 39.7873241,
+   "lng": 19.8160632
+  },
+  {
+   "nume": "Thanasis House Corfu, Sea Mountain View near Acharavi Beach - One-Bedroom Apartment",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 80,
+   "lat": 39.78261947631836,
+   "lng": 19.83646011352539
+  },
+  {
+   "nume": "Sucasa almyros acharavi Corfu",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 22,
+   "pret_noapte": 0,
+   "lat": 39.804987499999996,
+   "lng": 19.8326997
+  },
+  {
+   "nume": "Holiday apartment with pool, garden & terrace",
+   "stele": 0,
+   "nota": 4.9444447,
+   "recenzii": 18,
+   "pret_noapte": 91,
+   "lat": 39.792198181152344,
+   "lng": 19.80994987487793
+  },
+  {
+   "nume": "Sun Apartments",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 23,
+   "pret_noapte": 0,
+   "lat": 39.791526,
+   "lng": 19.818538999999998
+  },
+  {
+   "nume": "IPPOCRATES APARTMENTS",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 64,
+   "pret_noapte": 0,
+   "lat": 39.795105,
+   "lng": 19.810738999999998
+  },
+  {
+   "nume": "Villa Marina Mare Corfu",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 5,
+   "pret_noapte": 0,
+   "lat": 39.7896679,
+   "lng": 19.8002024
+  },
+  {
+   "nume": "Thimios Luxury Suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 26,
+   "pret_noapte": 0,
+   "lat": 39.794534899999995,
+   "lng": 19.8196969
+  }
+ ]
+}

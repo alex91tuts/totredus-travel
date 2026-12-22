@@ -1,0 +1,328 @@
+{
+ "hotels in Agios Gordios Corfu": [
+  {
+   "nume": "Agios Gordios Beach Resort",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 383,
+   "pret_noapte": 182,
+   "lat": 39.54647190000001,
+   "lng": 19.850193
+  },
+  {
+   "nume": "Irene Apartments",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 309,
+   "pret_noapte": 53,
+   "lat": 39.5485956,
+   "lng": 19.8552283
+  },
+  {
+   "nume": "Sea Breeze",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 442,
+   "pret_noapte": 0,
+   "lat": 39.5449838,
+   "lng": 19.8506581
+  },
+  {
+   "nume": "The Pink Palace Beach Resort",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 1084,
+   "pret_noapte": 46,
+   "lat": 39.54923,
+   "lng": 19.8527955
+  },
+  {
+   "nume": "Nobile Boutique Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 30,
+   "pret_noapte": 119,
+   "lat": 39.5474752,
+   "lng": 19.854948699999998
+  },
+  {
+   "nume": "ALOHA HOTEL",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 214,
+   "pret_noapte": 149,
+   "lat": 39.548511500000004,
+   "lng": 19.8523981
+  },
+  {
+   "nume": "Dandidis Seaside Pension & Restaurant",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 441,
+   "pret_noapte": 174,
+   "lat": 39.546256,
+   "lng": 19.850286
+  },
+  {
+   "nume": "Pink Paradise Hotel Spyros Grammenos",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 5,
+   "pret_noapte": 67,
+   "lat": 39.5470749,
+   "lng": 19.8512935
+  },
+  {
+   "nume": "Dina’s Paradise Apartments",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 95,
+   "pret_noapte": 185,
+   "lat": 39.5443432,
+   "lng": 19.854108099999998
+  },
+  {
+   "nume": "Poseidon Apartments",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 66,
+   "pret_noapte": 136,
+   "lat": 39.547761799999996,
+   "lng": 19.8513895
+  },
+  {
+   "nume": "Corfu Backpackers Beach Hostel",
+   "stele": 0,
+   "nota": 3.2,
+   "recenzii": 11,
+   "pret_noapte": 56,
+   "lat": 39.5496507,
+   "lng": 19.852031399999998
+  },
+  {
+   "nume": "Odysseus Apartments",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 23,
+   "pret_noapte": 0,
+   "lat": 39.5480406,
+   "lng": 19.8551453
+  },
+  {
+   "nume": "Alonakia Hotel",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 158,
+   "pret_noapte": 0,
+   "lat": 39.548272999999995,
+   "lng": 19.853044999999998
+  },
+  {
+   "nume": "Mazis Apartments",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 154,
+   "pret_noapte": 0,
+   "lat": 39.5501279,
+   "lng": 19.8522636
+  },
+  {
+   "nume": "Archontiko Loukis",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 108,
+   "pret_noapte": 110,
+   "lat": 39.523278499999996,
+   "lng": 19.849214999999997
+  },
+  {
+   "nume": "Ammos Bay",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 101,
+   "pret_noapte": 0,
+   "lat": 39.546149799999995,
+   "lng": 19.8531013
+  },
+  {
+   "nume": "Apart Hotel Blumarin - Deluxe Apartment",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 5,
+   "pret_noapte": 139,
+   "lat": 39.54732131958008,
+   "lng": 19.855979919433594
+  },
+  {
+   "nume": "Kiki’s Beautiful House On Famous Village Pentati",
+   "stele": 0,
+   "nota": 4.75,
+   "recenzii": 27,
+   "pret_noapte": 89,
+   "lat": 39.534114837646484,
+   "lng": 19.84797477722168
+  },
+  {
+   "nume": "Archontiko Loukis",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 108,
+   "pret_noapte": 110,
+   "lat": 39.523278499999996,
+   "lng": 19.849214999999997
+  },
+  {
+   "nume": "Ammos Bay",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 101,
+   "pret_noapte": 0,
+   "lat": 39.546149799999995,
+   "lng": 19.8531013
+  },
+  {
+   "nume": "Beach House Louisa",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 79,
+   "pret_noapte": 0,
+   "lat": 39.5486003,
+   "lng": 19.8489665
+  },
+  {
+   "nume": "village pleasure",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 18,
+   "pret_noapte": 119,
+   "lat": 39.57035446166992,
+   "lng": 19.85484504699707
+  },
+  {
+   "nume": "Ella Alkyna",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 644,
+   "pret_noapte": 279,
+   "lat": 39.5434858,
+   "lng": 19.8524803
+  },
+  {
+   "nume": "La Grotta Verde",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1322,
+   "pret_noapte": 372,
+   "lat": 39.5434726,
+   "lng": 19.852448799999998
+  },
+  {
+   "nume": "Black Rocks Family Beach Resort & Suites",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 40,
+   "pret_noapte": 182,
+   "lat": 39.551145399999996,
+   "lng": 19.846960499999998
+  },
+  {
+   "nume": "Evergreen Apartments Agios Gordios",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 25,
+   "pret_noapte": 0,
+   "lat": 39.5467193,
+   "lng": 19.854957900000002
+  },
+  {
+   "nume": "Steven's on The Hill-Restaurant",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 430,
+   "pret_noapte": 0,
+   "lat": 39.5450914,
+   "lng": 19.853811
+  },
+  {
+   "nume": "Elena's Apartments",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 40,
+   "pret_noapte": 0,
+   "lat": 39.544393899999996,
+   "lng": 19.850766099999998
+  },
+  {
+   "nume": "Marina Apartments",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 175,
+   "pret_noapte": 0,
+   "lat": 39.5468325,
+   "lng": 19.8555982
+  },
+  {
+   "nume": "Lido Sofia Holidays",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 71,
+   "pret_noapte": 0,
+   "lat": 39.5503897,
+   "lng": 19.8512323
+  },
+  {
+   "nume": "Archontiko Loukis - Superior Studio (2-4 Adults)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 5,
+   "pret_noapte": 110,
+   "lat": 39.523109436035156,
+   "lng": 19.84926986694336
+  },
+  {
+   "nume": "Summerdream Studios & Apartments",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 38,
+   "pret_noapte": 0,
+   "lat": 39.5444441,
+   "lng": 19.8519592
+  },
+  {
+   "nume": "Villa Vardia - Amazing sea views with heated pool",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 37,
+   "pret_noapte": 0,
+   "lat": 39.5673714,
+   "lng": 19.8373481
+  },
+  {
+   "nume": "Lido Sofia Apartments",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 246,
+   "pret_noapte": 0,
+   "lat": 39.5503205,
+   "lng": 19.8512695
+  },
+  {
+   "nume": "Aphrodite Apartments",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 70,
+   "pret_noapte": 148,
+   "lat": 39.5483894,
+   "lng": 19.8557661
+  },
+  {
+   "nume": "Angelica Hotel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 140,
+   "pret_noapte": 0,
+   "lat": 39.5475044,
+   "lng": 19.8551425
+  }
+ ]
+}

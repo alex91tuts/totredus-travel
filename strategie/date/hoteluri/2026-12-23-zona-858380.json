@@ -1,0 +1,328 @@
+{
+ "adults only hotels Corfu": [
+  {
+   "nume": "Batelo - Adults Only",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 118,
+   "pret_noapte": 68,
+   "lat": 39.5582122,
+   "lng": 19.9110889
+  },
+  {
+   "nume": "Trabukos Beach Complex - Adults Only",
+   "stele": 0,
+   "nota": 2.2,
+   "recenzii": 24,
+   "pret_noapte": 69,
+   "lat": 39.38760190000001,
+   "lng": 20.1111897
+  },
+  {
+   "nume": "San Georgio Boutique Hotel - Adults Only",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 224,
+   "pret_noapte": 75,
+   "lat": 39.7165737,
+   "lng": 19.6832559
+  },
+  {
+   "nume": "Hotel Nefeli",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 414,
+   "pret_noapte": 101,
+   "lat": 39.6643635,
+   "lng": 19.8506656
+  },
+  {
+   "nume": "The Royal Grand Hotel",
+   "stele": 3,
+   "nota": 3.4,
+   "recenzii": 1256,
+   "pret_noapte": 87,
+   "lat": 39.592492899999996,
+   "lng": 19.9175189
+  },
+  {
+   "nume": "Odysseus Hotel Paleokastritsa Corfu",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 480,
+   "pret_noapte": 85,
+   "lat": 39.6751764,
+   "lng": 19.707385
+  },
+  {
+   "nume": "Mon Repos Palace",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1266,
+   "pret_noapte": 156,
+   "lat": 39.610127399999996,
+   "lng": 19.927355499999997
+  },
+  {
+   "nume": "Cavo Notos Beach Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 49,
+   "pret_noapte": 116,
+   "lat": 39.3888824,
+   "lng": 20.1104765
+  },
+  {
+   "nume": "Corfu Mare Boutique Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 680,
+   "pret_noapte": 200,
+   "lat": 39.62818,
+   "lng": 19.89704
+  },
+  {
+   "nume": "Erofili Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 296,
+   "pret_noapte": 98,
+   "lat": 39.377744799999995,
+   "lng": 20.119768099999998
+  },
+  {
+   "nume": "Corfu Holiday Palace",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 2197,
+   "pret_noapte": 185,
+   "lat": 39.5920394,
+   "lng": 19.918916799999998
+  },
+  {
+   "nume": "Island Beach Resort",
+   "stele": 3,
+   "nota": 3.4,
+   "recenzii": 639,
+   "pret_noapte": 47,
+   "lat": 39.386376299999995,
+   "lng": 20.1138214
+  },
+  {
+   "nume": "V Luxury Suites Corfu",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 268,
+   "pret_noapte": 109,
+   "lat": 39.5853886,
+   "lng": 19.908514099999998
+  },
+  {
+   "nume": "KeyNstay Villas and Homes - Corfu / Paxos",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 18,
+   "pret_noapte": 0,
+   "lat": 39.6238648,
+   "lng": 19.9232155
+  },
+  {
+   "nume": "Elite Corfu - Adults Friendly Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 247,
+   "pret_noapte": 76,
+   "lat": 39.663941799999996,
+   "lng": 19.8502808
+  },
+  {
+   "nume": "Aeloria Boutique Hotel Corfu",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 40,
+   "pret_noapte": 103,
+   "lat": 39.5431218,
+   "lng": 19.9142187
+  },
+  {
+   "nume": "Casuta Bunicilor",
+   "stele": 0,
+   "nota": 4.65,
+   "recenzii": 13,
+   "pret_noapte": 58,
+   "lat": 45.08937454223633,
+   "lng": 25.452960968017578
+  },
+  {
+   "nume": "Luxury Dome",
+   "stele": 0,
+   "nota": 1,
+   "recenzii": 1,
+   "pret_noapte": 92,
+   "lat": 46.25383758544922,
+   "lng": 23.161441802978516
+  },
+  {
+   "nume": "Lotus Therm Spa&Luxury Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 3939,
+   "pret_noapte": 253,
+   "lat": 46.9896245,
+   "lng": 21.9759751
+  },
+  {
+   "nume": "2brCabin-Fireplace-HotTub-Sauna-SkiResort",
+   "stele": 0,
+   "nota": 4.107692,
+   "recenzii": 26,
+   "pret_noapte": 170,
+   "lat": 45.53110885620117,
+   "lng": 25.36495018005371
+  },
+  {
+   "nume": "Mera Onix",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3712,
+   "pret_noapte": 156,
+   "lat": 43.8495673,
+   "lng": 28.6028724
+  },
+  {
+   "nume": "Razelm Luxury Resort",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 378,
+   "pret_noapte": 258,
+   "lat": 44.7350026,
+   "lng": 28.818070499999997
+  },
+  {
+   "nume": "Sofia's home",
+   "stele": 0,
+   "nota": 4.95,
+   "recenzii": 36,
+   "pret_noapte": 59,
+   "lat": 46.93690872192383,
+   "lng": 26.363399505615234
+  },
+  {
+   "nume": "Casa Baciu Colacu",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 820,
+   "pret_noapte": 159,
+   "lat": 47.531604599999994,
+   "lng": 25.3502881
+  },
+  {
+   "nume": "Hotel Pasha",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 598,
+   "pret_noapte": 38,
+   "lat": 44.0638045,
+   "lng": 28.639215399999998
+  },
+  {
+   "nume": "Belmont Hotel&Spa",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 670,
+   "pret_noapte": 207,
+   "lat": 45.3707376,
+   "lng": 25.4333502
+  },
+  {
+   "nume": "Grand Hotel Minerva Resort & SPA",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2398,
+   "pret_noapte": 140,
+   "lat": 44.8777507,
+   "lng": 22.4156966
+  },
+  {
+   "nume": "FLH - MIG Loft Sibiu",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 11,
+   "pret_noapte": 52,
+   "lat": 45.76204299926758,
+   "lng": 24.146896362304688
+  },
+  {
+   "nume": "Eco Boutique Castelul de Lut",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 33851,
+   "pret_noapte": 252,
+   "lat": 45.6945092,
+   "lng": 24.4961354
+  },
+  {
+   "nume": "Casa Timiş - Wellness & Spa Resort",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1889,
+   "pret_noapte": 148,
+   "lat": 44.9810648,
+   "lng": 26.1226081
+  },
+  {
+   "nume": "Pleiada Boutique Hotel & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2732,
+   "pret_noapte": 141,
+   "lat": 47.134860599999996,
+   "lng": 27.6075074
+  },
+  {
+   "nume": "Palace Beach Resort - Venus",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 374,
+   "pret_noapte": 175,
+   "lat": 43.843677,
+   "lng": 28.592481499999998
+  },
+  {
+   "nume": "Ensana Sovata",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2760,
+   "pret_noapte": 141,
+   "lat": 46.602089799999995,
+   "lng": 25.0877666
+  },
+  {
+   "nume": "Transylvania Hut",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 55,
+   "pret_noapte": 373,
+   "lat": 45.4520012,
+   "lng": 25.325211099999997
+  },
+  {
+   "nume": "Hotel President",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 5498,
+   "pret_noapte": 140,
+   "lat": 46.9805797,
+   "lng": 21.9837496
+  },
+  {
+   "nume": "Hotel Opera",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 872,
+   "pret_noapte": 206,
+   "lat": 44.2729962,
+   "lng": 28.6205863
+  }
+ ]
+}

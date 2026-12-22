@@ -1,0 +1,332 @@
+{
+"cazare corfu": {
+"vol": 1600,
+"cpc": 0.33,
+"kd": 1,
+"intent": "navigational"
+},
+"corfu cazare": {
+"vol": 390,
+"cpc": 0.48,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare corfu pe plaja": {
+"vol": 320,
+"cpc": 0.47,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare corfu 2026": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 1,
+"intent": "informational"
+},
+"cazare corfu grecia": {
+"vol": 260,
+"cpc": 0.37,
+"kd": 1,
+"intent": "navigational"
+},
+"cazare paleokastritsa corfu": {
+"vol": 70,
+"cpc": 0.3,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu town": {
+"vol": 70,
+"cpc": 0.64,
+"kd": null,
+"intent": "navigational"
+},
+"cazare agios gordios corfu": {
+"vol": 50,
+"cpc": 0.29,
+"kd": null,
+"intent": "navigational"
+},
+"cazare sidari corfu": {
+"vol": 50,
+"cpc": 0.28,
+"kd": 0,
+"intent": "navigational"
+},
+"corfu cazare pe plaja": {
+"vol": 50,
+"cpc": 0.53,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare glyfada corfu": {
+"vol": 40,
+"cpc": 0.18,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina corfu grecia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare grecia corfu": {
+"vol": 30,
+"cpc": 0.28,
+"kd": 1,
+"intent": "navigational"
+},
+"cazare kavos corfu": {
+"vol": 30,
+"cpc": 0.33,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu paleokastritsa": {
+"vol": 30,
+"cpc": 0.27,
+"kd": null,
+"intent": "navigational"
+},
+"corfu cazare ieftina": {
+"vol": 20,
+"cpc": 0.76,
+"kd": null,
+"intent": "commercial"
+},
+"cazare corfu all inclusive": {
+"vol": 20,
+"cpc": 0.23,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina corfu": {
+"vol": 20,
+"cpc": 0.69,
+"kd": null,
+"intent": "commercial"
+},
+"cazare corfu direct proprietar": {
+"vol": 20,
+"cpc": 0.66,
+"kd": null,
+"intent": "transactional"
+},
+"recomandare cazare corfu": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare moraitika corfu": {
+"vol": 20,
+"cpc": 0.2,
+"kd": null,
+"intent": "navigational"
+},
+"corfu grecia cazare": {
+"vol": 10,
+"cpc": 0.94,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare kerkyra corfu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare acharavi corfu": {
+"vol": 10,
+"cpc": 0.13,
+"kd": null,
+"intent": "navigational"
+},
+"cazare benitses corfu": {
+"vol": 10,
+"cpc": 0.1,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu vile": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu ieftina": {
+"vol": 10,
+"cpc": 0.28,
+"kd": null,
+"intent": "commercial"
+},
+"cazare corfu sidari": {
+"vol": 10,
+"cpc": 0.43,
+"kd": 0,
+"intent": "commercial"
+},
+"insula corfu cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare corfu 2024": {
+"vol": 10,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"cazare corfu 2023": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare corfu airbnb": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu 2025": {
+"vol": 10,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"recomandari cazare in corfu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare corfu grecia booking": {
+"vol": 10,
+"cpc": 0.25,
+"kd": null,
+"intent": "transactional"
+},
+"recomandari cazare corfu": {
+"vol": 10,
+"cpc": 0.55,
+"kd": null,
+"intent": "commercial"
+},
+"cazare vile corfu grecia": {
+"vol": 10,
+"cpc": 0.55,
+"kd": null,
+"intent": "commercial"
+},
+"oferte cazare corfu": {
+"vol": 10,
+"cpc": 0.48,
+"kd": null,
+"intent": "commercial"
+},
+"cazare intermediara spre corfu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare in drum spre corfu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ipsos corfu": {
+"vol": 10,
+"cpc": 0.5,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu booking": {
+"vol": 10,
+"cpc": 0.46,
+"kd": null,
+"intent": "transactional"
+},
+"cazare vile corfu": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare agios georgios corfu": {
+"vol": 10,
+"cpc": 0.07,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu am fost acolo": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu 2020": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare corfu 2019": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu 2022": {
+"vol": 0,
+"cpc": null,
+"kd": 26,
+"intent": "informational"
+},
+"oferte cazare corfu 2018": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare corfu tui": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare corfu 2018": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare ieftina in corfu": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"oferte cazare corfu 2019": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"forum cazare ieftina in corfu": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}

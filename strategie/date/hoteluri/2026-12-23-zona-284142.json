@@ -1,0 +1,166 @@
+{
+ "hotels in Moraitika Corfu": [
+  {
+   "nume": "seabird hotel",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 445,
+   "pret_noapte": 75,
+   "lat": 39.4828295,
+   "lng": 19.9283856
+  },
+  {
+   "nume": "Aurora Beach Hotel Corfu",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 265,
+   "pret_noapte": 67,
+   "lat": 39.5161218,
+   "lng": 19.923927199999998
+  },
+  {
+   "nume": "Corfu Panorama by Estia",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 87,
+   "pret_noapte": 64,
+   "lat": 39.4834751,
+   "lng": 19.923610699999998
+  },
+  {
+   "nume": "Margarita Beach",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 177,
+   "pret_noapte": 95,
+   "lat": 39.483511299999996,
+   "lng": 19.9288942
+  },
+  {
+   "nume": "Albatros Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 708,
+   "pret_noapte": 98,
+   "lat": 39.483004300000005,
+   "lng": 19.9291506
+  },
+  {
+   "nume": "BOHOTEL Messonghi - Designer's Hotel",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 110,
+   "pret_noapte": 96,
+   "lat": 39.478198899999995,
+   "lng": 19.9262816
+  },
+  {
+   "nume": "Aquarius Beach Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 167,
+   "pret_noapte": 84,
+   "lat": 39.4752203,
+   "lng": 19.934304800000003
+  },
+  {
+   "nume": "Corfu Pelagos",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 299,
+   "pret_noapte": 105,
+   "lat": 39.4862232,
+   "lng": 19.922404399999998
+  },
+  {
+   "nume": "Hotel Alkionis",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 505,
+   "pret_noapte": 82,
+   "lat": 39.484291999999996,
+   "lng": 19.925140799999998
+  },
+  {
+   "nume": "Nasos Hotel & Resort",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 451,
+   "pret_noapte": 113,
+   "lat": 39.481664599999995,
+   "lng": 19.9281924
+  },
+  {
+   "nume": "Rossis Beach Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 449,
+   "pret_noapte": 0,
+   "lat": 39.4777159,
+   "lng": 19.9344514
+  },
+  {
+   "nume": "Hotel SERENA",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 155,
+   "pret_noapte": 121,
+   "lat": 39.480385999999996,
+   "lng": 19.9252647
+  },
+  {
+   "nume": "HOTEL PRASSINO NISSI",
+   "stele": 2,
+   "nota": 3.2,
+   "recenzii": 155,
+   "pret_noapte": 96,
+   "lat": 39.4832874,
+   "lng": 19.9281972
+  },
+  {
+   "nume": "Three Stars Beach Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 368,
+   "pret_noapte": 159,
+   "lat": 39.482238699999996,
+   "lng": 19.9311771
+  },
+  {
+   "nume": "Veroniki Apartments Corfu",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 180,
+   "pret_noapte": 71,
+   "lat": 39.4995429,
+   "lng": 19.9246381
+  },
+  {
+   "nume": "Delfinia Hotels",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1218,
+   "pret_noapte": 169,
+   "lat": 39.4865743,
+   "lng": 19.927871100000004
+  },
+  {
+   "nume": "Blue Memories Hotel",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 63,
+   "lat": 39.48774600000001,
+   "lng": 19.923672
+  },
+  {
+   "nume": "Villa Panorea",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 45,
+   "pret_noapte": 63,
+   "lat": 39.4830094,
+   "lng": 19.9279522
+  }
+ ]
+}

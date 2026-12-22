@@ -1,0 +1,166 @@
+{
+ "hotels in Kontokali Corfu": [
+  {
+   "nume": "Kontokali Bay Resort & Spa",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1811,
+   "pret_noapte": 262,
+   "lat": 39.649324299999996,
+   "lng": 19.8603351
+  },
+  {
+   "nume": "Hidden Cove Corfu",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 121,
+   "pret_noapte": 168,
+   "lat": 39.6514567,
+   "lng": 19.856851199999998
+  },
+  {
+   "nume": "Art Hotel Debono",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 765,
+   "pret_noapte": 209,
+   "lat": 39.6480343,
+   "lng": 19.8433715
+  },
+  {
+   "nume": "Loadstar Rooms & Suites",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 82,
+   "pret_noapte": 130,
+   "lat": 39.650856,
+   "lng": 19.8580891
+  },
+  {
+   "nume": "Stavros Apartments - Kontokali,Gouvia",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 104,
+   "pret_noapte": 82,
+   "lat": 39.646524899999996,
+   "lng": 19.8486179
+  },
+  {
+   "nume": "Hotel Nefeli",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 414,
+   "pret_noapte": 111,
+   "lat": 39.6643635,
+   "lng": 19.8506656
+  },
+  {
+   "nume": "Sirena Beach Hotel",
+   "stele": 0,
+   "nota": 3.9,
+   "recenzii": 142,
+   "pret_noapte": 78,
+   "lat": 39.6538003,
+   "lng": 19.8424086
+  },
+  {
+   "nume": "Iliada Beach Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 687,
+   "pret_noapte": 107,
+   "lat": 39.6533799,
+   "lng": 19.843796299999998
+  },
+  {
+   "nume": "Rodostamo Hotel & Spa",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 991,
+   "pret_noapte": 201,
+   "lat": 39.6642935,
+   "lng": 19.846006799999998
+  },
+  {
+   "nume": "Molfetta Beach",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 586,
+   "pret_noapte": 89,
+   "lat": 39.6527302,
+   "lng": 19.8441017
+  },
+  {
+   "nume": "Mathraki Resort | Book Direct for Best Rates",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 360,
+   "pret_noapte": 82,
+   "lat": 39.6541376,
+   "lng": 19.838125200000004
+  },
+  {
+   "nume": "Paradise Hotel Corfu",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 530,
+   "pret_noapte": 83,
+   "lat": 39.653424,
+   "lng": 19.843174
+  },
+  {
+   "nume": "Telesilla Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 781,
+   "pret_noapte": 115,
+   "lat": 39.645004,
+   "lng": 19.856833899999998
+  },
+  {
+   "nume": "Corfu Anastasia",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 44,
+   "pret_noapte": 103,
+   "lat": 39.6477378,
+   "lng": 19.848018099999997
+  },
+  {
+   "nume": "Silver Bay Hotel - Across Hotels & Resorts",
+   "stele": 3,
+   "nota": 2.9,
+   "recenzii": 276,
+   "pret_noapte": 125,
+   "lat": 39.644666799999996,
+   "lng": 19.8459886
+  },
+  {
+   "nume": "Sunset Hotel Corfu",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 826,
+   "pret_noapte": 92,
+   "lat": 39.634127299999996,
+   "lng": 19.879769
+  },
+  {
+   "nume": "Hotel Maltezos - 3 Star Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 375,
+   "pret_noapte": 83,
+   "lat": 39.6515602,
+   "lng": 19.8436141
+  },
+  {
+   "nume": "Kerkyra Blue Hotel N' Spa by Louis Hotels",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1396,
+   "pret_noapte": 286,
+   "lat": 39.6343307,
+   "lng": 19.8857765
+  }
+ ]
+}

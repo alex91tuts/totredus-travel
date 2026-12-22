@@ -40,3 +40,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/obiective-turistice-cracovia — [NOU] Obiective turistice Cracovia: 15 locuri de vizitat, cu prețuri, program și bilete
 - https://toplocuri.ro/cazare-cracovia — [NOU] Cazare în Cracovia: în ce zonă să stai și 14 hoteluri bune pentru fiecare buget
 - https://toplocuri.ro/auschwitz-si-wieliczka-din-cracovia — [NOU] Auschwitz și Salina Wieliczka din Cracovia: rezervare, transport, tururi
+- https://toplocuri.ro/obiective-turistice-corfu — [NOU] Obiective turistice Corfu: 12 locuri de vizitat, de la orașul vechi la Paleokastritsa
+- https://toplocuri.ro/cazare-corfu — [NOU] Cazare în Corfu: în ce zonă să stai și 16 hoteluri bune pentru fiecare buget

@@ -1,0 +1,328 @@
+{
+ "hotels in Kassiopi Corfu": [
+  {
+   "nume": "Kassiopi Bay Hotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 283,
+   "pret_noapte": 120,
+   "lat": 39.7931938,
+   "lng": 19.9219318
+  },
+  {
+   "nume": "Melina Bay Boutique Hotel",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 197,
+   "pret_noapte": 0,
+   "lat": 39.790799299999996,
+   "lng": 19.921941099999998
+  },
+  {
+   "nume": "Nikos Cassiopeia Apartments",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 44,
+   "pret_noapte": 91,
+   "lat": 39.786430599999996,
+   "lng": 19.9210965
+  },
+  {
+   "nume": "Michelangelo S.A.",
+   "stele": 4,
+   "nota": 3.6,
+   "recenzii": 313,
+   "pret_noapte": 94,
+   "lat": 39.7834948,
+   "lng": 19.925417
+  },
+  {
+   "nume": "Artheo Boutique Hotel",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 64,
+   "pret_noapte": 172,
+   "lat": 39.7898187,
+   "lng": 19.9196334
+  },
+  {
+   "nume": "Corfu Hotel Bella Mare",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 101,
+   "pret_noapte": 0,
+   "lat": 39.7788624,
+   "lng": 19.9364992
+  },
+  {
+   "nume": "Sunflower Apartments & Studios",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 109,
+   "pret_noapte": 100,
+   "lat": 39.789657999999996,
+   "lng": 19.919694099999997
+  },
+  {
+   "nume": "Melina Oasis Boutique Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 101,
+   "pret_noapte": 0,
+   "lat": 39.7897253,
+   "lng": 19.9209441
+  },
+  {
+   "nume": "Porto Kassiopi Apartments",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 64,
+   "pret_noapte": 123,
+   "lat": 39.7890996,
+   "lng": 19.9234583
+  },
+  {
+   "nume": "Wave Luxury Apartments",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 16,
+   "pret_noapte": 133,
+   "lat": 39.787897099999995,
+   "lng": 19.9214444
+  },
+  {
+   "nume": "Vine House Apartments",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 8,
+   "pret_noapte": 139,
+   "lat": 39.7867021,
+   "lng": 19.9210951
+  },
+  {
+   "nume": "Poseidon Hotel, Trident Bar & Coffee Lounge",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 40,
+   "pret_noapte": 0,
+   "lat": 39.787434399999995,
+   "lng": 19.9204814
+  },
+  {
+   "nume": "Helena's Rooms",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 0,
+   "lat": 39.7902037,
+   "lng": 19.9212606
+  },
+  {
+   "nume": "Villa Christos Kassiopi | Kassiopi View Villas",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 9,
+   "pret_noapte": 0,
+   "lat": 39.787874699999996,
+   "lng": 19.9239475
+  },
+  {
+   "nume": "Lofos Hotel",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 95,
+   "pret_noapte": 0,
+   "lat": 39.7862879,
+   "lng": 19.9224841
+  },
+  {
+   "nume": "ARIA SUITES",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 39,
+   "pret_noapte": 0,
+   "lat": 39.7888741,
+   "lng": 19.9229169
+  },
+  {
+   "nume": "Porto Kassiopi Apartments - One-Bedroom Apartment",
+   "stele": 0,
+   "nota": 4.8339286,
+   "recenzii": 28,
+   "pret_noapte": 163,
+   "lat": 39.788978576660156,
+   "lng": 19.92344093322754
+  },
+  {
+   "nume": "Harbour View Kassiopi - Two-Bedroom Apartment",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 167,
+   "lat": 39.79008102416992,
+   "lng": 19.923969268798828
+  },
+  {
+   "nume": "Imerolia Studios",
+   "stele": 0,
+   "nota": 4.2107844,
+   "recenzii": 51,
+   "pret_noapte": 73,
+   "lat": 39.787940979003906,
+   "lng": 19.91107940673828
+  },
+  {
+   "nume": "Independent 2 bedroom cottage in Katia Beach Aparthotel gardens",
+   "stele": 0,
+   "nota": 4.336364,
+   "recenzii": 44,
+   "pret_noapte": 307,
+   "lat": 39.79241180419922,
+   "lng": 19.92028045654297
+  },
+  {
+   "nume": "Porto Kassiopi Apartments",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 361,
+   "pret_noapte": 162,
+   "lat": 39.78898239135742,
+   "lng": 19.92344093322754
+  },
+  {
+   "nume": "Lofos Hotel",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 95,
+   "pret_noapte": 0,
+   "lat": 39.786291299999995,
+   "lng": 19.9224843
+  },
+  {
+   "nume": "Villa Christos Kassiopi | Kassiopi View Villas",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 9,
+   "pret_noapte": 0,
+   "lat": 39.787874699999996,
+   "lng": 19.9239475
+  },
+  {
+   "nume": "ARIA SUITES",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 39,
+   "pret_noapte": 0,
+   "lat": 39.7888741,
+   "lng": 19.9229169
+  },
+  {
+   "nume": "Serenity House Kassiopi",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 39.7892966,
+   "lng": 19.9189419
+  },
+  {
+   "nume": "Philippos Hotel",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 232,
+   "pret_noapte": 0,
+   "lat": 39.7872047,
+   "lng": 19.9226303
+  },
+  {
+   "nume": "Eva Studios",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 21,
+   "pret_noapte": 0,
+   "lat": 39.7877484,
+   "lng": 19.918759899999998
+  },
+  {
+   "nume": "Kassiopia Estate",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 11,
+   "pret_noapte": 0,
+   "lat": 39.7881028,
+   "lng": 19.926413999999998
+  },
+  {
+   "nume": "Katia Studios & Apartments",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 210,
+   "pret_noapte": 0,
+   "lat": 39.7816634,
+   "lng": 19.9283124
+  },
+  {
+   "nume": "Albatross Apartments",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 3,
+   "pret_noapte": 100,
+   "lat": 39.7875247,
+   "lng": 19.9104334
+  },
+  {
+   "nume": "St Spiridon Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 128,
+   "pret_noapte": 0,
+   "lat": 39.783063999999996,
+   "lng": 19.924349
+  },
+  {
+   "nume": "Beach Villa Imerolia",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 19,
+   "pret_noapte": 0,
+   "lat": 39.7883852,
+   "lng": 19.9096515
+  },
+  {
+   "nume": "Villa Levante",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 7,
+   "pret_noapte": 0,
+   "lat": 39.7866512,
+   "lng": 19.925811
+  },
+  {
+   "nume": "Frosini Gardens Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 92,
+   "pret_noapte": 0,
+   "lat": 39.7868955,
+   "lng": 19.919770500000002
+  },
+  {
+   "nume": "Panayota Apartments & Studios Kassiopi",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 38,
+   "pret_noapte": 0,
+   "lat": 39.7894368,
+   "lng": 19.9191878
+  },
+  {
+   "nume": "The Beach House",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 6,
+   "pret_noapte": 0,
+   "lat": 39.783533,
+   "lng": 19.929513
+  }
+ ]
+}

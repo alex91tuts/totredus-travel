@@ -1,0 +1,157 @@
+{
+ "hotels in Kavos Corfu": [
+  {
+   "nume": "Island Beach Resort",
+   "stele": 3,
+   "nota": 3.4,
+   "recenzii": 639,
+   "pret_noapte": 45,
+   "lat": 39.386376299999995,
+   "lng": 20.1138214
+  },
+  {
+   "nume": "Cavo Notos Beach Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 49,
+   "pret_noapte": 98,
+   "lat": 39.3888824,
+   "lng": 20.1104765
+  },
+  {
+   "nume": "Olympion Village S.A.",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 595,
+   "pret_noapte": 74,
+   "lat": 39.3861691,
+   "lng": 20.107359
+  },
+  {
+   "nume": "Seaside Resorts",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 307,
+   "pret_noapte": 42,
+   "lat": 39.3973146,
+   "lng": 20.102802999999998
+  },
+  {
+   "nume": "Ekati Mare Lifestyle Resort",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 83,
+   "pret_noapte": 139,
+   "lat": 39.3907384,
+   "lng": 20.106499799999998
+  },
+  {
+   "nume": "Erofili Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 296,
+   "pret_noapte": 82,
+   "lat": 39.377744799999995,
+   "lng": 20.119768099999998
+  },
+  {
+   "nume": "Newquay Beach Club & Hotel",
+   "stele": 2,
+   "nota": 2.9,
+   "recenzii": 61,
+   "pret_noapte": 63,
+   "lat": 39.3884742,
+   "lng": 20.1106426
+  },
+  {
+   "nume": "Trabukos Beach Complex - Adults Only",
+   "stele": 0,
+   "nota": 2.2,
+   "recenzii": 24,
+   "pret_noapte": 57,
+   "lat": 39.38760190000001,
+   "lng": 20.1111897
+  },
+  {
+   "nume": "Morfeas Hotel",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 346,
+   "pret_noapte": 63,
+   "lat": 39.381009299999995,
+   "lng": 20.116027
+  },
+  {
+   "nume": "Mediterranean Blue",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 507,
+   "pret_noapte": 60,
+   "lat": 39.3766396,
+   "lng": 20.117982599999998
+  },
+  {
+   "nume": "Roys Blu Hotel",
+   "stele": 0,
+   "nota": 2.5,
+   "recenzii": 15,
+   "pret_noapte": 37,
+   "lat": 39.3806128,
+   "lng": 20.1147084
+  },
+  {
+   "nume": "Seaside Suites",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 31,
+   "pret_noapte": 68,
+   "lat": 39.3974547,
+   "lng": 20.103251
+  },
+  {
+   "nume": "Cabo Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 122,
+   "pret_noapte": 0,
+   "lat": 39.3757399,
+   "lng": 20.118367700000004
+  },
+  {
+   "nume": "Parakladi",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 6,
+   "pret_noapte": 82,
+   "lat": 39.4087372,
+   "lng": 20.0954557
+  },
+  {
+   "nume": "Kavos Plaza Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 239,
+   "pret_noapte": 716,
+   "lat": 39.3805853,
+   "lng": 20.1156126
+  },
+  {
+   "nume": "Ekati Ayla",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 134,
+   "lat": 39.391088599999996,
+   "lng": 20.107813999999998
+  },
+  {
+   "nume": "Crystal Apartments",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 22,
+   "pret_noapte": 82,
+   "lat": 39.3777423,
+   "lng": 20.1171208
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "hotels in Corfu Town": [
+  {
+   "nume": "Corfu City Marina Hotel",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 567,
+   "pret_noapte": 105,
+   "lat": 39.6268404,
+   "lng": 19.920771
+  },
+  {
+   "nume": "Konstantinoupolis",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 584,
+   "pret_noapte": 90,
+   "lat": 39.6259746,
+   "lng": 19.9198324
+  },
+  {
+   "nume": "Cavalieri Hotel",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 854,
+   "pret_noapte": 144,
+   "lat": 39.621243,
+   "lng": 19.923641
+  },
+  {
+   "nume": "Arcadion Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 840,
+   "pret_noapte": 216,
+   "lat": 39.6235102,
+   "lng": 19.923259599999998
+  },
+  {
+   "nume": "Kâmara Old Town Studios",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 72,
+   "pret_noapte": 0,
+   "lat": 39.6262294,
+   "lng": 19.921067999999998
+  },
+  {
+   "nume": "Corfu Sky Loft",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 160,
+   "pret_noapte": 206,
+   "lat": 39.6254491,
+   "lng": 19.921519399999998
+  },
+  {
+   "nume": "Corfu Palace",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1096,
+   "pret_noapte": 0,
+   "lat": 39.619279000000006,
+   "lng": 19.9228578
+  },
+  {
+   "nume": "HOTEL ATLANTIS",
+   "stele": 2,
+   "nota": 3.5,
+   "recenzii": 955,
+   "pret_noapte": 85,
+   "lat": 39.625520699999996,
+   "lng": 19.9114182
+  },
+  {
+   "nume": "Bella Venezia Historic Boutique Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 502,
+   "pret_noapte": 244,
+   "lat": 39.6211576,
+   "lng": 19.9220897
+  },
+  {
+   "nume": "Albergo Botti Boutique Hotel",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 97,
+   "pret_noapte": 252,
+   "lat": 39.621479099999995,
+   "lng": 19.923651
+  },
+  {
+   "nume": "The Calliston",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 172,
+   "pret_noapte": 0,
+   "lat": 39.626828499999995,
+   "lng": 19.9234009
+  },
+  {
+   "nume": "KeyNstay Villas and Homes - Corfu / Paxos",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 18,
+   "pret_noapte": 0,
+   "lat": 39.6238648,
+   "lng": 19.9232155
+  },
+  {
+   "nume": "LOC Hospitality Urban Suites",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 120,
+   "pret_noapte": 141,
+   "lat": 39.624235999999996,
+   "lng": 19.9210133
+  },
+  {
+   "nume": "Murofinto Homes",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 11,
+   "pret_noapte": 145,
+   "lat": 39.6214191,
+   "lng": 19.922397
+  },
+  {
+   "nume": "The Dassia",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 0,
+   "lat": 39.6249805,
+   "lng": 19.922372499999998
+  },
+  {
+   "nume": "Magnolia Corfu Suite",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 20,
+   "pret_noapte": 0,
+   "lat": 39.6268646,
+   "lng": 19.921000199999998
+  },
+  {
+   "nume": "Siora Vittoria Boutique Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 185,
+   "pret_noapte": 281,
+   "lat": 39.622530499999996,
+   "lng": 19.921494
+  },
+  {
+   "nume": "New York Luxury Suites",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 94,
+   "pret_noapte": 208,
+   "lat": 39.62658,
+   "lng": 19.9207975
+  }
+ ]
+}
