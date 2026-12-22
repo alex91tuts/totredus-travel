@@ -1,0 +1,196 @@
+{
+ "Hotel Stary Krakow": [
+  {
+   "nume": "Hotel Stary",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1321,
+   "pret_noapte": 196,
+   "lat": 50.0630953,
+   "lng": 19.936383
+  }
+ ],
+ "Hotel Copernicus Krakow": [
+  {
+   "nume": "Niebieski Art Hotel & Spa",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1063,
+   "pret_noapte": 67,
+   "lat": 50.052251999999996,
+   "lng": 19.917173
+  }
+ ],
+ "Hotel Wentzl Krakow": [
+  {
+   "nume": "MEININGER Kraków Centrum",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 1489,
+   "pret_noapte": 53,
+   "lat": 50.0589808,
+   "lng": 19.9497534
+  }
+ ],
+ "Hotel Indigo Krakow Old Town": [
+  {
+   "nume": "Hotel Indigo Krakow - Old Town by IHG",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 946,
+   "pret_noapte": 164,
+   "lat": 50.0677156,
+   "lng": 19.9418613
+  }
+ ],
+ "Hotel Polski Pod Bialym Orlem Krakow": [
+  {
+   "nume": "Hotel Polski pod Białym Orłem",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1005,
+   "pret_noapte": 136,
+   "lat": 50.064751,
+   "lng": 19.940875
+  }
+ ],
+ "Bonerowski Palace Krakow": [],
+ "Hotel Pod Roza Krakow": [
+  {
+   "nume": "Pod Różą Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 734,
+   "pret_noapte": 172,
+   "lat": 50.0630004,
+   "lng": 19.9398449
+  }
+ ],
+ "Hotel Rubinstein Krakow": [
+  {
+   "nume": "MEININGER Kraków Centrum",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 1489,
+   "pret_noapte": 49,
+   "lat": 50.0589808,
+   "lng": 19.9497534
+  }
+ ],
+ "Metropolitan Boutique Hotel Krakow": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "INX Design Hotel Krakow": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Hotel Columbus Krakow": [
+  {
+   "nume": "Dream Hostel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 288,
+   "pret_noapte": 34,
+   "lat": 50.0532473,
+   "lng": 19.9435082
+  }
+ ],
+ "Queen Boutique Hotel Krakow": [
+  {
+   "nume": "SZEWSKA 22 BOUTIQUE",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 183,
+   "pret_noapte": 105,
+   "lat": 50.0627861,
+   "lng": 19.933904599999998
+  }
+ ],
+ "Qubus Hotel Krakow": [],
+ "Aparthotel Lwowska 1 Krakow": [
+  {
+   "nume": "Aparthotel Lwowska 1",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2422,
+   "pret_noapte": 64,
+   "lat": 50.046087799999995,
+   "lng": 19.955745699999998
+  }
+ ],
+ "PURO Krakow Stare Miasto": [],
+ "Vienna House Andel's Cracow": [],
+ "Mercure Krakow Stare Miasto": [
+  {
+   "nume": "Mercure Medias Binderbubi Hotel And Spa",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1524,
+   "pret_noapte": 75,
+   "lat": 46.1610963,
+   "lng": 24.3690879
+  }
+ ],
+ "Dizzy Daisy Downtown Hostel Krakow": [
+  {
+   "nume": "First Hostel",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 699,
+   "pret_noapte": 32,
+   "lat": 44.4221563,
+   "lng": 26.1075214
+  }
+ ],
+ "Greg & Tom Hostel Krakow": [
+  {
+   "nume": "Greg & Tom Home Hostel",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 562,
+   "pret_noapte": 46,
+   "lat": 50.065751899999995,
+   "lng": 19.9448737
+  }
+ ],
+ "Stradom House Krakow": [],
+ "Hotel Grodek Krakow": [
+  {
+   "nume": "Dream Hostel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 288,
+   "pret_noapte": 30,
+   "lat": 50.0532473,
+   "lng": 19.9435082
+  }
+ ],
+ "PURO Krakow Kazimierz": [],
+ "Hotel Pugetow Krakow": [
+  {
+   "nume": "Dream Hostel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 288,
+   "pret_noapte": 34,
+   "lat": 50.0532473,
+   "lng": 19.9435082
+  }
+ ],
+ "Sheraton Grand Krakow": []
+}

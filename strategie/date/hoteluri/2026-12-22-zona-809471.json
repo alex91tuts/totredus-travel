@@ -1,0 +1,157 @@
+{
+ "hotels near Galeria Krakowska Krakow Poland": [
+  {
+   "nume": "Sky Hotel Kraków",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1157,
+   "pret_noapte": 88,
+   "lat": 50.0644618,
+   "lng": 19.947086900000002
+  },
+  {
+   "nume": "Vienna House by Wyndham Andel's Cracow",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2727,
+   "pret_noapte": 128,
+   "lat": 50.065624,
+   "lng": 19.945442
+  },
+  {
+   "nume": "Barbakan Residence Old Town",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 98,
+   "pret_noapte": 80,
+   "lat": 50.066716199999995,
+   "lng": 19.943225899999998
+  },
+  {
+   "nume": "Art of Serenity",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 49,
+   "pret_noapte": 79,
+   "lat": 50.066646399999996,
+   "lng": 19.943278499999998
+  },
+  {
+   "nume": "BD KRAKOW APART HOTEL",
+   "stele": 0,
+   "nota": 3.7,
+   "recenzii": 38,
+   "pret_noapte": 53,
+   "lat": 50.0673633,
+   "lng": 19.9445745
+  },
+  {
+   "nume": "TRIBE Krakow Old Town",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 845,
+   "pret_noapte": 126,
+   "lat": 50.066382,
+   "lng": 19.9442169
+  },
+  {
+   "nume": "Central Palace by Habitan",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 104,
+   "pret_noapte": 129,
+   "lat": 50.0652549,
+   "lng": 19.945964399999998
+  },
+  {
+   "nume": "Polonia Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1396,
+   "pret_noapte": 101,
+   "lat": 50.064890299999995,
+   "lng": 19.9447284
+  },
+  {
+   "nume": "Cracow Rentals Zacisze",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 105,
+   "pret_noapte": 84,
+   "lat": 50.0660159,
+   "lng": 19.9429882
+  },
+  {
+   "nume": "Hotel Mercure Kraków Stare Miasto",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 5278,
+   "pret_noapte": 154,
+   "lat": 50.0668484,
+   "lng": 19.9446786
+  },
+  {
+   "nume": "Mały Kraków Aparthotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 441,
+   "pret_noapte": 87,
+   "lat": 50.06766,
+   "lng": 19.9441871
+  },
+  {
+   "nume": "Greg & Tom Home Hostel",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 562,
+   "pret_noapte": 46,
+   "lat": 50.065751899999995,
+   "lng": 19.9448737
+  },
+  {
+   "nume": "Aparthotel Basztowa",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 397,
+   "pret_noapte": 78,
+   "lat": 50.065056399999996,
+   "lng": 19.944267699999997
+  },
+  {
+   "nume": "Station Aparthotel",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 870,
+   "pret_noapte": 70,
+   "lat": 50.067493,
+   "lng": 19.9500569
+  },
+  {
+   "nume": "Old Market Residence",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 125,
+   "pret_noapte": 98,
+   "lat": 50.0680572,
+   "lng": 19.9409179
+  },
+  {
+   "nume": "Exclusive Apartments | Krakow Lubicz Brewery",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 477,
+   "pret_noapte": 84,
+   "lat": 50.0638727,
+   "lng": 19.950000499999998
+  },
+  {
+   "nume": "Aparthotel Rakowicka Residence",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 387,
+   "pret_noapte": 93,
+   "lat": 50.065715999999995,
+   "lng": 19.9514227
+  }
+ ]
+}

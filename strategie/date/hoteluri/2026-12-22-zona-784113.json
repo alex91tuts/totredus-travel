@@ -1,0 +1,166 @@
+{
+ "hotels Stradom Krakow Poland": [
+  {
+   "nume": "Stradom House, Autograph Collection",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 937,
+   "pret_noapte": 209,
+   "lat": 50.0529922,
+   "lng": 19.9404948
+  },
+  {
+   "nume": "Atlantic Squash Fitness Gym Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 433,
+   "pret_noapte": 72,
+   "lat": 50.052726,
+   "lng": 19.939947
+  },
+  {
+   "nume": "Alef",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 262,
+   "pret_noapte": 55,
+   "lat": 50.051795899999995,
+   "lng": 19.940399199999998
+  },
+  {
+   "nume": "Dream Hostel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 288,
+   "pret_noapte": 34,
+   "lat": 50.0532473,
+   "lng": 19.9435082
+  },
+  {
+   "nume": "Résidence Tournet - Nocleg Kraków Kazimierz.",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 439,
+   "pret_noapte": 57,
+   "lat": 50.0516167,
+   "lng": 19.9428443
+  },
+  {
+   "nume": "Globus Aparthotel Kraków",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 477,
+   "pret_noapte": 64,
+   "lat": 50.056427,
+   "lng": 19.9458649
+  },
+  {
+   "nume": "Tyzenhauz Apartments",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 487,
+   "pret_noapte": 65,
+   "lat": 50.0557333,
+   "lng": 19.9430461
+  },
+  {
+   "nume": "Good Morning Krakow Apartments I",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 32,
+   "pret_noapte": 0,
+   "lat": 50.055485999999995,
+   "lng": 19.941971
+  },
+  {
+   "nume": "Apartamenty Pod Baranem",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 133,
+   "pret_noapte": 103,
+   "lat": 50.054823899999995,
+   "lng": 19.9401114
+  },
+  {
+   "nume": "Hotel Indigo Krakow - Wawel Castle by IHG",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 297,
+   "pret_noapte": 165,
+   "lat": 50.0521214,
+   "lng": 19.9408592
+  },
+  {
+   "nume": "Happy Tower Kraków Apartamenty & Beauty",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 793,
+   "pret_noapte": 74,
+   "lat": 50.056855,
+   "lng": 19.9462288
+  },
+  {
+   "nume": "Stradom 15 Apartments",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 116,
+   "pret_noapte": 0,
+   "lat": 50.0528927,
+   "lng": 19.940043199999998
+  },
+  {
+   "nume": "Aparthotel Old Town",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 876,
+   "pret_noapte": 71,
+   "lat": 50.057254,
+   "lng": 19.9408538
+  },
+  {
+   "nume": "Moja apartments",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 66,
+   "pret_noapte": 0,
+   "lat": 50.0577786,
+   "lng": 19.9443262
+  },
+  {
+   "nume": "Hotel Copernicus",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 460,
+   "pret_noapte": 162,
+   "lat": 50.0563013,
+   "lng": 19.937513
+  },
+  {
+   "nume": "MR67 Mayera Rapaporta",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 417,
+   "pret_noapte": 125,
+   "lat": 50.053950799999996,
+   "lng": 19.943998699999998
+  },
+  {
+   "nume": "The One Collection",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 10,
+   "pret_noapte": 83,
+   "lat": 50.0537488,
+   "lng": 19.9391805
+  },
+  {
+   "nume": "Dream Boutique Aparthotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 463,
+   "pret_noapte": 86,
+   "lat": 50.055994399999996,
+   "lng": 19.942638499999997
+  }
+ ]
+}

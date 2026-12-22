@@ -1,0 +1,166 @@
+{
+ "hotels near Schindler factory Krakow": [
+  {
+   "nume": "Wyndham Grand Krakow Old Town",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1127,
+   "pret_noapte": 170,
+   "lat": 50.06383700000001,
+   "lng": 19.9404501
+  },
+  {
+   "nume": "Focus Hotel Premium Kraków",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1456,
+   "pret_noapte": 70,
+   "lat": 50.023558099999995,
+   "lng": 19.9342204
+  },
+  {
+   "nume": "Niebieski Art Hotel & Spa",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1063,
+   "pret_noapte": 67,
+   "lat": 50.052251999999996,
+   "lng": 19.917173
+  },
+  {
+   "nume": "Metropolo Krakow by Golden Tulip",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2778,
+   "pret_noapte": 68,
+   "lat": 50.012647,
+   "lng": 19.923455999999998
+  },
+  {
+   "nume": "Sky Hotel Kraków",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1157,
+   "pret_noapte": 88,
+   "lat": 50.0644618,
+   "lng": 19.947086900000002
+  },
+  {
+   "nume": "Grand Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1457,
+   "pret_noapte": 121,
+   "lat": 50.0636073,
+   "lng": 19.9378902
+  },
+  {
+   "nume": "Great Polonia Kraków Airport",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 278,
+   "pret_noapte": 59,
+   "lat": 50.104919599999995,
+   "lng": 19.843816399999998
+  },
+  {
+   "nume": "Aparthotel Lwowska 1",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2422,
+   "pret_noapte": 64,
+   "lat": 50.046087799999995,
+   "lng": 19.955745699999998
+  },
+  {
+   "nume": "Hotel Mercure Kraków Stare Miasto",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 5278,
+   "pret_noapte": 154,
+   "lat": 50.0668484,
+   "lng": 19.9446786
+  },
+  {
+   "nume": "MEININGER Kraków Centrum",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 1489,
+   "pret_noapte": 49,
+   "lat": 50.0589808,
+   "lng": 19.9497534
+  },
+  {
+   "nume": "Hotel Miodowa",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1108,
+   "pret_noapte": 68,
+   "lat": 50.053711899999996,
+   "lng": 19.9490281
+  },
+  {
+   "nume": "Antique Apartments",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1064,
+   "pret_noapte": 82,
+   "lat": 50.0633475,
+   "lng": 19.9349618
+  },
+  {
+   "nume": "Feniks Main Square by Fragola Collection",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 873,
+   "pret_noapte": 131,
+   "lat": 50.062589599999995,
+   "lng": 19.9379751
+  },
+  {
+   "nume": "Hotel Estera",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 574,
+   "pret_noapte": 73,
+   "lat": 50.052343799999996,
+   "lng": 19.945153599999998
+  },
+  {
+   "nume": "Hotel Ferreus Modern Art Deco",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 488,
+   "pret_noapte": 117,
+   "lat": 50.0612478,
+   "lng": 19.945127199999998
+  },
+  {
+   "nume": "The Bonerowski Palace",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 321,
+   "pret_noapte": 160,
+   "lat": 50.062579,
+   "lng": 19.938323999999998
+  },
+  {
+   "nume": "Plaza Residence Self Check-in",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 530,
+   "pret_noapte": 70,
+   "lat": 50.04363,
+   "lng": 19.947630099999998
+  },
+  {
+   "nume": "Garamond, a Tribute Portfolio Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 334,
+   "pret_noapte": 125,
+   "lat": 50.0625137,
+   "lng": 19.943531
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "INX Design Hotel Krakow": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 74,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  },
+  {
+   "nume": "Thaya Rooms",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 79,
+   "pret_noapte": 49,
+   "lat": 43.8138487,
+   "lng": 28.5772864
+  },
+  {
+   "nume": "Casa Gore",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 108,
+   "pret_noapte": 33,
+   "lat": 43.953383599999995,
+   "lng": 28.6322622
+  },
+  {
+   "nume": "Casa Logascu",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 76,
+   "pret_noapte": 57,
+   "lat": 45.1205845,
+   "lng": 23.098336900000003
+  },
+  {
+   "nume": "Hotel Opera",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 368,
+   "pret_noapte": 86,
+   "lat": 45.7531282,
+   "lng": 21.2236849
+  },
+  {
+   "nume": "RED HOUSE",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 317,
+   "pret_noapte": 33,
+   "lat": 44.7441372,
+   "lng": 22.398970499999997
+  },
+  {
+   "nume": "The Sky Deva",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 36,
+   "pret_noapte": 0,
+   "lat": 45.8636665,
+   "lng": 22.91143
+  },
+  {
+   "nume": "Urusos Sziklakert",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 38,
+   "pret_noapte": 69,
+   "lat": 46.3959185,
+   "lng": 25.3039557
+  },
+  {
+   "nume": "Pensiune La Padure",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 230,
+   "pret_noapte": 34,
+   "lat": 45.3945289,
+   "lng": 21.964967299999998
+  },
+  {
+   "nume": "La Plantă",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 84,
+   "pret_noapte": 34,
+   "lat": 44.616199099999996,
+   "lng": 26.084240299999998
+  },
+  {
+   "nume": "Pensiunea Yry's House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 46,
+   "pret_noapte": 0,
+   "lat": 44.665551099999995,
+   "lng": 22.3035952
+  },
+  {
+   "nume": "Casa Dilu",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 26,
+   "pret_noapte": 33,
+   "lat": 47.784303099999995,
+   "lng": 23.971154499999997
+  },
+  {
+   "nume": "Cabana Stânca Căprioarei",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 26,
+   "pret_noapte": 30,
+   "lat": 46.449706,
+   "lng": 22.819277
+  },
+  {
+   "nume": "Restaurant Pensiune La Marian",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 373,
+   "pret_noapte": 32,
+   "lat": 46.4749295,
+   "lng": 22.8124122
+  },
+  {
+   "nume": "David House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 36,
+   "pret_noapte": 0,
+   "lat": 45.0888353,
+   "lng": 25.285973600000002
+  },
+  {
+   "nume": "MEININGER Kraków Centrum",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 1489,
+   "pret_noapte": 53,
+   "lat": 50.0589808,
+   "lng": 19.9497534
+  },
+  {
+   "nume": "Great Polonia Kraków Airport",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 278,
+   "pret_noapte": 64,
+   "lat": 50.104919599999995,
+   "lng": 19.843816399999998
+  },
+  {
+   "nume": "Venetian House Market Square Aparthotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 380,
+   "pret_noapte": 102,
+   "lat": 50.0605129,
+   "lng": 19.9379605
+  },
+  {
+   "nume": "Otium Boutique",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 125,
+   "pret_noapte": 86,
+   "lat": 50.058988899999996,
+   "lng": 19.9386409
+  },
+  {
+   "nume": "Merci Boutique Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 267,
+   "pret_noapte": 93,
+   "lat": 50.0222761,
+   "lng": 19.9362888
+  },
+  {
+   "nume": "Art Inn Space",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 75,
+   "pret_noapte": 67,
+   "lat": 50.053136599999995,
+   "lng": 19.945521799999998
+  },
+  {
+   "nume": "Focus Hotel Premium Kraków",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1456,
+   "pret_noapte": 69,
+   "lat": 50.023547699999995,
+   "lng": 19.9343435
+  },
+  {
+   "nume": "Barbakan Residence Old Town",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 98,
+   "pret_noapte": 90,
+   "lat": 50.066716199999995,
+   "lng": 19.943225899999998
+  },
+  {
+   "nume": "Exclusive Apartments | Krakow Lubicz Brewery",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 477,
+   "pret_noapte": 84,
+   "lat": 50.0638727,
+   "lng": 19.950000499999998
+  },
+  {
+   "nume": "The Bonerowski Palace",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 321,
+   "pret_noapte": 172,
+   "lat": 50.062579,
+   "lng": 19.938323999999998
+  },
+  {
+   "nume": "Hotel Miodowa",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1108,
+   "pret_noapte": 68,
+   "lat": 50.053711899999996,
+   "lng": 19.9490281
+  },
+  {
+   "nume": "Draggo House - Premium Rooms - Old Town",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 510,
+   "pret_noapte": 67,
+   "lat": 50.060274,
+   "lng": 19.935280600000002
+  },
+  {
+   "nume": "Art of Serenity",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 49,
+   "pret_noapte": 87,
+   "lat": 50.066646399999996,
+   "lng": 19.943278499999998
+  },
+  {
+   "nume": "Sleep in center",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 5,
+   "pret_noapte": 59,
+   "lat": 50.0667678,
+   "lng": 19.938385999999998
+  },
+  {
+   "nume": "Tyzenhauz Apartments",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 487,
+   "pret_noapte": 65,
+   "lat": 50.0557333,
+   "lng": 19.9430461
+  },
+  {
+   "nume": "The Old Town View",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 115,
+   "pret_noapte": 76,
+   "lat": 50.0625023,
+   "lng": 19.931704099999997
+  },
+  {
+   "nume": "Aparthotel 19 ROOMS by Stayclose",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 45,
+   "pret_noapte": 85,
+   "lat": 50.039611,
+   "lng": 19.941837
+  },
+  {
+   "nume": "Bubble Hostel",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 539,
+   "pret_noapte": 37,
+   "lat": 50.066364899999996,
+   "lng": 19.9401267
+  },
+  {
+   "nume": "Riverside Residence 1BR Elevator Old Town",
+   "stele": 0,
+   "nota": 4.75,
+   "recenzii": 68,
+   "pret_noapte": 96,
+   "lat": 50.04697799682617,
+   "lng": 19.95128631591797
+  },
+  {
+   "nume": "Panoramic River View | Terrace | Main square 5 min",
+   "stele": 0,
+   "nota": 4.65,
+   "recenzii": 31,
+   "pret_noapte": 137,
+   "lat": 50.052730560302734,
+   "lng": 19.91775894165039
+  }
+ ]
+}

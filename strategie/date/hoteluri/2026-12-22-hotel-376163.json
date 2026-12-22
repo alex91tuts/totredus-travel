@@ -1,0 +1,45 @@
+{
+ "Hotel Rubinstein Szeroka Kraków": [],
+ "Metropolitan Boutique Hotel Berka Joselewicza Kraków": [],
+ "INX Design Hotel Starowiślna Kraków": [],
+ "Hotel Columbus Starowiślna Kraków": [],
+ "Queen Boutique Hotel Dietla Kraków": [],
+ "PURO Kraków Stare Miasto Ogrodowa": [
+  {
+   "nume": "Restaurant Pensiune La Marian",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 373,
+   "pret_noapte": 32,
+   "lat": 46.4749295,
+   "lng": 22.8124122
+  }
+ ],
+ "Vienna House by Wyndham Andel's Cracow Pawia": [],
+ "Hotel Wentzl Rynek Główny Kraków": [],
+ "Sheraton Grand Krakow Powiśle": [],
+ "Mercure Kraków Stare Miasto Pawia": [],
+ "Hotel Indigo Krakow Old Town": [
+  {
+   "nume": "Hotel Indigo Krakow - Old Town by IHG",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 946,
+   "pret_noapte": 181,
+   "lat": 50.0677156,
+   "lng": 19.9418613
+  }
+ ],
+ "Dizzy Daisy Downtown Pędzichów Kraków": [],
+ "Little Havana Party Hostel Kraków": [
+  {
+   "nume": "The Little Havana Party Hostel",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 904,
+   "pret_noapte": 0,
+   "lat": 50.062014299999994,
+   "lng": 19.93462
+  }
+ ]
+}

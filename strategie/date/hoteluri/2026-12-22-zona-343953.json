@@ -1,0 +1,157 @@
+{
+ "Hotel Wentzl Krakow": [
+  {
+   "nume": "Dream Hostel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 288,
+   "pret_noapte": 30,
+   "lat": 50.0532473,
+   "lng": 19.9435082
+  },
+  {
+   "nume": "MEININGER Kraków Centrum",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 1489,
+   "pret_noapte": 53,
+   "lat": 50.0589808,
+   "lng": 19.9497534
+  },
+  {
+   "nume": "Bubble Hostel",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 539,
+   "pret_noapte": 37,
+   "lat": 50.066364899999996,
+   "lng": 19.9401267
+  },
+  {
+   "nume": "Wow Hostel",
+   "stele": 0,
+   "nota": 3.9,
+   "recenzii": 123,
+   "pret_noapte": 44,
+   "lat": 50.062943,
+   "lng": 19.9452131
+  },
+  {
+   "nume": "Bresson Hostel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 39,
+   "pret_noapte": 27,
+   "lat": 50.0639148,
+   "lng": 19.9368697
+  },
+  {
+   "nume": "Greg & Tom Beer House Hostel",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 632,
+   "pret_noapte": 46,
+   "lat": 50.0639739,
+   "lng": 19.940887
+  },
+  {
+   "nume": "Hotel Daisy",
+   "stele": 3,
+   "nota": 2.9,
+   "recenzii": 723,
+   "pret_noapte": 44,
+   "lat": 50.070543199999996,
+   "lng": 19.8693098
+  },
+  {
+   "nume": "Hotel Kazimierz II",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 335,
+   "pret_noapte": 68,
+   "lat": 50.0530001,
+   "lng": 19.9493758
+  },
+  {
+   "nume": "Hotel Alf",
+   "stele": 2,
+   "nota": 3.4,
+   "recenzii": 1251,
+   "pret_noapte": 41,
+   "lat": 50.0477986,
+   "lng": 19.9703576
+  },
+  {
+   "nume": "Ośrodek SCSK Optima",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 946,
+   "pret_noapte": 36,
+   "lat": 50.0236221,
+   "lng": 19.969558
+  },
+  {
+   "nume": "3rooms",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 45,
+   "pret_noapte": 44,
+   "lat": 50.0378311,
+   "lng": 20.0494497
+  },
+  {
+   "nume": "Metropolo Krakow by Golden Tulip",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2778,
+   "pret_noapte": 74,
+   "lat": 50.012647,
+   "lng": 19.923455999999998
+  },
+  {
+   "nume": "ibis budget Kraków Stare Miasto",
+   "stele": 1,
+   "nota": 4.1,
+   "recenzii": 4306,
+   "pret_noapte": 61,
+   "lat": 50.0707659,
+   "lng": 19.9458606
+  },
+  {
+   "nume": "Sleep in center",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 5,
+   "pret_noapte": 54,
+   "lat": 50.0667678,
+   "lng": 19.938385999999998
+  },
+  {
+   "nume": "Das Hostel",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 328,
+   "pret_noapte": 33,
+   "lat": 50.067164899999995,
+   "lng": 19.928389
+  },
+  {
+   "nume": "Greg & Tom Home Hostel",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 562,
+   "pret_noapte": 46,
+   "lat": 50.065751899999995,
+   "lng": 19.9448737
+  },
+  {
+   "nume": "Niebieski Art Hotel & Spa",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1063,
+   "pret_noapte": 72,
+   "lat": 50.052251999999996,
+   "lng": 19.917173
+  }
+ ]
+}

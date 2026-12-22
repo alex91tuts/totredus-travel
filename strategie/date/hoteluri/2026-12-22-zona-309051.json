@@ -1,0 +1,166 @@
+{
+ "hotels near Krakow Glowny station": [
+  {
+   "nume": "Sky Hotel Kraków",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1157,
+   "pret_noapte": 88,
+   "lat": 50.0644618,
+   "lng": 19.947086900000002
+  },
+  {
+   "nume": "Barbakan Residence Old Town",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 98,
+   "pret_noapte": 80,
+   "lat": 50.066716199999995,
+   "lng": 19.943225899999998
+  },
+  {
+   "nume": "MEININGER Kraków Centrum",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 1489,
+   "pret_noapte": 49,
+   "lat": 50.0589808,
+   "lng": 19.9497534
+  },
+  {
+   "nume": "Grand Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1457,
+   "pret_noapte": 121,
+   "lat": 50.0636073,
+   "lng": 19.9378902
+  },
+  {
+   "nume": "Station Aparthotel",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 870,
+   "pret_noapte": 70,
+   "lat": 50.067493,
+   "lng": 19.9500569
+  },
+  {
+   "nume": "Art of Serenity",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 49,
+   "pret_noapte": 79,
+   "lat": 50.066646399999996,
+   "lng": 19.943278499999998
+  },
+  {
+   "nume": "Turnau City Aparthotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 698,
+   "pret_noapte": 62,
+   "lat": 50.070993599999994,
+   "lng": 19.944232
+  },
+  {
+   "nume": "Art Queen Aparthotel",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 65,
+   "pret_noapte": 77,
+   "lat": 50.0585409,
+   "lng": 19.9442132
+  },
+  {
+   "nume": "ibis budget Kraków Stare Miasto",
+   "stele": 1,
+   "nota": 4.1,
+   "recenzii": 4306,
+   "pret_noapte": 54,
+   "lat": 50.0707659,
+   "lng": 19.9458606
+  },
+  {
+   "nume": "Hotel Ferreus Modern Art Deco",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 488,
+   "pret_noapte": 117,
+   "lat": 50.0612478,
+   "lng": 19.945127199999998
+  },
+  {
+   "nume": "Niebieski Art Hotel & Spa",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1063,
+   "pret_noapte": 67,
+   "lat": 50.052251999999996,
+   "lng": 19.917173
+  },
+  {
+   "nume": "Wings Plaza",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 184,
+   "pret_noapte": 79,
+   "lat": 50.012054899999995,
+   "lng": 19.884024399999998
+  },
+  {
+   "nume": "Focus Hotel Premium Kraków",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1456,
+   "pret_noapte": 70,
+   "lat": 50.023558099999995,
+   "lng": 19.9342204
+  },
+  {
+   "nume": "Art Boutique Aparthotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 190,
+   "pret_noapte": 72,
+   "lat": 50.063370199999994,
+   "lng": 19.9311375
+  },
+  {
+   "nume": "Xerion Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 538,
+   "pret_noapte": 65,
+   "lat": 50.0441766,
+   "lng": 19.950844999999997
+  },
+  {
+   "nume": "🛖",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 274,
+   "pret_noapte": 73,
+   "lat": 50.067113799999994,
+   "lng": 19.938183300000002
+  },
+  {
+   "nume": "Hotel Convictus Cracovia",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1110,
+   "pret_noapte": 51,
+   "lat": 50.029116599999995,
+   "lng": 19.9098523
+  },
+  {
+   "nume": "Aparthotel Platinum Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 277,
+   "pret_noapte": 62,
+   "lat": 50.0672438,
+   "lng": 19.9522413
+  }
+ ]
+}

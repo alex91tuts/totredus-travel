@@ -1,0 +1,166 @@
+{
+ "hotels in Old Town Krakow": [
+  {
+   "nume": "Sky Hotel Kraków",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1157,
+   "pret_noapte": 88,
+   "lat": 50.0644618,
+   "lng": 19.947086900000002
+  },
+  {
+   "nume": "Aparthotel Stare Miasto",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 797,
+   "pret_noapte": 103,
+   "lat": 50.060170899999996,
+   "lng": 19.935844200000002
+  },
+  {
+   "nume": "Antique Apartments",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1064,
+   "pret_noapte": 88,
+   "lat": 50.0633475,
+   "lng": 19.9349618
+  },
+  {
+   "nume": "Grand Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1457,
+   "pret_noapte": 131,
+   "lat": 50.0636073,
+   "lng": 19.9378902
+  },
+  {
+   "nume": "Aparthotel Old Town",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 876,
+   "pret_noapte": 71,
+   "lat": 50.057254,
+   "lng": 19.9408538
+  },
+  {
+   "nume": "Venetian House Market Square Aparthotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 380,
+   "pret_noapte": 102,
+   "lat": 50.0605129,
+   "lng": 19.9379605
+  },
+  {
+   "nume": "Hotel Alexander",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1881,
+   "pret_noapte": 96,
+   "lat": 50.065199799999995,
+   "lng": 19.933027300000003
+  },
+  {
+   "nume": "\"Globtroter\" Guest House",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 487,
+   "pret_noapte": 62,
+   "lat": 50.0640472,
+   "lng": 19.936227
+  },
+  {
+   "nume": "Draggo House - Premium Rooms - Old Town",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 510,
+   "pret_noapte": 67,
+   "lat": 50.060274,
+   "lng": 19.935280600000002
+  },
+  {
+   "nume": "Wyndham Grand Krakow Old Town",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1127,
+   "pret_noapte": 187,
+   "lat": 50.06383700000001,
+   "lng": 19.9404501
+  },
+  {
+   "nume": "Hotel Rezydent",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 754,
+   "pret_noapte": 94,
+   "lat": 50.0597724,
+   "lng": 19.9376261
+  },
+  {
+   "nume": "Pod Wawelem Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1831,
+   "pret_noapte": 87,
+   "lat": 50.055223299999994,
+   "lng": 19.932817399999998
+  },
+  {
+   "nume": "Art Boutique Aparthotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 190,
+   "pret_noapte": 77,
+   "lat": 50.063370199999994,
+   "lng": 19.9311375
+  },
+  {
+   "nume": "Greg & Tom Home Hostel",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 562,
+   "pret_noapte": 46,
+   "lat": 50.065751899999995,
+   "lng": 19.9448737
+  },
+  {
+   "nume": "Bubble Hostel",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 539,
+   "pret_noapte": 37,
+   "lat": 50.066364899999996,
+   "lng": 19.9401267
+  },
+  {
+   "nume": "Flamingo Hostel Kraków",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 568,
+   "pret_noapte": 50,
+   "lat": 50.0621973,
+   "lng": 19.9352909
+  },
+  {
+   "nume": "Aparthotel Grodzka 21",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 242,
+   "pret_noapte": 78,
+   "lat": 50.0587443,
+   "lng": 19.9378156
+  },
+  {
+   "nume": "Aparthotel Bogoria House",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 220,
+   "pret_noapte": 97,
+   "lat": 50.057702899999995,
+   "lng": 19.9373489
+  }
+ ]
+}

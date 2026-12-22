@@ -1,0 +1,50 @@
+{
+"cazare cracovia": {
+"vol": 1000,
+"cpc": 0.5,
+"kd": 1,
+"intent": "navigational"
+},
+"cazare cracovia in centru": {
+"vol": 170,
+"cpc": 0.54,
+"kd": 1,
+"intent": "transactional"
+},
+"cracovia cazare": {
+"vol": 90,
+"cpc": 0.42,
+"kd": 1,
+"intent": "navigational"
+},
+"cazare cracovia polonia": {
+"vol": 70,
+"cpc": 0.58,
+"kd": null,
+"intent": "commercial"
+},
+"cazare cracovia airbnb": {
+"vol": 30,
+"cpc": 0.47,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cracovia pensiuni": {
+"vol": 10,
+"cpc": 0.34,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cracovia centru": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "transactional"
+},
+"cazare cracovia apartamente": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+}
+}

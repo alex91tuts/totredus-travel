@@ -1,0 +1,166 @@
+{
+ "hotels in Kazimierz Krakow": [
+  {
+   "nume": "Hotel Kazimierz I",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1444,
+   "pret_noapte": 66,
+   "lat": 50.052543899999996,
+   "lng": 19.9435887
+  },
+  {
+   "nume": "Great Polonia Kraków Kazimierz",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 605,
+   "pret_noapte": 70,
+   "lat": 50.0509157,
+   "lng": 19.9454574
+  },
+  {
+   "nume": "1891 Garni Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1152,
+   "pret_noapte": 86,
+   "lat": 50.053289799999995,
+   "lng": 19.944443800000002
+  },
+  {
+   "nume": "Dream Hostel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 288,
+   "pret_noapte": 33,
+   "lat": 50.0532473,
+   "lng": 19.9435082
+  },
+  {
+   "nume": "Hotel Kazimierz II",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 335,
+   "pret_noapte": 64,
+   "lat": 50.0530001,
+   "lng": 19.9493758
+  },
+  {
+   "nume": "Résidence Tournet - Nocleg Kraków Kazimierz.",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 439,
+   "pret_noapte": 57,
+   "lat": 50.0516167,
+   "lng": 19.9428443
+  },
+  {
+   "nume": "Hotel Miodowa",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1108,
+   "pret_noapte": 68,
+   "lat": 50.053711899999996,
+   "lng": 19.9490281
+  },
+  {
+   "nume": "PURO Kraków Kazimierz",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 3852,
+   "pret_noapte": 131,
+   "lat": 50.0519148,
+   "lng": 19.951572
+  },
+  {
+   "nume": "Art Inn Space",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 75,
+   "pret_noapte": 67,
+   "lat": 50.0530818,
+   "lng": 19.945535
+  },
+  {
+   "nume": "Hotel Estera",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 574,
+   "pret_noapte": 79,
+   "lat": 50.052343799999996,
+   "lng": 19.945153599999998
+  },
+  {
+   "nume": "Alef",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 262,
+   "pret_noapte": 55,
+   "lat": 50.051795899999995,
+   "lng": 19.940399199999998
+  },
+  {
+   "nume": "Shalom Kazimierz",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 346,
+   "pret_noapte": 0,
+   "lat": 50.0511621,
+   "lng": 19.946620199999998
+  },
+  {
+   "nume": "Hotel Ester",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 339,
+   "pret_noapte": 86,
+   "lat": 50.051967499999996,
+   "lng": 19.9485957
+  },
+  {
+   "nume": "Eden",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 693,
+   "pret_noapte": 71,
+   "lat": 50.0518165,
+   "lng": 19.9472566
+  },
+  {
+   "nume": "Aneks Hotelu Kazimierz",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 25,
+   "pret_noapte": 0,
+   "lat": 50.0526288,
+   "lng": 19.9437963
+  },
+  {
+   "nume": "David Boutique Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 486,
+   "pret_noapte": 69,
+   "lat": 50.051829899999994,
+   "lng": 19.9473721
+  },
+  {
+   "nume": "Spatz Aparthotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 692,
+   "pret_noapte": 74,
+   "lat": 50.0521032,
+   "lng": 19.943351699999997
+  },
+  {
+   "nume": "Hotel Regent Kraków",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 683,
+   "pret_noapte": 88,
+   "lat": 50.050557,
+   "lng": 19.9438213
+  }
+ ]
+}

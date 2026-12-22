@@ -1,0 +1,166 @@
+{
+ "boutique hotels Kazimierz Krakow Poland": [
+  {
+   "nume": "1891 Garni Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1152,
+   "pret_noapte": 86,
+   "lat": 50.053289799999995,
+   "lng": 19.944443800000002
+  },
+  {
+   "nume": "Metropolitan Boutique Hotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1191,
+   "pret_noapte": 106,
+   "lat": 50.0550038,
+   "lng": 19.947805799999998
+  },
+  {
+   "nume": "Hotel Kazimierz I",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1444,
+   "pret_noapte": 66,
+   "lat": 50.052543899999996,
+   "lng": 19.9435887
+  },
+  {
+   "nume": "Art Inn Space",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 75,
+   "pret_noapte": 67,
+   "lat": 50.0530818,
+   "lng": 19.945535
+  },
+  {
+   "nume": "Miodowa Boutique Residence",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 0,
+   "lat": 50.0524895,
+   "lng": 19.9443452
+  },
+  {
+   "nume": "David Boutique Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 486,
+   "pret_noapte": 69,
+   "lat": 50.051829899999994,
+   "lng": 19.9473721
+  },
+  {
+   "nume": "Hotel Estera",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 574,
+   "pret_noapte": 79,
+   "lat": 50.052343799999996,
+   "lng": 19.945153599999998
+  },
+  {
+   "nume": "New Port Aparthotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 572,
+   "pret_noapte": 107,
+   "lat": 50.0455332,
+   "lng": 19.937276999999998
+  },
+  {
+   "nume": "Hotel Kazimierz II",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 335,
+   "pret_noapte": 64,
+   "lat": 50.0530001,
+   "lng": 19.9493758
+  },
+  {
+   "nume": "Rue D21",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 7,
+   "pret_noapte": 0,
+   "lat": 50.050358499999994,
+   "lng": 19.9395801
+  },
+  {
+   "nume": "White Silence",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 2,
+   "pret_noapte": 0,
+   "lat": 50.059005199999994,
+   "lng": 19.9472814
+  },
+  {
+   "nume": "Ventus Rosa Boutique Aparthotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 499,
+   "pret_noapte": 90,
+   "lat": 50.058307,
+   "lng": 19.9447489
+  },
+  {
+   "nume": "The Bridge Suites Hotel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 388,
+   "pret_noapte": 91,
+   "lat": 50.0448173,
+   "lng": 19.9458889
+  },
+  {
+   "nume": "Queen Boutique Hotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 715,
+   "pret_noapte": 142,
+   "lat": 50.0543337,
+   "lng": 19.9431796
+  },
+  {
+   "nume": "PURO Kraków Kazimierz",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 3852,
+   "pret_noapte": 131,
+   "lat": 50.0519148,
+   "lng": 19.951572
+  },
+  {
+   "nume": "Hotel Warszauer",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 154,
+   "pret_noapte": 192,
+   "lat": 50.0526871,
+   "lng": 19.9461455
+  },
+  {
+   "nume": "Kazimierz's Secret Apartments",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 315,
+   "pret_noapte": 91,
+   "lat": 50.0512416,
+   "lng": 19.9470286
+  },
+  {
+   "nume": "MR67 Mayera Rapaporta",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 417,
+   "pret_noapte": 125,
+   "lat": 50.053950799999996,
+   "lng": 19.943998699999998
+  }
+ ]
+}

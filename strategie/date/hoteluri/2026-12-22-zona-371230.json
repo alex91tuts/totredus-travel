@@ -1,0 +1,166 @@
+{
+ "hostels in Krakow Old Town": [
+  {
+   "nume": "Draggo House - Premium Rooms - Old Town",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 510,
+   "pret_noapte": 62,
+   "lat": 50.060274,
+   "lng": 19.935280600000002
+  },
+  {
+   "nume": "Greg & Tom Home Hostel",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 562,
+   "pret_noapte": 46,
+   "lat": 50.065751899999995,
+   "lng": 19.9448737
+  },
+  {
+   "nume": "Greg & Tom Beer House Hostel",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 632,
+   "pret_noapte": 46,
+   "lat": 50.0639739,
+   "lng": 19.940887
+  },
+  {
+   "nume": "Bubble Hostel",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 539,
+   "pret_noapte": 38,
+   "lat": 50.066364899999996,
+   "lng": 19.9401267
+  },
+  {
+   "nume": "Bresson Hostel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 39,
+   "pret_noapte": 25,
+   "lat": 50.0639148,
+   "lng": 19.9368697
+  },
+  {
+   "nume": "Wow Hostel",
+   "stele": 0,
+   "nota": 3.9,
+   "recenzii": 123,
+   "pret_noapte": 41,
+   "lat": 50.062943,
+   "lng": 19.9452131
+  },
+  {
+   "nume": "Let's Rock Party Hostel",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 582,
+   "pret_noapte": 39,
+   "lat": 50.058516999999995,
+   "lng": 19.938094
+  },
+  {
+   "nume": "Sky Hotel Kraków",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1157,
+   "pret_noapte": 88,
+   "lat": 50.0644618,
+   "lng": 19.947086900000002
+  },
+  {
+   "nume": "Hostel u Kmity",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 415,
+   "pret_noapte": 0,
+   "lat": 50.0626495,
+   "lng": 19.9398147
+  },
+  {
+   "nume": "Aparthotel Old Town",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 876,
+   "pret_noapte": 66,
+   "lat": 50.057254,
+   "lng": 19.9408538
+  },
+  {
+   "nume": "Brama Hostel",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 248,
+   "pret_noapte": 68,
+   "lat": 50.064582699999995,
+   "lng": 19.9413347
+  },
+  {
+   "nume": "dreamfactory Hostel Kraków",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 272,
+   "pret_noapte": 41,
+   "lat": 50.060945399999994,
+   "lng": 19.9384564
+  },
+  {
+   "nume": "Flamingo Hostel Kraków",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 568,
+   "pret_noapte": 47,
+   "lat": 50.0621973,
+   "lng": 19.9352909
+  },
+  {
+   "nume": "Art Boutique Aparthotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 190,
+   "pret_noapte": 72,
+   "lat": 50.063370199999994,
+   "lng": 19.9311375
+  },
+  {
+   "nume": "Hostel Uno-No Alkohol Only Comfort",
+   "stele": 0,
+   "nota": 3.6,
+   "recenzii": 13,
+   "pret_noapte": 50,
+   "lat": 50.0584033,
+   "lng": 19.943682199999998
+  },
+  {
+   "nume": "Unikat Guest Rooms",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 100,
+   "pret_noapte": 67,
+   "lat": 50.0602258,
+   "lng": 19.9346384
+  },
+  {
+   "nume": "Hostel Rynek 7",
+   "stele": 2,
+   "nota": 3.7,
+   "recenzii": 241,
+   "pret_noapte": 0,
+   "lat": 50.0609388,
+   "lng": 19.9384081
+  },
+  {
+   "nume": "Mundo Hostel",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 457,
+   "pret_noapte": 0,
+   "lat": 50.0569675,
+   "lng": 19.9419638
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "Dizzy Daisy hostel Krakow": [
+  {
+   "nume": "Casa David",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 120,
+   "pret_noapte": 25,
+   "lat": 44.197740200000005,
+   "lng": 28.644108199999998
+  },
+  {
+   "nume": "Pensiune Agroturistica Moisei - Eco TIm Maramureș",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 307,
+   "pret_noapte": 34,
+   "lat": 47.6479322,
+   "lng": 24.520822900000002
+  },
+  {
+   "nume": "Pensiunea Elphin",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 274,
+   "pret_noapte": 27,
+   "lat": 46.5310864,
+   "lng": 24.540512099999997
+  },
+  {
+   "nume": "Calea Victoriei 54",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 122,
+   "pret_noapte": 27,
+   "lat": 44.4366753,
+   "lng": 26.0981268
+  },
+  {
+   "nume": "Pensiune La Padure",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 230,
+   "pret_noapte": 34,
+   "lat": 45.3945289,
+   "lng": 21.964967299999998
+  },
+  {
+   "nume": "Pensiunea Gurasada Park",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 88,
+   "pret_noapte": 17,
+   "lat": 45.9532451,
+   "lng": 22.603185800000002
+  },
+  {
+   "nume": "Taxi Hostel",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 792,
+   "pret_noapte": 34,
+   "lat": 44.553134199999995,
+   "lng": 26.071570400000002
+  },
+  {
+   "nume": "Pensiunea El Passo",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 642,
+   "pret_noapte": 34,
+   "lat": 46.559509299999995,
+   "lng": 24.5776272
+  },
+  {
+   "nume": "Vila Ducu Mamaia Nord",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 354,
+   "pret_noapte": 37,
+   "lat": 44.28863200000001,
+   "lng": 28.613789999999998
+  },
+  {
+   "nume": "Pensiunea CLA",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 52,
+   "pret_noapte": 24,
+   "lat": 46.4676112,
+   "lng": 22.9721962
+  },
+  {
+   "nume": "Pensiunea ANA",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 889,
+   "pret_noapte": 34,
+   "lat": 46.9524721,
+   "lng": 26.494070699999998
+  },
+  {
+   "nume": "Hostel Mosaico Alfetta",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 233,
+   "pret_noapte": 29,
+   "lat": 45.7617034,
+   "lng": 21.2420242
+  },
+  {
+   "nume": "DMC House",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 104,
+   "pret_noapte": 26,
+   "lat": 47.6171954,
+   "lng": 25.614143799999997
+  },
+  {
+   "nume": "Pensiunea Kacso",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 6,
+   "pret_noapte": 34,
+   "lat": 46.5645631,
+   "lng": 24.905844899999998
+  },
+  {
+   "nume": "Casa Matei",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 18,
+   "pret_noapte": 20,
+   "lat": 47.9301307,
+   "lng": 23.8485381
+  },
+  {
+   "nume": "Hotel Flormang Craiova",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 1066,
+   "pret_noapte": 37,
+   "lat": 44.3307468,
+   "lng": 23.7733524
+  },
+  {
+   "nume": "Pensiunea Cipri",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 94,
+   "pret_noapte": 15,
+   "lat": 47.0013514,
+   "lng": 21.986546
+  },
+  {
+   "nume": "Pensiunea La Mateo",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 278,
+   "pret_noapte": 35,
+   "lat": 45.2399531,
+   "lng": 24.3714792
+  }
+ ]
+}

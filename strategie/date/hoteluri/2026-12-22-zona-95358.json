@@ -1,0 +1,166 @@
+{
+ "Metropolitan Boutique Hotel Krakow": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Absolut Residence Hateg",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 167,
+   "pret_noapte": 38,
+   "lat": 45.591262799999996,
+   "lng": 22.9299337
+  },
+  {
+   "nume": "Brătescu Mansion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 744,
+   "pret_noapte": 143,
+   "lat": 45.5126552,
+   "lng": 25.3735882
+  },
+  {
+   "nume": "Hotel Opera",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 368,
+   "pret_noapte": 86,
+   "lat": 45.7531282,
+   "lng": 21.2236849
+  },
+  {
+   "nume": "Pleiada Boutique Hotel & Spa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2732,
+   "pret_noapte": 0,
+   "lat": 47.1349267,
+   "lng": 27.607415
+  },
+  {
+   "nume": "The View",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 103,
+   "pret_noapte": 101,
+   "lat": 47.0029952,
+   "lng": 26.0914115
+  },
+  {
+   "nume": "Carol Residence powered by NEO",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 56,
+   "pret_noapte": 37,
+   "lat": 45.7489552,
+   "lng": 21.2193196
+  },
+  {
+   "nume": "Thaya Rooms",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 79,
+   "pret_noapte": 49,
+   "lat": 43.8138487,
+   "lng": 28.5772864
+  },
+  {
+   "nume": "RED HOUSE",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 317,
+   "pret_noapte": 33,
+   "lat": 44.7441372,
+   "lng": 22.398970499999997
+  },
+  {
+   "nume": "MONARC Boutique ApartHotel - SELF CHECK-IN",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 247,
+   "pret_noapte": 38,
+   "lat": 47.1241868,
+   "lng": 27.6014311
+  },
+  {
+   "nume": "Bodó Garden - Lemnia",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 55,
+   "pret_noapte": 0,
+   "lat": 46.079287699999995,
+   "lng": 26.264820999999998
+  },
+  {
+   "nume": "David House",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 36,
+   "pret_noapte": 0,
+   "lat": 45.0888353,
+   "lng": 25.285973600000002
+  },
+  {
+   "nume": "Hotel Boutique 18+",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 90,
+   "pret_noapte": 32,
+   "lat": 44.304254799999995,
+   "lng": 28.6233625
+  },
+  {
+   "nume": "Residenz Zikeli",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 30,
+   "pret_noapte": 0,
+   "lat": 46.3055575,
+   "lng": 24.601488999999997
+  },
+  {
+   "nume": "Calea Victoriei 54",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 122,
+   "pret_noapte": 27,
+   "lat": 44.4366753,
+   "lng": 26.0981268
+  },
+  {
+   "nume": "Curtea Brâncovenească",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 1293,
+   "pret_noapte": 37,
+   "lat": 44.186550499999996,
+   "lng": 28.6461264
+  },
+  {
+   "nume": "Conacul Bernady Gyorgy",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 28,
+   "pret_noapte": 0,
+   "lat": 46.60372650000001,
+   "lng": 25.0897941
+  },
+  {
+   "nume": "Pensiunea Viena",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 19,
+   "pret_noapte": 36,
+   "lat": 44.4295501,
+   "lng": 24.3667946
+  }
+ ]
+}

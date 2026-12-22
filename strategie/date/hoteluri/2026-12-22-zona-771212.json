@@ -1,0 +1,166 @@
+{
+ "Queen Boutique Hotel Krakow": [
+  {
+   "nume": "SZEWSKA 22 BOUTIQUE",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 183,
+   "pret_noapte": 105,
+   "lat": 50.0627861,
+   "lng": 19.933904599999998
+  },
+  {
+   "nume": "The Crown Krakow Center - Handwritten Collection",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 366,
+   "pret_noapte": 88,
+   "lat": 50.070346,
+   "lng": 19.923772
+  },
+  {
+   "nume": "The Bonerowski Palace",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 321,
+   "pret_noapte": 160,
+   "lat": 50.062579,
+   "lng": 19.938323999999998
+  },
+  {
+   "nume": "Venetian House Market Square Aparthotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 380,
+   "pret_noapte": 95,
+   "lat": 50.0605129,
+   "lng": 19.9379605
+  },
+  {
+   "nume": "A.Liebeskind Boutique Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 297,
+   "pret_noapte": 100,
+   "lat": 50.0639623,
+   "lng": 19.9290016
+  },
+  {
+   "nume": "Komorowski Luxury Guest Rooms",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 380,
+   "pret_noapte": 108,
+   "lat": 50.0671785,
+   "lng": 19.9389655
+  },
+  {
+   "nume": "Dream Boutique Aparthotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 463,
+   "pret_noapte": 68,
+   "lat": 50.055994399999996,
+   "lng": 19.942638499999997
+  },
+  {
+   "nume": "Garamond, a Tribute Portfolio Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 334,
+   "pret_noapte": 125,
+   "lat": 50.0625137,
+   "lng": 19.943531
+  },
+  {
+   "nume": "Hotel Stary",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1321,
+   "pret_noapte": 182,
+   "lat": 50.0630953,
+   "lng": 19.936383
+  },
+  {
+   "nume": "Avena Hotel by Artery",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 772,
+   "pret_noapte": 92,
+   "lat": 50.0725115,
+   "lng": 19.9351581
+  },
+  {
+   "nume": "Art Boutique Aparthotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 190,
+   "pret_noapte": 72,
+   "lat": 50.063370199999994,
+   "lng": 19.9311375
+  },
+  {
+   "nume": "Leonardo Boutique Hotel Krakow Old Town",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 1778,
+   "pret_noapte": 133,
+   "lat": 50.056740299999994,
+   "lng": 19.9407863
+  },
+  {
+   "nume": "Ventus Rosa Boutique Aparthotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 499,
+   "pret_noapte": 88,
+   "lat": 50.058307,
+   "lng": 19.9447489
+  },
+  {
+   "nume": "The Bridge Suites Hotel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 388,
+   "pret_noapte": 84,
+   "lat": 50.0448173,
+   "lng": 19.9458889
+  },
+  {
+   "nume": "1891 Garni Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1152,
+   "pret_noapte": 96,
+   "lat": 50.053289799999995,
+   "lng": 19.944443800000002
+  },
+  {
+   "nume": "Amber Design Residence",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 509,
+   "pret_noapte": 120,
+   "lat": 50.0626305,
+   "lng": 19.9433993
+  },
+  {
+   "nume": "Hotel Francuski",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 863,
+   "pret_noapte": 127,
+   "lat": 50.0649337,
+   "lng": 19.9393182
+  },
+  {
+   "nume": "Wyndham Grand Krakow Old Town",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1127,
+   "pret_noapte": 170,
+   "lat": 50.06383700000001,
+   "lng": 19.9404501
+  }
+ ]
+}

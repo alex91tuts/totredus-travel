@@ -1,0 +1,166 @@
+{
+ "hotels in Podgorze Krakow": [
+  {
+   "nume": "Xerion Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 538,
+   "pret_noapte": 65,
+   "lat": 50.0441766,
+   "lng": 19.950844999999997
+  },
+  {
+   "nume": "The Bridge Suites Hotel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 388,
+   "pret_noapte": 84,
+   "lat": 50.0448173,
+   "lng": 19.9458889
+  },
+  {
+   "nume": "MEININGER Kraków Centrum",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 1489,
+   "pret_noapte": 49,
+   "lat": 50.0589808,
+   "lng": 19.9497534
+  },
+  {
+   "nume": "Domus Mater Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 793,
+   "pret_noapte": 84,
+   "lat": 50.043805899999995,
+   "lng": 19.9840013
+  },
+  {
+   "nume": "BC7 Apartments",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 82,
+   "pret_noapte": 69,
+   "lat": 50.0516,
+   "lng": 19.9431749
+  },
+  {
+   "nume": "Hotel Miodowa",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1108,
+   "pret_noapte": 68,
+   "lat": 50.053711899999996,
+   "lng": 19.9490281
+  },
+  {
+   "nume": "Hotel Alf",
+   "stele": 2,
+   "nota": 3.4,
+   "recenzii": 1251,
+   "pret_noapte": 41,
+   "lat": 50.0477986,
+   "lng": 19.9703576
+  },
+  {
+   "nume": "Aparthotel Lwowska 1",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2422,
+   "pret_noapte": 64,
+   "lat": 50.046087799999995,
+   "lng": 19.955745699999998
+  },
+  {
+   "nume": "Plaza Residence Self Check-in",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 530,
+   "pret_noapte": 70,
+   "lat": 50.04363,
+   "lng": 19.947630099999998
+  },
+  {
+   "nume": "Art Inn Space",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 75,
+   "pret_noapte": 62,
+   "lat": 50.0530818,
+   "lng": 19.945535
+  },
+  {
+   "nume": "Hotel Kazimierz I",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1444,
+   "pret_noapte": 61,
+   "lat": 50.052543899999996,
+   "lng": 19.9435887
+  },
+  {
+   "nume": "1891 Garni Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1152,
+   "pret_noapte": 96,
+   "lat": 50.053289799999995,
+   "lng": 19.944443800000002
+  },
+  {
+   "nume": "Qubus Hotel Kraków",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 5156,
+   "pret_noapte": 105,
+   "lat": 50.04767700000001,
+   "lng": 19.952934
+  },
+  {
+   "nume": "ToTuLokum",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 4,
+   "pret_noapte": 63,
+   "lat": 50.028348199999996,
+   "lng": 19.9695474
+  },
+  {
+   "nume": "Hotel Kazimierz II",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 335,
+   "pret_noapte": 60,
+   "lat": 50.0530001,
+   "lng": 19.9493758
+  },
+  {
+   "nume": "Radisson RED Hotel & Radisson RED Apartments, Kraków",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1199,
+   "pret_noapte": 92,
+   "lat": 50.0675443,
+   "lng": 19.9577106
+  },
+  {
+   "nume": "Old Town Vistula Premium Apartments",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 110,
+   "pret_noapte": 100,
+   "lat": 50.044564,
+   "lng": 19.9482398
+  },
+  {
+   "nume": "Alef",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 262,
+   "pret_noapte": 55,
+   "lat": 50.051795899999995,
+   "lng": 19.940399199999998
+  }
+ ]
+}

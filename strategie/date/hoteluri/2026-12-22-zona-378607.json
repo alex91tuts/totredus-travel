@@ -1,0 +1,166 @@
+{
+ "luxury hotels Old Town Krakow": [
+  {
+   "nume": "Grand Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1457,
+   "pret_noapte": 133,
+   "lat": 50.0636073,
+   "lng": 19.9378902
+  },
+  {
+   "nume": "Wyndham Grand Krakow Old Town",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1127,
+   "pret_noapte": 202,
+   "lat": 50.06383700000001,
+   "lng": 19.9404501
+  },
+  {
+   "nume": "BALTHAZAR DESIGN HOTEL",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 332,
+   "pret_noapte": 198,
+   "lat": 50.0559465,
+   "lng": 19.938165899999998
+  },
+  {
+   "nume": "Hotel Stary",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1321,
+   "pret_noapte": 206,
+   "lat": 50.0630953,
+   "lng": 19.936383
+  },
+  {
+   "nume": "Hotel Saski Krakow, Curio Collection by Hilton",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 876,
+   "pret_noapte": 213,
+   "lat": 50.063337,
+   "lng": 19.9374219
+  },
+  {
+   "nume": "Sky Hotel Kraków",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1157,
+   "pret_noapte": 88,
+   "lat": 50.0644618,
+   "lng": 19.947086900000002
+  },
+  {
+   "nume": "Amber Design Residence",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 509,
+   "pret_noapte": 144,
+   "lat": 50.0626305,
+   "lng": 19.9433993
+  },
+  {
+   "nume": "Venetian House Market Square Aparthotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 380,
+   "pret_noapte": 105,
+   "lat": 50.0605129,
+   "lng": 19.9379605
+  },
+  {
+   "nume": "Aparthotel Stare Miasto",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 797,
+   "pret_noapte": 107,
+   "lat": 50.060170899999996,
+   "lng": 19.935844200000002
+  },
+  {
+   "nume": "Hotel Unicus Palace",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 189,
+   "pret_noapte": 136,
+   "lat": 50.0641526,
+   "lng": 19.9380651
+  },
+  {
+   "nume": "Garamond, a Tribute Portfolio Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 334,
+   "pret_noapte": 168,
+   "lat": 50.0625137,
+   "lng": 19.943531
+  },
+  {
+   "nume": "Hotel Teatr Kraków",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 173,
+   "pret_noapte": 153,
+   "lat": 50.062923399999995,
+   "lng": 19.9432314
+  },
+  {
+   "nume": "The Bonerowski Palace",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 321,
+   "pret_noapte": 203,
+   "lat": 50.062579,
+   "lng": 19.938323999999998
+  },
+  {
+   "nume": "Hotel Unicus Krakow Old Town - Destigo Hotels",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 696,
+   "pret_noapte": 138,
+   "lat": 50.063648799999996,
+   "lng": 19.940863099999998
+  },
+  {
+   "nume": "Stradom House, Autograph Collection",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 937,
+   "pret_noapte": 241,
+   "lat": 50.0529922,
+   "lng": 19.9404948
+  },
+  {
+   "nume": "Radisson Blu Hotel, Krakow",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 4292,
+   "pret_noapte": 150,
+   "lat": 50.058299399999996,
+   "lng": 19.9331447
+  },
+  {
+   "nume": "Hotel Copernicus",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 460,
+   "pret_noapte": 177,
+   "lat": 50.0563013,
+   "lng": 19.937513
+  },
+  {
+   "nume": "Gródek Hotel & Restaurant",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 431,
+   "pret_noapte": 151,
+   "lat": 50.0609058,
+   "lng": 19.9424089
+  }
+ ]
+}
