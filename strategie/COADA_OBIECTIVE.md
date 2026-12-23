@@ -97,14 +97,14 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 88 | ☐ | castelul-cesky-krumlov | Castelul Cesky Krumlov | CESKY KRUMLOV | 1/1/19 | content/posts/ro/cehia/cesky-krumlov/castelul-cesky-krumlov.mdx |
 | 89 | ✍ 23.12 | teatrul-national-din-praga | Teatrul Național din Praga | PRAGA | 1/1/11 | content/posts/ro/cehia/praga/teatrul-national-din-praga.mdx |
 | 90 | ✍ 23.12 | podul-charles-praga | Podul Charles | PRAGA | 1/0/269 | content/posts/ro/cehia/praga/podul-charles-praga.mdx |
-| 91 | ⚠ dublură cu cheile-bicazului | vizita-cheile-bicazului | 'Cheile Bicazului' | Bicaz | 1/0/209 | content/posts/ro/Romania/Neamt/Bicaz/vizita-cheile-bicazului.mdx |
+| 91 | ➜ cheile-bicazului | vizita-cheile-bicazului | 'Cheile Bicazului' | Bicaz | 1/0/209 | content/posts/ro/Romania/Neamt/Bicaz/vizita-cheile-bicazului.mdx |
 | 92 | ✍ 23.12 | casa-dansatoare-praga | Casa Dansatoare | PRAGA | 1/0/200 | content/posts/ro/cehia/praga/casa-dansatoare-praga.mdx |
 | 93 | ✍ 23.12 | hanul-lui-manuc | Hanul lui Manuc | BUCURESTI | 1/0/143 | content/posts/ro/Romania/bucuresti/hanul-lui-manuc.mdx |
 | 94 | ✍ 23.12 | cetatea-dacica-petrodava | 'Cetatea Dacica Petrodava' | PIATRA NEAMT | 1/0/114 | content/posts/ro/Romania/Neamt/piatra-neamt/cetatea-dacica-petrodava.mdx |
 | 95 | ✍ 23.12 | primaria-veche-cu-ceasul-astronomic-praga | Primăria Veche cu Ceasul Astronomic | PRAGA | 1/0/94 | content/posts/ro/cehia/praga/primaria-veche-cu-ceasul-astronomic-praga.mdx |
 | 96 | ✍ 23.12 | biserica-bucur | Biserica Bucur | BUCURESTI | 1/0/88 | content/posts/ro/Romania/bucuresti/biserica-bucur.mdx |
 | 97 | ✍ 23.12 | muzeul-colectiilor-de-arta | Muzeul Colecțiilor de Artă | BUCURESTI | 1/0/74 | content/posts/ro/Romania/bucuresti/muzeul-colectiilor-de-arta.mdx |
-| 98 | ⚠ dublură cu monumentul-national-cultural-vysehrad-praga | parcul-vysehrad-praga | Parcul Vysehrad | PRAGA | 1/0/46 | content/posts/ro/cehia/praga/parcul-vysehrad-praga.mdx |
+| 98 | ➜ monumentul-national-cultural-vysehrad-praga | parcul-vysehrad-praga | Parcul Vysehrad | PRAGA | 1/0/46 | content/posts/ro/cehia/praga/parcul-vysehrad-praga.mdx |
 | 99 | ✍ 23.12 | pasajul-lucerna-din-praga | Pasajul Lucerna din Praga | PRAGA | 1/0/45 | content/posts/ro/cehia/praga/pasajul-lucerna-din-praga.mdx |
 | 100 | ✍ 23.12 | teatrul-estates-praga | Teatrul Estates | PRAGA | 1/0/36 | content/posts/ro/cehia/praga/teatrul-estates-praga.mdx |
 | 101 | ✍ 23.12 | lacul-fosilifer-cozla | 'Lacul Fosilifer Cozla' | PIATRA NEAMT | 1/0/34 | content/posts/ro/Romania/Neamt/piatra-neamt/lacul-fosilifer-cozla.mdx |
