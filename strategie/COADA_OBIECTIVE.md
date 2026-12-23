@@ -67,13 +67,13 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 58 | ✍ 23.12 | palatul-parlamentului | Palatul Parlamentului | BUCURESTI | 1/12/573 | content/posts/ro/Romania/bucuresti/palatul-parlamentului.mdx |
 | 59 | ✍ 23.12 | parcul-carol | Parcul Carol | BUCURESTI | 1/10/297 | content/posts/ro/Romania/bucuresti/parcul-carol.mdx |
 | 60 | ✍ 23.12 | uniunea-arhitectilor-din-romania | Uniunea Arhitecților din România | BUCURESTI | 1/10/220 | content/posts/ro/Romania/bucuresti/uniunea-arhitectilor-din-romania.mdx |
-| 61 | ◐ 23.12 18:22 | biserica-maicii-domnului-din-tyn-praga | Biserica Maicii Domnului din Týn | PRAGA | 1/10/102 | content/posts/ro/cehia/praga/biserica-maicii-domnului-din-tyn-praga.mdx |
+| 61 | ✍ 23.12 | biserica-maicii-domnului-din-tyn-praga | Biserica Maicii Domnului din Týn | PRAGA | 1/10/102 | content/posts/ro/cehia/praga/biserica-maicii-domnului-din-tyn-praga.mdx |
 | 62 | ✍ 23.12 | templul-coral | Templul Coral | BUCURESTI | 1/10/99 | content/posts/ro/Romania/bucuresti/templul-coral.mdx |
-| 63 | ◐ 23.12 18:21 | biserica-sfantul-spiridon-nou | Biserica Sfântul Spiridon Nou | BUCURESTI | 1/4/180 | content/posts/ro/Romania/bucuresti/biserica-sfantul-spiridon-nou.mdx |
-| 64 | ◐ 23.12 18:21 | casa-presei-libere | Casa Presei Libere | BUCURESTI | 1/3/338 | content/posts/ro/Romania/bucuresti/casa-presei-libere.mdx |
-| 65 | ◐ 23.12 18:21 | piata-universitatii | Piața Universității | BUCURESTI | 1/2/373 | content/posts/ro/Romania/bucuresti/piata-universitatii.mdx |
-| 66 | ◐ 23.12 18:22 | catedrala-sfantul-vitus-praga | Catedrala Sfântul Vitus | PRAGA | 1/2/262 | content/posts/ro/cehia/praga/catedrala-sfantul-vitus-praga.mdx |
-| 67 | ◐ 23.12 18:22 | gradina-zoologica-din-praga | Grădina Zoologică din Praga | PRAGA | 1/2/161 | content/posts/ro/cehia/praga/gradina-zoologica-din-praga.mdx |
+| 63 | ✍ 23.12 | biserica-sfantul-spiridon-nou | Biserica Sfântul Spiridon Nou | BUCURESTI | 1/4/180 | content/posts/ro/Romania/bucuresti/biserica-sfantul-spiridon-nou.mdx |
+| 64 | ✍ 23.12 | casa-presei-libere | Casa Presei Libere | BUCURESTI | 1/3/338 | content/posts/ro/Romania/bucuresti/casa-presei-libere.mdx |
+| 65 | ✍ 23.12 | piata-universitatii | Piața Universității | BUCURESTI | 1/2/373 | content/posts/ro/Romania/bucuresti/piata-universitatii.mdx |
+| 66 | ✍ 23.12 | catedrala-sfantul-vitus-praga | Catedrala Sfântul Vitus | PRAGA | 1/2/262 | content/posts/ro/cehia/praga/catedrala-sfantul-vitus-praga.mdx |
+| 67 | ✍ 23.12 | gradina-zoologica-din-praga | Grădina Zoologică din Praga | PRAGA | 1/2/161 | content/posts/ro/cehia/praga/gradina-zoologica-din-praga.mdx |
 | 68 | ✍ 23.12 | catedrala-sfantul-iosif | Catedrala Sfântul Iosif | BUCURESTI | 1/2/140 | content/posts/ro/Romania/bucuresti/catedrala-sfantul-iosif.mdx |
 | 69 | ◐ 23.12 18:25 | muzeul-ceh-al-berii-praga | Muzeul Ceh al Berii | PRAGA | 1/2/94 | content/posts/ro/cehia/praga/muzeul-ceh-al-berii-praga.mdx |
 | 70 | ◐ 23.12 18:25 | sinagoga-spaniola-muzeul-evreiesc-din-praga | Sinagoga Spaniolă, Muzeul Evreiesc din Praga | PRAGA | 1/2/27 | content/posts/ro/cehia/praga/sinagoga-spaniola-muzeul-evreiesc-din-praga.mdx |
@@ -84,20 +84,20 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 75 | ◐ 23.12 18:46 | parcul-kiseleff | Parcul Kiseleff | BUCURESTI | 1/1/132 | content/posts/ro/Romania/bucuresti/parcul-kiseleff.mdx |
 | 76 | ◐ 23.12 18:46 | parcul-cismigiu | Parcul Cișmigiu | BUCURESTI | 1/1/130 | content/posts/ro/Romania/bucuresti/parcul-cismigiu.mdx |
 | 77 | ◐ 23.12 18:54 | teatrul-odeon-bucuresti | Teatrul Odeon București | BUCURESTI | 1/1/122 | content/posts/ro/Romania/bucuresti/teatrul-odeon-bucuresti.mdx |
-| 78 | ☐ | cheile-bicajelului | 'Cheile Bicajelului' | Bicaz | 1/1/116 | content/posts/ro/Romania/Neamt/Bicaz/cheile-bicajelului.mdx |
+| 78 | ◐ 23.12 18:55 | cheile-bicajelului | 'Cheile Bicajelului' | Bicaz | 1/1/116 | content/posts/ro/Romania/Neamt/Bicaz/cheile-bicajelului.mdx |
 | 79 | ◐ 23.12 18:25 | piata-orasului-vechi-praga | Piața Orașului Vechi | PRAGA | 1/1/109 | content/posts/ro/cehia/praga/piata-orasului-vechi-praga.mdx |
 | 80 | ◐ 23.12 18:54 | biserica-zlatari | Biserica Zlatari | BUCURESTI | 1/1/107 | content/posts/ro/Romania/bucuresti/biserica-zlatari.mdx |
 | 81 | ◐ 23.12 18:54 | sinagoga-yeshua-tova | Sinagoga Yeshua Tova | BUCURESTI | 1/1/100 | content/posts/ro/Romania/bucuresti/sinagoga-yeshua-tova.mdx |
 | 82 | ☐ | biserica-cretulescu | Biserica Crețulescu | BUCURESTI | 1/1/77 | content/posts/ro/Romania/bucuresti/biserica-cretulescu.mdx |
-| 83 | ☐ | curmatura-lutu-rosu | 'Curmătura Lutu Roșu' | Ceahlau | 1/1/57 | content/posts/ro/Romania/Neamt/ceahlau/curmatura-lutu-rosu.mdx |
+| 83 | ◐ 23.12 18:55 | curmatura-lutu-rosu | 'Curmătura Lutu Roșu' | Ceahlau | 1/1/57 | content/posts/ro/Romania/Neamt/ceahlau/curmatura-lutu-rosu.mdx |
 | 84 | ☐ | muzeul-national-de-geologie | Muzeul Național de Geologie | BUCURESTI | 1/1/44 | content/posts/ro/Romania/bucuresti/muzeul-national-de-geologie.mdx |
-| 85 | ☐ | cimitirul-vysehrad-praga | Cimitirul Vyšehrad | PRAGA | 1/1/34 | content/posts/ro/cehia/praga/cimitirul-vysehrad-praga.mdx |
+| 85 | ◐ 23.12 18:55 | cimitirul-vysehrad-praga | Cimitirul Vyšehrad | PRAGA | 1/1/34 | content/posts/ro/cehia/praga/cimitirul-vysehrad-praga.mdx |
 | 86 | ☐ | padurea-de-argint | 'Pădurea de Argint' | AGAPIA | 1/1/32 | content/posts/ro/Romania/Neamt/Agapia/padurea-de-argint.mdx |
-| 87 | ☐ | gradinile-palatului-wallenstein-praga | Grădinile Palatului Wallenstein | PRAGA | 1/1/31 | content/posts/ro/cehia/praga/gradinile-palatului-wallenstein-praga.mdx |
+| 87 | ◐ 23.12 18:55 | gradinile-palatului-wallenstein-praga | Grădinile Palatului Wallenstein | PRAGA | 1/1/31 | content/posts/ro/cehia/praga/gradinile-palatului-wallenstein-praga.mdx |
 | 88 | ☐ | castelul-cesky-krumlov | Castelul Cesky Krumlov | CESKY KRUMLOV | 1/1/19 | content/posts/ro/cehia/cesky-krumlov/castelul-cesky-krumlov.mdx |
-| 89 | ☐ | teatrul-national-din-praga | Teatrul Național din Praga | PRAGA | 1/1/11 | content/posts/ro/cehia/praga/teatrul-national-din-praga.mdx |
+| 89 | ◐ 23.12 18:55 | teatrul-national-din-praga | Teatrul Național din Praga | PRAGA | 1/1/11 | content/posts/ro/cehia/praga/teatrul-national-din-praga.mdx |
 | 90 | ☐ | podul-charles-praga | Podul Charles | PRAGA | 1/0/269 | content/posts/ro/cehia/praga/podul-charles-praga.mdx |
-| 91 | ☐ | vizita-cheile-bicazului | 'Cheile Bicazului' | Bicaz | 1/0/209 | content/posts/ro/Romania/Neamt/Bicaz/vizita-cheile-bicazului.mdx |
+| 91 | ◐ 23.12 18:55 | vizita-cheile-bicazului | 'Cheile Bicazului' | Bicaz | 1/0/209 | content/posts/ro/Romania/Neamt/Bicaz/vizita-cheile-bicazului.mdx |
 | 92 | ☐ | casa-dansatoare-praga | Casa Dansatoare | PRAGA | 1/0/200 | content/posts/ro/cehia/praga/casa-dansatoare-praga.mdx |
 | 93 | ☐ | hanul-lui-manuc | Hanul lui Manuc | BUCURESTI | 1/0/143 | content/posts/ro/Romania/bucuresti/hanul-lui-manuc.mdx |
 | 94 | ☐ | cetatea-dacica-petrodava | 'Cetatea Dacica Petrodava' | PIATRA NEAMT | 1/0/114 | content/posts/ro/Romania/Neamt/piatra-neamt/cetatea-dacica-petrodava.mdx |
