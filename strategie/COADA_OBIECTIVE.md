@@ -94,7 +94,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 85 | ✍ 23.12 | cimitirul-vysehrad-praga | Cimitirul Vyšehrad | PRAGA | 1/1/34 | content/posts/ro/cehia/praga/cimitirul-vysehrad-praga.mdx |
 | 86 | ✍ 23.12 | padurea-de-argint | 'Pădurea de Argint' | AGAPIA | 1/1/32 | content/posts/ro/Romania/Neamt/Agapia/padurea-de-argint.mdx |
 | 87 | ✍ 23.12 | gradinile-palatului-wallenstein-praga | Grădinile Palatului Wallenstein | PRAGA | 1/1/31 | content/posts/ro/cehia/praga/gradinile-palatului-wallenstein-praga.mdx |
-| 88 | ◐ 23.12 20:19 | castelul-cesky-krumlov | Castelul Cesky Krumlov | CESKY KRUMLOV | 1/1/19 | content/posts/ro/cehia/cesky-krumlov/castelul-cesky-krumlov.mdx |
+| 88 | ✍ 23.12 | castelul-cesky-krumlov | Castelul Cesky Krumlov | CESKY KRUMLOV | 1/1/19 | content/posts/ro/cehia/cesky-krumlov/castelul-cesky-krumlov.mdx |
 | 89 | ✍ 23.12 | teatrul-national-din-praga | Teatrul Național din Praga | PRAGA | 1/1/11 | content/posts/ro/cehia/praga/teatrul-national-din-praga.mdx |
 | 90 | ✍ 23.12 | podul-charles-praga | Podul Charles | PRAGA | 1/0/269 | content/posts/ro/cehia/praga/podul-charles-praga.mdx |
 | 91 | ➜ cheile-bicazului | vizita-cheile-bicazului | 'Cheile Bicazului' | Bicaz | 1/0/209 | content/posts/ro/Romania/Neamt/Bicaz/vizita-cheile-bicazului.mdx |
@@ -116,7 +116,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 107 | ✍ 23.12 | loreta-praga | Loreta Praga | PRAGA | 0/12/108 | content/posts/ro/cehia/praga/loreta-praga.mdx |
 | 108 | ✍ 23.12 | manastirea-varatec | 'Mănăstirea Văratec' | AGAPIA | 0/10/76 | content/posts/ro/Romania/Neamt/Agapia/manastirea-varatec.mdx |
 | 109 | ✍ 23.12 | manastirea-stavropoleos | Mănăstirea Stavropoleos | BUCURESTI | 0/5/74 | content/posts/ro/Romania/bucuresti/manastirea-stavropoleos.mdx |
-| 110 | ◐ 23.12 20:19 | primaria-din-cesky-krumlov | Primăria din Český Krumlov | CESKY KRUMLOV | 0/4/0 | content/posts/ro/cehia/cesky-krumlov/primaria-din-cesky-krumlov.mdx |
+| 110 | ✍ 23.12 | primaria-din-cesky-krumlov | Primăria din Český Krumlov | CESKY KRUMLOV | 0/4/0 | content/posts/ro/cehia/cesky-krumlov/primaria-din-cesky-krumlov.mdx |
 | 111 | ✍ 23.12 | gradina-zoologica-bucuresti | Grădina Zoologică București | BUCURESTI | 0/3/140 | content/posts/ro/Romania/bucuresti/gradina-zoologica-bucuresti.mdx |
 | 112 | ✍ 23.12 | telegondola-piatra-neamt | 'Telegondola Piatra Neamț' | PIATRA NEAMT | 0/1/201 | content/posts/ro/Romania/Neamt/piatra-neamt/telegondola-piatra-neamt.mdx |
 | 113 | ✍ 23.12 | memorialul-renasterii | Memorialul Renașterii | BUCURESTI | 0/1/164 | content/posts/ro/Romania/bucuresti/memorialul-renasterii.mdx |
@@ -184,7 +184,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 175 | ◐ 23.12 20:26 | orasul-nou-praga | Orașul Nou | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/orasul-nou-praga.mdx |
 | 176 | ☐ | fashion-house-outlet-centre-militari | Fashion House Outlet Centre Militari | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/fashion-house-outlet-centre-militari.mdx |
 | 177 | ☐ | parcul-izvor | Parcul Izvor | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/parcul-izvor.mdx |
-| 178 | ◐ 23.12 20:19 | turnul-podului-din-orasul-vechi-praga | Turnul Podului din Orașul Vechi | PRAGA | 0/0/45 | content/posts/ro/cehia/praga/turnul-podului-din-orasul-vechi-praga.mdx |
+| 178 | ✍ 23.12 | turnul-podului-din-orasul-vechi-praga | Turnul Podului din Orașul Vechi | PRAGA | 0/0/45 | content/posts/ro/cehia/praga/turnul-podului-din-orasul-vechi-praga.mdx |
 | 179 | ☐ | cheile-sugaului | 'Cheile Șugăului' | Bicaz | 0/0/44 | content/posts/ro/Romania/Neamt/Bicaz/cheile-sugaului.mdx |
 | 180 | ◐ 23.12 20:26 | bazilica-sfantul-gheorghe-praga | Bazilica Sfântul Gheorghe | PRAGA | 0/0/43 | content/posts/ro/cehia/praga/bazilica-sfantul-gheorghe-praga.mdx |
 | 181 | ☐ | biserica-coltea | Biserica Colțea | BUCURESTI | 0/0/42 | content/posts/ro/Romania/bucuresti/biserica-coltea.mdx |

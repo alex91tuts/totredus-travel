@@ -21,3 +21,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | ianuarie 2027 | sinagoga-spaniola, sinagoga-pinkas, cartierul-evreiesc-josefov (Praga) | regulament nou al Muzeului Evreiesc: preț și ce include biletul |
 | 1 martie 2027 | poarta-pulberariei-praga | tariful nou (250 de coroane): șterge coloana veche și prețul vechi din „Pe scurt”; verifică și celelalte turnuri din Praga |
 | aprilie 2027 | telegondola-piatra-neamt | orarul de sezon și prețurile |
+| martie–aprilie 2027 | castelul-cesky-krumlov | tarifele și programul pe 2027 (muzeu, turn, traseul I în iunie) |
