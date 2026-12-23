@@ -20,6 +20,8 @@ Repo: `C:\Users\alexp\apps\totredus-travel`. Scrii în română. Primești 1–3
 - Cuvinte de reclamă și tipare de text generat: „o experiență de neuitat”, „o adevărată bijuterie”, „nu e doar X, ci Y”, „fie că… fie că…”, „perlă”, „Descoperă”, concluzii moralizatoare la final de paragraf.
 - Formulări care îmbătrânesc repede, dacă nu au dată. Articolul poate ieși și peste două luni: fără „săptămâna aceasta”, „acum câteva zile”, fără evenimente care vor fi trecut.
 
+- **Nicio dată de verificare**: fără `preturi-verificate`, fără „prețuri din 2026”, „verificat în decembrie”, „la data scrierii”. Prețul se scrie simplu. Din cardurile de hotel scoți punctele cu preț pe lună („în jur de 119 € pe noapte în martie 2027”). Anii din istoria locului rămân.
+
 ## Tehnic
 - Fapte: WebSearch, WebFetch sau curl. Oficial pentru program și prețuri. Wikipedia prin API, cu User-Agent `TopLocuriBot/1.0`.
 - Volume (opțional, o singură cerere pe obiectiv): din `strategie/date`, `python -I -X utf8 kw.py volume cuvinte.txt out.json` (fișierele tale au slug-ul în nume). Nu afișa cheia. La codul 3 treci mai departe fără.

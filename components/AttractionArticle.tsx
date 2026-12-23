@@ -15,7 +15,7 @@ import { ArrowRight, BookOpen, Camera, ChevronDown, MapPin, Plane } from 'lucide
 import AuthorBox from '@/components/AuthorBox'
 import Breadcrumb from '@/components/Breadcrumb'
 import { getCategoryName } from '@/lib/categoryMap'
-import { type Post } from '@/lib/posts'
+import { isAttraction, type Post } from '@/lib/posts'
 import { getTranslations, type Locale } from '@/lib/translations'
 import styles from './AttractionArticle.module.css'
 
@@ -76,14 +76,16 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
   const cityHref = city && `${prefix}/${city.slug}`
   const location = Array.from(new Set([city?.name, country?.name].filter(Boolean))).join(', ')
   const photo = getImage(frontmatter.featuredImage)
-  const date = getDisplayDate(frontmatter.date, locale)
-  const updated = typeof frontmatter['date-modified'] === 'string'
+  // Fișele de obiective nu afișează nicio dată (cerința lui Alex, 23.12.2026).
+  const hideDates = isAttraction(frontmatter)
+  const date = hideDates ? null : getDisplayDate(frontmatter.date, locale)
+  const updated = !hideDates && typeof frontmatter['date-modified'] === 'string'
     ? getDisplayDate(frontmatter['date-modified'], locale)
     : undefined
   const showUpdate = updated && (!date || updated.iso > date.iso)
   // Data la care au fost verificate prețurile din articol (frontmatter `preturi-verificate`).
   // Rutina trimestrială „toplocuri-preturi” o actualizează după reverificare.
-  const pricesChecked = typeof frontmatter['preturi-verificate'] === 'string'
+  const pricesChecked = !hideDates && typeof frontmatter['preturi-verificate'] === 'string'
     ? getDisplayDate(frontmatter['preturi-verificate'], locale)
     : null
   // Articole scrise din călătoriile autorilor (frontmatter `calatorie: "iulie 2025"`), cu pozele lor.

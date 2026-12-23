@@ -69,7 +69,11 @@ def main():
     LOCK.write_text(str(int(time.time())))
     publicat = False
     try:
-        for r in lot: shutil.copy(CIORNE / f"{r['slug']}.mdx", r['fisier'])
+        for r in lot:
+            c = CIORNE / f"{r['slug']}.mdx"; s = c.read_text(encoding='utf-8')
+            c.write_text(re.sub(r'^preturi-verificate:.*\n', '', s, flags=re.M), encoding='utf-8', newline='\n')
+            shutil.copy(c, r['fisier'])
+            if not test: run(f'python -X utf8 scripts/data-actualizare.py "{r["fisier"]}"')  # doar în datele structurate
         cod, log = run('npm run build')
         if cod: sys.exit('Build căzut:\n' + log[-3000:])
         rele = [(r, probleme(r)) for r in lot]; rele = [x for x in rele if x[1]]
