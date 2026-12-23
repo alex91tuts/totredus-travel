@@ -74,20 +74,20 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 65 | ◐ 23.12 18:21 | piata-universitatii | Piața Universității | BUCURESTI | 1/2/373 | content/posts/ro/Romania/bucuresti/piata-universitatii.mdx |
 | 66 | ◐ 23.12 18:22 | catedrala-sfantul-vitus-praga | Catedrala Sfântul Vitus | PRAGA | 1/2/262 | content/posts/ro/cehia/praga/catedrala-sfantul-vitus-praga.mdx |
 | 67 | ◐ 23.12 18:22 | gradina-zoologica-din-praga | Grădina Zoologică din Praga | PRAGA | 1/2/161 | content/posts/ro/cehia/praga/gradina-zoologica-din-praga.mdx |
-| 68 | ◐ 23.12 18:28 | catedrala-sfantul-iosif | Catedrala Sfântul Iosif | BUCURESTI | 1/2/140 | content/posts/ro/Romania/bucuresti/catedrala-sfantul-iosif.mdx |
+| 68 | ✍ 23.12 | catedrala-sfantul-iosif | Catedrala Sfântul Iosif | BUCURESTI | 1/2/140 | content/posts/ro/Romania/bucuresti/catedrala-sfantul-iosif.mdx |
 | 69 | ◐ 23.12 18:25 | muzeul-ceh-al-berii-praga | Muzeul Ceh al Berii | PRAGA | 1/2/94 | content/posts/ro/cehia/praga/muzeul-ceh-al-berii-praga.mdx |
 | 70 | ◐ 23.12 18:25 | sinagoga-spaniola-muzeul-evreiesc-din-praga | Sinagoga Spaniolă, Muzeul Evreiesc din Praga | PRAGA | 1/2/27 | content/posts/ro/cehia/praga/sinagoga-spaniola-muzeul-evreiesc-din-praga.mdx |
-| 71 | ◐ 23.12 18:28 | piata-unirii | Piața Unirii | BUCURESTI | 1/1/796 | content/posts/ro/Romania/bucuresti/piata-unirii.mdx |
-| 72 | ◐ 23.12 18:28 | muzeul-kitsch-ului-romanesc | Muzeul Kitsch-ului Românesc | BUCURESTI | 1/1/171 | content/posts/ro/Romania/bucuresti/muzeul-kitsch-ului-romanesc.mdx |
+| 71 | ✍ 23.12 | piata-unirii | Piața Unirii | BUCURESTI | 1/1/796 | content/posts/ro/Romania/bucuresti/piata-unirii.mdx |
+| 72 | ⚠ închis din 2022, de decis | muzeul-kitsch-ului-romanesc | Muzeul Kitsch-ului Românesc | BUCURESTI | 1/1/171 | content/posts/ro/Romania/bucuresti/muzeul-kitsch-ului-romanesc.mdx |
 | 73 | ◐ 23.12 18:46 | palatul-primaverii | Palatul Primăverii | BUCURESTI | 1/1/167 | content/posts/ro/Romania/bucuresti/palatul-primaverii.mdx |
 | 74 | ⚠ dublură cu muntele-cozla | varful-cozla | 'Vârful Cozla' | PIATRA NEAMT | 1/1/166 | content/posts/ro/Romania/Neamt/piatra-neamt/varful-cozla.mdx |
 | 75 | ◐ 23.12 18:46 | parcul-kiseleff | Parcul Kiseleff | BUCURESTI | 1/1/132 | content/posts/ro/Romania/bucuresti/parcul-kiseleff.mdx |
 | 76 | ◐ 23.12 18:46 | parcul-cismigiu | Parcul Cișmigiu | BUCURESTI | 1/1/130 | content/posts/ro/Romania/bucuresti/parcul-cismigiu.mdx |
-| 77 | ☐ | teatrul-odeon-bucuresti | Teatrul Odeon București | BUCURESTI | 1/1/122 | content/posts/ro/Romania/bucuresti/teatrul-odeon-bucuresti.mdx |
+| 77 | ◐ 23.12 18:54 | teatrul-odeon-bucuresti | Teatrul Odeon București | BUCURESTI | 1/1/122 | content/posts/ro/Romania/bucuresti/teatrul-odeon-bucuresti.mdx |
 | 78 | ☐ | cheile-bicajelului | 'Cheile Bicajelului' | Bicaz | 1/1/116 | content/posts/ro/Romania/Neamt/Bicaz/cheile-bicajelului.mdx |
 | 79 | ◐ 23.12 18:25 | piata-orasului-vechi-praga | Piața Orașului Vechi | PRAGA | 1/1/109 | content/posts/ro/cehia/praga/piata-orasului-vechi-praga.mdx |
-| 80 | ☐ | biserica-zlatari | Biserica Zlatari | BUCURESTI | 1/1/107 | content/posts/ro/Romania/bucuresti/biserica-zlatari.mdx |
-| 81 | ☐ | sinagoga-yeshua-tova | Sinagoga Yeshua Tova | BUCURESTI | 1/1/100 | content/posts/ro/Romania/bucuresti/sinagoga-yeshua-tova.mdx |
+| 80 | ◐ 23.12 18:54 | biserica-zlatari | Biserica Zlatari | BUCURESTI | 1/1/107 | content/posts/ro/Romania/bucuresti/biserica-zlatari.mdx |
+| 81 | ◐ 23.12 18:54 | sinagoga-yeshua-tova | Sinagoga Yeshua Tova | BUCURESTI | 1/1/100 | content/posts/ro/Romania/bucuresti/sinagoga-yeshua-tova.mdx |
 | 82 | ☐ | biserica-cretulescu | Biserica Crețulescu | BUCURESTI | 1/1/77 | content/posts/ro/Romania/bucuresti/biserica-cretulescu.mdx |
 | 83 | ☐ | curmatura-lutu-rosu | 'Curmătura Lutu Roșu' | Ceahlau | 1/1/57 | content/posts/ro/Romania/Neamt/ceahlau/curmatura-lutu-rosu.mdx |
 | 84 | ☐ | muzeul-national-de-geologie | Muzeul Național de Geologie | BUCURESTI | 1/1/44 | content/posts/ro/Romania/bucuresti/muzeul-national-de-geologie.mdx |
