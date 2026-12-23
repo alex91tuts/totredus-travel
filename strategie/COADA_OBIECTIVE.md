@@ -156,19 +156,19 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 147 | ✍ 23.12 | palatul-waldstein-praga | Palatul Waldstein | PRAGA | 0/0/86 | content/posts/ro/cehia/praga/palatul-waldstein-praga.mdx |
 | 148 | ✍ 23.12 | biserica-sfantul-nicolae-din-bucuresti | Biserica Sfântul Nicolae din București | BUCURESTI | 0/0/82 | content/posts/ro/Romania/bucuresti/biserica-sfantul-nicolae-din-bucuresti.mdx |
 | 149 | ✍ 23.12 | lacul-bicaz | 'Lacul Bicaz' | Bicaz | 0/0/81 | content/posts/ro/Romania/Neamt/Bicaz/lacul-bicaz.mdx |
-| 150 | ◐ 23.12 22:13 | monumentul-lupoaica-capitolina | Monumentul Lupoaica Capitolină | BUCURESTI | 0/0/81 | content/posts/ro/Romania/bucuresti/monumentul-lupoaica-capitolina.mdx |
+| 150 | ✍ 23.12 | monumentul-lupoaica-capitolina | Monumentul Lupoaica Capitolină | BUCURESTI | 0/0/81 | content/posts/ro/Romania/bucuresti/monumentul-lupoaica-capitolina.mdx |
 | 151 | ✍ 23.12 | lacul-rosu | 'Lacul Roșu' | Bicaz | 0/0/77 | content/posts/ro/Romania/Neamt/Bicaz/lacul-rosu.mdx |
-| 152 | ◐ 23.12 22:13 | observatorul-astronomic-amiral-vasile-urseanu | Observatorul Astronomic „Amiral Vasile Urseanu” | BUCURESTI | 0/0/77 | content/posts/ro/Romania/bucuresti/observatorul-astronomic-amiral-vasile-urseanu.mdx |
-| 153 | ◐ 23.12 22:13 | manastirea-mihai-voda | Mănăstirea Mihai Vodă | BUCURESTI | 0/0/75 | content/posts/ro/Romania/bucuresti/manastirea-mihai-voda.mdx |
+| 152 | ✍ 23.12 | observatorul-astronomic-amiral-vasile-urseanu | Observatorul Astronomic „Amiral Vasile Urseanu” | BUCURESTI | 0/0/77 | content/posts/ro/Romania/bucuresti/observatorul-astronomic-amiral-vasile-urseanu.mdx |
+| 153 | ✍ 23.12 | manastirea-mihai-voda | Mănăstirea Mihai Vodă | BUCURESTI | 0/0/75 | content/posts/ro/Romania/bucuresti/manastirea-mihai-voda.mdx |
 | 154 | ✍ 23.12 | cetatea-neamt | 'Cetatea Neamț' | TARGU NEAMT | 0/0/74 | content/posts/ro/Romania/Neamt/targu-neamt/cetatea-neamt.mdx |
 | 155 | ◐ 23.12 22:27 | catedrala-patriarhala-din-bucuresti | Catedrala Patriarhală din București | BUCURESTI | 0/0/73 | content/posts/ro/Romania/bucuresti/catedrala-patriarhala-din-bucuresti.mdx |
 | 156 | ◐ 23.12 22:27 | muzeul-de-arta-recenta-mare | Muzeul de Artă Recentă MARe | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-recenta-mare.mdx |
 | 157 | ◐ 23.12 22:27 | palatul-de-justitie-din-bucuresti | Palatul de Justiție din București | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/palatul-de-justitie-din-bucuresti.mdx |
 | 158 | ✍ 23.12 | casa-si-muzeul-memorial-ion-creanga-din-humulesti | 'Casa și Muzeul Memorial „Ion Creangă” din Humulești' | TARGU NEAMT | 0/0/69 | content/posts/ro/Romania/Neamt/targu-neamt/casa-si-muzeul-memorial-ion-creanga-din-humulesti.mdx |
-| 159 | ☐ | muzeul-curtea-veche | Muzeul Curtea Veche | BUCURESTI | 0/0/68 | content/posts/ro/Romania/bucuresti/muzeul-curtea-veche.mdx |
+| 159 | ◐ 23.12 22:32 | muzeul-curtea-veche | Muzeul Curtea Veche | BUCURESTI | 0/0/68 | content/posts/ro/Romania/bucuresti/muzeul-curtea-veche.mdx |
 | 160 | ✍ 23.12 | muntele-cozla | 'Muntele Cozla' | PIATRA NEAMT | 0/0/67 | content/posts/ro/Romania/Neamt/piatra-neamt/muntele-cozla.mdx |
-| 161 | ☐ | piata-revolutiei | Piața Revoluției | BUCURESTI | 0/0/64 | content/posts/ro/Romania/bucuresti/piata-revolutiei.mdx |
-| 162 | ☐ | biserica-italiana-sfantul-salvator | Biserica Italiană Sfântul Salvator | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/biserica-italiana-sfantul-salvator.mdx |
+| 161 | ◐ 23.12 22:32 | piata-revolutiei | Piața Revoluției | BUCURESTI | 0/0/64 | content/posts/ro/Romania/bucuresti/piata-revolutiei.mdx |
+| 162 | ◐ 23.12 22:32 | biserica-italiana-sfantul-salvator | Biserica Italiană Sfântul Salvator | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/biserica-italiana-sfantul-salvator.mdx |
 | 163 | ☐ | parcul-natural-vacaresti | Parcul Natural Văcărești | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/parcul-natural-vacaresti.mdx |
 | 164 | ☐ | casa-memoriala-tudor-arghezi | Casa Memorială Tudor Arghezi | BUCURESTI | 0/0/61 | content/posts/ro/Romania/bucuresti/casa-memoriala-tudor-arghezi.mdx |
 | 165 | ☐ | muzeul-national-de-arta-al-romaniei | Muzeul Național de Artă al României | BUCURESTI | 0/0/60 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-al-romaniei.mdx |

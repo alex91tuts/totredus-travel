@@ -27,3 +27,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | la publicare | muzeul-militar-national-regele-ferdinand-i | ce secții s-au redeschis (parcul de tehnică, Armament, Uniforme) |
 | iunie 2027 | parcul-circului-de-stat | au revenit lotușii? ; a început renovarea Circului Metropolitan? |
 | primăvara 2027 | biserica-sfantul-nicolae-din-bucuresti | resfințirea și sfârșitul lucrărilor la curte |
+| decembrie 2028 | observatorul-astronomic-amiral-vasile-urseanu | tabelul planetelor acoperă doar 2027–2028 |
