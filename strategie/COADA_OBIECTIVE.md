@@ -169,20 +169,20 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 160 | ✍ 23.12 | muntele-cozla | 'Muntele Cozla' | PIATRA NEAMT | 0/0/67 | content/posts/ro/Romania/Neamt/piatra-neamt/muntele-cozla.mdx |
 | 161 | ✍ 23.12 | piata-revolutiei | Piața Revoluției | BUCURESTI | 0/0/64 | content/posts/ro/Romania/bucuresti/piata-revolutiei.mdx |
 | 162 | ✍ 23.12 | biserica-italiana-sfantul-salvator | Biserica Italiană Sfântul Salvator | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/biserica-italiana-sfantul-salvator.mdx |
-| 163 | ◐ 23.12 22:51 | parcul-natural-vacaresti | Parcul Natural Văcărești | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/parcul-natural-vacaresti.mdx |
-| 164 | ◐ 23.12 22:51 | casa-memoriala-tudor-arghezi | Casa Memorială Tudor Arghezi | BUCURESTI | 0/0/61 | content/posts/ro/Romania/bucuresti/casa-memoriala-tudor-arghezi.mdx |
-| 165 | ◐ 23.12 22:51 | muzeul-national-de-arta-al-romaniei | Muzeul Național de Artă al României | BUCURESTI | 0/0/60 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-al-romaniei.mdx |
+| 163 | ✍ 24.12 | parcul-natural-vacaresti | Parcul Natural Văcărești | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/parcul-natural-vacaresti.mdx |
+| 164 | ✍ 24.12 | casa-memoriala-tudor-arghezi | Casa Memorială Tudor Arghezi | BUCURESTI | 0/0/61 | content/posts/ro/Romania/bucuresti/casa-memoriala-tudor-arghezi.mdx |
+| 165 | ✍ 24.12 | muzeul-national-de-arta-al-romaniei | Muzeul Național de Artă al României | BUCURESTI | 0/0/60 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-al-romaniei.mdx |
 | 166 | ✍ 23.12 | biblioteca-municipala-din-praga | Biblioteca Municipală din Praga | PRAGA | 0/0/59 | content/posts/ro/cehia/praga/biblioteca-municipala-din-praga.mdx |
 | 167 | ✍ 23.12 | piatra-teiului-piatra-dracului | 'Piatra Teiului (Piatra Dracului)' | Bicaz | 0/0/58 | content/posts/ro/Romania/Neamt/Bicaz/piatra-teiului-piatra-dracului.mdx |
 | 168 | ◐ 24.12 01:11 | memorialul-holocaustului-din-bucuresti | Memorialul Holocaustului din București | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/memorialul-holocaustului-din-bucuresti.mdx |
 | 169 | ◐ 24.12 01:11 | muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania | Muzeul de Istorie al Comunităților Evreiești din România | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania.mdx |
 | 170 | ◐ 24.12 01:11 | casa-experimentelor | Casa Experimentelor | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/casa-experimentelor.mdx |
-| 171 | ☐ | muzeul-national-de-arta-contemporana | Muzeul Național de Artă Contemporană | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-contemporana.mdx |
+| 171 | ◐ 24.12 01:23 | muzeul-national-de-arta-contemporana | Muzeul Național de Artă Contemporană | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-contemporana.mdx |
 | 172 | ✍ 23.12 | poarta-pulberariei-praga | Poarta Pulberăriei | PRAGA | 0/0/53 | content/posts/ro/cehia/praga/poarta-pulberariei-praga.mdx |
-| 173 | ☐ | palatul-sutu | Palatul Suțu | BUCURESTI | 0/0/52 | content/posts/ro/Romania/bucuresti/palatul-sutu.mdx |
+| 173 | ◐ 24.12 01:23 | palatul-sutu | Palatul Suțu | BUCURESTI | 0/0/52 | content/posts/ro/Romania/bucuresti/palatul-sutu.mdx |
 | 174 | ✍ 23.12 | muzeul-simturilor-praga | Muzeul Simțurilor | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/muzeul-simturilor-praga.mdx |
 | 175 | ✍ 23.12 | orasul-nou-praga | Orașul Nou | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/orasul-nou-praga.mdx |
-| 176 | ☐ | fashion-house-outlet-centre-militari | Fashion House Outlet Centre Militari | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/fashion-house-outlet-centre-militari.mdx |
+| 176 | ◐ 24.12 01:23 | fashion-house-outlet-centre-militari | Fashion House Outlet Centre Militari | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/fashion-house-outlet-centre-militari.mdx |
 | 177 | ☐ | parcul-izvor | Parcul Izvor | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/parcul-izvor.mdx |
 | 178 | ✍ 23.12 | turnul-podului-din-orasul-vechi-praga | Turnul Podului din Orașul Vechi | PRAGA | 0/0/45 | content/posts/ro/cehia/praga/turnul-podului-din-orasul-vechi-praga.mdx |
 | 179 | ✍ 23.12 | cheile-sugaului | 'Cheile Șugăului' | Bicaz | 0/0/44 | content/posts/ro/Romania/Neamt/Bicaz/cheile-sugaului.mdx |
