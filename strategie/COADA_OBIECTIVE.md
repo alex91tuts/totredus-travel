@@ -102,8 +102,8 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 93 | ✍ 23.12 | hanul-lui-manuc | Hanul lui Manuc | BUCURESTI | 1/0/143 | content/posts/ro/Romania/bucuresti/hanul-lui-manuc.mdx |
 | 94 | ◐ 23.12 19:22 | cetatea-dacica-petrodava | 'Cetatea Dacica Petrodava' | PIATRA NEAMT | 1/0/114 | content/posts/ro/Romania/Neamt/piatra-neamt/cetatea-dacica-petrodava.mdx |
 | 95 | ✍ 23.12 | primaria-veche-cu-ceasul-astronomic-praga | Primăria Veche cu Ceasul Astronomic | PRAGA | 1/0/94 | content/posts/ro/cehia/praga/primaria-veche-cu-ceasul-astronomic-praga.mdx |
-| 96 | ◐ 23.12 19:19 | biserica-bucur | Biserica Bucur | BUCURESTI | 1/0/88 | content/posts/ro/Romania/bucuresti/biserica-bucur.mdx |
-| 97 | ◐ 23.12 19:20 | muzeul-colectiilor-de-arta | Muzeul Colecțiilor de Artă | BUCURESTI | 1/0/74 | content/posts/ro/Romania/bucuresti/muzeul-colectiilor-de-arta.mdx |
+| 96 | ✍ 23.12 | biserica-bucur | Biserica Bucur | BUCURESTI | 1/0/88 | content/posts/ro/Romania/bucuresti/biserica-bucur.mdx |
+| 97 | ✍ 23.12 | muzeul-colectiilor-de-arta | Muzeul Colecțiilor de Artă | BUCURESTI | 1/0/74 | content/posts/ro/Romania/bucuresti/muzeul-colectiilor-de-arta.mdx |
 | 98 | ◐ 23.12 19:22 | parcul-vysehrad-praga | Parcul Vysehrad | PRAGA | 1/0/46 | content/posts/ro/cehia/praga/parcul-vysehrad-praga.mdx |
 | 99 | ◐ 23.12 19:22 | pasajul-lucerna-din-praga | Pasajul Lucerna din Praga | PRAGA | 1/0/45 | content/posts/ro/cehia/praga/pasajul-lucerna-din-praga.mdx |
 | 100 | ◐ 23.12 19:22 | teatrul-estates-praga | Teatrul Estates | PRAGA | 1/0/36 | content/posts/ro/cehia/praga/teatrul-estates-praga.mdx |
@@ -125,8 +125,8 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 116 | ☐ | amfiteatrul-stefan-cel-mare-targu-neamt | 'Amfiteatrul “Ștefan cel Mare” Târgu Neamț' | TARGU NEAMT | 0/1/32 | content/posts/ro/Romania/Neamt/targu-neamt/amfiteatrul-stefan-cel-mare-targu-neamt.mdx |
 | 117 | ☐ | statuia-lui-mihai-eminescu | Statuia lui Mihai Eminescu | BUCURESTI | 0/1/4 | content/posts/ro/Romania/bucuresti/statuia-lui-mihai-eminescu.mdx |
 | 118 | ☐ | statuia-lui-iuliu-maniu | Statuia lui Iuliu Maniu | BUCURESTI | 0/1/2 | content/posts/ro/Romania/bucuresti/statuia-lui-iuliu-maniu.mdx |
-| 119 | ☐ | biserica-baratia | Biserica Bărăția | BUCURESTI | 0/0/393 | content/posts/ro/Romania/bucuresti/biserica-baratia.mdx |
-| 120 | ☐ | veranda-mall | Veranda Mall | BUCURESTI | 0/0/329 | content/posts/ro/Romania/bucuresti/veranda-mall.mdx |
+| 119 | ◐ 23.12 19:43 | biserica-baratia | Biserica Bărăția | BUCURESTI | 0/0/393 | content/posts/ro/Romania/bucuresti/biserica-baratia.mdx |
+| 120 | ◐ 23.12 19:43 | veranda-mall | Veranda Mall | BUCURESTI | 0/0/329 | content/posts/ro/Romania/bucuresti/veranda-mall.mdx |
 | 121 | ☐ | barajul-bicaz | 'Barajul Bicaz' | Bicaz | 0/0/262 | content/posts/ro/Romania/Neamt/Bicaz/barajul-bicaz.mdx |
 | 122 | ☐ | arcul-de-triumf | Arcul de Triumf | BUCURESTI | 0/0/226 | content/posts/ro/Romania/bucuresti/arcul-de-triumf.mdx |
 | 123 | ☐ | cercul-militar-national | Cercul Militar Național | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/cercul-militar-national.mdx |

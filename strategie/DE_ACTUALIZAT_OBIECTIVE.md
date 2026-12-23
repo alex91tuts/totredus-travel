@@ -16,3 +16,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | martie–aprilie 2027 | piata-unirii | repornirea fântânilor („Pe scurt”, secțiunile despre râu și fântâni, FAQ), magazinul Unirea |
 | decembrie 2027 | piata-republicii-praga | redeschiderea magazinului Kotva |
 | la 6 luni | teatrul-national-din-praga | redeschiderea sălii Nová scéna |
+| la 3 luni | muzeul-k-h-zambaccian, muzeul Pallady | s-au redeschis? (închise „din motive tehnice”) |
