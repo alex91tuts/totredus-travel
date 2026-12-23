@@ -160,11 +160,11 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 151 | ✍ 23.12 | lacul-rosu | 'Lacul Roșu' | Bicaz | 0/0/77 | content/posts/ro/Romania/Neamt/Bicaz/lacul-rosu.mdx |
 | 152 | ☐ | observatorul-astronomic-amiral-vasile-urseanu | Observatorul Astronomic „Amiral Vasile Urseanu” | BUCURESTI | 0/0/77 | content/posts/ro/Romania/bucuresti/observatorul-astronomic-amiral-vasile-urseanu.mdx |
 | 153 | ☐ | manastirea-mihai-voda | Mănăstirea Mihai Vodă | BUCURESTI | 0/0/75 | content/posts/ro/Romania/bucuresti/manastirea-mihai-voda.mdx |
-| 154 | ◐ 23.12 21:17 | cetatea-neamt | 'Cetatea Neamț' | TARGU NEAMT | 0/0/74 | content/posts/ro/Romania/Neamt/targu-neamt/cetatea-neamt.mdx |
+| 154 | ✍ 23.12 | cetatea-neamt | 'Cetatea Neamț' | TARGU NEAMT | 0/0/74 | content/posts/ro/Romania/Neamt/targu-neamt/cetatea-neamt.mdx |
 | 155 | ☐ | catedrala-patriarhala-din-bucuresti | Catedrala Patriarhală din București | BUCURESTI | 0/0/73 | content/posts/ro/Romania/bucuresti/catedrala-patriarhala-din-bucuresti.mdx |
 | 156 | ☐ | muzeul-de-arta-recenta-mare | Muzeul de Artă Recentă MARe | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-recenta-mare.mdx |
 | 157 | ☐ | palatul-de-justitie-din-bucuresti | Palatul de Justiție din București | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/palatul-de-justitie-din-bucuresti.mdx |
-| 158 | ◐ 23.12 21:17 | casa-si-muzeul-memorial-ion-creanga-din-humulesti | 'Casa și Muzeul Memorial „Ion Creangă” din Humulești' | TARGU NEAMT | 0/0/69 | content/posts/ro/Romania/Neamt/targu-neamt/casa-si-muzeul-memorial-ion-creanga-din-humulesti.mdx |
+| 158 | ✍ 23.12 | casa-si-muzeul-memorial-ion-creanga-din-humulesti | 'Casa și Muzeul Memorial „Ion Creangă” din Humulești' | TARGU NEAMT | 0/0/69 | content/posts/ro/Romania/Neamt/targu-neamt/casa-si-muzeul-memorial-ion-creanga-din-humulesti.mdx |
 | 159 | ☐ | muzeul-curtea-veche | Muzeul Curtea Veche | BUCURESTI | 0/0/68 | content/posts/ro/Romania/bucuresti/muzeul-curtea-veche.mdx |
 | 160 | ✍ 23.12 | muntele-cozla | 'Muntele Cozla' | PIATRA NEAMT | 0/0/67 | content/posts/ro/Romania/Neamt/piatra-neamt/muntele-cozla.mdx |
 | 161 | ☐ | piata-revolutiei | Piața Revoluției | BUCURESTI | 0/0/64 | content/posts/ro/Romania/bucuresti/piata-revolutiei.mdx |
@@ -173,7 +173,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 164 | ☐ | casa-memoriala-tudor-arghezi | Casa Memorială Tudor Arghezi | BUCURESTI | 0/0/61 | content/posts/ro/Romania/bucuresti/casa-memoriala-tudor-arghezi.mdx |
 | 165 | ☐ | muzeul-national-de-arta-al-romaniei | Muzeul Național de Artă al României | BUCURESTI | 0/0/60 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-al-romaniei.mdx |
 | 166 | ✍ 23.12 | biblioteca-municipala-din-praga | Biblioteca Municipală din Praga | PRAGA | 0/0/59 | content/posts/ro/cehia/praga/biblioteca-municipala-din-praga.mdx |
-| 167 | ◐ 23.12 21:17 | piatra-teiului-piatra-dracului | 'Piatra Teiului (Piatra Dracului)' | Bicaz | 0/0/58 | content/posts/ro/Romania/Neamt/Bicaz/piatra-teiului-piatra-dracului.mdx |
+| 167 | ✍ 23.12 | piatra-teiului-piatra-dracului | 'Piatra Teiului (Piatra Dracului)' | Bicaz | 0/0/58 | content/posts/ro/Romania/Neamt/Bicaz/piatra-teiului-piatra-dracului.mdx |
 | 168 | ☐ | memorialul-holocaustului-din-bucuresti | Memorialul Holocaustului din București | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/memorialul-holocaustului-din-bucuresti.mdx |
 | 169 | ☐ | muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania | Muzeul de Istorie al Comunităților Evreiești din România | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania.mdx |
 | 170 | ☐ | casa-experimentelor | Casa Experimentelor | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/casa-experimentelor.mdx |
@@ -211,11 +211,11 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 202 | ☐ | gradina-botanica-din-praga | Grădina Botanică din Praga | PRAGA | 0/0/24 | content/posts/ro/cehia/praga/gradina-botanica-din-praga.mdx |
 | 203 | ☐ | catedrala-sfintii-chiril-si-metodiu-praga | Catedrala Sfinții Chiril și Metodiu | PRAGA | 0/0/23 | content/posts/ro/cehia/praga/catedrala-sfintii-chiril-si-metodiu-praga.mdx |
 | 204 | ☐ | o2-arena-praga | O2 Arena | PRAGA | 0/0/23 | content/posts/ro/cehia/praga/o2-arena-praga.mdx |
-| 205 | ☐ | monumentul-eroilor-monumentul-vanatorilor-de-munte-din-targu-neamt | 'Monumentul Eroilor (Monumentul Vânătorilor de Munte) din Târgu Neamț' | TARGU NEAMT | 0/0/22 | content/posts/ro/Romania/Neamt/targu-neamt/monumentul-eroilor-monumentul-vanatorilor-de-munte-din-targu-neamt.mdx |
+| 205 | ◐ 23.12 21:44 | monumentul-eroilor-monumentul-vanatorilor-de-munte-din-targu-neamt | 'Monumentul Eroilor (Monumentul Vânătorilor de Munte) din Târgu Neamț' | TARGU NEAMT | 0/0/22 | content/posts/ro/Romania/Neamt/targu-neamt/monumentul-eroilor-monumentul-vanatorilor-de-munte-din-targu-neamt.mdx |
 | 206 | ☐ | turnul-clopotnitei-lui-henry-praga | Turnul clopotniței lui Henry | PRAGA | 0/0/22 | content/posts/ro/cehia/praga/turnul-clopotnitei-lui-henry-praga.mdx |
-| 207 | ☐ | cascada-duruitoarea | 'Cascada Duruitoarea' | Ceahlau | 0/0/20 | content/posts/ro/Romania/Neamt/ceahlau/cascada-duruitoarea.mdx |
+| 207 | ◐ 23.12 21:44 | cascada-duruitoarea | 'Cascada Duruitoarea' | Ceahlau | 0/0/20 | content/posts/ro/Romania/Neamt/ceahlau/cascada-duruitoarea.mdx |
 | 208 | ☐ | muzeul-miniaturilor-praga | Muzeul Miniaturilor | PRAGA | 0/0/20 | content/posts/ro/cehia/praga/muzeul-miniaturilor-praga.mdx |
-| 209 | ☐ | codrii-de-arama | 'Codrii de Aramă' | TARGU NEAMT | 0/0/19 | content/posts/ro/Romania/Neamt/targu-neamt/codrii-de-arama.mdx |
+| 209 | ◐ 23.12 21:44 | codrii-de-arama | 'Codrii de Aramă' | TARGU NEAMT | 0/0/19 | content/posts/ro/Romania/Neamt/targu-neamt/codrii-de-arama.mdx |
 | 210 | ☐ | monumentul-national-cultural-vysehrad-praga | Monumentul Național Cultural Vyšehrad | PRAGA | 0/0/19 | content/posts/ro/cehia/praga/monumentul-national-cultural-vysehrad-praga.mdx |
 | 211 | ☐ | centrul-istoric-al-orasului-cesky-krumlov | Centrul istoric al orașului Cesky Krumlov | CESKY KRUMLOV | 0/0/18 | content/posts/ro/cehia/cesky-krumlov/centrul-istoric-al-orasului-cesky-krumlov.mdx |
 | 212 | ☐ | muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck | Muzeul de Artă Frederic Storck și Cecilia Cuțescu-Storck | BUCURESTI | 0/0/18 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck.mdx |
