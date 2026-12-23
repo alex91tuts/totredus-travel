@@ -22,7 +22,8 @@ LICENTE = {
     'CC BY-SA 4.0', 'CC BY-SA 3.0', 'CC BY-SA 2.0', 'CC BY 4.0', 'CC BY 3.0', 'CC BY 2.0',
     'CC BY-SA 3.0 RO', 'CC0 1.0',
 }
-ALIAS = {'CC0': 'CC0 1.0', 'Public domain': None, 'PD': None}
+ALIAS = {'CC0': 'CC0 1.0', 'Public domain': None, 'PD': None,
+         'CC BY-SA 3.0 ro': 'CC BY-SA 3.0 RO'}
 
 
 FRANA = ROOT / 'strategie/date/.commons-frana'
