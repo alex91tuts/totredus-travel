@@ -229,7 +229,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 220 | ☐ | cimitirul-vechi-evreiesc-din-praga | Cimitirul Vechi Evreiesc din Praga | PRAGA | 0/0/13 | content/posts/ro/cehia/praga/cimitirul-vechi-evreiesc-din-praga.mdx |
 | 221 | ☐ | coloana-ciumei | Coloana Ciumei | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/coloana-ciumei.mdx |
 | 222 | ☐ | muzeul-fotoatelier-seidel | Muzeul Fotoatelier Seidel | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/muzeul-fotoatelier-seidel.mdx |
-| 223 | ◐ 23.12 22:24 | casa-memoriala-veronica-micle | 'Casa Memorială „Veronica Micle”' | TARGU NEAMT | 0/0/12 | content/posts/ro/Romania/Neamt/targu-neamt/casa-memoriala-veronica-micle.mdx |
+| 223 | ✍ 23.12 | casa-memoriala-veronica-micle | 'Casa Memorială „Veronica Micle”' | TARGU NEAMT | 0/0/12 | content/posts/ro/Romania/Neamt/targu-neamt/casa-memoriala-veronica-micle.mdx |
 | 224 | ☐ | memorialul-jan-palach-praga | Memorialul Jan Palach | PRAGA | 0/0/11 | content/posts/ro/cehia/praga/memorialul-jan-palach-praga.mdx |
 | 225 | ☐ | bucharest-mall | Bucharest Mall | BUCURESTI | 0/0/10 | content/posts/ro/Romania/bucuresti/bucharest-mall.mdx |
 | 226 | ☐ | muzeul-nicolae-minovici | Muzeul Nicolae Minovici | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-nicolae-minovici.mdx |
@@ -237,13 +237,13 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 228 | ☐ | palatul-sternberg-praga | Palatul Sternberg | PRAGA | 0/0/9 | content/posts/ro/cehia/praga/palatul-sternberg-praga.mdx |
 | 229 | ☐ | statuia-lui-corneliu-coposu | Statuia lui Corneliu Coposu | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/statuia-lui-corneliu-coposu.mdx |
 | 230 | ☐ | monumentul-eroilor-aerului | Monumentul Eroilor Aerului | BUCURESTI | 0/0/7 | content/posts/ro/Romania/bucuresti/monumentul-eroilor-aerului.mdx |
-| 231 | ◐ 23.12 22:24 | muzeul-de-istorie-si-arheologie-piatra-neamt | 'Muzeul de Istorie și Arheologie Piatra Neamț' | PIATRA NEAMT | 0/0/7 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-istorie-si-arheologie-piatra-neamt.mdx |
+| 231 | ✍ 23.12 | muzeul-de-istorie-si-arheologie-piatra-neamt | 'Muzeul de Istorie și Arheologie Piatra Neamț' | PIATRA NEAMT | 0/0/7 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-istorie-si-arheologie-piatra-neamt.mdx |
 | 232 | ☐ | klet | Klet' | CESKY KRUMLOV | 0/0/6 | content/posts/ro/cehia/cesky-krumlov/klet.mdx |
 | 233 | ☐ | muzeul-comunismului-praga | Muzeul Comunismului | PRAGA | 0/0/6 | content/posts/ro/cehia/praga/muzeul-comunismului-praga.mdx |
 | 234 | ☐ | muzeul-tehnic-national-praga | Muzeul Tehnic Național | PRAGA | 0/0/6 | content/posts/ro/cehia/praga/muzeul-tehnic-national-praga.mdx |
 | 235 | ☐ | gradina-castelului | Grădina Castelului | CESKY KRUMLOV | 0/0/5 | content/posts/ro/cehia/cesky-krumlov/gradina-castelului.mdx |
 | 236 | ☐ | manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga | Mănăstirea Sfânta Agnes din Boemia - Galeria Națională Praga | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga.mdx |
-| 237 | ◐ 23.12 22:24 | muzeul-de-etnografie-din-piatra-neamt | 'Muzeul de Etnografie din Piatra Neamț' | PIATRA NEAMT | 0/0/5 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-etnografie-din-piatra-neamt.mdx |
+| 237 | ✍ 23.12 | muzeul-de-etnografie-din-piatra-neamt | 'Muzeul de Etnografie din Piatra Neamț' | PIATRA NEAMT | 0/0/5 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-etnografie-din-piatra-neamt.mdx |
 | 238 | ☐ | muzeul-george-severeanu | Muzeul George Severeanu | BUCURESTI | 0/0/5 | content/posts/ro/Romania/bucuresti/muzeul-george-severeanu.mdx |
 | 239 | ☐ | muzeul-karel-zeman-praga | Muzeul Karel Zeman | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/muzeul-karel-zeman-praga.mdx |
 | 240 | ☐ | muzeul-razboiului-rece-praga | Muzeul Războiului Rece | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/muzeul-razboiului-rece-praga.mdx |
