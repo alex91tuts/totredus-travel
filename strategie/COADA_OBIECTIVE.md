@@ -19,14 +19,14 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 11 | ✍ 23.12 | centrul-vechi | Centrul Vechi | BUCURESTI | 5/5/1099 | content/posts/ro/Romania/bucuresti/centrul-vechi.mdx |
 | 12 | ✍ 23.12 | manastirea-radu-voda | Mănăstirea Radu Vodă | BUCURESTI | 5/4/429 | content/posts/ro/Romania/bucuresti/manastirea-radu-voda.mdx |
 | 13 | ✍ 23.12 | foisorul-de-foc | Foisorul de Foc | BUCURESTI | 5/3/526 | content/posts/ro/Romania/bucuresti/foisorul-de-foc.mdx |
-| 14 | ◐ 23.12 16:43 | parcul-herastrau | Parcul Herăstrău | BUCURESTI | 5/3/469 | content/posts/ro/Romania/bucuresti/parcul-herastrau.mdx |
+| 14 | ✍ 23.12 | parcul-herastrau | Parcul Herăstrău | BUCURESTI | 5/3/469 | content/posts/ro/Romania/bucuresti/parcul-herastrau.mdx |
 | 15 | ✍ 23.12 | biserica-doamnei | Biserica Doamnei | BUCURESTI | 5/3/135 | content/posts/ro/Romania/bucuresti/biserica-doamnei.mdx |
 | 16 | ✍ 23.12 | piata-venceslas-praga | Piața Venceslas | PRAGA | 5/2/358 | content/posts/ro/cehia/praga/piata-venceslas-praga.mdx |
 | 17 | ✍ 23.12 | muzeul-speculum-alchemiae-praga | Muzeul Speculum Alchemiae | PRAGA | 5/1/160 | content/posts/ro/cehia/praga/muzeul-speculum-alchemiae-praga.mdx |
-| 18 | ◐ 23.12 16:43 | oraselul-copiilor | Orășelul Copiilor | BUCURESTI | 4/4/772 | content/posts/ro/Romania/bucuresti/oraselul-copiilor.mdx |
+| 18 | ✍ 23.12 | oraselul-copiilor | Orășelul Copiilor | BUCURESTI | 4/4/772 | content/posts/ro/Romania/bucuresti/oraselul-copiilor.mdx |
 | 19 | ◐ 23.12 16:43 | catedrala-mantuirii-neamului | Catedrala Mântuirii Neamului | BUCURESTI | 4/3/1228 | content/posts/ro/Romania/bucuresti/catedrala-mantuirii-neamului.mdx |
 | 20 | ✍ 23.12 | bebelusii-taratori-praga | Bebelușii Târâtori | PRAGA | 4/2/114 | content/posts/ro/cehia/praga/bebelusii-taratori-praga.mdx |
-| 21 | ◐ 23.12 16:43 | stadionul-national-arena-bucuresti | Stadionul Național Arena București | BUCURESTI | 4/1/586 | content/posts/ro/Romania/bucuresti/stadionul-national-arena-bucuresti.mdx |
+| 21 | ✍ 23.12 | stadionul-national-arena-bucuresti | Stadionul Național Arena București | BUCURESTI | 4/1/586 | content/posts/ro/Romania/bucuresti/stadionul-national-arena-bucuresti.mdx |
 | 22 | ◐ 23.12 16:43 | palatul-regal | Palatul Regal | BUCURESTI | 4/1/454 | content/posts/ro/Romania/bucuresti/palatul-regal.mdx |
 | 23 | ◐ 23.12 16:43 | biserica-boteanu | Biserica Boteanu | BUCURESTI | 4/0/391 | content/posts/ro/Romania/bucuresti/biserica-boteanu.mdx |
 | 24 | ◐ 23.12 16:45 | statuia-omul-atarnand-praga | Statuia Omul Atârnând (sau Omul Atârnând în Aer) | PRAGA | 3/2/154 | content/posts/ro/cehia/praga/statuia-omul-atarnand-praga.mdx |
@@ -36,10 +36,10 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 28 | ◐ 23.12 16:45 | strada-parizska-praga | Strada Parizska | PRAGA | 3/0/68 | content/posts/ro/cehia/praga/strada-parizska-praga.mdx |
 | 29 | ◐ 23.12 16:45 | statuile-care-urineaza-praga | Statuile care urinează | PRAGA | 3/0/62 | content/posts/ro/cehia/praga/statuile-care-urineaza-praga.mdx |
 | 30 | ◐ 23.12 17:13 | palladium-praga | Palladium Praga | PRAGA | 2/14/328 | content/posts/ro/cehia/praga/palladium-praga.mdx |
-| 31 | ☐ | militari-shopping | Militari Shopping | BUCURESTI | 2/12/195 | content/posts/ro/Romania/bucuresti/militari-shopping.mdx |
-| 32 | ☐ | sinagoga-mare-din-bucuresti | Sinagoga Mare din București | BUCURESTI | 2/12/153 | content/posts/ro/Romania/bucuresti/sinagoga-mare-din-bucuresti.mdx |
+| 31 | ◐ 23.12 17:14 | militari-shopping | Militari Shopping | BUCURESTI | 2/12/195 | content/posts/ro/Romania/bucuresti/militari-shopping.mdx |
+| 32 | ◐ 23.12 17:14 | sinagoga-mare-din-bucuresti | Sinagoga Mare din București | BUCURESTI | 2/12/153 | content/posts/ro/Romania/bucuresti/sinagoga-mare-din-bucuresti.mdx |
 | 33 | ☐ | dealul-pietricica | 'Dealul Pietricica' | PIATRA NEAMT | 2/11/255 | content/posts/ro/Romania/Neamt/piatra-neamt/dealul-pietricica.mdx |
-| 34 | ☐ | parcul-alexandru-ioan-cuza | Parcul Alexandru Ioan Cuza | BUCURESTI | 2/11/255 | content/posts/ro/Romania/bucuresti/parcul-alexandru-ioan-cuza.mdx |
+| 34 | ◐ 23.12 17:14 | parcul-alexandru-ioan-cuza | Parcul Alexandru Ioan Cuza | BUCURESTI | 2/11/255 | content/posts/ro/Romania/bucuresti/parcul-alexandru-ioan-cuza.mdx |
 | 35 | ◐ 23.12 17:13 | beraria-manastirii-strahov-praga | Berăria Mănăstirii Strahov | PRAGA | 2/7/41 | content/posts/ro/cehia/praga/beraria-manastirii-strahov-praga.mdx |
 | 36 | ☐ | manastirea-agapia | 'Mănăstirea Agapia' | AGAPIA | 2/5/331 | content/posts/ro/Romania/Neamt/Agapia/manastirea-agapia.mdx |
 | 37 | ☐ | calea-victoriei | Calea Victoriei | BUCURESTI | 2/4/167 | content/posts/ro/Romania/bucuresti/calea-victoriei.mdx |

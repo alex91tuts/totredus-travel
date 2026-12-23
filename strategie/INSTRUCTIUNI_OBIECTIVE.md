@@ -24,7 +24,6 @@ Repo: `C:\Users\alexp\apps\totredus-travel`. Scrii în română. Primești 1–3
 
 ## Tehnic
 - Fapte: WebSearch, WebFetch sau curl. Oficial pentru program și prețuri. Wikipedia prin API, cu User-Agent `TopLocuriBot/1.0`.
-- Volume (opțional, o singură cerere pe obiectiv): din `strategie/date`, `python -I -X utf8 kw.py volume cuvinte.txt out.json` (fișierele tale au slug-ul în nume). Nu afișa cheia. La codul 3 treci mai departe fără.
 - Poze: `python -X utf8 scripts/commons-foto.py cauta|cat|ia` (așteaptă singur între cereri; la 429 aștepți un minut). Faci o planșă cu PIL și te uiți la ea cu Read înainte să alegi. Ștergi pozele pe care le-ai descărcat și nu le folosești.
 - Pozele: orizontale 1300 px, verticale 800–900 px, sub ~250 KB.
 - Oferte: caută întâi cardurile gata făcute în `content/posts/ro` (`grep -rh "tur.html" | grep -i <oras>`, hotelurile din `cazare-<oras>.mdx`). Pagini noi de parteneri: doar dacă locul le cere, prin WebSearch și browserul integrat, o pagină odată. La 429 sau „Just a moment” te oprești; nu ocolești verificarea. Un card fără notă sau poză confirmată rămâne fără ele.
@@ -45,3 +44,7 @@ slug; cuvinte; poze; oferte; greșelile găsite în fișa veche; ce n-ai putut c
 ## Fișiere temporare
 
 Folderul temporar e comun cu alți agenți care lucrează în același timp. Pune-ți scripturile într-un subfolder propriu, cu numele primului tău obiectiv, ca să nu le suprascrii pe ale altora.
+
+## Fără interogări plătite
+
+Nu folosi DataForSEO (`dfs.py`, `kw.py`): fiecare interogare costă. Păstrezi `keyword` din fișa veche sau îl alegi după cum se numește locul de obicei.
