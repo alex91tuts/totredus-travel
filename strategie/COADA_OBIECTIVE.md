@@ -36,10 +36,10 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 28 | ✍ 23.12 | strada-parizska-praga | Strada Parizska | PRAGA | 3/0/68 | content/posts/ro/cehia/praga/strada-parizska-praga.mdx |
 | 29 | ✍ 23.12 | statuile-care-urineaza-praga | Statuile care urinează | PRAGA | 3/0/62 | content/posts/ro/cehia/praga/statuile-care-urineaza-praga.mdx |
 | 30 | ✍ 23.12 | palladium-praga | Palladium Praga | PRAGA | 2/14/328 | content/posts/ro/cehia/praga/palladium-praga.mdx |
-| 31 | ◐ 23.12 17:14 | militari-shopping | Militari Shopping | BUCURESTI | 2/12/195 | content/posts/ro/Romania/bucuresti/militari-shopping.mdx |
-| 32 | ◐ 23.12 17:14 | sinagoga-mare-din-bucuresti | Sinagoga Mare din București | BUCURESTI | 2/12/153 | content/posts/ro/Romania/bucuresti/sinagoga-mare-din-bucuresti.mdx |
+| 31 | ✍ 23.12 | militari-shopping | Militari Shopping | BUCURESTI | 2/12/195 | content/posts/ro/Romania/bucuresti/militari-shopping.mdx |
+| 32 | ✍ 23.12 | sinagoga-mare-din-bucuresti | Sinagoga Mare din București | BUCURESTI | 2/12/153 | content/posts/ro/Romania/bucuresti/sinagoga-mare-din-bucuresti.mdx |
 | 33 | ✍ 23.12 | dealul-pietricica | 'Dealul Pietricica' | PIATRA NEAMT | 2/11/255 | content/posts/ro/Romania/Neamt/piatra-neamt/dealul-pietricica.mdx |
-| 34 | ◐ 23.12 17:14 | parcul-alexandru-ioan-cuza | Parcul Alexandru Ioan Cuza | BUCURESTI | 2/11/255 | content/posts/ro/Romania/bucuresti/parcul-alexandru-ioan-cuza.mdx |
+| 34 | ✍ 23.12 | parcul-alexandru-ioan-cuza | Parcul Alexandru Ioan Cuza | BUCURESTI | 2/11/255 | content/posts/ro/Romania/bucuresti/parcul-alexandru-ioan-cuza.mdx |
 | 35 | ✍ 23.12 | beraria-manastirii-strahov-praga | Berăria Mănăstirii Strahov | PRAGA | 2/7/41 | content/posts/ro/cehia/praga/beraria-manastirii-strahov-praga.mdx |
 | 36 | ✍ 23.12 | manastirea-agapia | 'Mănăstirea Agapia' | AGAPIA | 2/5/331 | content/posts/ro/Romania/Neamt/Agapia/manastirea-agapia.mdx |
 | 37 | ✍ 23.12 | calea-victoriei | Calea Victoriei | BUCURESTI | 2/4/167 | content/posts/ro/Romania/bucuresti/calea-victoriei.mdx |
@@ -55,15 +55,15 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 47 | ◐ 23.12 17:52 | muzeul-national-al-aviatiei-romane | Muzeul Național al Aviației Române | BUCURESTI | 2/1/169 | content/posts/ro/Romania/bucuresti/muzeul-national-al-aviatiei-romane.mdx |
 | 48 | ◐ 23.12 17:44 | castelul-praga | Castelul Praga | PRAGA | 2/1/168 | content/posts/ro/cehia/praga/castelul-praga.mdx |
 | 49 | ◐ 23.12 17:52 | biserica-sfantul-gheorghe-nou | Biserica Sfântul Gheorghe Nou | BUCURESTI | 2/1/147 | content/posts/ro/Romania/bucuresti/biserica-sfantul-gheorghe-nou.mdx |
-| 50 | ☐ | biserica-domnita-balasa | Biserica Domnița Bălașa | BUCURESTI | 2/1/102 | content/posts/ro/Romania/bucuresti/biserica-domnita-balasa.mdx |
+| 50 | ◐ 23.12 17:55 | biserica-domnita-balasa | Biserica Domnița Bălașa | BUCURESTI | 2/1/102 | content/posts/ro/Romania/bucuresti/biserica-domnita-balasa.mdx |
 | 51 | ◐ 23.12 17:53 | jgheabul-cu-hotar | 'Jgheabul cu Hotar' | Ceahlau | 2/1/81 | content/posts/ro/Romania/Neamt/ceahlau/jgheabul-cu-hotar.mdx |
 | 52 | ◐ 23.12 17:44 | biserica-sfantul-francisc-de-assisi-praga | Biserica Sfântul Francisc de Assisi | PRAGA | 2/1/31 | content/posts/ro/cehia/praga/biserica-sfantul-francisc-de-assisi-praga.mdx |
-| 53 | ☐ | palatul-cotroceni | Palatul Cotroceni | BUCURESTI | 2/0/127 | content/posts/ro/Romania/bucuresti/palatul-cotroceni.mdx |
+| 53 | ◐ 23.12 17:55 | palatul-cotroceni | Palatul Cotroceni | BUCURESTI | 2/0/127 | content/posts/ro/Romania/bucuresti/palatul-cotroceni.mdx |
 | 54 | ◐ 23.12 17:44 | parcul-letna-praga | Parcul Letná | PRAGA | 2/0/106 | content/posts/ro/cehia/praga/parcul-letna-praga.mdx |
 | 55 | ☐ | parcul-kampa-praga | Parcul Kampa | PRAGA | 2/0/92 | content/posts/ro/cehia/praga/parcul-kampa-praga.mdx |
 | 56 | ☐ | piata-republicii-praga | Piața Republicii | PRAGA | 2/0/89 | content/posts/ro/cehia/praga/piata-republicii-praga.mdx |
 | 57 | ☐ | bazilica-sfantul-petru-si-sfantul-pavel-praga | Bazilica Sfântul Petru și Sfântul Pavel | PRAGA | 2/0/86 | content/posts/ro/cehia/praga/bazilica-sfantul-petru-si-sfantul-pavel-praga.mdx |
-| 58 | ☐ | palatul-parlamentului | Palatul Parlamentului | BUCURESTI | 1/12/573 | content/posts/ro/Romania/bucuresti/palatul-parlamentului.mdx |
+| 58 | ◐ 23.12 17:55 | palatul-parlamentului | Palatul Parlamentului | BUCURESTI | 1/12/573 | content/posts/ro/Romania/bucuresti/palatul-parlamentului.mdx |
 | 59 | ☐ | parcul-carol | Parcul Carol | BUCURESTI | 1/10/297 | content/posts/ro/Romania/bucuresti/parcul-carol.mdx |
 | 60 | ☐ | uniunea-arhitectilor-din-romania | Uniunea Arhitecților din România | BUCURESTI | 1/10/220 | content/posts/ro/Romania/bucuresti/uniunea-arhitectilor-din-romania.mdx |
 | 61 | ☐ | biserica-maicii-domnului-din-tyn-praga | Biserica Maicii Domnului din Týn | PRAGA | 1/10/102 | content/posts/ro/cehia/praga/biserica-maicii-domnului-din-tyn-praga.mdx |
@@ -79,7 +79,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 71 | ☐ | piata-unirii | Piața Unirii | BUCURESTI | 1/1/796 | content/posts/ro/Romania/bucuresti/piata-unirii.mdx |
 | 72 | ☐ | muzeul-kitsch-ului-romanesc | Muzeul Kitsch-ului Românesc | BUCURESTI | 1/1/171 | content/posts/ro/Romania/bucuresti/muzeul-kitsch-ului-romanesc.mdx |
 | 73 | ☐ | palatul-primaverii | Palatul Primăverii | BUCURESTI | 1/1/167 | content/posts/ro/Romania/bucuresti/palatul-primaverii.mdx |
-| 74 | ☐ | varful-cozla | 'Vârful Cozla' | PIATRA NEAMT | 1/1/166 | content/posts/ro/Romania/Neamt/piatra-neamt/varful-cozla.mdx |
+| 74 | ◐ 23.12 17:53 | varful-cozla | 'Vârful Cozla' | PIATRA NEAMT | 1/1/166 | content/posts/ro/Romania/Neamt/piatra-neamt/varful-cozla.mdx |
 | 75 | ☐ | parcul-kiseleff | Parcul Kiseleff | BUCURESTI | 1/1/132 | content/posts/ro/Romania/bucuresti/parcul-kiseleff.mdx |
 | 76 | ☐ | parcul-cismigiu | Parcul Cișmigiu | BUCURESTI | 1/1/130 | content/posts/ro/Romania/bucuresti/parcul-cismigiu.mdx |
 | 77 | ☐ | teatrul-odeon-bucuresti | Teatrul Odeon București | BUCURESTI | 1/1/122 | content/posts/ro/Romania/bucuresti/teatrul-odeon-bucuresti.mdx |
