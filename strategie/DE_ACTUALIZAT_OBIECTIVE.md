@@ -28,3 +28,5 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | iunie 2027 | parcul-circului-de-stat | au revenit lotușii? ; a început renovarea Circului Metropolitan? |
 | primăvara 2027 | biserica-sfantul-nicolae-din-bucuresti | resfințirea și sfârșitul lucrărilor la curte |
 | decembrie 2028 | observatorul-astronomic-amiral-vasile-urseanu | tabelul planetelor acoperă doar 2027–2028 |
+| 20 aprilie 2027 | muzeul-de-arta-recenta-mare | expoziția principală se termină pe 25.04.2027: titlul secțiunii, excerpt, text |
+| vara 2027 | catedrala-patriarhala-din-bucuresti | restaurarea picturii din pridvor |

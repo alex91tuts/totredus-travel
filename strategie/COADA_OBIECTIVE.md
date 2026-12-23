@@ -161,17 +161,17 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 152 | ✍ 23.12 | observatorul-astronomic-amiral-vasile-urseanu | Observatorul Astronomic „Amiral Vasile Urseanu” | BUCURESTI | 0/0/77 | content/posts/ro/Romania/bucuresti/observatorul-astronomic-amiral-vasile-urseanu.mdx |
 | 153 | ✍ 23.12 | manastirea-mihai-voda | Mănăstirea Mihai Vodă | BUCURESTI | 0/0/75 | content/posts/ro/Romania/bucuresti/manastirea-mihai-voda.mdx |
 | 154 | ✍ 23.12 | cetatea-neamt | 'Cetatea Neamț' | TARGU NEAMT | 0/0/74 | content/posts/ro/Romania/Neamt/targu-neamt/cetatea-neamt.mdx |
-| 155 | ◐ 23.12 22:27 | catedrala-patriarhala-din-bucuresti | Catedrala Patriarhală din București | BUCURESTI | 0/0/73 | content/posts/ro/Romania/bucuresti/catedrala-patriarhala-din-bucuresti.mdx |
-| 156 | ◐ 23.12 22:27 | muzeul-de-arta-recenta-mare | Muzeul de Artă Recentă MARe | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-recenta-mare.mdx |
-| 157 | ◐ 23.12 22:27 | palatul-de-justitie-din-bucuresti | Palatul de Justiție din București | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/palatul-de-justitie-din-bucuresti.mdx |
+| 155 | ✍ 23.12 | catedrala-patriarhala-din-bucuresti | Catedrala Patriarhală din București | BUCURESTI | 0/0/73 | content/posts/ro/Romania/bucuresti/catedrala-patriarhala-din-bucuresti.mdx |
+| 156 | ✍ 23.12 | muzeul-de-arta-recenta-mare | Muzeul de Artă Recentă MARe | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-recenta-mare.mdx |
+| 157 | ✍ 23.12 | palatul-de-justitie-din-bucuresti | Palatul de Justiție din București | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/palatul-de-justitie-din-bucuresti.mdx |
 | 158 | ✍ 23.12 | casa-si-muzeul-memorial-ion-creanga-din-humulesti | 'Casa și Muzeul Memorial „Ion Creangă” din Humulești' | TARGU NEAMT | 0/0/69 | content/posts/ro/Romania/Neamt/targu-neamt/casa-si-muzeul-memorial-ion-creanga-din-humulesti.mdx |
 | 159 | ◐ 23.12 22:32 | muzeul-curtea-veche | Muzeul Curtea Veche | BUCURESTI | 0/0/68 | content/posts/ro/Romania/bucuresti/muzeul-curtea-veche.mdx |
 | 160 | ✍ 23.12 | muntele-cozla | 'Muntele Cozla' | PIATRA NEAMT | 0/0/67 | content/posts/ro/Romania/Neamt/piatra-neamt/muntele-cozla.mdx |
 | 161 | ◐ 23.12 22:32 | piata-revolutiei | Piața Revoluției | BUCURESTI | 0/0/64 | content/posts/ro/Romania/bucuresti/piata-revolutiei.mdx |
 | 162 | ◐ 23.12 22:32 | biserica-italiana-sfantul-salvator | Biserica Italiană Sfântul Salvator | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/biserica-italiana-sfantul-salvator.mdx |
-| 163 | ☐ | parcul-natural-vacaresti | Parcul Natural Văcărești | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/parcul-natural-vacaresti.mdx |
-| 164 | ☐ | casa-memoriala-tudor-arghezi | Casa Memorială Tudor Arghezi | BUCURESTI | 0/0/61 | content/posts/ro/Romania/bucuresti/casa-memoriala-tudor-arghezi.mdx |
-| 165 | ☐ | muzeul-national-de-arta-al-romaniei | Muzeul Național de Artă al României | BUCURESTI | 0/0/60 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-al-romaniei.mdx |
+| 163 | ◐ 23.12 22:51 | parcul-natural-vacaresti | Parcul Natural Văcărești | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/parcul-natural-vacaresti.mdx |
+| 164 | ◐ 23.12 22:51 | casa-memoriala-tudor-arghezi | Casa Memorială Tudor Arghezi | BUCURESTI | 0/0/61 | content/posts/ro/Romania/bucuresti/casa-memoriala-tudor-arghezi.mdx |
+| 165 | ◐ 23.12 22:51 | muzeul-national-de-arta-al-romaniei | Muzeul Național de Artă al României | BUCURESTI | 0/0/60 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-al-romaniei.mdx |
 | 166 | ✍ 23.12 | biblioteca-municipala-din-praga | Biblioteca Municipală din Praga | PRAGA | 0/0/59 | content/posts/ro/cehia/praga/biblioteca-municipala-din-praga.mdx |
 | 167 | ✍ 23.12 | piatra-teiului-piatra-dracului | 'Piatra Teiului (Piatra Dracului)' | Bicaz | 0/0/58 | content/posts/ro/Romania/Neamt/Bicaz/piatra-teiului-piatra-dracului.mdx |
 | 168 | ☐ | memorialul-holocaustului-din-bucuresti | Memorialul Holocaustului din București | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/memorialul-holocaustului-din-bucuresti.mdx |
