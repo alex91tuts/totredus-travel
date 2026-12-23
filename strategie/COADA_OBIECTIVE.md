@@ -115,11 +115,11 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 106 | ✍ 23.12 | sinagoga-pinkas-muzeul-evreiesc-din-praga | Sinagoga Pinkas, Muzeul Evreiesc din Praga | PRAGA | 1/0/11 | content/posts/ro/cehia/praga/sinagoga-pinkas-muzeul-evreiesc-din-praga.mdx |
 | 107 | ◐ 23.12 19:47 | loreta-praga | Loreta Praga | PRAGA | 0/12/108 | content/posts/ro/cehia/praga/loreta-praga.mdx |
 | 108 | ◐ 23.12 19:47 | manastirea-varatec | 'Mănăstirea Văratec' | AGAPIA | 0/10/76 | content/posts/ro/Romania/Neamt/Agapia/manastirea-varatec.mdx |
-| 109 | ◐ 23.12 19:41 | manastirea-stavropoleos | Mănăstirea Stavropoleos | BUCURESTI | 0/5/74 | content/posts/ro/Romania/bucuresti/manastirea-stavropoleos.mdx |
+| 109 | ✍ 23.12 | manastirea-stavropoleos | Mănăstirea Stavropoleos | BUCURESTI | 0/5/74 | content/posts/ro/Romania/bucuresti/manastirea-stavropoleos.mdx |
 | 110 | ☐ | primaria-din-cesky-krumlov | Primăria din Český Krumlov | CESKY KRUMLOV | 0/4/0 | content/posts/ro/cehia/cesky-krumlov/primaria-din-cesky-krumlov.mdx |
-| 111 | ◐ 23.12 19:41 | gradina-zoologica-bucuresti | Grădina Zoologică București | BUCURESTI | 0/3/140 | content/posts/ro/Romania/bucuresti/gradina-zoologica-bucuresti.mdx |
+| 111 | ✍ 23.12 | gradina-zoologica-bucuresti | Grădina Zoologică București | BUCURESTI | 0/3/140 | content/posts/ro/Romania/bucuresti/gradina-zoologica-bucuresti.mdx |
 | 112 | ◐ 23.12 19:47 | telegondola-piatra-neamt | 'Telegondola Piatra Neamț' | PIATRA NEAMT | 0/1/201 | content/posts/ro/Romania/Neamt/piatra-neamt/telegondola-piatra-neamt.mdx |
-| 113 | ◐ 23.12 19:41 | memorialul-renasterii | Memorialul Renașterii | BUCURESTI | 0/1/164 | content/posts/ro/Romania/bucuresti/memorialul-renasterii.mdx |
+| 113 | ✍ 23.12 | memorialul-renasterii | Memorialul Renașterii | BUCURESTI | 0/1/164 | content/posts/ro/Romania/bucuresti/memorialul-renasterii.mdx |
 | 114 | ☐ | turnul-lui-stefan-cel-mare | 'Turnul lui Ștefan cel Mare' | PIATRA NEAMT | 0/1/93 | content/posts/ro/Romania/Neamt/piatra-neamt/turnul-lui-stefan-cel-mare.mdx |
 | 115 | ◐ 23.12 19:47 | hradcany-praga | Hradčany | PRAGA | 0/1/50 | content/posts/ro/cehia/praga/hradcany-praga.mdx |
 | 116 | ☐ | amfiteatrul-stefan-cel-mare-targu-neamt | 'Amfiteatrul “Ștefan cel Mare” Târgu Neamț' | TARGU NEAMT | 0/1/32 | content/posts/ro/Romania/Neamt/targu-neamt/amfiteatrul-stefan-cel-mare-targu-neamt.mdx |
@@ -129,9 +129,9 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 120 | ✍ 23.12 | veranda-mall | Veranda Mall | BUCURESTI | 0/0/329 | content/posts/ro/Romania/bucuresti/veranda-mall.mdx |
 | 121 | ☐ | barajul-bicaz | 'Barajul Bicaz' | Bicaz | 0/0/262 | content/posts/ro/Romania/Neamt/Bicaz/barajul-bicaz.mdx |
 | 122 | ◐ 23.12 20:05 | arcul-de-triumf | Arcul de Triumf | BUCURESTI | 0/0/226 | content/posts/ro/Romania/bucuresti/arcul-de-triumf.mdx |
-| 123 | ☐ | cercul-militar-national | Cercul Militar Național | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/cercul-militar-national.mdx |
-| 124 | ☐ | muzeul-simturilor-bucuresti | Muzeul Simțurilor București | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/muzeul-simturilor-bucuresti.mdx |
-| 125 | ☐ | muzeul-national-de-istorie-naturala-grigore-antipa | Muzeul Național de Istorie Naturală Grigore Antipa | BUCURESTI | 0/0/205 | content/posts/ro/Romania/bucuresti/muzeul-national-de-istorie-naturala-grigore-antipa.mdx |
+| 123 | ◐ 23.12 20:12 | cercul-militar-national | Cercul Militar Național | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/cercul-militar-national.mdx |
+| 124 | ◐ 23.12 20:12 | muzeul-simturilor-bucuresti | Muzeul Simțurilor București | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/muzeul-simturilor-bucuresti.mdx |
+| 125 | ◐ 23.12 20:12 | muzeul-national-de-istorie-naturala-grigore-antipa | Muzeul Național de Istorie Naturală Grigore Antipa | BUCURESTI | 0/0/205 | content/posts/ro/Romania/bucuresti/muzeul-national-de-istorie-naturala-grigore-antipa.mdx |
 | 126 | ☐ | biserica-sfantul-anton-curtea-veche | Biserica Sfântul Anton - Curtea Veche | BUCURESTI | 0/0/192 | content/posts/ro/Romania/bucuresti/biserica-sfantul-anton-curtea-veche.mdx |
 | 127 | ☐ | parcul-tei | Parcul Tei | BUCURESTI | 0/0/188 | content/posts/ro/Romania/bucuresti/parcul-tei.mdx |
 | 128 | ☐ | biserica-anglicana-a-invierii | Biserica Anglicană a Învierii | BUCURESTI | 0/0/179 | content/posts/ro/Romania/bucuresti/biserica-anglicana-a-invierii.mdx |
