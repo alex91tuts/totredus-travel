@@ -174,9 +174,9 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 165 | ✍ 24.12 | muzeul-national-de-arta-al-romaniei | Muzeul Național de Artă al României | BUCURESTI | 0/0/60 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-al-romaniei.mdx |
 | 166 | ✍ 23.12 | biblioteca-municipala-din-praga | Biblioteca Municipală din Praga | PRAGA | 0/0/59 | content/posts/ro/cehia/praga/biblioteca-municipala-din-praga.mdx |
 | 167 | ✍ 23.12 | piatra-teiului-piatra-dracului | 'Piatra Teiului (Piatra Dracului)' | Bicaz | 0/0/58 | content/posts/ro/Romania/Neamt/Bicaz/piatra-teiului-piatra-dracului.mdx |
-| 168 | ◐ 24.12 01:11 | memorialul-holocaustului-din-bucuresti | Memorialul Holocaustului din București | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/memorialul-holocaustului-din-bucuresti.mdx |
-| 169 | ◐ 24.12 01:11 | muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania | Muzeul de Istorie al Comunităților Evreiești din România | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania.mdx |
-| 170 | ◐ 24.12 01:11 | casa-experimentelor | Casa Experimentelor | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/casa-experimentelor.mdx |
+| 168 | ✍ 24.12 | memorialul-holocaustului-din-bucuresti | Memorialul Holocaustului din București | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/memorialul-holocaustului-din-bucuresti.mdx |
+| 169 | ✍ 24.12 | muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania | Muzeul de Istorie al Comunităților Evreiești din România | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania.mdx |
+| 170 | ✍ 24.12 | casa-experimentelor | Casa Experimentelor | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/casa-experimentelor.mdx |
 | 171 | ◐ 24.12 01:23 | muzeul-national-de-arta-contemporana | Muzeul Național de Artă Contemporană | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-contemporana.mdx |
 | 172 | ✍ 23.12 | poarta-pulberariei-praga | Poarta Pulberăriei | PRAGA | 0/0/53 | content/posts/ro/cehia/praga/poarta-pulberariei-praga.mdx |
 | 173 | ◐ 24.12 01:23 | palatul-sutu | Palatul Suțu | BUCURESTI | 0/0/52 | content/posts/ro/Romania/bucuresti/palatul-sutu.mdx |
@@ -196,12 +196,12 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 187 | ➜ palatul-bancii-nationale-a-romaniei | muzeul-bancii-nationale-a-romaniei | Muzeul Băncii Naționale a României | BUCURESTI | 0/0/38 | content/posts/ro/Romania/bucuresti/muzeul-bancii-nationale-a-romaniei.mdx |
 | 188 | ◐ 24.12 01:44 | muzeul-george-enescu | Muzeul George Enescu | BUCURESTI | 0/0/36 | content/posts/ro/Romania/bucuresti/muzeul-george-enescu.mdx |
 | 189 | ✍ 23.12 | piata-de-fermieri-naplavka-praga | Piața de fermieri Náplavka | PRAGA | 0/0/35 | content/posts/ro/cehia/praga/piata-de-fermieri-naplavka-praga.mdx |
-| 190 | ☐ | fantana-vioara-sparta | Fântâna Vioara Spartă | BUCURESTI | 0/0/34 | content/posts/ro/Romania/bucuresti/fantana-vioara-sparta.mdx |
+| 190 | ◐ 24.12 01:46 | fantana-vioara-sparta | Fântâna Vioara Spartă | BUCURESTI | 0/0/34 | content/posts/ro/Romania/bucuresti/fantana-vioara-sparta.mdx |
 | 191 | ✍ 23.12 | cartierul-mic-mala-strana-praga | Cartierul Mic (Mala Strana) | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/cartierul-mic-mala-strana-praga.mdx |
 | 192 | ✍ 23.12 | muzeul-de-arta-a-iluziilor-din-praga | Muzeul de Artă a Iluziilor din Praga | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/muzeul-de-arta-a-iluziilor-din-praga.mdx |
-| 193 | ☐ | muzeul-national-al-satului-dimitrie-gusti | Muzeul Național al Satului Dimitrie Gusti | BUCURESTI | 0/0/31 | content/posts/ro/Romania/bucuresti/muzeul-national-al-satului-dimitrie-gusti.mdx |
+| 193 | ◐ 24.12 01:46 | muzeul-national-al-satului-dimitrie-gusti | Muzeul Național al Satului Dimitrie Gusti | BUCURESTI | 0/0/31 | content/posts/ro/Romania/bucuresti/muzeul-national-al-satului-dimitrie-gusti.mdx |
 | 194 | ✍ 23.12 | pestera-munticelu | 'Peștera Munticelu' | Bicaz | 0/0/30 | content/posts/ro/Romania/Neamt/Bicaz/pestera-munticelu.mdx |
-| 195 | ☐ | muzeul-ferestroika | Muzeul Ferestroika | BUCURESTI | 0/0/28 | content/posts/ro/Romania/bucuresti/muzeul-ferestroika.mdx |
+| 195 | ◐ 24.12 01:46 | muzeul-ferestroika | Muzeul Ferestroika | BUCURESTI | 0/0/28 | content/posts/ro/Romania/bucuresti/muzeul-ferestroika.mdx |
 | 196 | ✍ 23.12 | biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga | Biserica Sfânta Maria Victorioasă și Pruncul Iisus din Praga | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga.mdx |
 | 197 | ✍ 23.12 | biserica-sfantul-iacob-praga | Biserica Sfântul Iacob | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfantul-iacob-praga.mdx |
 | 198 | ✍ 23.12 | memorialul-victimelor-comunismului-praga | Memorialul Victimelor Comunismului | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/memorialul-victimelor-comunismului-praga.mdx |
