@@ -1,0 +1,113 @@
+{
+"statuia lui franz kafka": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": {}
+},
+"statuia lui franz kafka praga": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": {}
+},
+"statuia kafka praga": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": {}
+},
+"statuia lui kafka": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": {}
+},
+"capul lui kafka praga": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": {}
+},
+"capul lui franz kafka": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": {}
+},
+"kafka praga": {
+"vol": 40,
+"cpc": 0.12,
+"comp": "HIGH",
+"luni": {
+"2026-11": 50,
+"2026-10": 30,
+"2026-09": 40,
+"2026-08": 40,
+"2026-07": 30,
+"2026-06": 30,
+"2026-05": 20,
+"2026-04": 30,
+"2026-03": 40,
+"2026-02": 40,
+"2026-01": 30,
+"2025-12": 50
+}
+},
+"statuia rotativa kafka": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": {}
+},
+"statuia care se roteste praga": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": {}
+},
+"muzeul kafka praga": {
+"vol": null,
+"cpc": null,
+"comp": null,
+"luni": {}
+},
+"franz kafka": {
+"vol": 4400,
+"cpc": 0.19,
+"comp": "LOW",
+"luni": {
+"2026-11": 3600,
+"2026-10": 3600,
+"2026-09": 3600,
+"2026-08": 4400,
+"2026-07": 5400,
+"2026-06": 3600,
+"2026-05": 4400,
+"2026-04": 4400,
+"2026-03": 4400,
+"2026-02": 4400,
+"2026-01": 4400,
+"2025-12": 4400
+}
+},
+"david cerny": {
+"vol": 70,
+"cpc": null,
+"comp": "LOW",
+"luni": {
+"2026-11": 50,
+"2026-10": 30,
+"2026-09": 70,
+"2026-08": 70,
+"2026-07": 50,
+"2026-06": 70,
+"2026-05": 70,
+"2026-04": 90,
+"2026-03": 40,
+"2026-02": 40,
+"2026-01": 110,
+"2025-12": 70
+}
+}
+}

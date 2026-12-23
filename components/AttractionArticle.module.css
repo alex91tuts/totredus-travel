@@ -594,3 +594,8 @@
 .trip { display: inline-flex; align-items: center; gap: .45rem; margin-top: .9rem; padding: .35rem .85rem; border-radius: 999px; background: #16382e; color: #ffdea6; font-size: .85rem; font-weight: 700; text-decoration: none; }
 .trip:hover { filter: brightness(1.08); }
 .trip svg { flex: 0 0 auto; }
+
+/* Două fotografii verticale alăturate în text (<div class="foto-pereche">) */
+.prose :global(.foto-pereche) { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: 1.5rem 0; }
+.prose :global(.foto-pereche) figure { margin: 0; }
+.prose :global(.foto-pereche) img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
