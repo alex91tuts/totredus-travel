@@ -12,3 +12,5 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | lunar, în 2027 | catedrala-mantuirii-neamului | redeschiderea interiorului (toată pagina se sprijină pe închidere) |
 | la 3 luni | sinagoga-mare-din-bucuresti | redeschiderea după restaurare |
 | decembrie 2027 | palatul-regal | tronul lui Carol I, împrumutat pentru un an |
+| martie 2027 | parcul-kampa-praga | refacerea parcului: ce e închis |
+| decembrie 2027 | piata-republicii-praga | redeschiderea magazinului Kotva |
