@@ -198,15 +198,15 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 189 | ✍ 23.12 | piata-de-fermieri-naplavka-praga | Piața de fermieri Náplavka | PRAGA | 0/0/35 | content/posts/ro/cehia/praga/piata-de-fermieri-naplavka-praga.mdx |
 | 190 | ☐ | fantana-vioara-sparta | Fântâna Vioara Spartă | BUCURESTI | 0/0/34 | content/posts/ro/Romania/bucuresti/fantana-vioara-sparta.mdx |
 | 191 | ✍ 23.12 | cartierul-mic-mala-strana-praga | Cartierul Mic (Mala Strana) | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/cartierul-mic-mala-strana-praga.mdx |
-| 192 | ◐ 23.12 22:00 | muzeul-de-arta-a-iluziilor-din-praga | Muzeul de Artă a Iluziilor din Praga | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/muzeul-de-arta-a-iluziilor-din-praga.mdx |
+| 192 | ✍ 23.12 | muzeul-de-arta-a-iluziilor-din-praga | Muzeul de Artă a Iluziilor din Praga | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/muzeul-de-arta-a-iluziilor-din-praga.mdx |
 | 193 | ☐ | muzeul-national-al-satului-dimitrie-gusti | Muzeul Național al Satului Dimitrie Gusti | BUCURESTI | 0/0/31 | content/posts/ro/Romania/bucuresti/muzeul-national-al-satului-dimitrie-gusti.mdx |
 | 194 | ✍ 23.12 | pestera-munticelu | 'Peștera Munticelu' | Bicaz | 0/0/30 | content/posts/ro/Romania/Neamt/Bicaz/pestera-munticelu.mdx |
 | 195 | ☐ | muzeul-ferestroika | Muzeul Ferestroika | BUCURESTI | 0/0/28 | content/posts/ro/Romania/bucuresti/muzeul-ferestroika.mdx |
-| 196 | ◐ 23.12 22:00 | biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga | Biserica Sfânta Maria Victorioasă și Pruncul Iisus din Praga | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga.mdx |
-| 197 | ◐ 23.12 22:00 | biserica-sfantul-iacob-praga | Biserica Sfântul Iacob | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfantul-iacob-praga.mdx |
-| 198 | ☐ | memorialul-victimelor-comunismului-praga | Memorialul Victimelor Comunismului | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/memorialul-victimelor-comunismului-praga.mdx |
-| 199 | ☐ | opera-de-stat-din-praga-praga | Opera de Stat din Praga | PRAGA | 0/0/26 | content/posts/ro/cehia/praga/opera-de-stat-din-praga-praga.mdx |
-| 200 | ☐ | sinagoga-ierusalim-din-praga | Sinagoga Ierusalim din Praga | PRAGA | 0/0/25 | content/posts/ro/cehia/praga/sinagoga-ierusalim-din-praga.mdx |
+| 196 | ✍ 23.12 | biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga | Biserica Sfânta Maria Victorioasă și Pruncul Iisus din Praga | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga.mdx |
+| 197 | ✍ 23.12 | biserica-sfantul-iacob-praga | Biserica Sfântul Iacob | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfantul-iacob-praga.mdx |
+| 198 | ◐ 23.12 22:27 | memorialul-victimelor-comunismului-praga | Memorialul Victimelor Comunismului | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/memorialul-victimelor-comunismului-praga.mdx |
+| 199 | ◐ 23.12 22:27 | opera-de-stat-din-praga-praga | Opera de Stat din Praga | PRAGA | 0/0/26 | content/posts/ro/cehia/praga/opera-de-stat-din-praga-praga.mdx |
+| 200 | ◐ 23.12 22:27 | sinagoga-ierusalim-din-praga | Sinagoga Ierusalim din Praga | PRAGA | 0/0/25 | content/posts/ro/cehia/praga/sinagoga-ierusalim-din-praga.mdx |
 | 201 | ☐ | baneasa-shopping-city | Băneasa Shopping City | BUCURESTI | 0/0/24 | content/posts/ro/Romania/bucuresti/baneasa-shopping-city.mdx |
 | 202 | ☐ | gradina-botanica-din-praga | Grădina Botanică din Praga | PRAGA | 0/0/24 | content/posts/ro/cehia/praga/gradina-botanica-din-praga.mdx |
 | 203 | ☐ | catedrala-sfintii-chiril-si-metodiu-praga | Catedrala Sfinții Chiril și Metodiu | PRAGA | 0/0/23 | content/posts/ro/cehia/praga/catedrala-sfintii-chiril-si-metodiu-praga.mdx |
