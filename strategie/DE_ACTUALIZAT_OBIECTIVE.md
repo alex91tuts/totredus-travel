@@ -18,3 +18,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | la 6 luni | teatrul-national-din-praga | redeschiderea sălii Nová scéna |
 | la 3 luni | muzeul-k-h-zambaccian, muzeul Pallady | s-au redeschis? (închise „din motive tehnice”) |
 | 2029 | lacul-fosilifer-cozla, dealul-pietricica | redeschiderea Muzeului de Științe Naturale din Piatra Neamț |
+| ianuarie 2027 | sinagoga-spaniola, sinagoga-pinkas, cartierul-evreiesc-josefov (Praga) | regulament nou al Muzeului Evreiesc: preț și ce include biletul |
