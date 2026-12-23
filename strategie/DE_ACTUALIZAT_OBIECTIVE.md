@@ -23,3 +23,5 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | aprilie 2027 | telegondola-piatra-neamt | orarul de sezon și prețurile |
 | martie–aprilie 2027 | castelul-cesky-krumlov | tarifele și programul pe 2027 (muzeu, turn, traseul I în iunie) |
 | aprilie 2027 | varful-toaca-masivul-ceahlau, rezervatia-de-zimbri | traseele închise de Salvamont; bilet și program la zimbri |
+| 15 ianuarie 2027 | muzeul-national-de-istorie-a-romaniei | coiful de la Coțofenești: a fost expus? ; apoi programul de vară |
+| la publicare | muzeul-militar-national-regele-ferdinand-i | ce secții s-au redeschis (parcul de tehnică, Armament, Uniforme) |

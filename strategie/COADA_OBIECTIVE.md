@@ -139,9 +139,9 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 130 | ✍ 23.12 | biblioteca-nationala-a-romaniei | Biblioteca Națională a României | BUCURESTI | 0/0/165 | content/posts/ro/Romania/bucuresti/biblioteca-nationala-a-romaniei.mdx |
 | 131 | ✍ 23.12 | biblioteca-centrala-universitara-din-bucuresti | Biblioteca Centrală Universitară din București | BUCURESTI | 0/0/161 | content/posts/ro/Romania/bucuresti/biblioteca-centrala-universitara-din-bucuresti.mdx |
 | 132 | ✍ 23.12 | palatul-bragadiru | Palatul Bragadiru | BUCURESTI | 0/0/158 | content/posts/ro/Romania/bucuresti/palatul-bragadiru.mdx |
-| 133 | ◐ 23.12 21:18 | muzeul-militar-national-regele-ferdinand-i | Muzeul Militar Național Regele Ferdinand I | BUCURESTI | 0/0/154 | content/posts/ro/Romania/bucuresti/muzeul-militar-national-regele-ferdinand-i.mdx |
-| 134 | ◐ 23.12 21:18 | teatrul-national-ion-luca-caragiale-din-bucuresti | Teatrul Național Ion Luca Caragiale din București | BUCURESTI | 0/0/150 | content/posts/ro/Romania/bucuresti/teatrul-national-ion-luca-caragiale-din-bucuresti.mdx |
-| 135 | ◐ 23.12 21:18 | muzeul-national-de-istorie-a-romaniei | Muzeul Național de Istorie a României | BUCURESTI | 0/0/137 | content/posts/ro/Romania/bucuresti/muzeul-national-de-istorie-a-romaniei.mdx |
+| 133 | ✍ 23.12 | muzeul-militar-national-regele-ferdinand-i | Muzeul Militar Național Regele Ferdinand I | BUCURESTI | 0/0/154 | content/posts/ro/Romania/bucuresti/muzeul-militar-national-regele-ferdinand-i.mdx |
+| 134 | ✍ 23.12 | teatrul-national-ion-luca-caragiale-din-bucuresti | Teatrul Național Ion Luca Caragiale din București | BUCURESTI | 0/0/150 | content/posts/ro/Romania/bucuresti/teatrul-national-ion-luca-caragiale-din-bucuresti.mdx |
+| 135 | ✍ 23.12 | muzeul-national-de-istorie-a-romaniei | Muzeul Național de Istorie a României | BUCURESTI | 0/0/137 | content/posts/ro/Romania/bucuresti/muzeul-national-de-istorie-a-romaniei.mdx |
 | 136 | ✍ 23.12 | pasajul-macca-villacrosse | Pasajul Macca-Villacrosse | BUCURESTI | 0/0/134 | content/posts/ro/Romania/bucuresti/pasajul-macca-villacrosse.mdx |
 | 137 | ✍ 23.12 | romexpo | Romexpo | BUCURESTI | 0/0/133 | content/posts/ro/Romania/bucuresti/romexpo.mdx |
 | 138 | ✍ 23.12 | statuia-ecvestra-a-lui-carol-i | Statuia Ecvestră a lui Carol I | BUCURESTI | 0/0/125 | content/posts/ro/Romania/bucuresti/statuia-ecvestra-a-lui-carol-i.mdx |
@@ -149,12 +149,12 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 140 | ◐ 23.12 21:48 | gradina-botanica-dimitrie-brandza | Grădina Botanică Dimitrie Brândză | BUCURESTI | 0/0/113 | content/posts/ro/Romania/bucuresti/gradina-botanica-dimitrie-brandza.mdx |
 | 141 | ◐ 23.12 21:48 | palatul-bancii-nationale-a-romaniei | Palatul Băncii Naționale a României | BUCURESTI | 0/0/109 | content/posts/ro/Romania/bucuresti/palatul-bancii-nationale-a-romaniei.mdx |
 | 142 | ◐ 23.12 21:48 | biserica-alba | Biserica Alba | BUCURESTI | 0/0/103 | content/posts/ro/Romania/bucuresti/biserica-alba.mdx |
-| 143 | ☐ | parcul-tineretului | Parcul Tineretului | BUCURESTI | 0/0/97 | content/posts/ro/Romania/bucuresti/parcul-tineretului.mdx |
+| 143 | ◐ 23.12 21:57 | parcul-tineretului | Parcul Tineretului | BUCURESTI | 0/0/97 | content/posts/ro/Romania/bucuresti/parcul-tineretului.mdx |
 | 144 | ✍ 23.12 | manastirea-neamt | 'Mănăstirea Neamț' | TARGU NEAMT | 0/0/91 | content/posts/ro/Romania/Neamt/targu-neamt/manastirea-neamt.mdx |
-| 145 | ☐ | parcul-circului-de-stat | Parcul Circului de Stat | BUCURESTI | 0/0/89 | content/posts/ro/Romania/bucuresti/parcul-circului-de-stat.mdx |
+| 145 | ◐ 23.12 21:57 | parcul-circului-de-stat | Parcul Circului de Stat | BUCURESTI | 0/0/89 | content/posts/ro/Romania/bucuresti/parcul-circului-de-stat.mdx |
 | 146 | ✍ 23.12 | cartierul-evreiesc-josefov-praga | Cartierul evreiesc Josefov | PRAGA | 0/0/88 | content/posts/ro/cehia/praga/cartierul-evreiesc-josefov-praga.mdx |
 | 147 | ✍ 23.12 | palatul-waldstein-praga | Palatul Waldstein | PRAGA | 0/0/86 | content/posts/ro/cehia/praga/palatul-waldstein-praga.mdx |
-| 148 | ☐ | biserica-sfantul-nicolae-din-bucuresti | Biserica Sfântul Nicolae din București | BUCURESTI | 0/0/82 | content/posts/ro/Romania/bucuresti/biserica-sfantul-nicolae-din-bucuresti.mdx |
+| 148 | ◐ 23.12 21:57 | biserica-sfantul-nicolae-din-bucuresti | Biserica Sfântul Nicolae din București | BUCURESTI | 0/0/82 | content/posts/ro/Romania/bucuresti/biserica-sfantul-nicolae-din-bucuresti.mdx |
 | 149 | ✍ 23.12 | lacul-bicaz | 'Lacul Bicaz' | Bicaz | 0/0/81 | content/posts/ro/Romania/Neamt/Bicaz/lacul-bicaz.mdx |
 | 150 | ☐ | monumentul-lupoaica-capitolina | Monumentul Lupoaica Capitolină | BUCURESTI | 0/0/81 | content/posts/ro/Romania/bucuresti/monumentul-lupoaica-capitolina.mdx |
 | 151 | ✍ 23.12 | lacul-rosu | 'Lacul Roșu' | Bicaz | 0/0/77 | content/posts/ro/Romania/Neamt/Bicaz/lacul-rosu.mdx |
