@@ -135,7 +135,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 126 | ✍ 23.12 | biserica-sfantul-anton-curtea-veche | Biserica Sfântul Anton - Curtea Veche | BUCURESTI | 0/0/192 | content/posts/ro/Romania/bucuresti/biserica-sfantul-anton-curtea-veche.mdx |
 | 127 | ✍ 23.12 | parcul-tei | Parcul Tei | BUCURESTI | 0/0/188 | content/posts/ro/Romania/bucuresti/parcul-tei.mdx |
 | 128 | ✍ 23.12 | biserica-anglicana-a-invierii | Biserica Anglicană a Învierii | BUCURESTI | 0/0/179 | content/posts/ro/Romania/bucuresti/biserica-anglicana-a-invierii.mdx |
-| 129 | ◐ 23.12 20:51 | varful-toaca-masivul-ceahlau | 'Vârful Toaca, Masivul Ceahlău' | Ceahlau | 0/0/166 | content/posts/ro/Romania/Neamt/ceahlau/varful-toaca-masivul-ceahlau.mdx |
+| 129 | ✍ 23.12 | varful-toaca-masivul-ceahlau | 'Vârful Toaca, Masivul Ceahlău' | Ceahlau | 0/0/166 | content/posts/ro/Romania/Neamt/ceahlau/varful-toaca-masivul-ceahlau.mdx |
 | 130 | ✍ 23.12 | biblioteca-nationala-a-romaniei | Biblioteca Națională a României | BUCURESTI | 0/0/165 | content/posts/ro/Romania/bucuresti/biblioteca-nationala-a-romaniei.mdx |
 | 131 | ✍ 23.12 | biblioteca-centrala-universitara-din-bucuresti | Biblioteca Centrală Universitară din București | BUCURESTI | 0/0/161 | content/posts/ro/Romania/bucuresti/biblioteca-centrala-universitara-din-bucuresti.mdx |
 | 132 | ✍ 23.12 | palatul-bragadiru | Palatul Bragadiru | BUCURESTI | 0/0/158 | content/posts/ro/Romania/bucuresti/palatul-bragadiru.mdx |
@@ -145,7 +145,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 136 | ◐ 23.12 21:18 | pasajul-macca-villacrosse | Pasajul Macca-Villacrosse | BUCURESTI | 0/0/134 | content/posts/ro/Romania/bucuresti/pasajul-macca-villacrosse.mdx |
 | 137 | ◐ 23.12 21:18 | romexpo | Romexpo | BUCURESTI | 0/0/133 | content/posts/ro/Romania/bucuresti/romexpo.mdx |
 | 138 | ◐ 23.12 21:18 | statuia-ecvestra-a-lui-carol-i | Statuia Ecvestră a lui Carol I | BUCURESTI | 0/0/125 | content/posts/ro/Romania/bucuresti/statuia-ecvestra-a-lui-carol-i.mdx |
-| 139 | ◐ 23.12 20:51 | rezervatia-de-zimbri-si-fauna-carpatina-dragos-voda | 'Rezervația de Zimbri și Faună Carpatină | TARGU NEAMT | 0/0/116 | content/posts/ro/Romania/Neamt/targu-neamt/rezervatia-de-zimbri-si-fauna-carpatina-dragos-voda.mdx |
+| 139 | ✍ 23.12 | rezervatia-de-zimbri-si-fauna-carpatina-dragos-voda | 'Rezervația de Zimbri și Faună Carpatină | TARGU NEAMT | 0/0/116 | content/posts/ro/Romania/Neamt/targu-neamt/rezervatia-de-zimbri-si-fauna-carpatina-dragos-voda.mdx |
 | 140 | ☐ | gradina-botanica-dimitrie-brandza | Grădina Botanică Dimitrie Brândză | BUCURESTI | 0/0/113 | content/posts/ro/Romania/bucuresti/gradina-botanica-dimitrie-brandza.mdx |
 | 141 | ☐ | palatul-bancii-nationale-a-romaniei | Palatul Băncii Naționale a României | BUCURESTI | 0/0/109 | content/posts/ro/Romania/bucuresti/palatul-bancii-nationale-a-romaniei.mdx |
 | 142 | ☐ | biserica-alba | Biserica Alba | BUCURESTI | 0/0/103 | content/posts/ro/Romania/bucuresti/biserica-alba.mdx |
@@ -166,7 +166,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 157 | ☐ | palatul-de-justitie-din-bucuresti | Palatul de Justiție din București | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/palatul-de-justitie-din-bucuresti.mdx |
 | 158 | ◐ 23.12 21:17 | casa-si-muzeul-memorial-ion-creanga-din-humulesti | 'Casa și Muzeul Memorial „Ion Creangă” din Humulești' | TARGU NEAMT | 0/0/69 | content/posts/ro/Romania/Neamt/targu-neamt/casa-si-muzeul-memorial-ion-creanga-din-humulesti.mdx |
 | 159 | ☐ | muzeul-curtea-veche | Muzeul Curtea Veche | BUCURESTI | 0/0/68 | content/posts/ro/Romania/bucuresti/muzeul-curtea-veche.mdx |
-| 160 | ◐ 23.12 20:51 | muntele-cozla | 'Muntele Cozla' | PIATRA NEAMT | 0/0/67 | content/posts/ro/Romania/Neamt/piatra-neamt/muntele-cozla.mdx |
+| 160 | ✍ 23.12 | muntele-cozla | 'Muntele Cozla' | PIATRA NEAMT | 0/0/67 | content/posts/ro/Romania/Neamt/piatra-neamt/muntele-cozla.mdx |
 | 161 | ☐ | piata-revolutiei | Piața Revoluției | BUCURESTI | 0/0/64 | content/posts/ro/Romania/bucuresti/piata-revolutiei.mdx |
 | 162 | ☐ | biserica-italiana-sfantul-salvator | Biserica Italiană Sfântul Salvator | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/biserica-italiana-sfantul-salvator.mdx |
 | 163 | ☐ | parcul-natural-vacaresti | Parcul Natural Văcărești | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/parcul-natural-vacaresti.mdx |
@@ -185,13 +185,13 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 176 | ☐ | fashion-house-outlet-centre-militari | Fashion House Outlet Centre Militari | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/fashion-house-outlet-centre-militari.mdx |
 | 177 | ☐ | parcul-izvor | Parcul Izvor | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/parcul-izvor.mdx |
 | 178 | ✍ 23.12 | turnul-podului-din-orasul-vechi-praga | Turnul Podului din Orașul Vechi | PRAGA | 0/0/45 | content/posts/ro/cehia/praga/turnul-podului-din-orasul-vechi-praga.mdx |
-| 179 | ☐ | cheile-sugaului | 'Cheile Șugăului' | Bicaz | 0/0/44 | content/posts/ro/Romania/Neamt/Bicaz/cheile-sugaului.mdx |
+| 179 | ◐ 23.12 21:25 | cheile-sugaului | 'Cheile Șugăului' | Bicaz | 0/0/44 | content/posts/ro/Romania/Neamt/Bicaz/cheile-sugaului.mdx |
 | 180 | ✍ 23.12 | bazilica-sfantul-gheorghe-praga | Bazilica Sfântul Gheorghe | PRAGA | 0/0/43 | content/posts/ro/cehia/praga/bazilica-sfantul-gheorghe-praga.mdx |
 | 181 | ☐ | biserica-coltea | Biserica Colțea | BUCURESTI | 0/0/42 | content/posts/ro/Romania/bucuresti/biserica-coltea.mdx |
 | 182 | ✍ 23.12 | biserica-sfanta-ludmila-praga | Biserica Sfânta Ludmila | PRAGA | 0/0/42 | content/posts/ro/cehia/praga/biserica-sfanta-ludmila-praga.mdx |
 | 183 | ✍ 23.12 | strada-nerudova-praga | Strada Nerudova | PRAGA | 0/0/42 | content/posts/ro/cehia/praga/strada-nerudova-praga.mdx |
 | 184 | ✍ 23.12 | palatul-lobkowicz-praga | Palatul Lobkowicz | PRAGA | 0/0/41 | content/posts/ro/cehia/praga/palatul-lobkowicz-praga.mdx |
-| 185 | ☐ | masivul-ceahlau | 'Masivul Ceahlău' | Ceahlau | 0/0/40 | content/posts/ro/Romania/Neamt/ceahlau/masivul-ceahlau.mdx |
+| 185 | ◐ 23.12 21:25 | masivul-ceahlau | 'Masivul Ceahlău' | Ceahlau | 0/0/40 | content/posts/ro/Romania/Neamt/ceahlau/masivul-ceahlau.mdx |
 | 186 | ◐ 23.12 21:23 | biserica-sfantul-nicolae-din-praga | Biserica Sfântul Nicolae din Praga | PRAGA | 0/0/39 | content/posts/ro/cehia/praga/biserica-sfantul-nicolae-din-praga.mdx |
 | 187 | ☐ | muzeul-bancii-nationale-a-romaniei | Muzeul Băncii Naționale a României | BUCURESTI | 0/0/38 | content/posts/ro/Romania/bucuresti/muzeul-bancii-nationale-a-romaniei.mdx |
 | 188 | ☐ | muzeul-george-enescu | Muzeul George Enescu | BUCURESTI | 0/0/36 | content/posts/ro/Romania/bucuresti/muzeul-george-enescu.mdx |
@@ -200,7 +200,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 191 | ◐ 23.12 21:23 | cartierul-mic-mala-strana-praga | Cartierul Mic (Mala Strana) | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/cartierul-mic-mala-strana-praga.mdx |
 | 192 | ☐ | muzeul-de-arta-a-iluziilor-din-praga | Muzeul de Artă a Iluziilor din Praga | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/muzeul-de-arta-a-iluziilor-din-praga.mdx |
 | 193 | ☐ | muzeul-national-al-satului-dimitrie-gusti | Muzeul Național al Satului Dimitrie Gusti | BUCURESTI | 0/0/31 | content/posts/ro/Romania/bucuresti/muzeul-national-al-satului-dimitrie-gusti.mdx |
-| 194 | ☐ | pestera-munticelu | 'Peștera Munticelu' | Bicaz | 0/0/30 | content/posts/ro/Romania/Neamt/Bicaz/pestera-munticelu.mdx |
+| 194 | ◐ 23.12 21:25 | pestera-munticelu | 'Peștera Munticelu' | Bicaz | 0/0/30 | content/posts/ro/Romania/Neamt/Bicaz/pestera-munticelu.mdx |
 | 195 | ☐ | muzeul-ferestroika | Muzeul Ferestroika | BUCURESTI | 0/0/28 | content/posts/ro/Romania/bucuresti/muzeul-ferestroika.mdx |
 | 196 | ☐ | biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga | Biserica Sfânta Maria Victorioasă și Pruncul Iisus din Praga | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga.mdx |
 | 197 | ☐ | biserica-sfantul-iacob-praga | Biserica Sfântul Iacob | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfantul-iacob-praga.mdx |

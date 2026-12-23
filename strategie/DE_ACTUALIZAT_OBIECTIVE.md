@@ -22,3 +22,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | 1 martie 2027 | poarta-pulberariei-praga | tariful nou (250 de coroane): șterge coloana veche și prețul vechi din „Pe scurt”; verifică și celelalte turnuri din Praga |
 | aprilie 2027 | telegondola-piatra-neamt | orarul de sezon și prețurile |
 | martie–aprilie 2027 | castelul-cesky-krumlov | tarifele și programul pe 2027 (muzeu, turn, traseul I în iunie) |
+| aprilie 2027 | varful-toaca-masivul-ceahlau, rezervatia-de-zimbri | traseele închise de Salvamont; bilet și program la zimbri |
