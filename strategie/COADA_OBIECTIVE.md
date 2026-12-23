@@ -54,21 +54,21 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 45 | ◐ 23.12 17:53 | manastirea-durau | 'Mănăstirea Durău' | Ceahlau | 2/2/42 | content/posts/ro/Romania/Neamt/ceahlau/manastirea-durau.mdx |
 | 46 | ◐ 23.12 17:52 | manastirea-antim | Mănăstirea Antim | BUCURESTI | 2/1/211 | content/posts/ro/Romania/bucuresti/manastirea-antim.mdx |
 | 47 | ◐ 23.12 17:52 | muzeul-national-al-aviatiei-romane | Muzeul Național al Aviației Române | BUCURESTI | 2/1/169 | content/posts/ro/Romania/bucuresti/muzeul-national-al-aviatiei-romane.mdx |
-| 48 | ◐ 23.12 17:44 | castelul-praga | Castelul Praga | PRAGA | 2/1/168 | content/posts/ro/cehia/praga/castelul-praga.mdx |
+| 48 | ✍ 23.12 | castelul-praga | Castelul Praga | PRAGA | 2/1/168 | content/posts/ro/cehia/praga/castelul-praga.mdx |
 | 49 | ◐ 23.12 17:52 | biserica-sfantul-gheorghe-nou | Biserica Sfântul Gheorghe Nou | BUCURESTI | 2/1/147 | content/posts/ro/Romania/bucuresti/biserica-sfantul-gheorghe-nou.mdx |
 | 50 | ◐ 23.12 17:55 | biserica-domnita-balasa | Biserica Domnița Bălașa | BUCURESTI | 2/1/102 | content/posts/ro/Romania/bucuresti/biserica-domnita-balasa.mdx |
 | 51 | ◐ 23.12 17:53 | jgheabul-cu-hotar | 'Jgheabul cu Hotar' | Ceahlau | 2/1/81 | content/posts/ro/Romania/Neamt/ceahlau/jgheabul-cu-hotar.mdx |
-| 52 | ◐ 23.12 17:44 | biserica-sfantul-francisc-de-assisi-praga | Biserica Sfântul Francisc de Assisi | PRAGA | 2/1/31 | content/posts/ro/cehia/praga/biserica-sfantul-francisc-de-assisi-praga.mdx |
+| 52 | ✍ 23.12 | biserica-sfantul-francisc-de-assisi-praga | Biserica Sfântul Francisc de Assisi | PRAGA | 2/1/31 | content/posts/ro/cehia/praga/biserica-sfantul-francisc-de-assisi-praga.mdx |
 | 53 | ◐ 23.12 17:55 | palatul-cotroceni | Palatul Cotroceni | BUCURESTI | 2/0/127 | content/posts/ro/Romania/bucuresti/palatul-cotroceni.mdx |
-| 54 | ◐ 23.12 17:44 | parcul-letna-praga | Parcul Letná | PRAGA | 2/0/106 | content/posts/ro/cehia/praga/parcul-letna-praga.mdx |
+| 54 | ✍ 23.12 | parcul-letna-praga | Parcul Letná | PRAGA | 2/0/106 | content/posts/ro/cehia/praga/parcul-letna-praga.mdx |
 | 55 | ◐ 23.12 17:56 | parcul-kampa-praga | Parcul Kampa | PRAGA | 2/0/92 | content/posts/ro/cehia/praga/parcul-kampa-praga.mdx |
 | 56 | ◐ 23.12 17:56 | piata-republicii-praga | Piața Republicii | PRAGA | 2/0/89 | content/posts/ro/cehia/praga/piata-republicii-praga.mdx |
 | 57 | ◐ 23.12 17:56 | bazilica-sfantul-petru-si-sfantul-pavel-praga | Bazilica Sfântul Petru și Sfântul Pavel | PRAGA | 2/0/86 | content/posts/ro/cehia/praga/bazilica-sfantul-petru-si-sfantul-pavel-praga.mdx |
 | 58 | ◐ 23.12 17:55 | palatul-parlamentului | Palatul Parlamentului | BUCURESTI | 1/12/573 | content/posts/ro/Romania/bucuresti/palatul-parlamentului.mdx |
-| 59 | ☐ | parcul-carol | Parcul Carol | BUCURESTI | 1/10/297 | content/posts/ro/Romania/bucuresti/parcul-carol.mdx |
-| 60 | ☐ | uniunea-arhitectilor-din-romania | Uniunea Arhitecților din România | BUCURESTI | 1/10/220 | content/posts/ro/Romania/bucuresti/uniunea-arhitectilor-din-romania.mdx |
+| 59 | ◐ 23.12 18:20 | parcul-carol | Parcul Carol | BUCURESTI | 1/10/297 | content/posts/ro/Romania/bucuresti/parcul-carol.mdx |
+| 60 | ◐ 23.12 18:20 | uniunea-arhitectilor-din-romania | Uniunea Arhitecților din România | BUCURESTI | 1/10/220 | content/posts/ro/Romania/bucuresti/uniunea-arhitectilor-din-romania.mdx |
 | 61 | ☐ | biserica-maicii-domnului-din-tyn-praga | Biserica Maicii Domnului din Týn | PRAGA | 1/10/102 | content/posts/ro/cehia/praga/biserica-maicii-domnului-din-tyn-praga.mdx |
-| 62 | ☐ | templul-coral | Templul Coral | BUCURESTI | 1/10/99 | content/posts/ro/Romania/bucuresti/templul-coral.mdx |
+| 62 | ◐ 23.12 18:20 | templul-coral | Templul Coral | BUCURESTI | 1/10/99 | content/posts/ro/Romania/bucuresti/templul-coral.mdx |
 | 63 | ☐ | biserica-sfantul-spiridon-nou | Biserica Sfântul Spiridon Nou | BUCURESTI | 1/4/180 | content/posts/ro/Romania/bucuresti/biserica-sfantul-spiridon-nou.mdx |
 | 64 | ☐ | casa-presei-libere | Casa Presei Libere | BUCURESTI | 1/3/338 | content/posts/ro/Romania/bucuresti/casa-presei-libere.mdx |
 | 65 | ☐ | piata-universitatii | Piața Universității | BUCURESTI | 1/2/373 | content/posts/ro/Romania/bucuresti/piata-universitatii.mdx |
