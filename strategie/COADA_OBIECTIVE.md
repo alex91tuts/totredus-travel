@@ -123,12 +123,12 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 114 | ◐ 23.12 20:20 | turnul-lui-stefan-cel-mare | 'Turnul lui Ștefan cel Mare' | PIATRA NEAMT | 0/1/93 | content/posts/ro/Romania/Neamt/piatra-neamt/turnul-lui-stefan-cel-mare.mdx |
 | 115 | ✍ 23.12 | hradcany-praga | Hradčany | PRAGA | 0/1/50 | content/posts/ro/cehia/praga/hradcany-praga.mdx |
 | 116 | ◐ 23.12 20:20 | amfiteatrul-stefan-cel-mare-targu-neamt | 'Amfiteatrul “Ștefan cel Mare” Târgu Neamț' | TARGU NEAMT | 0/1/32 | content/posts/ro/Romania/Neamt/targu-neamt/amfiteatrul-stefan-cel-mare-targu-neamt.mdx |
-| 117 | ◐ 23.12 20:05 | statuia-lui-mihai-eminescu | Statuia lui Mihai Eminescu | BUCURESTI | 0/1/4 | content/posts/ro/Romania/bucuresti/statuia-lui-mihai-eminescu.mdx |
-| 118 | ◐ 23.12 20:05 | statuia-lui-iuliu-maniu | Statuia lui Iuliu Maniu | BUCURESTI | 0/1/2 | content/posts/ro/Romania/bucuresti/statuia-lui-iuliu-maniu.mdx |
+| 117 | ✍ 23.12 | statuia-lui-mihai-eminescu | Statuia lui Mihai Eminescu | BUCURESTI | 0/1/4 | content/posts/ro/Romania/bucuresti/statuia-lui-mihai-eminescu.mdx |
+| 118 | ✍ 23.12 | statuia-lui-iuliu-maniu | Statuia lui Iuliu Maniu | BUCURESTI | 0/1/2 | content/posts/ro/Romania/bucuresti/statuia-lui-iuliu-maniu.mdx |
 | 119 | ✍ 23.12 | biserica-baratia | Biserica Bărăția | BUCURESTI | 0/0/393 | content/posts/ro/Romania/bucuresti/biserica-baratia.mdx |
 | 120 | ✍ 23.12 | veranda-mall | Veranda Mall | BUCURESTI | 0/0/329 | content/posts/ro/Romania/bucuresti/veranda-mall.mdx |
 | 121 | ◐ 23.12 20:20 | barajul-bicaz | 'Barajul Bicaz' | Bicaz | 0/0/262 | content/posts/ro/Romania/Neamt/Bicaz/barajul-bicaz.mdx |
-| 122 | ◐ 23.12 20:05 | arcul-de-triumf | Arcul de Triumf | BUCURESTI | 0/0/226 | content/posts/ro/Romania/bucuresti/arcul-de-triumf.mdx |
+| 122 | ✍ 23.12 | arcul-de-triumf | Arcul de Triumf | BUCURESTI | 0/0/226 | content/posts/ro/Romania/bucuresti/arcul-de-triumf.mdx |
 | 123 | ✍ 23.12 | cercul-militar-national | Cercul Militar Național | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/cercul-militar-national.mdx |
 | 124 | ✍ 23.12 | muzeul-simturilor-bucuresti | Muzeul Simțurilor București | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/muzeul-simturilor-bucuresti.mdx |
 | 125 | ✍ 23.12 | muzeul-national-de-istorie-naturala-grigore-antipa | Muzeul Național de Istorie Naturală Grigore Antipa | BUCURESTI | 0/0/205 | content/posts/ro/Romania/bucuresti/muzeul-national-de-istorie-naturala-grigore-antipa.mdx |
@@ -136,9 +136,9 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 127 | ◐ 23.12 20:43 | parcul-tei | Parcul Tei | BUCURESTI | 0/0/188 | content/posts/ro/Romania/bucuresti/parcul-tei.mdx |
 | 128 | ◐ 23.12 20:43 | biserica-anglicana-a-invierii | Biserica Anglicană a Învierii | BUCURESTI | 0/0/179 | content/posts/ro/Romania/bucuresti/biserica-anglicana-a-invierii.mdx |
 | 129 | ☐ | varful-toaca-masivul-ceahlau | 'Vârful Toaca, Masivul Ceahlău' | Ceahlau | 0/0/166 | content/posts/ro/Romania/Neamt/ceahlau/varful-toaca-masivul-ceahlau.mdx |
-| 130 | ☐ | biblioteca-nationala-a-romaniei | Biblioteca Națională a României | BUCURESTI | 0/0/165 | content/posts/ro/Romania/bucuresti/biblioteca-nationala-a-romaniei.mdx |
-| 131 | ☐ | biblioteca-centrala-universitara-din-bucuresti | Biblioteca Centrală Universitară din București | BUCURESTI | 0/0/161 | content/posts/ro/Romania/bucuresti/biblioteca-centrala-universitara-din-bucuresti.mdx |
-| 132 | ☐ | palatul-bragadiru | Palatul Bragadiru | BUCURESTI | 0/0/158 | content/posts/ro/Romania/bucuresti/palatul-bragadiru.mdx |
+| 130 | ◐ 23.12 20:50 | biblioteca-nationala-a-romaniei | Biblioteca Națională a României | BUCURESTI | 0/0/165 | content/posts/ro/Romania/bucuresti/biblioteca-nationala-a-romaniei.mdx |
+| 131 | ◐ 23.12 20:50 | biblioteca-centrala-universitara-din-bucuresti | Biblioteca Centrală Universitară din București | BUCURESTI | 0/0/161 | content/posts/ro/Romania/bucuresti/biblioteca-centrala-universitara-din-bucuresti.mdx |
+| 132 | ◐ 23.12 20:50 | palatul-bragadiru | Palatul Bragadiru | BUCURESTI | 0/0/158 | content/posts/ro/Romania/bucuresti/palatul-bragadiru.mdx |
 | 133 | ☐ | muzeul-militar-national-regele-ferdinand-i | Muzeul Militar Național Regele Ferdinand I | BUCURESTI | 0/0/154 | content/posts/ro/Romania/bucuresti/muzeul-militar-national-regele-ferdinand-i.mdx |
 | 134 | ☐ | teatrul-national-ion-luca-caragiale-din-bucuresti | Teatrul Național Ion Luca Caragiale din București | BUCURESTI | 0/0/150 | content/posts/ro/Romania/bucuresti/teatrul-national-ion-luca-caragiale-din-bucuresti.mdx |
 | 135 | ☐ | muzeul-national-de-istorie-a-romaniei | Muzeul Național de Istorie a României | BUCURESTI | 0/0/137 | content/posts/ro/Romania/bucuresti/muzeul-national-de-istorie-a-romaniei.mdx |
