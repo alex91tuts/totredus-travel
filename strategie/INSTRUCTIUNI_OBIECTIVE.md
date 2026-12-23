@@ -18,7 +18,7 @@ Repo: `C:\Users\alexp\apps\totredus-travel`. Scrii în română. Primești 1–3
 - Build, deploy, git (commit, checkout, push), pornit servere. Nu atingi coada, jurnalul, lock-ul, scripturile, componentele sau alte articole.
 - Fapte inventate. Ce nu poți confirma nu intră. „Am fost / am stat / nu am fost”, „am verificat”, „conform site-ului oficial”, „în acest articol”, „poze cu licență”.
 - Cuvinte de reclamă și tipare de text generat: „o experiență de neuitat”, „o adevărată bijuterie”, „nu e doar X, ci Y”, „fie că… fie că…”, „perlă”, „Descoperă”, concluzii moralizatoare la final de paragraf.
-- Formulări care îmbătrânesc repede, dacă nu au dată. Articolul poate ieși și peste două luni: fără „săptămâna aceasta”, „acum câteva zile”, fără evenimente care vor fi trecut.
+- Formulări care îmbătrânesc repede, dacă nu au dată. Articolul poate ieși și peste două luni: fără „săptămâna aceasta”, „acum câteva zile”, fără evenimente care vor fi trecut. Nu lega textul de ediția din anul acesta a unui eveniment și nici de lucrări „din primăvara lui 2027”: spune ce se întâmplă de obicei.
 
 - **Nicio dată de verificare**: fără `preturi-verificate`, fără „prețuri din 2026”, „verificat în decembrie”, „la data scrierii”. Prețul se scrie simplu. Din cardurile de hotel scoți punctele cu preț pe lună („în jur de 119 € pe noapte în martie 2027”). Anii din istoria locului rămân.
 

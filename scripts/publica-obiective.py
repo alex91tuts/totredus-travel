@@ -79,6 +79,13 @@ def main():
         rele = [(r, probleme(r)) for r in lot]; rele = [x for x in rele if x[1]]
         for r, e in rele: print('PROBLEMĂ', r['slug'], e)
         n = sum(len(f) for _, _, f in os.walk('out')); print('fișiere în out:', n, '(limita Cloudflare: 20.000)')
+        if test and '--previz' in a:  # copie de citit pe telefon, în afara lui out/
+            D = Path(a[a.index('--previz') + 1]); shutil.copytree('out/_next', D / '_next', dirs_exist_ok=True)
+            for r in lot:
+                h = (R / 'out' / f"{r['slug']}.html").read_text(encoding='utf-8'); (D / f"{r['slug']}.html").write_text(h, encoding='utf-8')
+                for u in set(re.findall(r'(/[^"\'\s\\),<>|&]+\.(?:webp|avif|jpe?g|png|svg|woff2|ico))', h)):
+                    if (R / 'out' / u.lstrip('/')).is_file():
+                        (D / u.lstrip('/')).parent.mkdir(parents=True, exist_ok=True); shutil.copy(R / 'out' / u.lstrip('/'), D / u.lstrip('/'))
         if test: return print(f'Test: {len(lot)} ciorne, {len(rele)} cu probleme.')
         if rele: sys.exit('Nu public până nu se repară.')
         if n > 19800: sys.exit('Prea multe fișiere pentru Cloudflare; nu public.')

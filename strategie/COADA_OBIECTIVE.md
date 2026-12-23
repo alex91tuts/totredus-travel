@@ -7,34 +7,34 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | Nr | Stare | Slug | Obiectiv | Oraș | Trafic | Fișier |
 |---|---|---|---|---|---|---|
 | 1 | ✅ 23.12.2026 | statuia-lui-franz-kafka-praga | Statuia lui Franz Kafka | PRAGA | 24/40/881 | content/posts/ro/cehia/praga/statuia-lui-franz-kafka-praga.mdx |
-| 2 | ◐ 23.12 16:15 | sala-palatului | Sala Palatului | BUCURESTI | 20/9/1394 | content/posts/ro/Romania/bucuresti/sala-palatului.mdx |
-| 3 | ◐ 23.12 16:15 | piata-stefan-cel-mare-din-piatra-neamt | 'Piața Ștefan cel Mare din Piatra Neamț' | PIATRA NEAMT | 19/15/571 | content/posts/ro/Romania/Neamt/piatra-neamt/piata-stefan-cel-mare-din-piatra-neamt.mdx |
-| 4 | ◐ 23.12 16:15 | cimitirul-bellu | Cimitirul Bellu | BUCURESTI | 18/15/1079 | content/posts/ro/Romania/bucuresti/cimitirul-bellu.mdx |
-| 5 | ◐ 23.12 16:15 | piata-constitutiei | Piața Constituției | BUCURESTI | 13/14/1637 | content/posts/ro/Romania/bucuresti/piata-constitutiei.mdx |
-| 6 | ◐ 23.12 16:15 | palatul-patriarhiei | Palatul Patriarhiei | BUCURESTI | 9/6/743 | content/posts/ro/Romania/bucuresti/palatul-patriarhiei.mdx |
-| 7 | ◐ 23.12 16:15 | statuia-rasturnata-a-regelui-wenceslas-calare-pe-un-cal-mort-praga | Statuia răsturnată a regelui Wenceslas călare pe un cal mort. | PRAGA | 8/2/82 | content/posts/ro/cehia/praga/statuia-rasturnata-a-regelui-wenceslas-calare-pe-un-cal-mort-praga.mdx |
-| 8 | ◐ 23.12 16:15 | promenada-mall | Promenada Mall | BUCURESTI | 7/14/1136 | content/posts/ro/Romania/bucuresti/promenada-mall.mdx |
-| 9 | ◐ 23.12 16:15 | parcul-national-ceahlau | 'Parcul Național Ceahlău' | Ceahlau | 6/13/172 | content/posts/ro/Romania/Neamt/ceahlau/parcul-national-ceahlau.mdx |
-| 10 | ◐ 23.12 16:15 | mega-mall | Mega Mall | BUCURESTI | 6/4/1451 | content/posts/ro/Romania/bucuresti/mega-mall.mdx |
-| 11 | ◐ 23.12 16:15 | centrul-vechi | Centrul Vechi | BUCURESTI | 5/5/1099 | content/posts/ro/Romania/bucuresti/centrul-vechi.mdx |
-| 12 | ☐ | manastirea-radu-voda | Mănăstirea Radu Vodă | BUCURESTI | 5/4/429 | content/posts/ro/Romania/bucuresti/manastirea-radu-voda.mdx |
-| 13 | ☐ | foisorul-de-foc | Foisorul de Foc | BUCURESTI | 5/3/526 | content/posts/ro/Romania/bucuresti/foisorul-de-foc.mdx |
-| 14 | ☐ | parcul-herastrau | Parcul Herăstrău | BUCURESTI | 5/3/469 | content/posts/ro/Romania/bucuresti/parcul-herastrau.mdx |
-| 15 | ☐ | biserica-doamnei | Biserica Doamnei | BUCURESTI | 5/3/135 | content/posts/ro/Romania/bucuresti/biserica-doamnei.mdx |
-| 16 | ☐ | piata-venceslas-praga | Piața Venceslas | PRAGA | 5/2/358 | content/posts/ro/cehia/praga/piata-venceslas-praga.mdx |
-| 17 | ☐ | muzeul-speculum-alchemiae-praga | Muzeul Speculum Alchemiae | PRAGA | 5/1/160 | content/posts/ro/cehia/praga/muzeul-speculum-alchemiae-praga.mdx |
-| 18 | ☐ | oraselul-copiilor | Orășelul Copiilor | BUCURESTI | 4/4/772 | content/posts/ro/Romania/bucuresti/oraselul-copiilor.mdx |
-| 19 | ☐ | catedrala-mantuirii-neamului | Catedrala Mântuirii Neamului | BUCURESTI | 4/3/1228 | content/posts/ro/Romania/bucuresti/catedrala-mantuirii-neamului.mdx |
-| 20 | ☐ | bebelusii-taratori-praga | Bebelușii Târâtori | PRAGA | 4/2/114 | content/posts/ro/cehia/praga/bebelusii-taratori-praga.mdx |
-| 21 | ☐ | stadionul-national-arena-bucuresti | Stadionul Național Arena București | BUCURESTI | 4/1/586 | content/posts/ro/Romania/bucuresti/stadionul-national-arena-bucuresti.mdx |
-| 22 | ☐ | palatul-regal | Palatul Regal | BUCURESTI | 4/1/454 | content/posts/ro/Romania/bucuresti/palatul-regal.mdx |
-| 23 | ☐ | biserica-boteanu | Biserica Boteanu | BUCURESTI | 4/0/391 | content/posts/ro/Romania/bucuresti/biserica-boteanu.mdx |
-| 24 | ☐ | statuia-omul-atarnand-praga | Statuia Omul Atârnând (sau Omul Atârnând în Aer) | PRAGA | 3/2/154 | content/posts/ro/cehia/praga/statuia-omul-atarnand-praga.mdx |
+| 2 | ✍ 23.12 | sala-palatului | Sala Palatului | BUCURESTI | 20/9/1394 | content/posts/ro/Romania/bucuresti/sala-palatului.mdx |
+| 3 | ✍ 23.12 | piata-stefan-cel-mare-din-piatra-neamt | 'Piața Ștefan cel Mare din Piatra Neamț' | PIATRA NEAMT | 19/15/571 | content/posts/ro/Romania/Neamt/piatra-neamt/piata-stefan-cel-mare-din-piatra-neamt.mdx |
+| 4 | ✍ 23.12 | cimitirul-bellu | Cimitirul Bellu | BUCURESTI | 18/15/1079 | content/posts/ro/Romania/bucuresti/cimitirul-bellu.mdx |
+| 5 | ✍ 23.12 | piata-constitutiei | Piața Constituției | BUCURESTI | 13/14/1637 | content/posts/ro/Romania/bucuresti/piata-constitutiei.mdx |
+| 6 | ✍ 23.12 | palatul-patriarhiei | Palatul Patriarhiei | BUCURESTI | 9/6/743 | content/posts/ro/Romania/bucuresti/palatul-patriarhiei.mdx |
+| 7 | ✍ 23.12 | statuia-rasturnata-a-regelui-wenceslas-calare-pe-un-cal-mort-praga | Statuia răsturnată a regelui Wenceslas călare pe un cal mort. | PRAGA | 8/2/82 | content/posts/ro/cehia/praga/statuia-rasturnata-a-regelui-wenceslas-calare-pe-un-cal-mort-praga.mdx |
+| 8 | ✍ 23.12 | promenada-mall | Promenada Mall | BUCURESTI | 7/14/1136 | content/posts/ro/Romania/bucuresti/promenada-mall.mdx |
+| 9 | ✍ 23.12 | parcul-national-ceahlau | 'Parcul Național Ceahlău' | Ceahlau | 6/13/172 | content/posts/ro/Romania/Neamt/ceahlau/parcul-national-ceahlau.mdx |
+| 10 | ✍ 23.12 | mega-mall | Mega Mall | BUCURESTI | 6/4/1451 | content/posts/ro/Romania/bucuresti/mega-mall.mdx |
+| 11 | ✍ 23.12 | centrul-vechi | Centrul Vechi | BUCURESTI | 5/5/1099 | content/posts/ro/Romania/bucuresti/centrul-vechi.mdx |
+| 12 | ◐ 23.12 16:39 | manastirea-radu-voda | Mănăstirea Radu Vodă | BUCURESTI | 5/4/429 | content/posts/ro/Romania/bucuresti/manastirea-radu-voda.mdx |
+| 13 | ◐ 23.12 16:39 | foisorul-de-foc | Foisorul de Foc | BUCURESTI | 5/3/526 | content/posts/ro/Romania/bucuresti/foisorul-de-foc.mdx |
+| 14 | ◐ 23.12 16:43 | parcul-herastrau | Parcul Herăstrău | BUCURESTI | 5/3/469 | content/posts/ro/Romania/bucuresti/parcul-herastrau.mdx |
+| 15 | ◐ 23.12 16:39 | biserica-doamnei | Biserica Doamnei | BUCURESTI | 5/3/135 | content/posts/ro/Romania/bucuresti/biserica-doamnei.mdx |
+| 16 | ◐ 23.12 16:43 | piata-venceslas-praga | Piața Venceslas | PRAGA | 5/2/358 | content/posts/ro/cehia/praga/piata-venceslas-praga.mdx |
+| 17 | ◐ 23.12 16:43 | muzeul-speculum-alchemiae-praga | Muzeul Speculum Alchemiae | PRAGA | 5/1/160 | content/posts/ro/cehia/praga/muzeul-speculum-alchemiae-praga.mdx |
+| 18 | ◐ 23.12 16:43 | oraselul-copiilor | Orășelul Copiilor | BUCURESTI | 4/4/772 | content/posts/ro/Romania/bucuresti/oraselul-copiilor.mdx |
+| 19 | ◐ 23.12 16:43 | catedrala-mantuirii-neamului | Catedrala Mântuirii Neamului | BUCURESTI | 4/3/1228 | content/posts/ro/Romania/bucuresti/catedrala-mantuirii-neamului.mdx |
+| 20 | ◐ 23.12 16:43 | bebelusii-taratori-praga | Bebelușii Târâtori | PRAGA | 4/2/114 | content/posts/ro/cehia/praga/bebelusii-taratori-praga.mdx |
+| 21 | ◐ 23.12 16:43 | stadionul-national-arena-bucuresti | Stadionul Național Arena București | BUCURESTI | 4/1/586 | content/posts/ro/Romania/bucuresti/stadionul-national-arena-bucuresti.mdx |
+| 22 | ◐ 23.12 16:43 | palatul-regal | Palatul Regal | BUCURESTI | 4/1/454 | content/posts/ro/Romania/bucuresti/palatul-regal.mdx |
+| 23 | ◐ 23.12 16:43 | biserica-boteanu | Biserica Boteanu | BUCURESTI | 4/0/391 | content/posts/ro/Romania/bucuresti/biserica-boteanu.mdx |
+| 24 | ◐ 23.12 16:45 | statuia-omul-atarnand-praga | Statuia Omul Atârnând (sau Omul Atârnând în Aer) | PRAGA | 3/2/154 | content/posts/ro/cehia/praga/statuia-omul-atarnand-praga.mdx |
 | 25 | ☐ | park-lake-mall | Park Lake Mall | BUCURESTI | 3/1/385 | content/posts/ro/Romania/bucuresti/park-lake-mall.mdx |
 | 26 | ☐ | lipscani | Lipscani | BUCURESTI | 3/1/243 | content/posts/ro/Romania/bucuresti/lipscani.mdx |
 | 27 | ☐ | parcul-tematic-ion-creanga | 'Parcul tematic „Ion Creangă”' | TARGU NEAMT | 3/1/98 | content/posts/ro/Romania/Neamt/targu-neamt/parcul-tematic-ion-creanga.mdx |
-| 28 | ☐ | strada-parizska-praga | Strada Parizska | PRAGA | 3/0/68 | content/posts/ro/cehia/praga/strada-parizska-praga.mdx |
-| 29 | ☐ | statuile-care-urineaza-praga | Statuile care urinează | PRAGA | 3/0/62 | content/posts/ro/cehia/praga/statuile-care-urineaza-praga.mdx |
+| 28 | ◐ 23.12 16:45 | strada-parizska-praga | Strada Parizska | PRAGA | 3/0/68 | content/posts/ro/cehia/praga/strada-parizska-praga.mdx |
+| 29 | ◐ 23.12 16:45 | statuile-care-urineaza-praga | Statuile care urinează | PRAGA | 3/0/62 | content/posts/ro/cehia/praga/statuile-care-urineaza-praga.mdx |
 | 30 | ☐ | palladium-praga | Palladium Praga | PRAGA | 2/14/328 | content/posts/ro/cehia/praga/palladium-praga.mdx |
 | 31 | ☐ | militari-shopping | Militari Shopping | BUCURESTI | 2/12/195 | content/posts/ro/Romania/bucuresti/militari-shopping.mdx |
 | 32 | ☐ | sinagoga-mare-din-bucuresti | Sinagoga Mare din București | BUCURESTI | 2/12/153 | content/posts/ro/Romania/bucuresti/sinagoga-mare-din-bucuresti.mdx |
