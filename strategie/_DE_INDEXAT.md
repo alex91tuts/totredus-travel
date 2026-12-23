@@ -2,17 +2,6 @@
 
 Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (la final). Rutina `totredus-indexare` (21:30) le trimite de sus în jos, după articolele noi de pe totredus, și șterge ce a fost trimis sau e deja pe Google. Proprietatea din Search Console: `sc-domain:toplocuri.ro`.
 
-- https://toplocuri.ro/cabane-cu-ciubar-brasov — [NOU] Cabane cu ciubăr în Brașov, Bran și Moeciu: 13 locuri cu nota de cel puțin 9,5 pe Booking
-- https://toplocuri.ro/cabane-a-frame-brasov — [NOU] Cabane A-frame lângă Brașov: 15 cabane în Bran, Moieciu, Zărnești și Predeal
-- https://toplocuri.ro/glamping-bucovina — [NOU] Glamping în Bucovina: 12 căsuțe inedite și cabane A-frame, cu sezon și prețuri
-- https://toplocuri.ro/cabane-cu-ciubar-bucovina-maramures — [NOU] Cabane cu ciubăr în Bucovina și Maramureș: 17 locuri cu nota de cel puțin 9,6 pe Booking
-- https://toplocuri.ro/cum-ajungi-din-aeroport-in-roma — [NOU] Aeroport Roma: cum ajungi din Fiumicino și Ciampino în centru, cu trenul, autobuzul sau taxiul
-- https://toplocuri.ro/obiective-turistice-budapesta — [NOU] Obiective turistice Budapesta: 15 locuri de vizitat, cu prețuri, program și bilete
-- https://toplocuri.ro/obiective-turistice-barcelona — [NOU] Obiective turistice Barcelona: 15 locuri de vizitat, cu prețuri, program și bilete
-- https://toplocuri.ro/cum-ajungi-din-aeroport-in-milano — [NOU] Aeroport Milano: cum ajungi din Bergamo, Malpensa și Linate în centru, cu autobuzul, trenul sau taxiul
-- https://toplocuri.ro/cum-ajungi-din-aeroport-in-istanbul — [NOU] Aeroport Istanbul: cum ajungi din IST și Sabiha Gökçen în centru, cu Havaist, metroul sau taxiul
-- https://toplocuri.ro/cum-ajungi-din-aeroport-in-praga — [NOU] Aeroport Praga: cum ajungi în centru cu troleibuzul 59, Airport Express sau taxiul, cu prețurile din 2026
-- https://toplocuri.ro/cum-ajungi-din-aeroport-in-budapesta — [NOU] Aeroport Budapesta: cum ajungi în centru cu autobuzul 100E, cu 200E și metroul sau cu taxiul, cu prețurile din 2026
 - https://toplocuri.ro/cum-ajungi-din-aeroport-in-lisabona — [NOU] Aeroport Lisabona: cum ajungi în centru cu metroul, autobuzul sau taxiul cu preț fix, cu prețurile din 2026
 - https://toplocuri.ro/cazare-malta — [NOU] Cazare în Malta: în ce zonă să stai și 18 hoteluri bune pentru fiecare buget
 - https://toplocuri.ro/obiective-turistice-malta — [NOU] Obiective turistice Malta: 13 locuri de vizitat, cu prețuri, program și bilete
