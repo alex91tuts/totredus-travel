@@ -4,7 +4,7 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 
 | Când | Pagina | Ce verifici |
 |---|---|---|
-| aprilie 2027 | parcul-national-ceahlau, poiana-maicilor, jgheabul-cu-hotar | s-au redeschis traseele închise de Salvamont în decembrie 2026? scoate avertismentul |
+| aprilie 2027 | parcul-national-ceahlau, poiana-maicilor, jgheabul-cu-hotar, curmatura-lutu-rosu | s-au redeschis traseele închise de Salvamont în decembrie 2026? scoate avertismentul |
 | aprilie–iunie 2027 | promenada-mall | extinderea cu cinematograf și sala World Class |
 | din aprilie 2027 | muzeul-national-al-aviatiei-romane | s-a redeschis după modernizare? |
 | iunie 2027 | piata-venceslas-praga | sfârșitul șantierului și tramvaiele |
