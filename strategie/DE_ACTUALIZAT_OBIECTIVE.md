@@ -20,3 +20,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | 2029 | lacul-fosilifer-cozla, dealul-pietricica | redeschiderea Muzeului de Științe Naturale din Piatra Neamț |
 | ianuarie 2027 | sinagoga-spaniola, sinagoga-pinkas, cartierul-evreiesc-josefov (Praga) | regulament nou al Muzeului Evreiesc: preț și ce include biletul |
 | 1 martie 2027 | poarta-pulberariei-praga | tariful nou (250 de coroane): șterge coloana veche și prețul vechi din „Pe scurt”; verifică și celelalte turnuri din Praga |
+| aprilie 2027 | telegondola-piatra-neamt | orarul de sezon și prețurile |
