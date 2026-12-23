@@ -45,7 +45,9 @@ def probleme(r):
     return e
 
 def restaureaza(rs):
-    for r in rs: run(f'git checkout -- "{r["fisier"]}"')
+    for r in rs:
+        if run(f'git ls-files --error-unmatch "{r["fisier"]}"')[0] == 0: run(f'git checkout -- "{r["fisier"]}"')
+        elif (CIORNE / f"{r['slug']}.mdx").exists(): Path(r['fisier']).unlink(missing_ok=True)  # pagină nouă: originalul e ciorna
 
 def main():
     a = sys.argv[1:]

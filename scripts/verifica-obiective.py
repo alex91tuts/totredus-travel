@@ -4,7 +4,7 @@ import re, sys, glob, os, collections, yaml
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 slugs = {os.path.basename(f)[:-4] for f in glob.glob('content/posts/ro/**/*.mdx', recursive=True)}
 orase = {re.sub(r'\W+', '-', d) for d in ['praga', 'bucuresti', 'cehia', 'romania', 'cesky-krumlov', 'piatra-neamt', 'about', 'destinations']}
-F = sorted(glob.glob('strategie/ciorne-obiective/*.mdx')); h2 = collections.defaultdict(list); T = {}
+F = sorted(glob.glob('strategie/ciorne-obiective/*.mdx')); slugs |= {os.path.basename(f)[:-4] for f in F}; h2 = collections.defaultdict(list); T = {}
 for f in F:
     s = open(f, encoding='utf-8').read(); T[os.path.basename(f)[:-4]] = s
     for h in re.findall(r'^## (.+)$', s, re.M): h2[h.strip()].append(os.path.basename(f)[:-4])
