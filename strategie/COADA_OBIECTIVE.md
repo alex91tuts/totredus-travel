@@ -177,12 +177,12 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 168 | ✍ 24.12 | memorialul-holocaustului-din-bucuresti | Memorialul Holocaustului din București | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/memorialul-holocaustului-din-bucuresti.mdx |
 | 169 | ✍ 24.12 | muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania | Muzeul de Istorie al Comunităților Evreiești din România | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania.mdx |
 | 170 | ✍ 24.12 | casa-experimentelor | Casa Experimentelor | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/casa-experimentelor.mdx |
-| 171 | ◐ 24.12 01:23 | muzeul-national-de-arta-contemporana | Muzeul Național de Artă Contemporană | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-contemporana.mdx |
+| 171 | ✍ 24.12 | muzeul-national-de-arta-contemporana | Muzeul Național de Artă Contemporană | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-contemporana.mdx |
 | 172 | ✍ 23.12 | poarta-pulberariei-praga | Poarta Pulberăriei | PRAGA | 0/0/53 | content/posts/ro/cehia/praga/poarta-pulberariei-praga.mdx |
-| 173 | ◐ 24.12 01:23 | palatul-sutu | Palatul Suțu | BUCURESTI | 0/0/52 | content/posts/ro/Romania/bucuresti/palatul-sutu.mdx |
+| 173 | ✍ 24.12 | palatul-sutu | Palatul Suțu | BUCURESTI | 0/0/52 | content/posts/ro/Romania/bucuresti/palatul-sutu.mdx |
 | 174 | ✍ 23.12 | muzeul-simturilor-praga | Muzeul Simțurilor | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/muzeul-simturilor-praga.mdx |
 | 175 | ✍ 23.12 | orasul-nou-praga | Orașul Nou | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/orasul-nou-praga.mdx |
-| 176 | ◐ 24.12 01:23 | fashion-house-outlet-centre-militari | Fashion House Outlet Centre Militari | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/fashion-house-outlet-centre-militari.mdx |
+| 176 | ✍ 24.12 | fashion-house-outlet-centre-militari | Fashion House Outlet Centre Militari | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/fashion-house-outlet-centre-militari.mdx |
 | 177 | ◐ 24.12 01:44 | parcul-izvor | Parcul Izvor | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/parcul-izvor.mdx |
 | 178 | ✍ 23.12 | turnul-podului-din-orasul-vechi-praga | Turnul Podului din Orașul Vechi | PRAGA | 0/0/45 | content/posts/ro/cehia/praga/turnul-podului-din-orasul-vechi-praga.mdx |
 | 179 | ✍ 23.12 | cheile-sugaului | 'Cheile Șugăului' | Bicaz | 0/0/44 | content/posts/ro/Romania/Neamt/Bicaz/cheile-sugaului.mdx |
@@ -207,7 +207,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 198 | ✍ 23.12 | memorialul-victimelor-comunismului-praga | Memorialul Victimelor Comunismului | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/memorialul-victimelor-comunismului-praga.mdx |
 | 199 | ✍ 23.12 | opera-de-stat-din-praga-praga | Opera de Stat din Praga | PRAGA | 0/0/26 | content/posts/ro/cehia/praga/opera-de-stat-din-praga-praga.mdx |
 | 200 | ✍ 23.12 | sinagoga-ierusalim-din-praga | Sinagoga Ierusalim din Praga | PRAGA | 0/0/25 | content/posts/ro/cehia/praga/sinagoga-ierusalim-din-praga.mdx |
-| 201 | ☐ | baneasa-shopping-city | Băneasa Shopping City | BUCURESTI | 0/0/24 | content/posts/ro/Romania/bucuresti/baneasa-shopping-city.mdx |
+| 201 | ◐ 24.12 01:57 | baneasa-shopping-city | Băneasa Shopping City | BUCURESTI | 0/0/24 | content/posts/ro/Romania/bucuresti/baneasa-shopping-city.mdx |
 | 202 | ✍ 24.12 | gradina-botanica-din-praga | Grădina Botanică din Praga | PRAGA | 0/0/24 | content/posts/ro/cehia/praga/gradina-botanica-din-praga.mdx |
 | 203 | ⚠ aceeași clădire cu memorialul-national-al-eroilor-terorii-heydrich-praga | catedrala-sfintii-chiril-si-metodiu-praga | Catedrala Sfinții Chiril și Metodiu | PRAGA | 0/0/23 | content/posts/ro/cehia/praga/catedrala-sfintii-chiril-si-metodiu-praga.mdx |
 | 204 | ✍ 24.12 | o2-arena-praga | O2 Arena | PRAGA | 0/0/23 | content/posts/ro/cehia/praga/o2-arena-praga.mdx |
@@ -218,7 +218,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 209 | ✍ 23.12 | codrii-de-arama | 'Codrii de Aramă' | TARGU NEAMT | 0/0/19 | content/posts/ro/Romania/Neamt/targu-neamt/codrii-de-arama.mdx |
 | 210 | ✍ 24.12 | monumentul-national-cultural-vysehrad-praga | Monumentul Național Cultural Vyšehrad | PRAGA | 0/0/19 | content/posts/ro/cehia/praga/monumentul-national-cultural-vysehrad-praga.mdx |
 | 211 | ✍ 24.12 | centrul-istoric-al-orasului-cesky-krumlov | Centrul istoric al orașului Cesky Krumlov | CESKY KRUMLOV | 0/0/18 | content/posts/ro/cehia/cesky-krumlov/centrul-istoric-al-orasului-cesky-krumlov.mdx |
-| 212 | ☐ | muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck | Muzeul de Artă Frederic Storck și Cecilia Cuțescu-Storck | BUCURESTI | 0/0/18 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck.mdx |
+| 212 | ◐ 24.12 01:57 | muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck | Muzeul de Artă Frederic Storck și Cecilia Cuțescu-Storck | BUCURESTI | 0/0/18 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck.mdx |
 | 213 | ◐ 24.12 01:54 | muzeul-evreiesc-din-praga | Muzeul Evreiesc din Praga | PRAGA | 0/0/18 | content/posts/ro/cehia/praga/muzeul-evreiesc-din-praga.mdx |
 | 214 | ◐ 24.12 01:54 | regatul-cailor-ferate-praga | Regatul Căilor Ferate | PRAGA | 0/0/18 | content/posts/ro/cehia/praga/regatul-cailor-ferate-praga.mdx |
 | 215 | ✍ 23.12 | gradina-publica-din-targu-neamt | 'Grădina Publică din Târgu Neamț' | TARGU NEAMT | 0/0/17 | content/posts/ro/Romania/Neamt/targu-neamt/gradina-publica-din-targu-neamt.mdx |
@@ -231,7 +231,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 222 | ◐ 24.12 01:40 | muzeul-fotoatelier-seidel | Muzeul Fotoatelier Seidel | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/muzeul-fotoatelier-seidel.mdx |
 | 223 | ✍ 23.12 | casa-memoriala-veronica-micle | 'Casa Memorială „Veronica Micle”' | TARGU NEAMT | 0/0/12 | content/posts/ro/Romania/Neamt/targu-neamt/casa-memoriala-veronica-micle.mdx |
 | 224 | ☐ | memorialul-jan-palach-praga | Memorialul Jan Palach | PRAGA | 0/0/11 | content/posts/ro/cehia/praga/memorialul-jan-palach-praga.mdx |
-| 225 | ☐ | bucharest-mall | Bucharest Mall | BUCURESTI | 0/0/10 | content/posts/ro/Romania/bucuresti/bucharest-mall.mdx |
+| 225 | ◐ 24.12 01:57 | bucharest-mall | Bucharest Mall | BUCURESTI | 0/0/10 | content/posts/ro/Romania/bucuresti/bucharest-mall.mdx |
 | 226 | ☐ | muzeul-nicolae-minovici | Muzeul Nicolae Minovici | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-nicolae-minovici.mdx |
 | 227 | ☐ | muzeul-theodor-aman | Muzeul Theodor Aman | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-theodor-aman.mdx |
 | 228 | ☐ | palatul-sternberg-praga | Palatul Sternberg | PRAGA | 0/0/9 | content/posts/ro/cehia/praga/palatul-sternberg-praga.mdx |
@@ -251,7 +251,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 242 | ☐ | casa-municipala-praga | Casa Municipală | PRAGA | 0/0/4 | content/posts/ro/cehia/praga/casa-municipala-praga.mdx |
 | 243 | ☐ | monumentul-national-de-pe-vitkov-praga | Monumentul Național de pe Vítkov | PRAGA | 0/0/4 | content/posts/ro/cehia/praga/monumentul-national-de-pe-vitkov-praga.mdx |
 | 244 | ☐ | muzeul-moldavitelor | Muzeul Moldavitelor | CESKY KRUMLOV | 0/0/4 | content/posts/ro/cehia/cesky-krumlov/muzeul-moldavitelor.mdx |
-| 245 | ☐ | muzeul-municipiului-bucuresti | Muzeul Municipiului București | BUCURESTI | 0/0/4 | content/posts/ro/Romania/bucuresti/muzeul-municipiului-bucuresti.mdx |
+| 245 | ⚠ dublură cu palatul-sutu | muzeul-municipiului-bucuresti | Muzeul Municipiului București | BUCURESTI | 0/0/4 | content/posts/ro/Romania/bucuresti/muzeul-municipiului-bucuresti.mdx |
 | 246 | ☐ | galeria-figurilor-de-otel-praga | Galeria Figurilor de Oțel | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/galeria-figurilor-de-otel-praga.mdx |
 | 247 | ☐ | muzeul-aviatiei-kbely-praga | Muzeul Aviației Kbely | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/muzeul-aviatiei-kbely-praga.mdx |
 | 248 | ✍ 23.12 | muzeul-de-arta-eneolitica-cucuteni-din-piatra-neamt | 'Muzeul de Artă Eneolitică | PIATRA NEAMT | 0/0/3 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-arta-eneolitica-cucuteni-din-piatra-neamt.mdx |
