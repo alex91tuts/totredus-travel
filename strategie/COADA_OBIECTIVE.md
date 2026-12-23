@@ -153,7 +153,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 144 | ☐ | manastirea-neamt | 'Mănăstirea Neamț' | TARGU NEAMT | 0/0/91 | content/posts/ro/Romania/Neamt/targu-neamt/manastirea-neamt.mdx |
 | 145 | ☐ | parcul-circului-de-stat | Parcul Circului de Stat | BUCURESTI | 0/0/89 | content/posts/ro/Romania/bucuresti/parcul-circului-de-stat.mdx |
 | 146 | ◐ 23.12 19:48 | cartierul-evreiesc-josefov-praga | Cartierul evreiesc Josefov | PRAGA | 0/0/88 | content/posts/ro/cehia/praga/cartierul-evreiesc-josefov-praga.mdx |
-| 147 | ◐ 23.12 19:54 | palatul-waldstein-praga | Palatul Waldstein | PRAGA | 0/0/86 | content/posts/ro/cehia/praga/palatul-waldstein-praga.mdx |
+| 147 | ✍ 23.12 | palatul-waldstein-praga | Palatul Waldstein | PRAGA | 0/0/86 | content/posts/ro/cehia/praga/palatul-waldstein-praga.mdx |
 | 148 | ☐ | biserica-sfantul-nicolae-din-bucuresti | Biserica Sfântul Nicolae din București | BUCURESTI | 0/0/82 | content/posts/ro/Romania/bucuresti/biserica-sfantul-nicolae-din-bucuresti.mdx |
 | 149 | ☐ | lacul-bicaz | 'Lacul Bicaz' | Bicaz | 0/0/81 | content/posts/ro/Romania/Neamt/Bicaz/lacul-bicaz.mdx |
 | 150 | ☐ | monumentul-lupoaica-capitolina | Monumentul Lupoaica Capitolină | BUCURESTI | 0/0/81 | content/posts/ro/Romania/bucuresti/monumentul-lupoaica-capitolina.mdx |
@@ -172,13 +172,13 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 163 | ☐ | parcul-natural-vacaresti | Parcul Natural Văcărești | BUCURESTI | 0/0/63 | content/posts/ro/Romania/bucuresti/parcul-natural-vacaresti.mdx |
 | 164 | ☐ | casa-memoriala-tudor-arghezi | Casa Memorială Tudor Arghezi | BUCURESTI | 0/0/61 | content/posts/ro/Romania/bucuresti/casa-memoriala-tudor-arghezi.mdx |
 | 165 | ☐ | muzeul-national-de-arta-al-romaniei | Muzeul Național de Artă al României | BUCURESTI | 0/0/60 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-al-romaniei.mdx |
-| 166 | ◐ 23.12 19:54 | biblioteca-municipala-din-praga | Biblioteca Municipală din Praga | PRAGA | 0/0/59 | content/posts/ro/cehia/praga/biblioteca-municipala-din-praga.mdx |
+| 166 | ✍ 23.12 | biblioteca-municipala-din-praga | Biblioteca Municipală din Praga | PRAGA | 0/0/59 | content/posts/ro/cehia/praga/biblioteca-municipala-din-praga.mdx |
 | 167 | ☐ | piatra-teiului-piatra-dracului | 'Piatra Teiului (Piatra Dracului)' | Bicaz | 0/0/58 | content/posts/ro/Romania/Neamt/Bicaz/piatra-teiului-piatra-dracului.mdx |
 | 168 | ☐ | memorialul-holocaustului-din-bucuresti | Memorialul Holocaustului din București | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/memorialul-holocaustului-din-bucuresti.mdx |
 | 169 | ☐ | muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania | Muzeul de Istorie al Comunităților Evreiești din România | BUCURESTI | 0/0/57 | content/posts/ro/Romania/bucuresti/muzeul-de-istorie-al-comunitatilor-evreiesti-din-romania.mdx |
 | 170 | ☐ | casa-experimentelor | Casa Experimentelor | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/casa-experimentelor.mdx |
 | 171 | ☐ | muzeul-national-de-arta-contemporana | Muzeul Național de Artă Contemporană | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-contemporana.mdx |
-| 172 | ◐ 23.12 19:54 | poarta-pulberariei-praga | Poarta Pulberăriei | PRAGA | 0/0/53 | content/posts/ro/cehia/praga/poarta-pulberariei-praga.mdx |
+| 172 | ✍ 23.12 | poarta-pulberariei-praga | Poarta Pulberăriei | PRAGA | 0/0/53 | content/posts/ro/cehia/praga/poarta-pulberariei-praga.mdx |
 | 173 | ☐ | palatul-sutu | Palatul Suțu | BUCURESTI | 0/0/52 | content/posts/ro/Romania/bucuresti/palatul-sutu.mdx |
 | 174 | ☐ | muzeul-simturilor-praga | Muzeul Simțurilor | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/muzeul-simturilor-praga.mdx |
 | 175 | ☐ | orasul-nou-praga | Orașul Nou | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/orasul-nou-praga.mdx |
