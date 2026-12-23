@@ -110,7 +110,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 101 | ✍ 23.12 | lacul-fosilifer-cozla | 'Lacul Fosilifer Cozla' | PIATRA NEAMT | 1/0/34 | content/posts/ro/Romania/Neamt/piatra-neamt/lacul-fosilifer-cozla.mdx |
 | 102 | ✍ 23.12 | monumentul-jan-hus-praga | Monumentul Jan Hus | PRAGA | 1/0/31 | content/posts/ro/cehia/praga/monumentul-jan-hus-praga.mdx |
 | 103 | ◐ 23.12 19:47 | cascada-batrana | 'Cascada Bătrâna' | Bicaz | 1/0/29 | content/posts/ro/Romania/Neamt/Bicaz/cascada-batrana.mdx |
-| 104 | ◐ 23.12 19:20 | muzeul-k-h-zambaccian | Muzeul K. H. Zambaccian | BUCURESTI | 1/0/28 | content/posts/ro/Romania/bucuresti/muzeul-k-h-zambaccian.mdx |
+| 104 | ✍ 23.12 | muzeul-k-h-zambaccian | Muzeul K. H. Zambaccian | BUCURESTI | 1/0/28 | content/posts/ro/Romania/bucuresti/muzeul-k-h-zambaccian.mdx |
 | 105 | ✍ 23.12 | biserica-sfantul-giles-praga | Biserica Sfântul Giles | PRAGA | 1/0/12 | content/posts/ro/cehia/praga/biserica-sfantul-giles-praga.mdx |
 | 106 | ✍ 23.12 | sinagoga-pinkas-muzeul-evreiesc-din-praga | Sinagoga Pinkas, Muzeul Evreiesc din Praga | PRAGA | 1/0/11 | content/posts/ro/cehia/praga/sinagoga-pinkas-muzeul-evreiesc-din-praga.mdx |
 | 107 | ◐ 23.12 19:47 | loreta-praga | Loreta Praga | PRAGA | 0/12/108 | content/posts/ro/cehia/praga/loreta-praga.mdx |
@@ -123,12 +123,12 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 114 | ☐ | turnul-lui-stefan-cel-mare | 'Turnul lui Ștefan cel Mare' | PIATRA NEAMT | 0/1/93 | content/posts/ro/Romania/Neamt/piatra-neamt/turnul-lui-stefan-cel-mare.mdx |
 | 115 | ◐ 23.12 19:47 | hradcany-praga | Hradčany | PRAGA | 0/1/50 | content/posts/ro/cehia/praga/hradcany-praga.mdx |
 | 116 | ☐ | amfiteatrul-stefan-cel-mare-targu-neamt | 'Amfiteatrul “Ștefan cel Mare” Târgu Neamț' | TARGU NEAMT | 0/1/32 | content/posts/ro/Romania/Neamt/targu-neamt/amfiteatrul-stefan-cel-mare-targu-neamt.mdx |
-| 117 | ☐ | statuia-lui-mihai-eminescu | Statuia lui Mihai Eminescu | BUCURESTI | 0/1/4 | content/posts/ro/Romania/bucuresti/statuia-lui-mihai-eminescu.mdx |
-| 118 | ☐ | statuia-lui-iuliu-maniu | Statuia lui Iuliu Maniu | BUCURESTI | 0/1/2 | content/posts/ro/Romania/bucuresti/statuia-lui-iuliu-maniu.mdx |
-| 119 | ◐ 23.12 19:43 | biserica-baratia | Biserica Bărăția | BUCURESTI | 0/0/393 | content/posts/ro/Romania/bucuresti/biserica-baratia.mdx |
-| 120 | ◐ 23.12 19:43 | veranda-mall | Veranda Mall | BUCURESTI | 0/0/329 | content/posts/ro/Romania/bucuresti/veranda-mall.mdx |
+| 117 | ◐ 23.12 20:05 | statuia-lui-mihai-eminescu | Statuia lui Mihai Eminescu | BUCURESTI | 0/1/4 | content/posts/ro/Romania/bucuresti/statuia-lui-mihai-eminescu.mdx |
+| 118 | ◐ 23.12 20:05 | statuia-lui-iuliu-maniu | Statuia lui Iuliu Maniu | BUCURESTI | 0/1/2 | content/posts/ro/Romania/bucuresti/statuia-lui-iuliu-maniu.mdx |
+| 119 | ✍ 23.12 | biserica-baratia | Biserica Bărăția | BUCURESTI | 0/0/393 | content/posts/ro/Romania/bucuresti/biserica-baratia.mdx |
+| 120 | ✍ 23.12 | veranda-mall | Veranda Mall | BUCURESTI | 0/0/329 | content/posts/ro/Romania/bucuresti/veranda-mall.mdx |
 | 121 | ☐ | barajul-bicaz | 'Barajul Bicaz' | Bicaz | 0/0/262 | content/posts/ro/Romania/Neamt/Bicaz/barajul-bicaz.mdx |
-| 122 | ☐ | arcul-de-triumf | Arcul de Triumf | BUCURESTI | 0/0/226 | content/posts/ro/Romania/bucuresti/arcul-de-triumf.mdx |
+| 122 | ◐ 23.12 20:05 | arcul-de-triumf | Arcul de Triumf | BUCURESTI | 0/0/226 | content/posts/ro/Romania/bucuresti/arcul-de-triumf.mdx |
 | 123 | ☐ | cercul-militar-national | Cercul Militar Național | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/cercul-militar-national.mdx |
 | 124 | ☐ | muzeul-simturilor-bucuresti | Muzeul Simțurilor București | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/muzeul-simturilor-bucuresti.mdx |
 | 125 | ☐ | muzeul-national-de-istorie-naturala-grigore-antipa | Muzeul Național de Istorie Naturală Grigore Antipa | BUCURESTI | 0/0/205 | content/posts/ro/Romania/bucuresti/muzeul-national-de-istorie-naturala-grigore-antipa.mdx |
