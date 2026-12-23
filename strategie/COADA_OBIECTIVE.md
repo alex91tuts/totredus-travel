@@ -7,7 +7,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | Nr | Stare | Slug | Obiectiv | Oraș | Trafic | Fișier |
 |---|---|---|---|---|---|---|
 | 1 | ✅ 23.12.2026 | statuia-lui-franz-kafka-praga | Statuia lui Franz Kafka | PRAGA | 24/40/881 | content/posts/ro/cehia/praga/statuia-lui-franz-kafka-praga.mdx |
-| 308 | ◐ 23.12 (pagină nouă) | carturesti-carusel | Cărturești Carusel | BUCURESTI | 60.500 căutări/lună | content/posts/ro/Romania/bucuresti/carturesti-carusel.mdx |
+| 308 | ✍ 23.12 (pagină nouă) | carturesti-carusel | Cărturești Carusel | BUCURESTI | 60.500 căutări/lună | content/posts/ro/Romania/bucuresti/carturesti-carusel.mdx |
 | 2 | ✍ 23.12 | sala-palatului | Sala Palatului | BUCURESTI | 20/9/1394 | content/posts/ro/Romania/bucuresti/sala-palatului.mdx |
 | 3 | ✍ 23.12 | piata-stefan-cel-mare-din-piatra-neamt | 'Piața Ștefan cel Mare din Piatra Neamț' | PIATRA NEAMT | 19/15/571 | content/posts/ro/Romania/Neamt/piatra-neamt/piata-stefan-cel-mare-din-piatra-neamt.mdx |
 | 4 | ✍ 23.12 | cimitirul-bellu | Cimitirul Bellu | BUCURESTI | 18/15/1079 | content/posts/ro/Romania/bucuresti/cimitirul-bellu.mdx |
