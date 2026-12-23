@@ -25,7 +25,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 16 | ✍ 23.12 | piata-venceslas-praga | Piața Venceslas | PRAGA | 5/2/358 | content/posts/ro/cehia/praga/piata-venceslas-praga.mdx |
 | 17 | ✍ 23.12 | muzeul-speculum-alchemiae-praga | Muzeul Speculum Alchemiae | PRAGA | 5/1/160 | content/posts/ro/cehia/praga/muzeul-speculum-alchemiae-praga.mdx |
 | 18 | ✍ 23.12 | oraselul-copiilor | Orășelul Copiilor | BUCURESTI | 4/4/772 | content/posts/ro/Romania/bucuresti/oraselul-copiilor.mdx |
-| 19 | ⚠ așteaptă acordul lui Alex | catedrala-mantuirii-neamului | Catedrala Mântuirii Neamului | BUCURESTI | 4/3/1228 | content/posts/ro/Romania/bucuresti/catedrala-mantuirii-neamului.mdx |
+| 19 | ✍ 23.12 | catedrala-mantuirii-neamului | Catedrala Mântuirii Neamului | BUCURESTI | 4/3/1228 | content/posts/ro/Romania/bucuresti/catedrala-mantuirii-neamului.mdx |
 | 20 | ✍ 23.12 | bebelusii-taratori-praga | Bebelușii Târâtori | PRAGA | 4/2/114 | content/posts/ro/cehia/praga/bebelusii-taratori-praga.mdx |
 | 21 | ✍ 23.12 | stadionul-national-arena-bucuresti | Stadionul Național Arena București | BUCURESTI | 4/1/586 | content/posts/ro/Romania/bucuresti/stadionul-national-arena-bucuresti.mdx |
 | 22 | ✍ 23.12 | palatul-regal | Palatul Regal | BUCURESTI | 4/1/454 | content/posts/ro/Romania/bucuresti/palatul-regal.mdx |
@@ -78,9 +78,9 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 69 | ✍ 23.12 | muzeul-ceh-al-berii-praga | Muzeul Ceh al Berii | PRAGA | 1/2/94 | content/posts/ro/cehia/praga/muzeul-ceh-al-berii-praga.mdx |
 | 70 | ✍ 23.12 | sinagoga-spaniola-muzeul-evreiesc-din-praga | Sinagoga Spaniolă, Muzeul Evreiesc din Praga | PRAGA | 1/2/27 | content/posts/ro/cehia/praga/sinagoga-spaniola-muzeul-evreiesc-din-praga.mdx |
 | 71 | ✍ 23.12 | piata-unirii | Piața Unirii | BUCURESTI | 1/1/796 | content/posts/ro/Romania/bucuresti/piata-unirii.mdx |
-| 72 | ⚠ închis din 2022, de decis | muzeul-kitsch-ului-romanesc | Muzeul Kitsch-ului Românesc | BUCURESTI | 1/1/171 | content/posts/ro/Romania/bucuresti/muzeul-kitsch-ului-romanesc.mdx |
+| 72 | ➜ centrul-vechi | muzeul-kitsch-ului-romanesc | Muzeul Kitsch-ului Românesc | BUCURESTI | 1/1/171 | content/posts/ro/Romania/bucuresti/muzeul-kitsch-ului-romanesc.mdx |
 | 73 | ✍ 23.12 | palatul-primaverii | Palatul Primăverii | BUCURESTI | 1/1/167 | content/posts/ro/Romania/bucuresti/palatul-primaverii.mdx |
-| 74 | ⚠ dublură cu muntele-cozla | varful-cozla | 'Vârful Cozla' | PIATRA NEAMT | 1/1/166 | content/posts/ro/Romania/Neamt/piatra-neamt/varful-cozla.mdx |
+| 74 | ➜ muntele-cozla | varful-cozla | 'Vârful Cozla' | PIATRA NEAMT | 1/1/166 | content/posts/ro/Romania/Neamt/piatra-neamt/varful-cozla.mdx |
 | 75 | ✍ 23.12 | parcul-kiseleff | Parcul Kiseleff | BUCURESTI | 1/1/132 | content/posts/ro/Romania/bucuresti/parcul-kiseleff.mdx |
 | 76 | ✍ 23.12 | parcul-cismigiu | Parcul Cișmigiu | BUCURESTI | 1/1/130 | content/posts/ro/Romania/bucuresti/parcul-cismigiu.mdx |
 | 77 | ✍ 23.12 | teatrul-odeon-bucuresti | Teatrul Odeon București | BUCURESTI | 1/1/122 | content/posts/ro/Romania/bucuresti/teatrul-odeon-bucuresti.mdx |
@@ -92,7 +92,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 83 | ✍ 23.12 | curmatura-lutu-rosu | 'Curmătura Lutu Roșu' | Ceahlau | 1/1/57 | content/posts/ro/Romania/Neamt/ceahlau/curmatura-lutu-rosu.mdx |
 | 84 | ✍ 23.12 | muzeul-national-de-geologie | Muzeul Național de Geologie | BUCURESTI | 1/1/44 | content/posts/ro/Romania/bucuresti/muzeul-national-de-geologie.mdx |
 | 85 | ✍ 23.12 | cimitirul-vysehrad-praga | Cimitirul Vyšehrad | PRAGA | 1/1/34 | content/posts/ro/cehia/praga/cimitirul-vysehrad-praga.mdx |
-| 86 | ◐ 23.12 19:22 | padurea-de-argint | 'Pădurea de Argint' | AGAPIA | 1/1/32 | content/posts/ro/Romania/Neamt/Agapia/padurea-de-argint.mdx |
+| 86 | ✍ 23.12 | padurea-de-argint | 'Pădurea de Argint' | AGAPIA | 1/1/32 | content/posts/ro/Romania/Neamt/Agapia/padurea-de-argint.mdx |
 | 87 | ✍ 23.12 | gradinile-palatului-wallenstein-praga | Grădinile Palatului Wallenstein | PRAGA | 1/1/31 | content/posts/ro/cehia/praga/gradinile-palatului-wallenstein-praga.mdx |
 | 88 | ☐ | castelul-cesky-krumlov | Castelul Cesky Krumlov | CESKY KRUMLOV | 1/1/19 | content/posts/ro/cehia/cesky-krumlov/castelul-cesky-krumlov.mdx |
 | 89 | ✍ 23.12 | teatrul-national-din-praga | Teatrul Național din Praga | PRAGA | 1/1/11 | content/posts/ro/cehia/praga/teatrul-national-din-praga.mdx |
@@ -100,28 +100,28 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 91 | ⚠ dublură cu cheile-bicazului | vizita-cheile-bicazului | 'Cheile Bicazului' | Bicaz | 1/0/209 | content/posts/ro/Romania/Neamt/Bicaz/vizita-cheile-bicazului.mdx |
 | 92 | ✍ 23.12 | casa-dansatoare-praga | Casa Dansatoare | PRAGA | 1/0/200 | content/posts/ro/cehia/praga/casa-dansatoare-praga.mdx |
 | 93 | ✍ 23.12 | hanul-lui-manuc | Hanul lui Manuc | BUCURESTI | 1/0/143 | content/posts/ro/Romania/bucuresti/hanul-lui-manuc.mdx |
-| 94 | ◐ 23.12 19:22 | cetatea-dacica-petrodava | 'Cetatea Dacica Petrodava' | PIATRA NEAMT | 1/0/114 | content/posts/ro/Romania/Neamt/piatra-neamt/cetatea-dacica-petrodava.mdx |
+| 94 | ✍ 23.12 | cetatea-dacica-petrodava | 'Cetatea Dacica Petrodava' | PIATRA NEAMT | 1/0/114 | content/posts/ro/Romania/Neamt/piatra-neamt/cetatea-dacica-petrodava.mdx |
 | 95 | ✍ 23.12 | primaria-veche-cu-ceasul-astronomic-praga | Primăria Veche cu Ceasul Astronomic | PRAGA | 1/0/94 | content/posts/ro/cehia/praga/primaria-veche-cu-ceasul-astronomic-praga.mdx |
 | 96 | ✍ 23.12 | biserica-bucur | Biserica Bucur | BUCURESTI | 1/0/88 | content/posts/ro/Romania/bucuresti/biserica-bucur.mdx |
 | 97 | ✍ 23.12 | muzeul-colectiilor-de-arta | Muzeul Colecțiilor de Artă | BUCURESTI | 1/0/74 | content/posts/ro/Romania/bucuresti/muzeul-colectiilor-de-arta.mdx |
-| 98 | ◐ 23.12 19:22 | parcul-vysehrad-praga | Parcul Vysehrad | PRAGA | 1/0/46 | content/posts/ro/cehia/praga/parcul-vysehrad-praga.mdx |
-| 99 | ◐ 23.12 19:22 | pasajul-lucerna-din-praga | Pasajul Lucerna din Praga | PRAGA | 1/0/45 | content/posts/ro/cehia/praga/pasajul-lucerna-din-praga.mdx |
-| 100 | ◐ 23.12 19:22 | teatrul-estates-praga | Teatrul Estates | PRAGA | 1/0/36 | content/posts/ro/cehia/praga/teatrul-estates-praga.mdx |
-| 101 | ◐ 23.12 19:22 | lacul-fosilifer-cozla | 'Lacul Fosilifer Cozla' | PIATRA NEAMT | 1/0/34 | content/posts/ro/Romania/Neamt/piatra-neamt/lacul-fosilifer-cozla.mdx |
+| 98 | ⚠ dublură cu monumentul-national-cultural-vysehrad-praga | parcul-vysehrad-praga | Parcul Vysehrad | PRAGA | 1/0/46 | content/posts/ro/cehia/praga/parcul-vysehrad-praga.mdx |
+| 99 | ✍ 23.12 | pasajul-lucerna-din-praga | Pasajul Lucerna din Praga | PRAGA | 1/0/45 | content/posts/ro/cehia/praga/pasajul-lucerna-din-praga.mdx |
+| 100 | ✍ 23.12 | teatrul-estates-praga | Teatrul Estates | PRAGA | 1/0/36 | content/posts/ro/cehia/praga/teatrul-estates-praga.mdx |
+| 101 | ✍ 23.12 | lacul-fosilifer-cozla | 'Lacul Fosilifer Cozla' | PIATRA NEAMT | 1/0/34 | content/posts/ro/Romania/Neamt/piatra-neamt/lacul-fosilifer-cozla.mdx |
 | 102 | ◐ 23.12 19:36 | monumentul-jan-hus-praga | Monumentul Jan Hus | PRAGA | 1/0/31 | content/posts/ro/cehia/praga/monumentul-jan-hus-praga.mdx |
-| 103 | ☐ | cascada-batrana | 'Cascada Bătrâna' | Bicaz | 1/0/29 | content/posts/ro/Romania/Neamt/Bicaz/cascada-batrana.mdx |
+| 103 | ◐ 23.12 19:47 | cascada-batrana | 'Cascada Bătrâna' | Bicaz | 1/0/29 | content/posts/ro/Romania/Neamt/Bicaz/cascada-batrana.mdx |
 | 104 | ◐ 23.12 19:20 | muzeul-k-h-zambaccian | Muzeul K. H. Zambaccian | BUCURESTI | 1/0/28 | content/posts/ro/Romania/bucuresti/muzeul-k-h-zambaccian.mdx |
 | 105 | ◐ 23.12 19:36 | biserica-sfantul-giles-praga | Biserica Sfântul Giles | PRAGA | 1/0/12 | content/posts/ro/cehia/praga/biserica-sfantul-giles-praga.mdx |
 | 106 | ◐ 23.12 19:36 | sinagoga-pinkas-muzeul-evreiesc-din-praga | Sinagoga Pinkas, Muzeul Evreiesc din Praga | PRAGA | 1/0/11 | content/posts/ro/cehia/praga/sinagoga-pinkas-muzeul-evreiesc-din-praga.mdx |
-| 107 | ☐ | loreta-praga | Loreta Praga | PRAGA | 0/12/108 | content/posts/ro/cehia/praga/loreta-praga.mdx |
-| 108 | ☐ | manastirea-varatec | 'Mănăstirea Văratec' | AGAPIA | 0/10/76 | content/posts/ro/Romania/Neamt/Agapia/manastirea-varatec.mdx |
+| 107 | ◐ 23.12 19:47 | loreta-praga | Loreta Praga | PRAGA | 0/12/108 | content/posts/ro/cehia/praga/loreta-praga.mdx |
+| 108 | ◐ 23.12 19:47 | manastirea-varatec | 'Mănăstirea Văratec' | AGAPIA | 0/10/76 | content/posts/ro/Romania/Neamt/Agapia/manastirea-varatec.mdx |
 | 109 | ◐ 23.12 19:41 | manastirea-stavropoleos | Mănăstirea Stavropoleos | BUCURESTI | 0/5/74 | content/posts/ro/Romania/bucuresti/manastirea-stavropoleos.mdx |
 | 110 | ☐ | primaria-din-cesky-krumlov | Primăria din Český Krumlov | CESKY KRUMLOV | 0/4/0 | content/posts/ro/cehia/cesky-krumlov/primaria-din-cesky-krumlov.mdx |
 | 111 | ◐ 23.12 19:41 | gradina-zoologica-bucuresti | Grădina Zoologică București | BUCURESTI | 0/3/140 | content/posts/ro/Romania/bucuresti/gradina-zoologica-bucuresti.mdx |
-| 112 | ☐ | telegondola-piatra-neamt | 'Telegondola Piatra Neamț' | PIATRA NEAMT | 0/1/201 | content/posts/ro/Romania/Neamt/piatra-neamt/telegondola-piatra-neamt.mdx |
+| 112 | ◐ 23.12 19:47 | telegondola-piatra-neamt | 'Telegondola Piatra Neamț' | PIATRA NEAMT | 0/1/201 | content/posts/ro/Romania/Neamt/piatra-neamt/telegondola-piatra-neamt.mdx |
 | 113 | ◐ 23.12 19:41 | memorialul-renasterii | Memorialul Renașterii | BUCURESTI | 0/1/164 | content/posts/ro/Romania/bucuresti/memorialul-renasterii.mdx |
 | 114 | ☐ | turnul-lui-stefan-cel-mare | 'Turnul lui Ștefan cel Mare' | PIATRA NEAMT | 0/1/93 | content/posts/ro/Romania/Neamt/piatra-neamt/turnul-lui-stefan-cel-mare.mdx |
-| 115 | ☐ | hradcany-praga | Hradčany | PRAGA | 0/1/50 | content/posts/ro/cehia/praga/hradcany-praga.mdx |
+| 115 | ◐ 23.12 19:47 | hradcany-praga | Hradčany | PRAGA | 0/1/50 | content/posts/ro/cehia/praga/hradcany-praga.mdx |
 | 116 | ☐ | amfiteatrul-stefan-cel-mare-targu-neamt | 'Amfiteatrul “Ștefan cel Mare” Târgu Neamț' | TARGU NEAMT | 0/1/32 | content/posts/ro/Romania/Neamt/targu-neamt/amfiteatrul-stefan-cel-mare-targu-neamt.mdx |
 | 117 | ☐ | statuia-lui-mihai-eminescu | Statuia lui Mihai Eminescu | BUCURESTI | 0/1/4 | content/posts/ro/Romania/bucuresti/statuia-lui-mihai-eminescu.mdx |
 | 118 | ☐ | statuia-lui-iuliu-maniu | Statuia lui Iuliu Maniu | BUCURESTI | 0/1/2 | content/posts/ro/Romania/bucuresti/statuia-lui-iuliu-maniu.mdx |
@@ -152,7 +152,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 143 | ☐ | parcul-tineretului | Parcul Tineretului | BUCURESTI | 0/0/97 | content/posts/ro/Romania/bucuresti/parcul-tineretului.mdx |
 | 144 | ☐ | manastirea-neamt | 'Mănăstirea Neamț' | TARGU NEAMT | 0/0/91 | content/posts/ro/Romania/Neamt/targu-neamt/manastirea-neamt.mdx |
 | 145 | ☐ | parcul-circului-de-stat | Parcul Circului de Stat | BUCURESTI | 0/0/89 | content/posts/ro/Romania/bucuresti/parcul-circului-de-stat.mdx |
-| 146 | ☐ | cartierul-evreiesc-josefov-praga | Cartierul evreiesc Josefov | PRAGA | 0/0/88 | content/posts/ro/cehia/praga/cartierul-evreiesc-josefov-praga.mdx |
+| 146 | ◐ 23.12 19:48 | cartierul-evreiesc-josefov-praga | Cartierul evreiesc Josefov | PRAGA | 0/0/88 | content/posts/ro/cehia/praga/cartierul-evreiesc-josefov-praga.mdx |
 | 147 | ☐ | palatul-waldstein-praga | Palatul Waldstein | PRAGA | 0/0/86 | content/posts/ro/cehia/praga/palatul-waldstein-praga.mdx |
 | 148 | ☐ | biserica-sfantul-nicolae-din-bucuresti | Biserica Sfântul Nicolae din București | BUCURESTI | 0/0/82 | content/posts/ro/Romania/bucuresti/biserica-sfantul-nicolae-din-bucuresti.mdx |
 | 149 | ☐ | lacul-bicaz | 'Lacul Bicaz' | Bicaz | 0/0/81 | content/posts/ro/Romania/Neamt/Bicaz/lacul-bicaz.mdx |

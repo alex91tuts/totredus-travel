@@ -17,3 +17,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | decembrie 2027 | piata-republicii-praga | redeschiderea magazinului Kotva |
 | la 6 luni | teatrul-national-din-praga | redeschiderea sălii Nová scéna |
 | la 3 luni | muzeul-k-h-zambaccian, muzeul Pallady | s-au redeschis? (închise „din motive tehnice”) |
+| 2029 | lacul-fosilifer-cozla, dealul-pietricica | redeschiderea Muzeului de Științe Naturale din Piatra Neamț |
