@@ -1,0 +1,149 @@
+{
+ "Santa Chiara Boutique Hotel Naples": [
+  {
+   "nume": "Santa Chiara Boutique Hotel",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 214,
+   "pret_noapte": 303,
+   "lat": 40.8480383,
+   "lng": 14.2540289
+  }
+ ],
+ "Artemisia Domus Naples": [],
+ "Hotel Piazza Bellini & Apartments Naples": [
+  {
+   "nume": "Naples Park Central Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 591,
+   "pret_noapte": 123,
+   "lat": 26.1476743,
+   "lng": -81.79523499999999
+  }
+ ],
+ "Decumani Hotel de Charme Naples": [],
+ "Albergo Palazzo Decumani Naples": [],
+ "SuperOtium Naples": [],
+ "Costantinopoli 104 Naples": [],
+ "Palazzo Caracciolo Napoli": [],
+ "Palazzo Alabardieri Naples": [],
+ "Hotel Poerio 25 Boutique Stay Naples": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Exe Majestic Naples": [],
+ "Micalo Art Rooms Naples": [],
+ "Grand Hotel Parker's Naples": [
+  {
+   "nume": "Hotel Palazzo Argenta",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 423,
+   "pret_noapte": 76,
+   "lat": 40.8955181,
+   "lng": 14.2578885
+  }
+ ],
+ "The Britannique Hotel Naples": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "NapoliMia Hotel de Charme Naples": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 350,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  }
+ ],
+ "Hotel Il Convento Naples": [
+  {
+   "nume": "Reginella House - B&B Capodimonte Napoli",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 9,
+   "pret_noapte": 61,
+   "lat": 40.863096,
+   "lng": 14.2485825
+  }
+ ],
+ "Hotel San Francesco al Monte Naples": [
+  {
+   "nume": "BELIEVE",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 58,
+   "pret_noapte": 67,
+   "lat": 40.848897699999995,
+   "lng": 14.2728697
+  }
+ ],
+ "La Ciliegina Lifestyle Hotel Naples": [
+  {
+   "nume": "Palazzina Avallone",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 24,
+   "pret_noapte": 84,
+   "lat": 40.858778799999996,
+   "lng": 14.2602389
+  }
+ ],
+ "Hotel Cimarosa Naples": [
+  {
+   "nume": "La Stella Di Napoli",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 117,
+   "pret_noapte": 113,
+   "lat": 40.853960699999995,
+   "lng": 14.2694358
+  }
+ ],
+ "Villa San Martino Naples Vomero": [],
+ "La Casina Rossa Naples": [],
+ "Starhotels Terminus Naples": [],
+ "Napoli City Rooms": [],
+ "B&B Sweet Sleep Naples": [],
+ "Hart Boutique Hotel Naples": [
+  {
+   "nume": "DARIM Boutique Complex Craiova",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 40,
+   "pret_noapte": 39,
+   "lat": 44.286150299999996,
+   "lng": 23.8312287
+  }
+ ],
+ "Atelier Ines Arts & Suites Naples": [],
+ "Hotel Toledo Naples": [
+  {
+   "nume": "Sansevero Naples",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 151,
+   "pret_noapte": 45,
+   "lat": 40.8560538,
+   "lng": 14.257818499999999
+  }
+ ]
+}

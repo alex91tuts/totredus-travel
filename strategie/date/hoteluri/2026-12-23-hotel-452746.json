@@ -1,0 +1,40 @@
+{
+ "Hotel Piazza Bellini Napoli": [
+  {
+   "nume": "Best Western Hotel Plaza",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 1426,
+   "pret_noapte": 124,
+   "lat": 40.8542067,
+   "lng": 14.2684277
+  }
+ ],
+ "Artemisia Domus Napoli": [],
+ "Decumani Hotel de Charme Napoli": [
+  {
+   "nume": "Ecumano Space",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 376,
+   "pret_noapte": 110,
+   "lat": 40.8472427,
+   "lng": 14.2539334
+  }
+ ],
+ "Palazzo Caracciolo Napoli Italia": [],
+ "Palazzo Alabardieri Napoli": [],
+ "Exe Majestic Napoli": [],
+ "Hotel Cimarosa Napoli": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 423,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  }
+ ],
+ "Starhotels Terminus Napoli": []
+}

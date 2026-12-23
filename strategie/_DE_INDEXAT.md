@@ -44,3 +44,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/cazare-corfu — [NOU] Cazare în Corfu: în ce zonă să stai și 16 hoteluri bune pentru fiecare buget
 - https://toplocuri.ro/plaje-corfu — [NOU] Plaje Corfu: cele mai frumoase 18 plaje, de la Porto Timoni și Paleokastritsa la Issos
 - https://toplocuri.ro/obiective-turistice-napoli — [NOU] Obiective turistice Napoli: 15 locuri de vizitat, cu prețuri, program și bilete
+- https://toplocuri.ro/cazare-napoli — [NOU] Cazare în Napoli: în ce zonă să stai și 13 hoteluri bune pentru fiecare buget
+- https://toplocuri.ro/excursii-de-o-zi-din-napoli — [NOU] Excursii de o zi din Napoli: Coasta Amalfi, Capri, Pompei

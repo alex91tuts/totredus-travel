@@ -1,0 +1,166 @@
+{
+ "hotels in Centro Storico Napoli Italy": [
+  {
+   "nume": "Duomo 152 Napoli Relais",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 133,
+   "pret_noapte": 120,
+   "lat": 40.8521305,
+   "lng": 14.2590342
+  },
+  {
+   "nume": "B&B Tecla",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 119,
+   "pret_noapte": 65,
+   "lat": 40.8475683,
+   "lng": 14.2480701
+  },
+  {
+   "nume": "L'Attico Fuggente Guest House Napoli",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 26,
+   "pret_noapte": 77,
+   "lat": 40.8489383,
+   "lng": 14.2638918
+  },
+  {
+   "nume": "Terrazza Annunziata",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 110,
+   "pret_noapte": 70,
+   "lat": 40.851735399999995,
+   "lng": 14.264743399999999
+  },
+  {
+   "nume": "B&B Napoli Suite",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 279,
+   "pret_noapte": 75,
+   "lat": 40.850992,
+   "lng": 14.266399999999999
+  },
+  {
+   "nume": "Casa Duchesca",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 15,
+   "pret_noapte": 78,
+   "lat": 40.852265700000004,
+   "lng": 14.266698199999999
+  },
+  {
+   "nume": "Duomo Station",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 122,
+   "pret_noapte": 123,
+   "lat": 40.8502158,
+   "lng": 14.260126800000002
+  },
+  {
+   "nume": "Depandance Vania Napoli",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 20,
+   "pret_noapte": 78,
+   "lat": 40.8515205,
+   "lng": 14.260336899999999
+  },
+  {
+   "nume": "Il Tesoro Smart Suite & SPA",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 199,
+   "pret_noapte": 118,
+   "lat": 40.8504964,
+   "lng": 14.2599664
+  },
+  {
+   "nume": "The Church bed & breakfast Naples",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 47,
+   "pret_noapte": 81,
+   "lat": 40.849613999999995,
+   "lng": 14.2586701
+  },
+  {
+   "nume": "B & B Accommodation Maria",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 389,
+   "pret_noapte": 117,
+   "lat": 40.851461199999996,
+   "lng": 14.258924299999999
+  },
+  {
+   "nume": "BeB BINARIO 39",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 90,
+   "pret_noapte": 82,
+   "lat": 40.8530268,
+   "lng": 14.268775199999999
+  },
+  {
+   "nume": "San Gennaro B&B",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 120,
+   "pret_noapte": 98,
+   "lat": 40.8519595,
+   "lng": 14.2599655
+  },
+  {
+   "nume": "Naples Royal House B&B",
+   "stele": 0,
+   "nota": 3,
+   "recenzii": 222,
+   "pret_noapte": 65,
+   "lat": 40.8497968,
+   "lng": 14.2652833
+  },
+  {
+   "nume": "Art Suite Principe Umberto",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 109,
+   "pret_noapte": 47,
+   "lat": 40.85354220000001,
+   "lng": 14.268139
+  },
+  {
+   "nume": "Le Quinte del Bellini bed and breakfast",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 58,
+   "pret_noapte": 64,
+   "lat": 40.8508364,
+   "lng": 14.2507323
+  },
+  {
+   "nume": "Palazzo Della Loggia B&B and Apartments Napoli",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 114,
+   "pret_noapte": 137,
+   "lat": 40.8507411,
+   "lng": 14.2596999
+  },
+  {
+   "nume": "Vic' Street B&B - CIS : IT063049B46BFBDL2L",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 192,
+   "pret_noapte": 71,
+   "lat": 40.851948199999995,
+   "lng": 14.2634399
+  }
+ ]
+}

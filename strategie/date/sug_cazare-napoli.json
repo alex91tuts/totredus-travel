@@ -1,0 +1,98 @@
+{
+"cazare napoli": {
+"vol": 1600,
+"cpc": 0.39,
+"kd": 0,
+"intent": "navigational"
+},
+"napoli cazare": {
+"vol": 170,
+"cpc": 0.32,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare napoli booking": {
+"vol": 140,
+"cpc": 0.5,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare napoli italia": {
+"vol": 110,
+"cpc": 0.41,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare napoli centru": {
+"vol": 110,
+"cpc": 0.43,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare napoli airbnb": {
+"vol": 70,
+"cpc": 0.51,
+"kd": null,
+"intent": "transactional"
+},
+"cazare napoli am fost acolo": {
+"vol": 40,
+"cpc": 0.32,
+"kd": null,
+"intent": "informational"
+},
+"cazare napoli plaja": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare napoli langa aeroport": {
+"vol": 30,
+"cpc": 0.71,
+"kd": null,
+"intent": "navigational"
+},
+"cazare napoli aeroport": {
+"vol": 20,
+"cpc": 0.65,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina napoli": {
+"vol": 20,
+"cpc": 1.12,
+"kd": null,
+"intent": "transactional"
+},
+"napoli cazare ieftina": {
+"vol": 20,
+"cpc": 0.38,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina napoli italia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare napoli langa gara": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare napoli forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"pareri cazare napoli": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

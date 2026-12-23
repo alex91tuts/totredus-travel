@@ -1,0 +1,166 @@
+{
+ "hotels in Quartieri Spagnoli Napoli Italy": [
+  {
+   "nume": "Napoli a Festa",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 234,
+   "pret_noapte": 55,
+   "lat": 40.8436291,
+   "lng": 14.2478776
+  },
+  {
+   "nume": "Ostello Bello Napoli",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1236,
+   "pret_noapte": 65,
+   "lat": 40.8424871,
+   "lng": 14.2508688
+  },
+  {
+   "nume": "Flyresidence",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 25,
+   "pret_noapte": 78,
+   "lat": 40.840958,
+   "lng": 14.2496326
+  },
+  {
+   "nume": "Dimora Chiaia 209",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 36,
+   "pret_noapte": 78,
+   "lat": 40.836472099999995,
+   "lng": 14.2462281
+  },
+  {
+   "nume": "Case Così - Appartamenti - Napoli",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 105,
+   "pret_noapte": 91,
+   "lat": 40.8377431,
+   "lng": 14.246864599999999
+  },
+  {
+   "nume": "Casa Laura Oliva Mancini",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 101,
+   "pret_noapte": 98,
+   "lat": 40.8395109,
+   "lng": 14.243753199999999
+  },
+  {
+   "nume": "Nap Hostel Spaccanapoli",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 485,
+   "pret_noapte": 75,
+   "lat": 40.8455115,
+   "lng": 14.2467381
+  },
+  {
+   "nume": "1811 Residenza Storica",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 87,
+   "pret_noapte": 128,
+   "lat": 40.8430233,
+   "lng": 14.2469217
+  },
+  {
+   "nume": "La Magica - Maradona - Guesthouse",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 25,
+   "pret_noapte": 80,
+   "lat": 40.841485299999995,
+   "lng": 14.2446638
+  },
+  {
+   "nume": "B&B Art Suite Santa Brigida",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 88,
+   "pret_noapte": 113,
+   "lat": 40.838999,
+   "lng": 14.2496078
+  },
+  {
+   "nume": "Casa Vacanze La Luna a Toledo",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 34,
+   "pret_noapte": 107,
+   "lat": 40.841487,
+   "lng": 14.2478369
+  },
+  {
+   "nume": "Toledo Aragon",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 13,
+   "pret_noapte": 96,
+   "lat": 40.841310899999996,
+   "lng": 14.2487894
+  },
+  {
+   "nume": "Duo Arianna",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 76,
+   "lat": 40.8439322,
+   "lng": 14.2484757
+  },
+  {
+   "nume": "a' piazzetta b& b napoli quartieri spagnoli",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 27,
+   "pret_noapte": 134,
+   "lat": 40.8376458,
+   "lng": 14.246360899999999
+  },
+  {
+   "nume": "The Boutique Napoli Suite",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 187,
+   "pret_noapte": 91,
+   "lat": 40.8412207,
+   "lng": 14.2487631
+  },
+  {
+   "nume": "GG-Grow - S. Brigida",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 28,
+   "pret_noapte": 91,
+   "lat": 40.8390863,
+   "lng": 14.2489343
+  },
+  {
+   "nume": "Hotiday Napoli Porto",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 16,
+   "pret_noapte": 139,
+   "lat": 40.8424055,
+   "lng": 14.2510487
+  },
+  {
+   "nume": "Caruso Place - Boutique & Wellness Suites",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 202,
+   "pret_noapte": 305,
+   "lat": 40.838524799999995,
+   "lng": 14.248291199999999
+  }
+ ]
+}

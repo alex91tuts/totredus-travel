@@ -1,0 +1,166 @@
+{
+ "hotels near Napoli Centrale Piazza Garibaldi Italy": [
+  {
+   "nume": "B&B Napoli Suite",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 279,
+   "pret_noapte": 92,
+   "lat": 40.850992,
+   "lng": 14.266399999999999
+  },
+  {
+   "nume": "Hotel Palazzo Argenta",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 423,
+   "pret_noapte": 76,
+   "lat": 40.8955181,
+   "lng": 14.2578885
+  },
+  {
+   "nume": "Luxor Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 730,
+   "pret_noapte": 65,
+   "lat": 40.893718899999996,
+   "lng": 14.293837199999999
+  },
+  {
+   "nume": "Art Suite Principe Umberto",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 109,
+   "pret_noapte": 61,
+   "lat": 40.85354220000001,
+   "lng": 14.268139
+  },
+  {
+   "nume": "Le Quinte del Bellini bed and breakfast",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 58,
+   "pret_noapte": 75,
+   "lat": 40.8508364,
+   "lng": 14.2507323
+  },
+  {
+   "nume": "B&B Residenza Alba",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 183,
+   "pret_noapte": 73,
+   "lat": 40.8450769,
+   "lng": 14.2585333
+  },
+  {
+   "nume": "Art Domus Napoli Bed and Breakfast",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 34,
+   "pret_noapte": 71,
+   "lat": 40.8560649,
+   "lng": 14.2537177
+  },
+  {
+   "nume": "Sansevero La ca de pitor",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 57,
+   "pret_noapte": 45,
+   "lat": 40.8515746,
+   "lng": 14.2530845
+  },
+  {
+   "nume": "B&B Tecla",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 119,
+   "pret_noapte": 71,
+   "lat": 40.8475683,
+   "lng": 14.2480701
+  },
+  {
+   "nume": "ibis Styles Napoli Garibaldi",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2067,
+   "pret_noapte": 132,
+   "lat": 40.8506962,
+   "lng": 14.2704414
+  },
+  {
+   "nume": "Binario14 BeB Piazza Garibaldi",
+   "stele": 0,
+   "nota": 3.9,
+   "recenzii": 20,
+   "pret_noapte": 72,
+   "lat": 40.8534557,
+   "lng": 14.2695518
+  },
+  {
+   "nume": "Hopestel - Secret Garden",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 400,
+   "pret_noapte": 67,
+   "lat": 40.84998840000001,
+   "lng": 14.245336799999999
+  },
+  {
+   "nume": "Reginella House - B&B Capodimonte Napoli",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 9,
+   "pret_noapte": 61,
+   "lat": 40.863096,
+   "lng": 14.2485825
+  },
+  {
+   "nume": "margaRita B&B",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 109,
+   "pret_noapte": 84,
+   "lat": 40.8282005,
+   "lng": 14.2018464
+  },
+  {
+   "nume": "B&B Napoli Binario 1",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 203,
+   "pret_noapte": 83,
+   "lat": 40.8531888,
+   "lng": 14.270281899999999
+  },
+  {
+   "nume": "Neapolis center",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 116,
+   "pret_noapte": 73,
+   "lat": 40.8516208,
+   "lng": 14.265323299999999
+  },
+  {
+   "nume": "Hotel Martini",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 575,
+   "pret_noapte": 53,
+   "lat": 40.895629299999996,
+   "lng": 14.2781401
+  },
+  {
+   "nume": "DOMUS VESUVIO",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 175,
+   "pret_noapte": 72,
+   "lat": 40.854920199999995,
+   "lng": 14.274005599999999
+  }
+ ]
+}

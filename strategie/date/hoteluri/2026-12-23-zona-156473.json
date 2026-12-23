@@ -1,0 +1,166 @@
+{
+ "hotels in Vomero Napoli Italy": [
+  {
+   "nume": "Dimora Vomero",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 67,
+   "pret_noapte": 125,
+   "lat": 40.8502057,
+   "lng": 14.2353232
+  },
+  {
+   "nume": "Certosa Suite",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 155,
+   "pret_noapte": 121,
+   "lat": 40.8445611,
+   "lng": 14.2314917
+  },
+  {
+   "nume": "Il Palazzo dei Conti",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 22,
+   "pret_noapte": 118,
+   "lat": 40.8423551,
+   "lng": 14.232408699999999
+  },
+  {
+   "nume": "Gians B&B",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 40,
+   "pret_noapte": 98,
+   "lat": 40.8444778,
+   "lng": 14.2300109
+  },
+  {
+   "nume": "Villa Margherita",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 196,
+   "pret_noapte": 121,
+   "lat": 40.838522399999995,
+   "lng": 14.2344818
+  },
+  {
+   "nume": "Morghen 88 VOMERO Rooms",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 41,
+   "pret_noapte": 80,
+   "lat": 40.84483300000001,
+   "lng": 14.235824399999998
+  },
+  {
+   "nume": "Vomero plaza metrò",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 4,
+   "pret_noapte": 83,
+   "lat": 40.8500538,
+   "lng": 14.2305841
+  },
+  {
+   "nume": "De Bonart Naples, Curio Collection by Hilton",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 688,
+   "pret_noapte": 412,
+   "lat": 40.8369474,
+   "lng": 14.229702
+  },
+  {
+   "nume": "Gentile Suite & SPA Vomero Luxury B&B",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 58,
+   "pret_noapte": 159,
+   "lat": 40.8442314,
+   "lng": 14.2321197
+  },
+  {
+   "nume": "Grand Hotel Parker's",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2374,
+   "pret_noapte": 386,
+   "lat": 40.8371067,
+   "lng": 14.2299864
+  },
+  {
+   "nume": "B&B Casa Valeria",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 61,
+   "pret_noapte": 100,
+   "lat": 40.84762810000001,
+   "lng": 14.232662
+  },
+  {
+   "nume": "Casa Vera",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 5,
+   "pret_noapte": 107,
+   "lat": 40.8432922,
+   "lng": 14.2335341
+  },
+  {
+   "nume": "Hotel Cimarosa",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 256,
+   "pret_noapte": 122,
+   "lat": 40.8427066,
+   "lng": 14.2336151
+  },
+  {
+   "nume": "NapoliCentro Mare",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 58,
+   "pret_noapte": 122,
+   "lat": 40.8366805,
+   "lng": 14.2243363
+  },
+  {
+   "nume": "A' Signurina Piscicelli",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 12,
+   "pret_noapte": 99,
+   "lat": 40.8357276,
+   "lng": 14.232291000000002
+  },
+  {
+   "nume": "The Andy House B&B",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 92,
+   "pret_noapte": 107,
+   "lat": 40.8462349,
+   "lng": 14.2271588
+  },
+  {
+   "nume": "B&B Michelangelo",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 89,
+   "pret_noapte": 119,
+   "lat": 40.8476846,
+   "lng": 14.233482899999998
+  },
+  {
+   "nume": "Terno su Napoli B&B",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 100,
+   "pret_noapte": 85,
+   "lat": 40.8484645,
+   "lng": 14.2288347
+  }
+ ]
+}

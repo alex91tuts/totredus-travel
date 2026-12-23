@@ -1,0 +1,166 @@
+{
+ "hotels in Chiaia Napoli Italy": [
+  {
+   "nume": "Onde del mare b&b",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 98,
+   "lat": 40.8312488,
+   "lng": 14.223963999999999
+  },
+  {
+   "nume": "Royal Rooms Napoli | Suites & Camere di Lusso - B&b",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 55,
+   "pret_noapte": 87,
+   "lat": 40.8308602,
+   "lng": 14.2236639
+  },
+  {
+   "nume": "Waterfront Riviera",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 2,
+   "pret_noapte": 91,
+   "lat": 40.832947,
+   "lng": 14.227343
+  },
+  {
+   "nume": "SUITE NAPOLI RIVIERA",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 55,
+   "pret_noapte": 99,
+   "lat": 40.8321987,
+   "lng": 14.2244216
+  },
+  {
+   "nume": "Relais Piazza Vittoria",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1993,
+   "pret_noapte": 143,
+   "lat": 40.8322295,
+   "lng": 14.242825199999999
+  },
+  {
+   "nume": "BeBaSu",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 112,
+   "pret_noapte": 93,
+   "lat": 40.8356631,
+   "lng": 14.231511999999999
+  },
+  {
+   "nume": "Rega Holiday House",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 26,
+   "pret_noapte": 79,
+   "lat": 40.8386721,
+   "lng": 14.239970699999999
+  },
+  {
+   "nume": "Dimora Diamante room&breakfast",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 96,
+   "pret_noapte": 98,
+   "lat": 40.8363965,
+   "lng": 14.2217197
+  },
+  {
+   "nume": "Corso 211 Beds & Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 93,
+   "pret_noapte": 73,
+   "lat": 40.839731,
+   "lng": 14.239409
+  },
+  {
+   "nume": "Vivaldo Suite Piazza dei Martiri",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 26,
+   "pret_noapte": 113,
+   "lat": 40.8345585,
+   "lng": 14.2423648
+  },
+  {
+   "nume": "Hotiday Napoli Lungomare",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 108,
+   "lat": 40.8316168,
+   "lng": 14.2429612
+  },
+  {
+   "nume": "Madà B&B",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 101,
+   "pret_noapte": 80,
+   "lat": 40.8370173,
+   "lng": 14.232417
+  },
+  {
+   "nume": "Gramsci Suites",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 144,
+   "pret_noapte": 106,
+   "lat": 40.830004599999995,
+   "lng": 14.221836099999999
+  },
+  {
+   "nume": "Cavallerizza Home Bed & Breakfast a Chiaia nel centro di Napoli",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 29,
+   "pret_noapte": 90,
+   "lat": 40.8356195,
+   "lng": 14.2402029
+  },
+  {
+   "nume": "B&B Da Polly a Piazza Amedeo",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 44,
+   "pret_noapte": 114,
+   "lat": 40.8378605,
+   "lng": 14.234522499999999
+  },
+  {
+   "nume": "Punto Felice Riviera - Centro Città Lungomare Caracciolo",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 11,
+   "pret_noapte": 115,
+   "lat": 40.8322255,
+   "lng": 14.2244392
+  },
+  {
+   "nume": "Demetra Luxury Suites",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 148,
+   "pret_noapte": 250,
+   "lat": 40.829209399999996,
+   "lng": 14.222563
+  },
+  {
+   "nume": "A' Signurina Piscicelli",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 12,
+   "pret_noapte": 111,
+   "lat": 40.8357276,
+   "lng": 14.232291000000002
+  }
+ ]
+}
