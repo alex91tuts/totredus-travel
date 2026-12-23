@@ -129,9 +129,9 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 120 | ✍ 23.12 | veranda-mall | Veranda Mall | BUCURESTI | 0/0/329 | content/posts/ro/Romania/bucuresti/veranda-mall.mdx |
 | 121 | ◐ 23.12 20:20 | barajul-bicaz | 'Barajul Bicaz' | Bicaz | 0/0/262 | content/posts/ro/Romania/Neamt/Bicaz/barajul-bicaz.mdx |
 | 122 | ◐ 23.12 20:05 | arcul-de-triumf | Arcul de Triumf | BUCURESTI | 0/0/226 | content/posts/ro/Romania/bucuresti/arcul-de-triumf.mdx |
-| 123 | ◐ 23.12 20:12 | cercul-militar-national | Cercul Militar Național | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/cercul-militar-national.mdx |
-| 124 | ◐ 23.12 20:12 | muzeul-simturilor-bucuresti | Muzeul Simțurilor București | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/muzeul-simturilor-bucuresti.mdx |
-| 125 | ◐ 23.12 20:12 | muzeul-national-de-istorie-naturala-grigore-antipa | Muzeul Național de Istorie Naturală Grigore Antipa | BUCURESTI | 0/0/205 | content/posts/ro/Romania/bucuresti/muzeul-national-de-istorie-naturala-grigore-antipa.mdx |
+| 123 | ✍ 23.12 | cercul-militar-national | Cercul Militar Național | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/cercul-militar-national.mdx |
+| 124 | ✍ 23.12 | muzeul-simturilor-bucuresti | Muzeul Simțurilor București | BUCURESTI | 0/0/222 | content/posts/ro/Romania/bucuresti/muzeul-simturilor-bucuresti.mdx |
+| 125 | ✍ 23.12 | muzeul-national-de-istorie-naturala-grigore-antipa | Muzeul Național de Istorie Naturală Grigore Antipa | BUCURESTI | 0/0/205 | content/posts/ro/Romania/bucuresti/muzeul-national-de-istorie-naturala-grigore-antipa.mdx |
 | 126 | ☐ | biserica-sfantul-anton-curtea-veche | Biserica Sfântul Anton - Curtea Veche | BUCURESTI | 0/0/192 | content/posts/ro/Romania/bucuresti/biserica-sfantul-anton-curtea-veche.mdx |
 | 127 | ☐ | parcul-tei | Parcul Tei | BUCURESTI | 0/0/188 | content/posts/ro/Romania/bucuresti/parcul-tei.mdx |
 | 128 | ☐ | biserica-anglicana-a-invierii | Biserica Anglicană a Învierii | BUCURESTI | 0/0/179 | content/posts/ro/Romania/bucuresti/biserica-anglicana-a-invierii.mdx |
