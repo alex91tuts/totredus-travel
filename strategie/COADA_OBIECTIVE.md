@@ -185,25 +185,25 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 176 | ☐ | fashion-house-outlet-centre-militari | Fashion House Outlet Centre Militari | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/fashion-house-outlet-centre-militari.mdx |
 | 177 | ☐ | parcul-izvor | Parcul Izvor | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/parcul-izvor.mdx |
 | 178 | ✍ 23.12 | turnul-podului-din-orasul-vechi-praga | Turnul Podului din Orașul Vechi | PRAGA | 0/0/45 | content/posts/ro/cehia/praga/turnul-podului-din-orasul-vechi-praga.mdx |
-| 179 | ◐ 23.12 21:25 | cheile-sugaului | 'Cheile Șugăului' | Bicaz | 0/0/44 | content/posts/ro/Romania/Neamt/Bicaz/cheile-sugaului.mdx |
+| 179 | ✍ 23.12 | cheile-sugaului | 'Cheile Șugăului' | Bicaz | 0/0/44 | content/posts/ro/Romania/Neamt/Bicaz/cheile-sugaului.mdx |
 | 180 | ✍ 23.12 | bazilica-sfantul-gheorghe-praga | Bazilica Sfântul Gheorghe | PRAGA | 0/0/43 | content/posts/ro/cehia/praga/bazilica-sfantul-gheorghe-praga.mdx |
 | 181 | ☐ | biserica-coltea | Biserica Colțea | BUCURESTI | 0/0/42 | content/posts/ro/Romania/bucuresti/biserica-coltea.mdx |
 | 182 | ✍ 23.12 | biserica-sfanta-ludmila-praga | Biserica Sfânta Ludmila | PRAGA | 0/0/42 | content/posts/ro/cehia/praga/biserica-sfanta-ludmila-praga.mdx |
 | 183 | ✍ 23.12 | strada-nerudova-praga | Strada Nerudova | PRAGA | 0/0/42 | content/posts/ro/cehia/praga/strada-nerudova-praga.mdx |
 | 184 | ✍ 23.12 | palatul-lobkowicz-praga | Palatul Lobkowicz | PRAGA | 0/0/41 | content/posts/ro/cehia/praga/palatul-lobkowicz-praga.mdx |
-| 185 | ◐ 23.12 21:25 | masivul-ceahlau | 'Masivul Ceahlău' | Ceahlau | 0/0/40 | content/posts/ro/Romania/Neamt/ceahlau/masivul-ceahlau.mdx |
-| 186 | ◐ 23.12 21:23 | biserica-sfantul-nicolae-din-praga | Biserica Sfântul Nicolae din Praga | PRAGA | 0/0/39 | content/posts/ro/cehia/praga/biserica-sfantul-nicolae-din-praga.mdx |
+| 185 | ✍ 23.12 | masivul-ceahlau | 'Masivul Ceahlău' | Ceahlau | 0/0/40 | content/posts/ro/Romania/Neamt/ceahlau/masivul-ceahlau.mdx |
+| 186 | ✍ 23.12 | biserica-sfantul-nicolae-din-praga | Biserica Sfântul Nicolae din Praga | PRAGA | 0/0/39 | content/posts/ro/cehia/praga/biserica-sfantul-nicolae-din-praga.mdx |
 | 187 | ☐ | muzeul-bancii-nationale-a-romaniei | Muzeul Băncii Naționale a României | BUCURESTI | 0/0/38 | content/posts/ro/Romania/bucuresti/muzeul-bancii-nationale-a-romaniei.mdx |
 | 188 | ☐ | muzeul-george-enescu | Muzeul George Enescu | BUCURESTI | 0/0/36 | content/posts/ro/Romania/bucuresti/muzeul-george-enescu.mdx |
-| 189 | ◐ 23.12 21:23 | piata-de-fermieri-naplavka-praga | Piața de fermieri Náplavka | PRAGA | 0/0/35 | content/posts/ro/cehia/praga/piata-de-fermieri-naplavka-praga.mdx |
+| 189 | ✍ 23.12 | piata-de-fermieri-naplavka-praga | Piața de fermieri Náplavka | PRAGA | 0/0/35 | content/posts/ro/cehia/praga/piata-de-fermieri-naplavka-praga.mdx |
 | 190 | ☐ | fantana-vioara-sparta | Fântâna Vioara Spartă | BUCURESTI | 0/0/34 | content/posts/ro/Romania/bucuresti/fantana-vioara-sparta.mdx |
-| 191 | ◐ 23.12 21:23 | cartierul-mic-mala-strana-praga | Cartierul Mic (Mala Strana) | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/cartierul-mic-mala-strana-praga.mdx |
-| 192 | ☐ | muzeul-de-arta-a-iluziilor-din-praga | Muzeul de Artă a Iluziilor din Praga | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/muzeul-de-arta-a-iluziilor-din-praga.mdx |
+| 191 | ✍ 23.12 | cartierul-mic-mala-strana-praga | Cartierul Mic (Mala Strana) | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/cartierul-mic-mala-strana-praga.mdx |
+| 192 | ◐ 23.12 22:00 | muzeul-de-arta-a-iluziilor-din-praga | Muzeul de Artă a Iluziilor din Praga | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/muzeul-de-arta-a-iluziilor-din-praga.mdx |
 | 193 | ☐ | muzeul-national-al-satului-dimitrie-gusti | Muzeul Național al Satului Dimitrie Gusti | BUCURESTI | 0/0/31 | content/posts/ro/Romania/bucuresti/muzeul-national-al-satului-dimitrie-gusti.mdx |
-| 194 | ◐ 23.12 21:25 | pestera-munticelu | 'Peștera Munticelu' | Bicaz | 0/0/30 | content/posts/ro/Romania/Neamt/Bicaz/pestera-munticelu.mdx |
+| 194 | ✍ 23.12 | pestera-munticelu | 'Peștera Munticelu' | Bicaz | 0/0/30 | content/posts/ro/Romania/Neamt/Bicaz/pestera-munticelu.mdx |
 | 195 | ☐ | muzeul-ferestroika | Muzeul Ferestroika | BUCURESTI | 0/0/28 | content/posts/ro/Romania/bucuresti/muzeul-ferestroika.mdx |
-| 196 | ☐ | biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga | Biserica Sfânta Maria Victorioasă și Pruncul Iisus din Praga | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga.mdx |
-| 197 | ☐ | biserica-sfantul-iacob-praga | Biserica Sfântul Iacob | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfantul-iacob-praga.mdx |
+| 196 | ◐ 23.12 22:00 | biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga | Biserica Sfânta Maria Victorioasă și Pruncul Iisus din Praga | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga.mdx |
+| 197 | ◐ 23.12 22:00 | biserica-sfantul-iacob-praga | Biserica Sfântul Iacob | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfantul-iacob-praga.mdx |
 | 198 | ☐ | memorialul-victimelor-comunismului-praga | Memorialul Victimelor Comunismului | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/memorialul-victimelor-comunismului-praga.mdx |
 | 199 | ☐ | opera-de-stat-din-praga-praga | Opera de Stat din Praga | PRAGA | 0/0/26 | content/posts/ro/cehia/praga/opera-de-stat-din-praga-praga.mdx |
 | 200 | ☐ | sinagoga-ierusalim-din-praga | Sinagoga Ierusalim din Praga | PRAGA | 0/0/25 | content/posts/ro/cehia/praga/sinagoga-ierusalim-din-praga.mdx |
@@ -221,11 +221,11 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 212 | ☐ | muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck | Muzeul de Artă Frederic Storck și Cecilia Cuțescu-Storck | BUCURESTI | 0/0/18 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck.mdx |
 | 213 | ☐ | muzeul-evreiesc-din-praga | Muzeul Evreiesc din Praga | PRAGA | 0/0/18 | content/posts/ro/cehia/praga/muzeul-evreiesc-din-praga.mdx |
 | 214 | ☐ | regatul-cailor-ferate-praga | Regatul Căilor Ferate | PRAGA | 0/0/18 | content/posts/ro/cehia/praga/regatul-cailor-ferate-praga.mdx |
-| 215 | ☐ | gradina-publica-din-targu-neamt | 'Grădina Publică din Târgu Neamț' | TARGU NEAMT | 0/0/17 | content/posts/ro/Romania/Neamt/targu-neamt/gradina-publica-din-targu-neamt.mdx |
-| 216 | ☐ | palatul-cnejilor-din-ceahlau | 'Palatul Cnejilor din Ceahlău' | Ceahlau | 0/0/17 | content/posts/ro/Romania/Neamt/ceahlau/palatul-cnejilor-din-ceahlau.mdx |
+| 215 | ◐ 23.12 22:00 | gradina-publica-din-targu-neamt | 'Grădina Publică din Târgu Neamț' | TARGU NEAMT | 0/0/17 | content/posts/ro/Romania/Neamt/targu-neamt/gradina-publica-din-targu-neamt.mdx |
+| 216 | ◐ 23.12 22:00 | palatul-cnejilor-din-ceahlau | 'Palatul Cnejilor din Ceahlău' | Ceahlau | 0/0/17 | content/posts/ro/Romania/Neamt/ceahlau/palatul-cnejilor-din-ceahlau.mdx |
 | 217 | ☐ | muzeul-ceh-al-muzicii-praga | Muzeul Ceh al Muzicii | PRAGA | 0/0/16 | content/posts/ro/cehia/praga/muzeul-ceh-al-muzicii-praga.mdx |
 | 218 | ☐ | memorialul-national-al-eroilor-terorii-heydrich-praga | Memorialul Național al Eroilor Terorii Heydrich | PRAGA | 0/0/15 | content/posts/ro/cehia/praga/memorialul-national-al-eroilor-terorii-heydrich-praga.mdx |
-| 219 | ☐ | schitul-agapia-veche | 'Schitul Agapia Veche' | AGAPIA | 0/0/14 | content/posts/ro/Romania/Neamt/Agapia/schitul-agapia-veche.mdx |
+| 219 | ◐ 23.12 22:00 | schitul-agapia-veche | 'Schitul Agapia Veche' | AGAPIA | 0/0/14 | content/posts/ro/Romania/Neamt/Agapia/schitul-agapia-veche.mdx |
 | 220 | ☐ | cimitirul-vechi-evreiesc-din-praga | Cimitirul Vechi Evreiesc din Praga | PRAGA | 0/0/13 | content/posts/ro/cehia/praga/cimitirul-vechi-evreiesc-din-praga.mdx |
 | 221 | ☐ | coloana-ciumei | Coloana Ciumei | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/coloana-ciumei.mdx |
 | 222 | ☐ | muzeul-fotoatelier-seidel | Muzeul Fotoatelier Seidel | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/muzeul-fotoatelier-seidel.mdx |
