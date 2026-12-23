@@ -35,3 +35,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/obiective-turistice-napoli — [NOU] Obiective turistice Napoli: 15 locuri de vizitat, cu prețuri, program și bilete
 - https://toplocuri.ro/cazare-napoli — [NOU] Cazare în Napoli: în ce zonă să stai și 13 hoteluri bune pentru fiecare buget
 - https://toplocuri.ro/excursii-de-o-zi-din-napoli — [NOU] Excursii de o zi din Napoli: Coasta Amalfi, Capri, Pompei
+- https://toplocuri.ro/obiective-turistice-florenta — [NOU] Obiective turistice Florența: 463 de trepte în Dom, alte atracții și locuri de vizitat
+- https://toplocuri.ro/cazare-florenta — [NOU] Cazare în Florența: pe ce mal al râului Arno merită să stai
