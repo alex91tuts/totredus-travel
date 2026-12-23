@@ -53,7 +53,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 44 | ✍ 23.12 | statuia-lui-franz-kafka-de-jaroslav-rona-praga | Statuia lui Franz Kafka de Jaroslav Rona | PRAGA | 2/2/107 | content/posts/ro/cehia/praga/statuia-lui-franz-kafka-de-jaroslav-rona-praga.mdx |
 | 45 | ✍ 23.12 | manastirea-durau | 'Mănăstirea Durău' | Ceahlau | 2/2/42 | content/posts/ro/Romania/Neamt/ceahlau/manastirea-durau.mdx |
 | 46 | ✍ 23.12 | manastirea-antim | Mănăstirea Antim | BUCURESTI | 2/1/211 | content/posts/ro/Romania/bucuresti/manastirea-antim.mdx |
-| 47 | ◐ 23.12 17:52 | muzeul-national-al-aviatiei-romane | Muzeul Național al Aviației Române | BUCURESTI | 2/1/169 | content/posts/ro/Romania/bucuresti/muzeul-national-al-aviatiei-romane.mdx |
+| 47 | ✍ 23.12 | muzeul-national-al-aviatiei-romane | Muzeul Național al Aviației Române | BUCURESTI | 2/1/169 | content/posts/ro/Romania/bucuresti/muzeul-national-al-aviatiei-romane.mdx |
 | 48 | ✍ 23.12 | castelul-praga | Castelul Praga | PRAGA | 2/1/168 | content/posts/ro/cehia/praga/castelul-praga.mdx |
 | 49 | ✍ 23.12 | biserica-sfantul-gheorghe-nou | Biserica Sfântul Gheorghe Nou | BUCURESTI | 2/1/147 | content/posts/ro/Romania/bucuresti/biserica-sfantul-gheorghe-nou.mdx |
 | 50 | ✍ 23.12 | biserica-domnita-balasa | Biserica Domnița Bălașa | BUCURESTI | 2/1/102 | content/posts/ro/Romania/bucuresti/biserica-domnita-balasa.mdx |
