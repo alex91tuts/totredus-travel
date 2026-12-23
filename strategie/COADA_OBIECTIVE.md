@@ -56,15 +56,15 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 47 | ◐ 23.12 17:52 | muzeul-national-al-aviatiei-romane | Muzeul Național al Aviației Române | BUCURESTI | 2/1/169 | content/posts/ro/Romania/bucuresti/muzeul-national-al-aviatiei-romane.mdx |
 | 48 | ✍ 23.12 | castelul-praga | Castelul Praga | PRAGA | 2/1/168 | content/posts/ro/cehia/praga/castelul-praga.mdx |
 | 49 | ✍ 23.12 | biserica-sfantul-gheorghe-nou | Biserica Sfântul Gheorghe Nou | BUCURESTI | 2/1/147 | content/posts/ro/Romania/bucuresti/biserica-sfantul-gheorghe-nou.mdx |
-| 50 | ◐ 23.12 17:55 | biserica-domnita-balasa | Biserica Domnița Bălașa | BUCURESTI | 2/1/102 | content/posts/ro/Romania/bucuresti/biserica-domnita-balasa.mdx |
+| 50 | ✍ 23.12 | biserica-domnita-balasa | Biserica Domnița Bălașa | BUCURESTI | 2/1/102 | content/posts/ro/Romania/bucuresti/biserica-domnita-balasa.mdx |
 | 51 | ✍ 23.12 | jgheabul-cu-hotar | 'Jgheabul cu Hotar' | Ceahlau | 2/1/81 | content/posts/ro/Romania/Neamt/ceahlau/jgheabul-cu-hotar.mdx |
 | 52 | ✍ 23.12 | biserica-sfantul-francisc-de-assisi-praga | Biserica Sfântul Francisc de Assisi | PRAGA | 2/1/31 | content/posts/ro/cehia/praga/biserica-sfantul-francisc-de-assisi-praga.mdx |
-| 53 | ◐ 23.12 17:55 | palatul-cotroceni | Palatul Cotroceni | BUCURESTI | 2/0/127 | content/posts/ro/Romania/bucuresti/palatul-cotroceni.mdx |
+| 53 | ✍ 23.12 | palatul-cotroceni | Palatul Cotroceni | BUCURESTI | 2/0/127 | content/posts/ro/Romania/bucuresti/palatul-cotroceni.mdx |
 | 54 | ✍ 23.12 | parcul-letna-praga | Parcul Letná | PRAGA | 2/0/106 | content/posts/ro/cehia/praga/parcul-letna-praga.mdx |
 | 55 | ✍ 23.12 | parcul-kampa-praga | Parcul Kampa | PRAGA | 2/0/92 | content/posts/ro/cehia/praga/parcul-kampa-praga.mdx |
 | 56 | ✍ 23.12 | piata-republicii-praga | Piața Republicii | PRAGA | 2/0/89 | content/posts/ro/cehia/praga/piata-republicii-praga.mdx |
 | 57 | ✍ 23.12 | bazilica-sfantul-petru-si-sfantul-pavel-praga | Bazilica Sfântul Petru și Sfântul Pavel | PRAGA | 2/0/86 | content/posts/ro/cehia/praga/bazilica-sfantul-petru-si-sfantul-pavel-praga.mdx |
-| 58 | ◐ 23.12 17:55 | palatul-parlamentului | Palatul Parlamentului | BUCURESTI | 1/12/573 | content/posts/ro/Romania/bucuresti/palatul-parlamentului.mdx |
+| 58 | ✍ 23.12 | palatul-parlamentului | Palatul Parlamentului | BUCURESTI | 1/12/573 | content/posts/ro/Romania/bucuresti/palatul-parlamentului.mdx |
 | 59 | ◐ 23.12 18:20 | parcul-carol | Parcul Carol | BUCURESTI | 1/10/297 | content/posts/ro/Romania/bucuresti/parcul-carol.mdx |
 | 60 | ◐ 23.12 18:20 | uniunea-arhitectilor-din-romania | Uniunea Arhitecților din România | BUCURESTI | 1/10/220 | content/posts/ro/Romania/bucuresti/uniunea-arhitectilor-din-romania.mdx |
 | 61 | ◐ 23.12 18:22 | biserica-maicii-domnului-din-tyn-praga | Biserica Maicii Domnului din Týn | PRAGA | 1/10/102 | content/posts/ro/cehia/praga/biserica-maicii-domnului-din-tyn-praga.mdx |
@@ -74,11 +74,11 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 65 | ◐ 23.12 18:21 | piata-universitatii | Piața Universității | BUCURESTI | 1/2/373 | content/posts/ro/Romania/bucuresti/piata-universitatii.mdx |
 | 66 | ◐ 23.12 18:22 | catedrala-sfantul-vitus-praga | Catedrala Sfântul Vitus | PRAGA | 1/2/262 | content/posts/ro/cehia/praga/catedrala-sfantul-vitus-praga.mdx |
 | 67 | ◐ 23.12 18:22 | gradina-zoologica-din-praga | Grădina Zoologică din Praga | PRAGA | 1/2/161 | content/posts/ro/cehia/praga/gradina-zoologica-din-praga.mdx |
-| 68 | ☐ | catedrala-sfantul-iosif | Catedrala Sfântul Iosif | BUCURESTI | 1/2/140 | content/posts/ro/Romania/bucuresti/catedrala-sfantul-iosif.mdx |
+| 68 | ◐ 23.12 18:28 | catedrala-sfantul-iosif | Catedrala Sfântul Iosif | BUCURESTI | 1/2/140 | content/posts/ro/Romania/bucuresti/catedrala-sfantul-iosif.mdx |
 | 69 | ◐ 23.12 18:25 | muzeul-ceh-al-berii-praga | Muzeul Ceh al Berii | PRAGA | 1/2/94 | content/posts/ro/cehia/praga/muzeul-ceh-al-berii-praga.mdx |
 | 70 | ◐ 23.12 18:25 | sinagoga-spaniola-muzeul-evreiesc-din-praga | Sinagoga Spaniolă, Muzeul Evreiesc din Praga | PRAGA | 1/2/27 | content/posts/ro/cehia/praga/sinagoga-spaniola-muzeul-evreiesc-din-praga.mdx |
-| 71 | ☐ | piata-unirii | Piața Unirii | BUCURESTI | 1/1/796 | content/posts/ro/Romania/bucuresti/piata-unirii.mdx |
-| 72 | ☐ | muzeul-kitsch-ului-romanesc | Muzeul Kitsch-ului Românesc | BUCURESTI | 1/1/171 | content/posts/ro/Romania/bucuresti/muzeul-kitsch-ului-romanesc.mdx |
+| 71 | ◐ 23.12 18:28 | piata-unirii | Piața Unirii | BUCURESTI | 1/1/796 | content/posts/ro/Romania/bucuresti/piata-unirii.mdx |
+| 72 | ◐ 23.12 18:28 | muzeul-kitsch-ului-romanesc | Muzeul Kitsch-ului Românesc | BUCURESTI | 1/1/171 | content/posts/ro/Romania/bucuresti/muzeul-kitsch-ului-romanesc.mdx |
 | 73 | ☐ | palatul-primaverii | Palatul Primăverii | BUCURESTI | 1/1/167 | content/posts/ro/Romania/bucuresti/palatul-primaverii.mdx |
 | 74 | ⚠ dublură cu muntele-cozla | varful-cozla | 'Vârful Cozla' | PIATRA NEAMT | 1/1/166 | content/posts/ro/Romania/Neamt/piatra-neamt/varful-cozla.mdx |
 | 75 | ☐ | parcul-kiseleff | Parcul Kiseleff | BUCURESTI | 1/1/132 | content/posts/ro/Romania/bucuresti/parcul-kiseleff.mdx |
