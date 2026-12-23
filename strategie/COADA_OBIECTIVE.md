@@ -38,25 +38,25 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 30 | ✍ 23.12 | palladium-praga | Palladium Praga | PRAGA | 2/14/328 | content/posts/ro/cehia/praga/palladium-praga.mdx |
 | 31 | ◐ 23.12 17:14 | militari-shopping | Militari Shopping | BUCURESTI | 2/12/195 | content/posts/ro/Romania/bucuresti/militari-shopping.mdx |
 | 32 | ◐ 23.12 17:14 | sinagoga-mare-din-bucuresti | Sinagoga Mare din București | BUCURESTI | 2/12/153 | content/posts/ro/Romania/bucuresti/sinagoga-mare-din-bucuresti.mdx |
-| 33 | ◐ 23.12 17:17 | dealul-pietricica | 'Dealul Pietricica' | PIATRA NEAMT | 2/11/255 | content/posts/ro/Romania/Neamt/piatra-neamt/dealul-pietricica.mdx |
+| 33 | ✍ 23.12 | dealul-pietricica | 'Dealul Pietricica' | PIATRA NEAMT | 2/11/255 | content/posts/ro/Romania/Neamt/piatra-neamt/dealul-pietricica.mdx |
 | 34 | ◐ 23.12 17:14 | parcul-alexandru-ioan-cuza | Parcul Alexandru Ioan Cuza | BUCURESTI | 2/11/255 | content/posts/ro/Romania/bucuresti/parcul-alexandru-ioan-cuza.mdx |
 | 35 | ✍ 23.12 | beraria-manastirii-strahov-praga | Berăria Mănăstirii Strahov | PRAGA | 2/7/41 | content/posts/ro/cehia/praga/beraria-manastirii-strahov-praga.mdx |
-| 36 | ◐ 23.12 17:17 | manastirea-agapia | 'Mănăstirea Agapia' | AGAPIA | 2/5/331 | content/posts/ro/Romania/Neamt/Agapia/manastirea-agapia.mdx |
-| 37 | ◐ 23.12 17:22 | calea-victoriei | Calea Victoriei | BUCURESTI | 2/4/167 | content/posts/ro/Romania/bucuresti/calea-victoriei.mdx |
-| 38 | ◐ 23.12 17:22 | parcul-moghioros | Parcul Moghioroș | BUCURESTI | 2/3/1613 | content/posts/ro/Romania/bucuresti/parcul-moghioros.mdx |
-| 39 | ◐ 23.12 17:22 | palatul-cec | Palatul CEC | BUCURESTI | 2/3/255 | content/posts/ro/Romania/bucuresti/palatul-cec.mdx |
-| 40 | ◐ 23.12 17:17 | poiana-maicilor | 'Poiana Maicilor' | Ceahlau | 2/3/81 | content/posts/ro/Romania/Neamt/ceahlau/poiana-maicilor.mdx |
+| 36 | ✍ 23.12 | manastirea-agapia | 'Mănăstirea Agapia' | AGAPIA | 2/5/331 | content/posts/ro/Romania/Neamt/Agapia/manastirea-agapia.mdx |
+| 37 | ✍ 23.12 | calea-victoriei | Calea Victoriei | BUCURESTI | 2/4/167 | content/posts/ro/Romania/bucuresti/calea-victoriei.mdx |
+| 38 | ✍ 23.12 | parcul-moghioros | Parcul Moghioroș | BUCURESTI | 2/3/1613 | content/posts/ro/Romania/bucuresti/parcul-moghioros.mdx |
+| 39 | ✍ 23.12 | palatul-cec | Palatul CEC | BUCURESTI | 2/3/255 | content/posts/ro/Romania/bucuresti/palatul-cec.mdx |
+| 40 | ✍ 23.12 | poiana-maicilor | 'Poiana Maicilor' | Ceahlau | 2/3/81 | content/posts/ro/Romania/Neamt/ceahlau/poiana-maicilor.mdx |
 | 41 | ◐ 23.12 17:30 | lacul-morii | Lacul Morii | BUCURESTI | 2/2/337 | content/posts/ro/Romania/bucuresti/lacul-morii.mdx |
 | 42 | ◐ 23.12 17:30 | muzeul-national-al-cailor-ferate-romane | Muzeul Național al Căilor Ferate Române | BUCURESTI | 2/2/258 | content/posts/ro/Romania/bucuresti/muzeul-national-al-cailor-ferate-romane.mdx |
 | 43 | ◐ 23.12 17:30 | muzeul-micul-paris | Muzeul Micul Paris | BUCURESTI | 2/2/197 | content/posts/ro/Romania/bucuresti/muzeul-micul-paris.mdx |
 | 44 | ✍ 23.12 | statuia-lui-franz-kafka-de-jaroslav-rona-praga | Statuia lui Franz Kafka de Jaroslav Rona | PRAGA | 2/2/107 | content/posts/ro/cehia/praga/statuia-lui-franz-kafka-de-jaroslav-rona-praga.mdx |
-| 45 | ☐ | manastirea-durau | 'Mănăstirea Durău' | Ceahlau | 2/2/42 | content/posts/ro/Romania/Neamt/ceahlau/manastirea-durau.mdx |
-| 46 | ☐ | manastirea-antim | Mănăstirea Antim | BUCURESTI | 2/1/211 | content/posts/ro/Romania/bucuresti/manastirea-antim.mdx |
-| 47 | ☐ | muzeul-national-al-aviatiei-romane | Muzeul Național al Aviației Române | BUCURESTI | 2/1/169 | content/posts/ro/Romania/bucuresti/muzeul-national-al-aviatiei-romane.mdx |
+| 45 | ◐ 23.12 17:53 | manastirea-durau | 'Mănăstirea Durău' | Ceahlau | 2/2/42 | content/posts/ro/Romania/Neamt/ceahlau/manastirea-durau.mdx |
+| 46 | ◐ 23.12 17:52 | manastirea-antim | Mănăstirea Antim | BUCURESTI | 2/1/211 | content/posts/ro/Romania/bucuresti/manastirea-antim.mdx |
+| 47 | ◐ 23.12 17:52 | muzeul-national-al-aviatiei-romane | Muzeul Național al Aviației Române | BUCURESTI | 2/1/169 | content/posts/ro/Romania/bucuresti/muzeul-national-al-aviatiei-romane.mdx |
 | 48 | ◐ 23.12 17:44 | castelul-praga | Castelul Praga | PRAGA | 2/1/168 | content/posts/ro/cehia/praga/castelul-praga.mdx |
-| 49 | ☐ | biserica-sfantul-gheorghe-nou | Biserica Sfântul Gheorghe Nou | BUCURESTI | 2/1/147 | content/posts/ro/Romania/bucuresti/biserica-sfantul-gheorghe-nou.mdx |
+| 49 | ◐ 23.12 17:52 | biserica-sfantul-gheorghe-nou | Biserica Sfântul Gheorghe Nou | BUCURESTI | 2/1/147 | content/posts/ro/Romania/bucuresti/biserica-sfantul-gheorghe-nou.mdx |
 | 50 | ☐ | biserica-domnita-balasa | Biserica Domnița Bălașa | BUCURESTI | 2/1/102 | content/posts/ro/Romania/bucuresti/biserica-domnita-balasa.mdx |
-| 51 | ☐ | jgheabul-cu-hotar | 'Jgheabul cu Hotar' | Ceahlau | 2/1/81 | content/posts/ro/Romania/Neamt/ceahlau/jgheabul-cu-hotar.mdx |
+| 51 | ◐ 23.12 17:53 | jgheabul-cu-hotar | 'Jgheabul cu Hotar' | Ceahlau | 2/1/81 | content/posts/ro/Romania/Neamt/ceahlau/jgheabul-cu-hotar.mdx |
 | 52 | ◐ 23.12 17:44 | biserica-sfantul-francisc-de-assisi-praga | Biserica Sfântul Francisc de Assisi | PRAGA | 2/1/31 | content/posts/ro/cehia/praga/biserica-sfantul-francisc-de-assisi-praga.mdx |
 | 53 | ☐ | palatul-cotroceni | Palatul Cotroceni | BUCURESTI | 2/0/127 | content/posts/ro/Romania/bucuresti/palatul-cotroceni.mdx |
 | 54 | ◐ 23.12 17:44 | parcul-letna-praga | Parcul Letná | PRAGA | 2/0/106 | content/posts/ro/cehia/praga/parcul-letna-praga.mdx |
