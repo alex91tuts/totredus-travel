@@ -180,17 +180,17 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 171 | ☐ | muzeul-national-de-arta-contemporana | Muzeul Național de Artă Contemporană | BUCURESTI | 0/0/53 | content/posts/ro/Romania/bucuresti/muzeul-national-de-arta-contemporana.mdx |
 | 172 | ✍ 23.12 | poarta-pulberariei-praga | Poarta Pulberăriei | PRAGA | 0/0/53 | content/posts/ro/cehia/praga/poarta-pulberariei-praga.mdx |
 | 173 | ☐ | palatul-sutu | Palatul Suțu | BUCURESTI | 0/0/52 | content/posts/ro/Romania/bucuresti/palatul-sutu.mdx |
-| 174 | ◐ 23.12 20:26 | muzeul-simturilor-praga | Muzeul Simțurilor | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/muzeul-simturilor-praga.mdx |
-| 175 | ◐ 23.12 20:26 | orasul-nou-praga | Orașul Nou | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/orasul-nou-praga.mdx |
+| 174 | ✍ 23.12 | muzeul-simturilor-praga | Muzeul Simțurilor | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/muzeul-simturilor-praga.mdx |
+| 175 | ✍ 23.12 | orasul-nou-praga | Orașul Nou | PRAGA | 0/0/47 | content/posts/ro/cehia/praga/orasul-nou-praga.mdx |
 | 176 | ☐ | fashion-house-outlet-centre-militari | Fashion House Outlet Centre Militari | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/fashion-house-outlet-centre-militari.mdx |
 | 177 | ☐ | parcul-izvor | Parcul Izvor | BUCURESTI | 0/0/45 | content/posts/ro/Romania/bucuresti/parcul-izvor.mdx |
 | 178 | ✍ 23.12 | turnul-podului-din-orasul-vechi-praga | Turnul Podului din Orașul Vechi | PRAGA | 0/0/45 | content/posts/ro/cehia/praga/turnul-podului-din-orasul-vechi-praga.mdx |
 | 179 | ☐ | cheile-sugaului | 'Cheile Șugăului' | Bicaz | 0/0/44 | content/posts/ro/Romania/Neamt/Bicaz/cheile-sugaului.mdx |
-| 180 | ◐ 23.12 20:26 | bazilica-sfantul-gheorghe-praga | Bazilica Sfântul Gheorghe | PRAGA | 0/0/43 | content/posts/ro/cehia/praga/bazilica-sfantul-gheorghe-praga.mdx |
+| 180 | ✍ 23.12 | bazilica-sfantul-gheorghe-praga | Bazilica Sfântul Gheorghe | PRAGA | 0/0/43 | content/posts/ro/cehia/praga/bazilica-sfantul-gheorghe-praga.mdx |
 | 181 | ☐ | biserica-coltea | Biserica Colțea | BUCURESTI | 0/0/42 | content/posts/ro/Romania/bucuresti/biserica-coltea.mdx |
-| 182 | ☐ | biserica-sfanta-ludmila-praga | Biserica Sfânta Ludmila | PRAGA | 0/0/42 | content/posts/ro/cehia/praga/biserica-sfanta-ludmila-praga.mdx |
-| 183 | ☐ | strada-nerudova-praga | Strada Nerudova | PRAGA | 0/0/42 | content/posts/ro/cehia/praga/strada-nerudova-praga.mdx |
-| 184 | ☐ | palatul-lobkowicz-praga | Palatul Lobkowicz | PRAGA | 0/0/41 | content/posts/ro/cehia/praga/palatul-lobkowicz-praga.mdx |
+| 182 | ◐ 23.12 20:56 | biserica-sfanta-ludmila-praga | Biserica Sfânta Ludmila | PRAGA | 0/0/42 | content/posts/ro/cehia/praga/biserica-sfanta-ludmila-praga.mdx |
+| 183 | ◐ 23.12 20:56 | strada-nerudova-praga | Strada Nerudova | PRAGA | 0/0/42 | content/posts/ro/cehia/praga/strada-nerudova-praga.mdx |
+| 184 | ◐ 23.12 20:56 | palatul-lobkowicz-praga | Palatul Lobkowicz | PRAGA | 0/0/41 | content/posts/ro/cehia/praga/palatul-lobkowicz-praga.mdx |
 | 185 | ☐ | masivul-ceahlau | 'Masivul Ceahlău' | Ceahlau | 0/0/40 | content/posts/ro/Romania/Neamt/ceahlau/masivul-ceahlau.mdx |
 | 186 | ☐ | biserica-sfantul-nicolae-din-praga | Biserica Sfântul Nicolae din Praga | PRAGA | 0/0/39 | content/posts/ro/cehia/praga/biserica-sfantul-nicolae-din-praga.mdx |
 | 187 | ☐ | muzeul-bancii-nationale-a-romaniei | Muzeul Băncii Naționale a României | BUCURESTI | 0/0/38 | content/posts/ro/Romania/bucuresti/muzeul-bancii-nationale-a-romaniei.mdx |
