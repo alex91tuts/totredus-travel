@@ -65,10 +65,10 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 56 | ✍ 23.12 | piata-republicii-praga | Piața Republicii | PRAGA | 2/0/89 | content/posts/ro/cehia/praga/piata-republicii-praga.mdx |
 | 57 | ✍ 23.12 | bazilica-sfantul-petru-si-sfantul-pavel-praga | Bazilica Sfântul Petru și Sfântul Pavel | PRAGA | 2/0/86 | content/posts/ro/cehia/praga/bazilica-sfantul-petru-si-sfantul-pavel-praga.mdx |
 | 58 | ✍ 23.12 | palatul-parlamentului | Palatul Parlamentului | BUCURESTI | 1/12/573 | content/posts/ro/Romania/bucuresti/palatul-parlamentului.mdx |
-| 59 | ◐ 23.12 18:20 | parcul-carol | Parcul Carol | BUCURESTI | 1/10/297 | content/posts/ro/Romania/bucuresti/parcul-carol.mdx |
-| 60 | ◐ 23.12 18:20 | uniunea-arhitectilor-din-romania | Uniunea Arhitecților din România | BUCURESTI | 1/10/220 | content/posts/ro/Romania/bucuresti/uniunea-arhitectilor-din-romania.mdx |
+| 59 | ✍ 23.12 | parcul-carol | Parcul Carol | BUCURESTI | 1/10/297 | content/posts/ro/Romania/bucuresti/parcul-carol.mdx |
+| 60 | ✍ 23.12 | uniunea-arhitectilor-din-romania | Uniunea Arhitecților din România | BUCURESTI | 1/10/220 | content/posts/ro/Romania/bucuresti/uniunea-arhitectilor-din-romania.mdx |
 | 61 | ◐ 23.12 18:22 | biserica-maicii-domnului-din-tyn-praga | Biserica Maicii Domnului din Týn | PRAGA | 1/10/102 | content/posts/ro/cehia/praga/biserica-maicii-domnului-din-tyn-praga.mdx |
-| 62 | ◐ 23.12 18:20 | templul-coral | Templul Coral | BUCURESTI | 1/10/99 | content/posts/ro/Romania/bucuresti/templul-coral.mdx |
+| 62 | ✍ 23.12 | templul-coral | Templul Coral | BUCURESTI | 1/10/99 | content/posts/ro/Romania/bucuresti/templul-coral.mdx |
 | 63 | ◐ 23.12 18:21 | biserica-sfantul-spiridon-nou | Biserica Sfântul Spiridon Nou | BUCURESTI | 1/4/180 | content/posts/ro/Romania/bucuresti/biserica-sfantul-spiridon-nou.mdx |
 | 64 | ◐ 23.12 18:21 | casa-presei-libere | Casa Presei Libere | BUCURESTI | 1/3/338 | content/posts/ro/Romania/bucuresti/casa-presei-libere.mdx |
 | 65 | ◐ 23.12 18:21 | piata-universitatii | Piața Universității | BUCURESTI | 1/2/373 | content/posts/ro/Romania/bucuresti/piata-universitatii.mdx |
@@ -79,10 +79,10 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 70 | ◐ 23.12 18:25 | sinagoga-spaniola-muzeul-evreiesc-din-praga | Sinagoga Spaniolă, Muzeul Evreiesc din Praga | PRAGA | 1/2/27 | content/posts/ro/cehia/praga/sinagoga-spaniola-muzeul-evreiesc-din-praga.mdx |
 | 71 | ◐ 23.12 18:28 | piata-unirii | Piața Unirii | BUCURESTI | 1/1/796 | content/posts/ro/Romania/bucuresti/piata-unirii.mdx |
 | 72 | ◐ 23.12 18:28 | muzeul-kitsch-ului-romanesc | Muzeul Kitsch-ului Românesc | BUCURESTI | 1/1/171 | content/posts/ro/Romania/bucuresti/muzeul-kitsch-ului-romanesc.mdx |
-| 73 | ☐ | palatul-primaverii | Palatul Primăverii | BUCURESTI | 1/1/167 | content/posts/ro/Romania/bucuresti/palatul-primaverii.mdx |
+| 73 | ◐ 23.12 18:46 | palatul-primaverii | Palatul Primăverii | BUCURESTI | 1/1/167 | content/posts/ro/Romania/bucuresti/palatul-primaverii.mdx |
 | 74 | ⚠ dublură cu muntele-cozla | varful-cozla | 'Vârful Cozla' | PIATRA NEAMT | 1/1/166 | content/posts/ro/Romania/Neamt/piatra-neamt/varful-cozla.mdx |
-| 75 | ☐ | parcul-kiseleff | Parcul Kiseleff | BUCURESTI | 1/1/132 | content/posts/ro/Romania/bucuresti/parcul-kiseleff.mdx |
-| 76 | ☐ | parcul-cismigiu | Parcul Cișmigiu | BUCURESTI | 1/1/130 | content/posts/ro/Romania/bucuresti/parcul-cismigiu.mdx |
+| 75 | ◐ 23.12 18:46 | parcul-kiseleff | Parcul Kiseleff | BUCURESTI | 1/1/132 | content/posts/ro/Romania/bucuresti/parcul-kiseleff.mdx |
+| 76 | ◐ 23.12 18:46 | parcul-cismigiu | Parcul Cișmigiu | BUCURESTI | 1/1/130 | content/posts/ro/Romania/bucuresti/parcul-cismigiu.mdx |
 | 77 | ☐ | teatrul-odeon-bucuresti | Teatrul Odeon București | BUCURESTI | 1/1/122 | content/posts/ro/Romania/bucuresti/teatrul-odeon-bucuresti.mdx |
 | 78 | ☐ | cheile-bicajelului | 'Cheile Bicajelului' | Bicaz | 1/1/116 | content/posts/ro/Romania/Neamt/Bicaz/cheile-bicajelului.mdx |
 | 79 | ◐ 23.12 18:25 | piata-orasului-vechi-praga | Piața Orașului Vechi | PRAGA | 1/1/109 | content/posts/ro/cehia/praga/piata-orasului-vechi-praga.mdx |
