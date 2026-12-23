@@ -41,3 +41,7 @@ Repo: `C:\Users\alexp\apps\totredus-travel`. Scrii în română. Primești 1–3
 
 ## Raport (maximum 8 rânduri pe obiectiv)
 slug; cuvinte; poze; oferte; greșelile găsite în fișa veche; ce n-ai putut confirma; dacă locul e închis sau dublat de altă pagină (atunci NU scrii, doar raportezi).
+
+## Fișiere temporare
+
+Folderul temporar e comun cu alți agenți care lucrează în același timp. Pune-ți scripturile într-un subfolder propriu, cu numele primului tău obiectiv, ca să nu le suprascrii pe ale altora.
