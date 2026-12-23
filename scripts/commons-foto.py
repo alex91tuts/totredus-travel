@@ -6,6 +6,9 @@
       descarcă la public/images/travel/<folder>/<nume>.webp (lățime implicită 1600)
       și tipărește blocul YAML pentru `wikimediaPhotos` + tagul <img> pentru articol
 
+  python scripts/commons-foto.py plansa <iesire.jpg> "File:A.jpg" "File:B.jpg" …
+      planșă de control cu până la 32 de miniaturi numerotate (te uiți la ea înainte de `ia`)
+
 Acceptă doar licențele pe care site-ul le poate afișa (vezi lib/travelPhotos.ts).
 """
 import io, json, re, sys, time, urllib.parse, urllib.request
@@ -22,11 +25,59 @@ LICENTE = {
 ALIAS = {'CC0': 'CC0 1.0', 'Public domain': None, 'PD': None}
 
 
+FRANA = ROOT / 'strategie/date/.commons-frana'
+
+
+def deschide(req, timeout=60):
+    """Un singur client Commons pe toată mașina: minimum 1,3 s între cereri, cu reluare la 429."""
+    import os, urllib.error
+    for incercare in range(6):
+        while True:
+            try:
+                os.close(os.open(str(FRANA) + '.lock', os.O_CREAT | os.O_EXCL)); break
+            except (FileExistsError, PermissionError):
+                try:
+                    if time.time() - os.path.getmtime(str(FRANA) + '.lock') > 30: os.unlink(str(FRANA) + '.lock')
+                except OSError: pass
+                time.sleep(.2)
+        try:
+            ultima = FRANA.stat().st_mtime if FRANA.exists() else 0
+            time.sleep(max(0, min(1.3, 1.3 - (time.time() - ultima))))
+            FRANA.touch()
+        finally:
+            try: os.unlink(str(FRANA) + '.lock')
+            except OSError: pass
+        try:
+            return urllib.request.urlopen(req, timeout=timeout)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or incercare == 5: raise
+            time.sleep(15 * (incercare + 1))
+
+
+def plansa(iesire, titluri):
+    """Planșă de control: miniaturi numerotate ale fișierelor Commons date."""
+    from PIL import ImageDraw
+    pag = {}
+    for i in range(0, len(titluri), 40):
+        for x in info(titluri[i:i + 40], 330): pag[x['title']] = x
+    ok = [x for x in pag.values() if x.get('imageinfo') and x['imageinfo'][0].get('thumburl')][:32]
+    s = Image.new('RGB', (8 * 300, 360 * ((len(ok) + 7) // 8)), 'white')
+    for i, x in enumerate(ok):
+        ii = x['imageinfo'][0]
+        print(i, x['title'], f"{ii['width']}x{ii['height']}", licenta(ii['extmetadata']) or 'LICENȚĂ NEPERMISĂ')
+        try:
+            im = Image.open(io.BytesIO(deschide(urllib.request.Request(ii['thumburl'], headers=UA)).read())).convert('RGB')
+            im.thumbnail((294, 336)); s.paste(im, (i % 8 * 300, i // 8 * 360 + 20))
+        except Exception as e: print('   ', e)
+        ImageDraw.Draw(s).text((i % 8 * 300 + 4, i // 8 * 360 + 4), str(i), fill='red')
+    s.save(iesire, quality=80)
+
+
 def api(params):
     params = {**params, 'format': 'json', 'formatversion': '2'}
     req = urllib.request.Request(API + '?' + urllib.parse.urlencode(params), headers=UA)
     for pauza in (2, 5, 10, 20, 0):
-        d = json.load(urllib.request.urlopen(req, timeout=60))
+        d = json.load(deschide(req, 60))
         if 'error' not in d:
             return d
         if not pauza:
@@ -98,12 +149,14 @@ def ia(title, folder, nume, alt, width=1600):
     autor = text(m.get('Artist', {}).get('value')) or 'Autor necunoscut'
     autor = re.sub(r'\s*\(talk\)|\s*/\s*Wikimedia Commons', '', autor)[:80]
     req = urllib.request.Request(ii['thumburl'], headers=UA)
-    img = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=120).read())).convert('RGB')
+    img = Image.open(io.BytesIO(deschide(req, 120).read())).convert('RGB')
     if img.width > width:
         img = img.resize((width, round(img.height * width / img.width)), Image.LANCZOS)
     dest = ROOT / 'public' / 'images' / 'travel' / folder / f'{nume}.webp'
     dest.parent.mkdir(parents=True, exist_ok=True)
-    img.save(dest, 'WEBP', quality=80, method=6)
+    for q in (80, 74, 68, 60):
+        img.save(dest, 'WEBP', quality=q, method=6)
+        if dest.stat().st_size < 250_000: break
     page = 'https://commons.wikimedia.org/wiki/' + urllib.parse.quote(p['title'].replace(' ', '_'), safe=':()_,-.')
     src = f'/images/travel/{folder}/{nume}.webp'
     an = text(m.get('DateTimeOriginal', {}).get('value'))[:4]
@@ -125,6 +178,8 @@ if __name__ == '__main__':
         cauta(a[1], int(a[2]) if len(a) > 2 else 12)
     elif a[:1] == ['cat']:
         categorie(a[1], int(a[2]) if len(a) > 2 else 40)
+    elif a[:1] == ['plansa'] and len(a) > 2:
+        plansa(a[1], a[2:])
     elif a[:1] == ['ia'] and len(a) >= 5:
         ia(a[1], a[2], a[3], a[4], int(a[5]) if len(a) > 5 else 1600)
     else:

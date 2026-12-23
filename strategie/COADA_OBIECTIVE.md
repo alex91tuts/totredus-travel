@@ -1,22 +1,22 @@
 # Coada: obiective turistice de rescris
 
-Cerința lui Alex (23.12.2026): fiecare obiectiv original, cu mai multe poze, 1.300–1.800 de cuvinte, în ordinea traficului, cam 5 pe zi până se termină. Rutina: `toplocuri-obiective`. Rețeta: skill-ul `toplocuri-writer`, fișierul `atractii.md`.
+Cerința lui Alex (23.12.2026): fiecare obiectiv original, cu mai multe poze, 1.300–1.800 de cuvinte, în ordinea traficului. Se scriu toate la rând (ciorne în `strategie/ciorne-obiective/`), dar se publică doar 4–5 pe zi, cu `scripts/publica-obiective.py`. Rețeta: skill-ul `toplocuri-writer`, fișierul `atractii.md`.
 
-Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcut · ◐ în lucru · ✅ gata · ⚠ de hotărât cu Alex.
+Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcut · ◐ în lucru · ✍ scris, așteaptă publicarea · ✅ publicat · ⚠ de hotărât cu Alex.
 
 | Nr | Stare | Slug | Obiectiv | Oraș | Trafic | Fișier |
 |---|---|---|---|---|---|---|
 | 1 | ✅ 23.12.2026 | statuia-lui-franz-kafka-praga | Statuia lui Franz Kafka | PRAGA | 24/40/881 | content/posts/ro/cehia/praga/statuia-lui-franz-kafka-praga.mdx |
-| 2 | ☐ | sala-palatului | Sala Palatului | BUCURESTI | 20/9/1394 | content/posts/ro/Romania/bucuresti/sala-palatului.mdx |
-| 3 | ☐ | piata-stefan-cel-mare-din-piatra-neamt | 'Piața Ștefan cel Mare din Piatra Neamț' | PIATRA NEAMT | 19/15/571 | content/posts/ro/Romania/Neamt/piatra-neamt/piata-stefan-cel-mare-din-piatra-neamt.mdx |
-| 4 | ☐ | cimitirul-bellu | Cimitirul Bellu | BUCURESTI | 18/15/1079 | content/posts/ro/Romania/bucuresti/cimitirul-bellu.mdx |
-| 5 | ☐ | piata-constitutiei | Piața Constituției | BUCURESTI | 13/14/1637 | content/posts/ro/Romania/bucuresti/piata-constitutiei.mdx |
-| 6 | ☐ | palatul-patriarhiei | Palatul Patriarhiei | BUCURESTI | 9/6/743 | content/posts/ro/Romania/bucuresti/palatul-patriarhiei.mdx |
-| 7 | ☐ | statuia-rasturnata-a-regelui-wenceslas-calare-pe-un-cal-mort-praga | Statuia răsturnată a regelui Wenceslas călare pe un cal mort. | PRAGA | 8/2/82 | content/posts/ro/cehia/praga/statuia-rasturnata-a-regelui-wenceslas-calare-pe-un-cal-mort-praga.mdx |
-| 8 | ☐ | promenada-mall | Promenada Mall | BUCURESTI | 7/14/1136 | content/posts/ro/Romania/bucuresti/promenada-mall.mdx |
-| 9 | ☐ | parcul-national-ceahlau | 'Parcul Național Ceahlău' | Ceahlau | 6/13/172 | content/posts/ro/Romania/Neamt/ceahlau/parcul-national-ceahlau.mdx |
-| 10 | ☐ | mega-mall | Mega Mall | BUCURESTI | 6/4/1451 | content/posts/ro/Romania/bucuresti/mega-mall.mdx |
-| 11 | ☐ | centrul-vechi | Centrul Vechi | BUCURESTI | 5/5/1099 | content/posts/ro/Romania/bucuresti/centrul-vechi.mdx |
+| 2 | ◐ 23.12 16:15 | sala-palatului | Sala Palatului | BUCURESTI | 20/9/1394 | content/posts/ro/Romania/bucuresti/sala-palatului.mdx |
+| 3 | ◐ 23.12 16:15 | piata-stefan-cel-mare-din-piatra-neamt | 'Piața Ștefan cel Mare din Piatra Neamț' | PIATRA NEAMT | 19/15/571 | content/posts/ro/Romania/Neamt/piatra-neamt/piata-stefan-cel-mare-din-piatra-neamt.mdx |
+| 4 | ◐ 23.12 16:15 | cimitirul-bellu | Cimitirul Bellu | BUCURESTI | 18/15/1079 | content/posts/ro/Romania/bucuresti/cimitirul-bellu.mdx |
+| 5 | ◐ 23.12 16:15 | piata-constitutiei | Piața Constituției | BUCURESTI | 13/14/1637 | content/posts/ro/Romania/bucuresti/piata-constitutiei.mdx |
+| 6 | ◐ 23.12 16:15 | palatul-patriarhiei | Palatul Patriarhiei | BUCURESTI | 9/6/743 | content/posts/ro/Romania/bucuresti/palatul-patriarhiei.mdx |
+| 7 | ◐ 23.12 16:15 | statuia-rasturnata-a-regelui-wenceslas-calare-pe-un-cal-mort-praga | Statuia răsturnată a regelui Wenceslas călare pe un cal mort. | PRAGA | 8/2/82 | content/posts/ro/cehia/praga/statuia-rasturnata-a-regelui-wenceslas-calare-pe-un-cal-mort-praga.mdx |
+| 8 | ◐ 23.12 16:15 | promenada-mall | Promenada Mall | BUCURESTI | 7/14/1136 | content/posts/ro/Romania/bucuresti/promenada-mall.mdx |
+| 9 | ◐ 23.12 16:15 | parcul-national-ceahlau | 'Parcul Național Ceahlău' | Ceahlau | 6/13/172 | content/posts/ro/Romania/Neamt/ceahlau/parcul-national-ceahlau.mdx |
+| 10 | ◐ 23.12 16:15 | mega-mall | Mega Mall | BUCURESTI | 6/4/1451 | content/posts/ro/Romania/bucuresti/mega-mall.mdx |
+| 11 | ◐ 23.12 16:15 | centrul-vechi | Centrul Vechi | BUCURESTI | 5/5/1099 | content/posts/ro/Romania/bucuresti/centrul-vechi.mdx |
 | 12 | ☐ | manastirea-radu-voda | Mănăstirea Radu Vodă | BUCURESTI | 5/4/429 | content/posts/ro/Romania/bucuresti/manastirea-radu-voda.mdx |
 | 13 | ☐ | foisorul-de-foc | Foisorul de Foc | BUCURESTI | 5/3/526 | content/posts/ro/Romania/bucuresti/foisorul-de-foc.mdx |
 | 14 | ☐ | parcul-herastrau | Parcul Herăstrău | BUCURESTI | 5/3/469 | content/posts/ro/Romania/bucuresti/parcul-herastrau.mdx |

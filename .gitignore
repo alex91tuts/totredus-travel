@@ -37,3 +37,5 @@ next-env.d.ts
 /public/media/
 strategie/.lock-rescriere
 poze-noastre/
+strategie/date/.commons-frana*
+strategie/__pycache__/
