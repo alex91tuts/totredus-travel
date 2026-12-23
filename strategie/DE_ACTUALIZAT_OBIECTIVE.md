@@ -25,3 +25,5 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | aprilie 2027 | varful-toaca-masivul-ceahlau, rezervatia-de-zimbri | traseele închise de Salvamont; bilet și program la zimbri |
 | 15 ianuarie 2027 | muzeul-national-de-istorie-a-romaniei | coiful de la Coțofenești: a fost expus? ; apoi programul de vară |
 | la publicare | muzeul-militar-national-regele-ferdinand-i | ce secții s-au redeschis (parcul de tehnică, Armament, Uniforme) |
+| iunie 2027 | parcul-circului-de-stat | au revenit lotușii? ; a început renovarea Circului Metropolitan? |
+| primăvara 2027 | biserica-sfantul-nicolae-din-bucuresti | resfințirea și sfârșitul lucrărilor la curte |

@@ -149,21 +149,21 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 140 | ✍ 23.12 | gradina-botanica-dimitrie-brandza | Grădina Botanică Dimitrie Brândză | BUCURESTI | 0/0/113 | content/posts/ro/Romania/bucuresti/gradina-botanica-dimitrie-brandza.mdx |
 | 141 | ✍ 23.12 | palatul-bancii-nationale-a-romaniei | Palatul Băncii Naționale a României | BUCURESTI | 0/0/109 | content/posts/ro/Romania/bucuresti/palatul-bancii-nationale-a-romaniei.mdx |
 | 142 | ✍ 23.12 | biserica-alba | Biserica Alba | BUCURESTI | 0/0/103 | content/posts/ro/Romania/bucuresti/biserica-alba.mdx |
-| 143 | ◐ 23.12 21:57 | parcul-tineretului | Parcul Tineretului | BUCURESTI | 0/0/97 | content/posts/ro/Romania/bucuresti/parcul-tineretului.mdx |
+| 143 | ✍ 23.12 | parcul-tineretului | Parcul Tineretului | BUCURESTI | 0/0/97 | content/posts/ro/Romania/bucuresti/parcul-tineretului.mdx |
 | 144 | ✍ 23.12 | manastirea-neamt | 'Mănăstirea Neamț' | TARGU NEAMT | 0/0/91 | content/posts/ro/Romania/Neamt/targu-neamt/manastirea-neamt.mdx |
-| 145 | ◐ 23.12 21:57 | parcul-circului-de-stat | Parcul Circului de Stat | BUCURESTI | 0/0/89 | content/posts/ro/Romania/bucuresti/parcul-circului-de-stat.mdx |
+| 145 | ✍ 23.12 | parcul-circului-de-stat | Parcul Circului de Stat | BUCURESTI | 0/0/89 | content/posts/ro/Romania/bucuresti/parcul-circului-de-stat.mdx |
 | 146 | ✍ 23.12 | cartierul-evreiesc-josefov-praga | Cartierul evreiesc Josefov | PRAGA | 0/0/88 | content/posts/ro/cehia/praga/cartierul-evreiesc-josefov-praga.mdx |
 | 147 | ✍ 23.12 | palatul-waldstein-praga | Palatul Waldstein | PRAGA | 0/0/86 | content/posts/ro/cehia/praga/palatul-waldstein-praga.mdx |
-| 148 | ◐ 23.12 21:57 | biserica-sfantul-nicolae-din-bucuresti | Biserica Sfântul Nicolae din București | BUCURESTI | 0/0/82 | content/posts/ro/Romania/bucuresti/biserica-sfantul-nicolae-din-bucuresti.mdx |
+| 148 | ✍ 23.12 | biserica-sfantul-nicolae-din-bucuresti | Biserica Sfântul Nicolae din București | BUCURESTI | 0/0/82 | content/posts/ro/Romania/bucuresti/biserica-sfantul-nicolae-din-bucuresti.mdx |
 | 149 | ✍ 23.12 | lacul-bicaz | 'Lacul Bicaz' | Bicaz | 0/0/81 | content/posts/ro/Romania/Neamt/Bicaz/lacul-bicaz.mdx |
 | 150 | ◐ 23.12 22:13 | monumentul-lupoaica-capitolina | Monumentul Lupoaica Capitolină | BUCURESTI | 0/0/81 | content/posts/ro/Romania/bucuresti/monumentul-lupoaica-capitolina.mdx |
 | 151 | ✍ 23.12 | lacul-rosu | 'Lacul Roșu' | Bicaz | 0/0/77 | content/posts/ro/Romania/Neamt/Bicaz/lacul-rosu.mdx |
 | 152 | ◐ 23.12 22:13 | observatorul-astronomic-amiral-vasile-urseanu | Observatorul Astronomic „Amiral Vasile Urseanu” | BUCURESTI | 0/0/77 | content/posts/ro/Romania/bucuresti/observatorul-astronomic-amiral-vasile-urseanu.mdx |
 | 153 | ◐ 23.12 22:13 | manastirea-mihai-voda | Mănăstirea Mihai Vodă | BUCURESTI | 0/0/75 | content/posts/ro/Romania/bucuresti/manastirea-mihai-voda.mdx |
 | 154 | ✍ 23.12 | cetatea-neamt | 'Cetatea Neamț' | TARGU NEAMT | 0/0/74 | content/posts/ro/Romania/Neamt/targu-neamt/cetatea-neamt.mdx |
-| 155 | ☐ | catedrala-patriarhala-din-bucuresti | Catedrala Patriarhală din București | BUCURESTI | 0/0/73 | content/posts/ro/Romania/bucuresti/catedrala-patriarhala-din-bucuresti.mdx |
-| 156 | ☐ | muzeul-de-arta-recenta-mare | Muzeul de Artă Recentă MARe | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-recenta-mare.mdx |
-| 157 | ☐ | palatul-de-justitie-din-bucuresti | Palatul de Justiție din București | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/palatul-de-justitie-din-bucuresti.mdx |
+| 155 | ◐ 23.12 22:27 | catedrala-patriarhala-din-bucuresti | Catedrala Patriarhală din București | BUCURESTI | 0/0/73 | content/posts/ro/Romania/bucuresti/catedrala-patriarhala-din-bucuresti.mdx |
+| 156 | ◐ 23.12 22:27 | muzeul-de-arta-recenta-mare | Muzeul de Artă Recentă MARe | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/muzeul-de-arta-recenta-mare.mdx |
+| 157 | ◐ 23.12 22:27 | palatul-de-justitie-din-bucuresti | Palatul de Justiție din București | BUCURESTI | 0/0/72 | content/posts/ro/Romania/bucuresti/palatul-de-justitie-din-bucuresti.mdx |
 | 158 | ✍ 23.12 | casa-si-muzeul-memorial-ion-creanga-din-humulesti | 'Casa și Muzeul Memorial „Ion Creangă” din Humulești' | TARGU NEAMT | 0/0/69 | content/posts/ro/Romania/Neamt/targu-neamt/casa-si-muzeul-memorial-ion-creanga-din-humulesti.mdx |
 | 159 | ☐ | muzeul-curtea-veche | Muzeul Curtea Veche | BUCURESTI | 0/0/68 | content/posts/ro/Romania/bucuresti/muzeul-curtea-veche.mdx |
 | 160 | ✍ 23.12 | muntele-cozla | 'Muntele Cozla' | PIATRA NEAMT | 0/0/67 | content/posts/ro/Romania/Neamt/piatra-neamt/muntele-cozla.mdx |
