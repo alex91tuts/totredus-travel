@@ -1,0 +1,13 @@
+# Obiective cu informații care expiră
+
+Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul din tabel.
+
+| Când | Pagina | Ce verifici |
+|---|---|---|
+| aprilie 2027 | parcul-national-ceahlau, poiana-maicilor, jgheabul-cu-hotar | s-au redeschis traseele închise de Salvamont în decembrie 2026? scoate avertismentul |
+| aprilie–iunie 2027 | promenada-mall | extinderea cu cinematograf și sala World Class |
+| iunie 2027 | piata-venceslas-praga | sfârșitul șantierului și tramvaiele |
+| vara 2027 | parcul-herastrau | lacul e umplut? bărci și vaporaș (text, „Pe scurt”, excerpt, FAQ) |
+| lunar, în 2027 | catedrala-mantuirii-neamului | redeschiderea interiorului (toată pagina se sprijină pe închidere) |
+| la 3 luni | sinagoga-mare-din-bucuresti | redeschiderea după restaurare |
+| decembrie 2027 | palatul-regal | tronul lui Carol I, împrumutat pentru un an |
