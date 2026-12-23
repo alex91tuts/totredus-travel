@@ -48,3 +48,9 @@ Folderul temporar e comun cu alți agenți care lucrează în același timp. Pun
 ## Fără interogări plătite
 
 Nu folosi DataForSEO (`dfs.py`, `kw.py`): fiecare interogare costă. Păstrezi `keyword` din fișa veche sau îl alegi după cum se numește locul de obicei.
+
+## Hoteluri: nu repeta aceleași două peste tot
+
+Înainte să alegi hotelurile, vezi ce apare deja în ciorne: `grep -ho "hotel.html.*nume=\"[^\"]*" strategie/ciorne-obiective/*.mdx | grep -o "nume=.*" | sort | uniq -c | sort -rn`. Dintre cele potrivite ca distanță, alege-le pe cele mai puțin folosite. Hotel Josef (Praga) apare deja prea des.
+
+Nu suprascrie poze existente în `public/`: dacă numele e ocupat, alegi altul.
