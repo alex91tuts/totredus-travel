@@ -30,3 +30,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | decembrie 2028 | observatorul-astronomic-amiral-vasile-urseanu | tabelul planetelor acoperă doar 2027–2028 |
 | 20 aprilie 2027 | muzeul-de-arta-recenta-mare | expoziția principală se termină pe 25.04.2027: titlul secțiunii, excerpt, text |
 | vara 2027 | catedrala-patriarhala-din-bucuresti | restaurarea picturii din pridvor |
+| la publicare | muzeul-curtea-veche | stadiul lucrărilor de punere în siguranță, dată de redeschidere |
