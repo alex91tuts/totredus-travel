@@ -52,10 +52,10 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 43 | ✍ 23.12 | muzeul-micul-paris | Muzeul Micul Paris | BUCURESTI | 2/2/197 | content/posts/ro/Romania/bucuresti/muzeul-micul-paris.mdx |
 | 44 | ✍ 23.12 | statuia-lui-franz-kafka-de-jaroslav-rona-praga | Statuia lui Franz Kafka de Jaroslav Rona | PRAGA | 2/2/107 | content/posts/ro/cehia/praga/statuia-lui-franz-kafka-de-jaroslav-rona-praga.mdx |
 | 45 | ✍ 23.12 | manastirea-durau | 'Mănăstirea Durău' | Ceahlau | 2/2/42 | content/posts/ro/Romania/Neamt/ceahlau/manastirea-durau.mdx |
-| 46 | ◐ 23.12 17:52 | manastirea-antim | Mănăstirea Antim | BUCURESTI | 2/1/211 | content/posts/ro/Romania/bucuresti/manastirea-antim.mdx |
+| 46 | ✍ 23.12 | manastirea-antim | Mănăstirea Antim | BUCURESTI | 2/1/211 | content/posts/ro/Romania/bucuresti/manastirea-antim.mdx |
 | 47 | ◐ 23.12 17:52 | muzeul-national-al-aviatiei-romane | Muzeul Național al Aviației Române | BUCURESTI | 2/1/169 | content/posts/ro/Romania/bucuresti/muzeul-national-al-aviatiei-romane.mdx |
 | 48 | ✍ 23.12 | castelul-praga | Castelul Praga | PRAGA | 2/1/168 | content/posts/ro/cehia/praga/castelul-praga.mdx |
-| 49 | ◐ 23.12 17:52 | biserica-sfantul-gheorghe-nou | Biserica Sfântul Gheorghe Nou | BUCURESTI | 2/1/147 | content/posts/ro/Romania/bucuresti/biserica-sfantul-gheorghe-nou.mdx |
+| 49 | ✍ 23.12 | biserica-sfantul-gheorghe-nou | Biserica Sfântul Gheorghe Nou | BUCURESTI | 2/1/147 | content/posts/ro/Romania/bucuresti/biserica-sfantul-gheorghe-nou.mdx |
 | 50 | ◐ 23.12 17:55 | biserica-domnita-balasa | Biserica Domnița Bălașa | BUCURESTI | 2/1/102 | content/posts/ro/Romania/bucuresti/biserica-domnita-balasa.mdx |
 | 51 | ✍ 23.12 | jgheabul-cu-hotar | 'Jgheabul cu Hotar' | Ceahlau | 2/1/81 | content/posts/ro/Romania/Neamt/ceahlau/jgheabul-cu-hotar.mdx |
 | 52 | ✍ 23.12 | biserica-sfantul-francisc-de-assisi-praga | Biserica Sfântul Francisc de Assisi | PRAGA | 2/1/31 | content/posts/ro/cehia/praga/biserica-sfantul-francisc-de-assisi-praga.mdx |
@@ -67,13 +67,13 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 58 | ◐ 23.12 17:55 | palatul-parlamentului | Palatul Parlamentului | BUCURESTI | 1/12/573 | content/posts/ro/Romania/bucuresti/palatul-parlamentului.mdx |
 | 59 | ◐ 23.12 18:20 | parcul-carol | Parcul Carol | BUCURESTI | 1/10/297 | content/posts/ro/Romania/bucuresti/parcul-carol.mdx |
 | 60 | ◐ 23.12 18:20 | uniunea-arhitectilor-din-romania | Uniunea Arhitecților din România | BUCURESTI | 1/10/220 | content/posts/ro/Romania/bucuresti/uniunea-arhitectilor-din-romania.mdx |
-| 61 | ☐ | biserica-maicii-domnului-din-tyn-praga | Biserica Maicii Domnului din Týn | PRAGA | 1/10/102 | content/posts/ro/cehia/praga/biserica-maicii-domnului-din-tyn-praga.mdx |
+| 61 | ◐ 23.12 18:22 | biserica-maicii-domnului-din-tyn-praga | Biserica Maicii Domnului din Týn | PRAGA | 1/10/102 | content/posts/ro/cehia/praga/biserica-maicii-domnului-din-tyn-praga.mdx |
 | 62 | ◐ 23.12 18:20 | templul-coral | Templul Coral | BUCURESTI | 1/10/99 | content/posts/ro/Romania/bucuresti/templul-coral.mdx |
 | 63 | ◐ 23.12 18:21 | biserica-sfantul-spiridon-nou | Biserica Sfântul Spiridon Nou | BUCURESTI | 1/4/180 | content/posts/ro/Romania/bucuresti/biserica-sfantul-spiridon-nou.mdx |
 | 64 | ◐ 23.12 18:21 | casa-presei-libere | Casa Presei Libere | BUCURESTI | 1/3/338 | content/posts/ro/Romania/bucuresti/casa-presei-libere.mdx |
 | 65 | ◐ 23.12 18:21 | piata-universitatii | Piața Universității | BUCURESTI | 1/2/373 | content/posts/ro/Romania/bucuresti/piata-universitatii.mdx |
-| 66 | ☐ | catedrala-sfantul-vitus-praga | Catedrala Sfântul Vitus | PRAGA | 1/2/262 | content/posts/ro/cehia/praga/catedrala-sfantul-vitus-praga.mdx |
-| 67 | ☐ | gradina-zoologica-din-praga | Grădina Zoologică din Praga | PRAGA | 1/2/161 | content/posts/ro/cehia/praga/gradina-zoologica-din-praga.mdx |
+| 66 | ◐ 23.12 18:22 | catedrala-sfantul-vitus-praga | Catedrala Sfântul Vitus | PRAGA | 1/2/262 | content/posts/ro/cehia/praga/catedrala-sfantul-vitus-praga.mdx |
+| 67 | ◐ 23.12 18:22 | gradina-zoologica-din-praga | Grădina Zoologică din Praga | PRAGA | 1/2/161 | content/posts/ro/cehia/praga/gradina-zoologica-din-praga.mdx |
 | 68 | ☐ | catedrala-sfantul-iosif | Catedrala Sfântul Iosif | BUCURESTI | 1/2/140 | content/posts/ro/Romania/bucuresti/catedrala-sfantul-iosif.mdx |
 | 69 | ☐ | muzeul-ceh-al-berii-praga | Muzeul Ceh al Berii | PRAGA | 1/2/94 | content/posts/ro/cehia/praga/muzeul-ceh-al-berii-praga.mdx |
 | 70 | ☐ | sinagoga-spaniola-muzeul-evreiesc-din-praga | Sinagoga Spaniolă, Muzeul Evreiesc din Praga | PRAGA | 1/2/27 | content/posts/ro/cehia/praga/sinagoga-spaniola-muzeul-evreiesc-din-praga.mdx |
