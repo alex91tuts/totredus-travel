@@ -36,3 +36,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | la publicare | parcul-izvor | castelul de joacă s-a redeschis? |
 | ianuarie 2027, apoi anual | muzeul-george-enescu | a început șantierul? termen nou de redeschidere |
 | la publicare | muzeul-ceh-al-muzicii-praga | s-a redeschis după 1 ianuarie 2027? dacă da, rescrie introducerea, „Pe scurt” și prima întrebare |
+| la publicare | muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck | s-a redeschis? (titlul și prima frază spun că e închis) |
