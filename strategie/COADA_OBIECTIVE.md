@@ -209,7 +209,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 200 | ✍ 23.12 | sinagoga-ierusalim-din-praga | Sinagoga Ierusalim din Praga | PRAGA | 0/0/25 | content/posts/ro/cehia/praga/sinagoga-ierusalim-din-praga.mdx |
 | 201 | ✍ 24.12 | baneasa-shopping-city | Băneasa Shopping City | BUCURESTI | 0/0/24 | content/posts/ro/Romania/bucuresti/baneasa-shopping-city.mdx |
 | 202 | ✍ 24.12 | gradina-botanica-din-praga | Grădina Botanică din Praga | PRAGA | 0/0/24 | content/posts/ro/cehia/praga/gradina-botanica-din-praga.mdx |
-| 203 | ⚠ aceeași clădire cu memorialul-national-al-eroilor-terorii-heydrich-praga | catedrala-sfintii-chiril-si-metodiu-praga | Catedrala Sfinții Chiril și Metodiu | PRAGA | 0/0/23 | content/posts/ro/cehia/praga/catedrala-sfintii-chiril-si-metodiu-praga.mdx |
+| 203 | ➜ memorialul-national-al-eroilor-terorii-heydrich-praga | catedrala-sfintii-chiril-si-metodiu-praga | Catedrala Sfinții Chiril și Metodiu | PRAGA | 0/0/23 | content/posts/ro/cehia/praga/catedrala-sfintii-chiril-si-metodiu-praga.mdx |
 | 204 | ✍ 24.12 | o2-arena-praga | O2 Arena | PRAGA | 0/0/23 | content/posts/ro/cehia/praga/o2-arena-praga.mdx |
 | 205 | ✍ 23.12 | monumentul-eroilor-monumentul-vanatorilor-de-munte-din-targu-neamt | 'Monumentul Eroilor (Monumentul Vânătorilor de Munte) din Târgu Neamț' | TARGU NEAMT | 0/0/22 | content/posts/ro/Romania/Neamt/targu-neamt/monumentul-eroilor-monumentul-vanatorilor-de-munte-din-targu-neamt.mdx |
 | 206 | ✍ 24.12 | turnul-clopotnitei-lui-henry-praga | Turnul clopotniței lui Henry | PRAGA | 0/0/22 | content/posts/ro/cehia/praga/turnul-clopotnitei-lui-henry-praga.mdx |
@@ -251,7 +251,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 242 | ✍ 24.12 | casa-municipala-praga | Casa Municipală | PRAGA | 0/0/4 | content/posts/ro/cehia/praga/casa-municipala-praga.mdx |
 | 243 | ✍ 24.12 | monumentul-national-de-pe-vitkov-praga | Monumentul Național de pe Vítkov | PRAGA | 0/0/4 | content/posts/ro/cehia/praga/monumentul-national-de-pe-vitkov-praga.mdx |
 | 244 | ✍ 24.12 | muzeul-moldavitelor | Muzeul Moldavitelor | CESKY KRUMLOV | 0/0/4 | content/posts/ro/cehia/cesky-krumlov/muzeul-moldavitelor.mdx |
-| 245 | ⚠ dublură cu palatul-sutu | muzeul-municipiului-bucuresti | Muzeul Municipiului București | BUCURESTI | 0/0/4 | content/posts/ro/Romania/bucuresti/muzeul-municipiului-bucuresti.mdx |
+| 245 | ➜ palatul-sutu | muzeul-municipiului-bucuresti | Muzeul Municipiului București | BUCURESTI | 0/0/4 | content/posts/ro/Romania/bucuresti/muzeul-municipiului-bucuresti.mdx |
 | 246 | ✍ 24.12 | galeria-figurilor-de-otel-praga | Galeria Figurilor de Oțel | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/galeria-figurilor-de-otel-praga.mdx |
 | 247 | ✍ 24.12 | muzeul-aviatiei-kbely-praga | Muzeul Aviației Kbely | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/muzeul-aviatiei-kbely-praga.mdx |
 | 248 | ✍ 23.12 | muzeul-de-arta-eneolitica-cucuteni-din-piatra-neamt | 'Muzeul de Artă Eneolitică | PIATRA NEAMT | 0/0/3 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-arta-eneolitica-cucuteni-din-piatra-neamt.mdx |
@@ -263,8 +263,8 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 254 | ✍ 24.12 | muzeul-kgb-praga | Muzeul KGB | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/muzeul-kgb-praga.mdx |
 | 255 | ✍ 24.12 | muzeul-national-tehnic-profesor-inginer-dimitrie-leonida | Muzeul Național Tehnic Profesor Inginer Dimitrie Leonida | BUCURESTI | 0/0/2 | content/posts/ro/Romania/bucuresti/muzeul-national-tehnic-profesor-inginer-dimitrie-leonida.mdx |
 | 256 | ✍ 23.12 | muzeul-vivant-din-agapia | 'Muzeul Vivant din Agapia' | AGAPIA | 0/0/2 | content/posts/ro/Romania/Neamt/Agapia/muzeul-vivant-din-agapia.mdx |
-| 257 | ⚠ dublură cu monumentul-national-cultural-vysehrad-praga | zidurile-cetatii-vysehrad-praga | Zidurile cetății Vysehrad | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/zidurile-cetatii-vysehrad-praga.mdx |
-| 258 | ⚠ dublură cu pivovar-eggenberg | fosta-berarie-cesky-krumlov | Fosta Berărie Cesky Krumlov | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/fosta-berarie-cesky-krumlov.mdx |
+| 257 | ➜ monumentul-national-cultural-vysehrad-praga | zidurile-cetatii-vysehrad-praga | Zidurile cetății Vysehrad | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/zidurile-cetatii-vysehrad-praga.mdx |
+| 258 | ➜ pivovar-eggenberg | fosta-berarie-cesky-krumlov | Fosta Berărie Cesky Krumlov | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/fosta-berarie-cesky-krumlov.mdx |
 | 259 | ✍ 24.12 | muzeul-comertului-cesky-krumlov | Muzeul Comerțului Český Krumlov | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/muzeul-comertului-cesky-krumlov.mdx |
 | 260 | ✍ 24.12 | muzeul-regional-din-cesky-krumlov | Muzeul Regional din Cesky Krumlov | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/muzeul-regional-din-cesky-krumlov.mdx |
 | 261 | ✍ 24.12 | teatrul-castelului | Teatrul Castelului | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/teatrul-castelului.mdx |
@@ -282,26 +282,26 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 273 | ✍ 24.12 | curtea-týn-ungelt-praga | Curtea Týn Ungelt | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/curtea-týn-ungelt-praga.mdx |
 | 274 | ✍ 24.12 | dealul-petřín-praga | Dealul Petřín | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/dealul-petřín-praga.mdx |
 | 275 | ✍ 24.12 | divoka-sarka-praga | Divoka Sarka | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/divoka-sarka-praga.mdx |
-| 276 | ⚠ probabil închisă (sculptorul a murit în 2022) | galeria-de-arta-miroslav-paral | Galeria de Artă Miroslav Paral | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galeria-de-arta-miroslav-paral.mdx |
+| 276 | ➜ centrul-de-arta-egon-schiele | galeria-de-arta-miroslav-paral | Galeria de Artă Miroslav Paral | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galeria-de-arta-miroslav-paral.mdx |
 | 277 | ✍ 24.12 | galeria-nationala-din-praga | Galeria Națională din Praga | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/galeria-nationala-din-praga.mdx |
-| 278 | ⚠ azi doar cazare, nu galerie | galerie-marie | Galerie Marie | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galerie-marie.mdx |
+| 278 | ➜ muzeul-regional-din-cesky-krumlov | galerie-marie | Galerie Marie | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galerie-marie.mdx |
 | 279 | ✍ 24.12 | gradina-seminarului | Grădina Seminarului | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/gradina-seminarului.mdx |
 | 280 | ✍ 24.12 | hotelul-ruze-fostul-colegiu-iezuit | Hotelul Ruze - Fostul Colegiu Iezuit | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/hotelul-ruze-fostul-colegiu-iezuit.mdx |
 | 281 | ✍ 24.12 | lavka-pod-zamkem | Lavka pod Zamkem | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/lavka-pod-zamkem.mdx |
 | 282 | ✍ 24.12 | manastirea-minoritilor | Mănăstirea Minoritilor | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/manastirea-minoritilor.mdx |
-| 283 | ⚠ închis definitiv | manifesto-florenc-praga | Manifesto Florenc | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/manifesto-florenc-praga.mdx |
+| 283 | ➜ piata-republicii-praga | manifesto-florenc-praga | Manifesto Florenc | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/manifesto-florenc-praga.mdx |
 | 284 | ✍ 24.12 | mina-de-grafit-grafitovy-dul-cesky-krumlov | Mină de Grafit - Grafitový Důl Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/mina-de-grafit-grafitovy-dul-cesky-krumlov.mdx |
 | 285 | ✍ 24.12 | moara-krumlov | Moara Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/moara-krumlov.mdx |
-| 286 | ⚠ probabil închis definitiv | muzeul-3d-din-cesky-krumlov | Muzeul 3D din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-3d-din-cesky-krumlov.mdx |
+| 286 | ➜ muzeul-de-ceara-din-cesky-krumlov | muzeul-3d-din-cesky-krumlov | Muzeul 3D din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-3d-din-cesky-krumlov.mdx |
 | 287 | ✍ 24.12 | muzeul-de-arta-piatra-neamt | 'Muzeul de Artă Piatra Neamț' | PIATRA NEAMT | 0/0/0 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-arta-piatra-neamt.mdx |
 | 288 | ✍ 24.12 | muzeul-de-ceara-din-cesky-krumlov | Muzeul de Ceară din Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-de-ceara-din-cesky-krumlov.mdx |
 | 289 | ✍ 24.12 | muzeul-de-istorie-si-etnografie-targu-neamt | 'Muzeul de Istorie și Etnografie Târgu Neamț' | TARGU NEAMT | 0/0/0 | content/posts/ro/Romania/Neamt/targu-neamt/muzeul-de-istorie-si-etnografie-targu-neamt.mdx |
 | 290 | ✍ 24.12 | muzeul-memorial-calistrat-hogas-piatra-neamt | 'Muzeul Memorial „Calistrat Hogaș” Piatra Neamț' | PIATRA NEAMT | 0/0/0 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-memorial-calistrat-hogas-piatra-neamt.mdx |
-| 291 | ⚠ dublură cu moara-krumlov | muzeul-motocicletelor-istorice | Muzeul Motocicletelor Istorice | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-motocicletelor-istorice.mdx |
+| 291 | ➜ moara-krumlov | muzeul-motocicletelor-istorice | Muzeul Motocicletelor Istorice | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-motocicletelor-istorice.mdx |
 | 292 | ✍ 24.12 | muzeul-national-al-filmului-nafilm-praga | Muzeul Național al Filmului NaFilM | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/muzeul-national-al-filmului-nafilm-praga.mdx |
 | 293 | ✍ 24.12 | muzeul-national-al-hartilor-si-cartii-vechi | Muzeul Național al Hărților și Cărții Vechi | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-national-al-hartilor-si-cartii-vechi.mdx |
 | 294 | ✍ 24.12 | muzeul-theodor-pallady | Muzeul Theodor Pallady | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-theodor-pallady.mdx |
-| 295 | ⚠ dublură cu muzeul-torturii-din-cesky-krumlov | muzeul-torturii | Muzeul Torturii | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii.mdx |
+| 295 | ➜ muzeul-torturii-din-cesky-krumlov | muzeul-torturii | Muzeul Torturii | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii.mdx |
 | 296 | ✍ 24.12 | muzeul-torturii-din-cesky-krumlov | Muzeul Torturii din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii-din-cesky-krumlov.mdx |
 | 297 | ✍ 24.12 | muzeul-țaranului-roman | Muzeul Țăranului Român | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-țaranului-roman.mdx |
 | 298 | ✍ 24.12 | nový-svět-praga | Nový Svět | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/nový-svět-praga.mdx |
