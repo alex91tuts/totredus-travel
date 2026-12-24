@@ -1,0 +1,227 @@
+{
+"tipuri": [
+"ai_overview",
+"local_pack",
+"compare_sites",
+"organic",
+"images"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "www.google.com",
+"titlu": "Casa Fluturilor Exotici"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "www.google.com",
+"titlu": "Muntele de sare"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "www.google.com",
+"titlu": "Ursu"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.anapedia-travel.ro",
+"titlu": "Praid – Top 15 locuri de vizitat fără Salina"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.primaria-praid.ro",
+"titlu": "Atractii turistice din Praid"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://visitharghita.com",
+"titlu": "Ce să faci în Praid? - Grup de sugestii"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://toplocuri.ro",
+"titlu": "Obiective turistice Praid: ce poți vizita cu salina închisă, ..."
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://lapasturistic.ro",
+"titlu": "Atracții turistice pentru familii cu copii în Praid, Ținutul Sării"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.cazaretransilvania.ro",
+"titlu": "Praid - Judetul Harghita - Transilvania - Bazinul Carpatic"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://carta.ro",
+"titlu": "Obiective Turistice Praid"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://locuridinromania.ro",
+"titlu": "Salina Praid din comuna Praid, județul Harghita"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://visit-praid.ro",
+"titlu": "Atracții"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://salrom.ro",
+"titlu": "Salina Praid - Harghita"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "10+",
+"titlu": "sunt și căbănuțe, dar și hoteluri cu spa. Iar de la Praid ..."
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://statiunibalneare.com",
+"titlu": "Praid în 2026: salina închisă, ce mai vizitezi și ce merge"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://hotel-altus.ro",
+"titlu": "Programe în împrejurimi – Hotel Altus&Spa - Praid"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://ensanahotels.com",
+"titlu": "Top 5 atracții turistice naturale în apropiere de Sovata"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://www.tourist-informator.info",
+"titlu": "Atracţii turistice Praid şi împrejurimi - tourist-informator.info"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.infotravelromania.ro",
+"titlu": "Praid, judetul Harghita"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://m.razasoareluipraid.ro",
+"titlu": "Obiective si atractii turistice în Praid - Despre Raza Soarelui"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://visitsovata.com",
+"titlu": "Salina Praid - Visit Sovata"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://amfostacolo.ro",
+"titlu": "PRAID [HR] / ROMÂNIA — atracţii turistice"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.primaria-praid.ro",
+"titlu": "Obiective turistice - Praid"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.infoturism.ro",
+"titlu": "Locuri fascinante din Romania: Salina Praid"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://locuridinromania.ro",
+"titlu": "Atracții și obiective turistice din comuna Praid"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://www.sindromania.ro",
+"titlu": "Praid"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.radioromania.ro",
+"titlu": "HARGHITA: Alternative de obiective și activități turistice, ..."
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.bailetusnad.ro",
+"titlu": "Praid | Bine aţi venit la Băile Tuşnad!"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "http://www.obiective-turistice.ro",
+"titlu": "Obiective turistice în Praid, judetul Harghita"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://www.tripadvisor.com",
+"titlu": "THE 5 BEST Things to Do in Praid (2026) - Tripadvisor"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "https://www.turistik.ro",
+"titlu": "Praid, Romania | Informații turistice"
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://visit-praid.ro",
+"titlu": "Visit-Praid"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://www.cazaretransilvania.ro",
+"titlu": "Romania - Transilvania - Salina Praid - Judetul Harghita"
+}
+]
+}

@@ -1,0 +1,252 @@
+{
+"tipuri": [
+"organic",
+"ai_overview",
+"local_pack",
+"compare_sites",
+"video",
+"related_searches"
+],
+"rezultate": [
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://bucurestitrip.ro",
+"titlu": "33 Locuri de vizitat in Bucuresti - Obiective turistice"
+},
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "google.com",
+"titlu": "Palatul Parlamentului"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "google.com",
+"titlu": "Ateneul Român"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "google.com",
+"titlu": "Mănăstirea Stavropoleos"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "www.google.com",
+"titlu": "Palatul Parlamentului"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "www.google.com",
+"titlu": "Ateneul Român"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "www.google.com",
+"titlu": "Parcul Herăstrău"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://zilesinopti.ro",
+"titlu": "București. Evenimente București. Știri București."
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "30+",
+"titlu": "Ce activitati aveti voi prin bucuresti?"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.getyourguide.com",
+"titlu": "11 lucruri unice și distractive de făcut în București"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.mercurebucharestunirii.com",
+"titlu": "Ce să vizitezi în București într-un weekend?"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://toplocuri.ro",
+"titlu": "Excursii de o zi din București: 8 destinații, cu trenul sau ..."
+},
+{
+"tip": "video",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://gokid.ro",
+"titlu": "11 locuri de vizitat in Bucuresti cu copilul. Locatii interesante"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://salutbucuresti.ro",
+"titlu": "Ce Faci Azi in Bucuresti — Idei pentru Azi si Weekend (2026)"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.cistour.ro",
+"titlu": "Ce sa vizitezi in Bucuresti: de la obiective cunoscute la ..."
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.tripadvisor.com",
+"titlu": "THE 10 BEST Fun Things to Do in Bucharest (Updated 2026)"
+},
+{
+"tip": "related_searches",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://www.alohotels.ro",
+"titlu": "Top 15 locuri faine din București ce merită vizitate într-un ..."
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://stiudelasorina.ro",
+"titlu": "Mami, tati, unde mergem azi?"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://www.getyourguide.com",
+"titlu": "Top 11 lucruri de făcut în București cu copii și adolescenți"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://www.tripzaza.com",
+"titlu": "Atracții în București: Top 25 - Tripzaza.com"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://toplocuri.ro",
+"titlu": "București noaptea: ce să faci seara, unde ieși și cum te ..."
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.onevent.ro",
+"titlu": "Calendar Evenimente București 2026"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://booktes.com",
+"titlu": "Ce să faci în București: activități, muzee și evenimente"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "410+",
+"titlu": "Ce poți să faci în București? O hartă interactivă ..."
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://zilesinopti.ro",
+"titlu": "Calendar Evenimente București 2026"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://blog.vola.ro",
+"titlu": "Top 10 lucruri de făcut în București când ai chef de explorat"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.newerahotel.ro",
+"titlu": "48 de ore în București: ce să faci, mănânci și vizitezi?"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://www.booking.com",
+"titlu": "Cele mai bune activități în București - Atracții"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://verandamall.ro",
+"titlu": "15+ activități și locuri de vizitat pentru copii în București"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.turistulliber.ro",
+"titlu": "Obiective turistice Bucuresti - Ce sa vizitezi in 2026?"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://carpatic.ro",
+"titlu": "Lucruri de facut in Bucuresti - Carpatic Escalada"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://b365.ro",
+"titlu": "Timp liber - idei de activitati relaxante si de divertisment in ..."
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://www.ramadabucharestotopeniairport.ro",
+"titlu": "București într-o zi – ce poți vedea și face în 24 de ore"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "https://gainusa-calatoare.com",
+"titlu": "Itinerariu de 3 zile la București - Găinușa călătoare"
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://rezident.ro",
+"titlu": "Ce sa faci in Bucuresti in luna decembrie"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://elei.ro",
+"titlu": "Obiective turistice din București: ce să vizitezi"
+}
+]
+}

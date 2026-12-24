@@ -82,7 +82,8 @@ export function postMetadata(post: Post, locale: Locale, slug: string, paths: Lo
   const { url, title, description, image, author, publishedTime, modifiedTime, keywords } = articleDetails(post, locale, slug)
 
   return {
-    title: { absolute: pageTitle(title) },
+    // Google primește `seo-title` (dacă există); H1 și distribuirile rămân pe `title`.
+    title: { absolute: pageTitle(post.frontmatter['seo-title'] || title) },
     description,
     keywords,
     authors: [{ name: author }],

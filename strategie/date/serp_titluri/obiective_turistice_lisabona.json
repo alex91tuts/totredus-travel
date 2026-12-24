@@ -1,0 +1,299 @@
+{
+"tipuri": [
+"ai_overview",
+"paid",
+"local_pack",
+"compare_sites",
+"organic"
+],
+"rezultate": [
+{
+"tip": "paid",
+"rank": 1,
+"site": "https://www.getyourguide.com",
+"titlu": "Prima dată în Lisabona: Ghidul tău esențial pentru oraș - Atracții..."
+},
+{
+"tip": "paid",
+"rank": 2,
+"site": "https://www.paralela45.ro",
+"titlu": "Excursii Lisabona și Porto - Zbor Direct Fără Escală"
+},
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "www.google.com",
+"titlu": "Castelul São Jorge"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "www.google.com",
+"titlu": "Turnul Belém"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "www.google.com",
+"titlu": "Praça do Comércio"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "google.com",
+"titlu": "Castelul São Jorge"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "google.com",
+"titlu": "Turnul Belem"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "google.com",
+"titlu": "Mănăstirea Jerónimos"
+},
+{
+"tip": "local_pack",
+"rank": 7,
+"site": "google.com",
+"titlu": "São Jorge Castle"
+},
+{
+"tip": "local_pack",
+"rank": 8,
+"site": "google.com",
+"titlu": "Belém Tower"
+},
+{
+"tip": "local_pack",
+"rank": 9,
+"site": "google.com",
+"titlu": "Jerónimos Monastery"
+},
+{
+"tip": "local_pack",
+"rank": 10,
+"site": "google.com",
+"titlu": "Castelo de São Jorge"
+},
+{
+"tip": "local_pack",
+"rank": 11,
+"site": "google.com",
+"titlu": "Belém Tower"
+},
+{
+"tip": "local_pack",
+"rank": 12,
+"site": "google.com",
+"titlu": "Oceanário de Lisboa"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.getyourguide.com",
+"titlu": "Tot ce trebuie să știi pentru prima ta vizită la Lisabona"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.alohotels.ro",
+"titlu": "Top 15 locuri de vizitat în Lisabona"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://calatorinbascheti.ro",
+"titlu": "Top 12 obiective turistice de neratat în Lisabona"
+},
+{
+"tip": "paid",
+"rank": 3,
+"site": "https://www.getyourguide.com",
+"titlu": "Prima dată în Lisabona: Ghidul tău esențial pentru oraș - 8..."
+},
+{
+"tip": "paid",
+"rank": 4,
+"site": "https://www.paralela45.ro",
+"titlu": "Zbor Direct Fără Escală - Excursii Lisabona și Porto"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.idealista.pt",
+"titlu": "10 obiective turistice de văzut când vizitezi Lisabona"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.zepelintour.ro",
+"titlu": "Top obiective turistice în Lisabona: De la atracții must-see ..."
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.tripzaza.com",
+"titlu": "Atracții în Lisabona: Top 35 - Tripzaza.com"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "14,7 K+",
+"titlu": "Top 10 Locuri de Vizitat in LISABONA - Ghid de Obiective ..."
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.dertour.ro",
+"titlu": "Obiective turistice Lisabona"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://iturist.ro",
+"titlu": "Top 15 locuri de vizitat în Lisabona"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://curatorial.ro",
+"titlu": "Explorator în Lisabona: 10+ obiective turistice care te vor ..."
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://guias-viajar.com",
+"titlu": "19 de obiective turistice obligatorii în Lisabona: ce să vezi ..."
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.directbooking.ro",
+"titlu": "Atractii Regiunea Lisabona - Obiective turistice"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://www.calatorulmultumit.ro",
+"titlu": "Top obiective turistice din Lisabona"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://tuktuk.ro",
+"titlu": "Top 10 obiective turistice în Lisabona"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://ancapavel.ro",
+"titlu": "Vacanță în Lisabona, Portugalia"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.getyourguide.com",
+"titlu": "48 de ore în Lisabona: Itinerar de 2 zile esențial"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://www.klook.com",
+"titlu": "Lisabona: Cele mai bune locuri de vizitat și atracții de top"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "33,9 K+",
+"titlu": "TOP 10 OBIECTIVE TURISTICE din LISABONA"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://amfostacolo.ro",
+"titlu": "LISABONA [orașul] / PORTUGALIA — atracţii turistice"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.infotour.ro",
+"titlu": "Obiective si atractii turistice din Lisabona, Portugalia"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://rccl.ro",
+"titlu": "Ce sa vizitezi in Lisabona: Ghid complet cu obiective ..."
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://ro.gancarczyk.com",
+"titlu": "Atracții turistice din Lisabona, HARTĂ și un plan de ..."
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://pinandtrip.com",
+"titlu": "4 zile in Lisabona, capitala Portugaliei – obiective turistice, ..."
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.sunbonoo.com",
+"titlu": "Top obiective turistice și culturale în Lisabona"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://umblu-teleleu.ro",
+"titlu": "Ghid Complet Lisabona 2026: Ce să Vizitezi, Cum Ajungi ..."
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://christiantour.ro",
+"titlu": "O vacanță în Lisabona și împrejurimi - ChristianTour | blog"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://www.ghidultauonline.ro",
+"titlu": "Lisabona Obiective Turistice, Ce sa vizitezi - Ghid de ..."
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "https://toplocuri.ro",
+"titlu": "Obiective turistice Lisabona: 14 locuri de vizitat, cu prețuri ..."
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "http://tourex.ro",
+"titlu": "Obiective si atractii turistice din Lisabona, Portugalia"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://blogulmeudecalator.ro",
+"titlu": "Lisabona. Obiective turistice din Belem și Alfama"
+}
+]
+}

@@ -1,0 +1,281 @@
+{
+"tipuri": [
+"ai_overview",
+"local_pack",
+"compare_sites",
+"organic",
+"images"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "google.com",
+"titlu": "Hagia Sophia Grand Mosque"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "google.com",
+"titlu": "The Blue Mosque"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "google.com",
+"titlu": "Galata Tower"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "google.com",
+"titlu": "The Blue Mosque"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "google.com",
+"titlu": "Galata Tower"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "google.com",
+"titlu": "Basilica Cistern"
+},
+{
+"tip": "local_pack",
+"rank": 7,
+"site": "www.google.com",
+"titlu": "Catedrala Sfânta Sofia din Constantinopol"
+},
+{
+"tip": "local_pack",
+"rank": 8,
+"site": "www.google.com",
+"titlu": "Moscheea Albastră din Istanbul"
+},
+{
+"tip": "local_pack",
+"rank": 9,
+"site": "www.google.com",
+"titlu": "Turnul Galata"
+},
+{
+"tip": "local_pack",
+"rank": 10,
+"site": "google.com",
+"titlu": "Moscheea Sultan Ahmed"
+},
+{
+"tip": "local_pack",
+"rank": 11,
+"site": "google.com",
+"titlu": "Turnul Galata"
+},
+{
+"tip": "local_pack",
+"rank": 12,
+"site": "google.com",
+"titlu": "Cisterna Bazilică"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.getyourguide.com",
+"titlu": "15 obiective turistice de neratat în Istanbul"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://iturist.ro",
+"titlu": "Obiective turistice Istanbul: Top 14 atracții și locuri de vizitat"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://hailaplimbare.ro",
+"titlu": "Trei zile în Istanbul. Ce obiective turistice și istorice am ..."
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.de-corina.ro",
+"titlu": "Prima oară în Istanbul? Top +10 locuri & experiențe de ..."
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.airbnb.com.ro",
+"titlu": "Obiective turistice în İstanbul - Turcia - Airbnb"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://metropolitantravel.ro",
+"titlu": "15 obiective turistice din Istanbul pentru prima vizită"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://istanbultouristpass.com",
+"titlu": "Prima vizită în Istanbul: obiective de neratat și sfaturi"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.tripzaza.com",
+"titlu": "Cele mai bune 35 atracții în Istanbul 2026 (Multe fotografii)"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://blog.tomistravel.ro",
+"titlu": "Harta Obiective Turistice Istanbul - Tomis Travel"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "11,5 K+",
+"titlu": "Istanbul! 10 places you must not miss!"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://www.calatorulmultumit.ro",
+"titlu": "Istanbul, atractii si informatii turistice"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.turistulliber.ro",
+"titlu": "Obiective Turistice Istanbul - Partea Europeana si Asiatica"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://www.alohotels.ro",
+"titlu": "Top 7 locuri de vizitat în Istanbul într-un city break"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://www.dertour.ro",
+"titlu": "Obiective turistice Istanbul"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://curatorial.ro",
+"titlu": "Explorator în Istanbul: 10+ locuri de vizitat"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.getyourguide.com",
+"titlu": "Tururi și activități în Istanbul"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://admiral.travel",
+"titlu": "Atracțiile Istanbulului | Ghid complet pentru turiști"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://www.airbnb.com.ro",
+"titlu": "Obiective turistice în Istanbul | Experiențe, activități și nu ..."
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://istanbul.com",
+"titlu": "Obiective turistice în Istanbul"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.infotour.ro",
+"titlu": "Ghid turistic Istanbul, Turcia"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://loudavymkrokem.cz",
+"titlu": "Istanbul Turcia: 15 lucruri de văzut în 2026"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://www.booking.com",
+"titlu": "Cele mai bune activități în Istanbul - Atracții"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://toplocuri.ro",
+"titlu": "15 locuri de vizitat, cu prețuri, program și un plan pe 3 zile"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "52,6 K+",
+"titlu": "Ce poți vedea în ISTANBUL în 4 zile ?!"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.infoturism.ro",
+"titlu": "10 obiective uimitoare de vizitat in Istanbul"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://our-story.ro",
+"titlu": "Obiective turistice Istanbul: top 13, hartă și prețuri"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://europatravel.ro",
+"titlu": "Ce sa vizitezi in Istanbul - Top 25 atractii turistice"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "https://blog.veltravel.ro",
+"titlu": "Obiective turistice Istanbul: Poarta dintre doua continente si ..."
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://www.getyourguide.com",
+"titlu": "Cele mai bune Istanbul Obiective turistice"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://www.calatorulmultumit.ro",
+"titlu": "Top atractii Istanbul"
+}
+]
+}

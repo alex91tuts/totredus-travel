@@ -1,0 +1,245 @@
+{
+"tipuri": [
+"ai_overview",
+"local_pack",
+"compare_sites",
+"organic",
+"images"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "www.google.com",
+"titlu": "Parcul Național Krka"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "www.google.com",
+"titlu": "Plitvice"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "www.google.com",
+"titlu": "Golden Horn Beach"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "google.com",
+"titlu": "Parcul Național Krka"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "google.com",
+"titlu": "Palatul lui Dioclețian"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "google.com",
+"titlu": "Pula Arena"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.getyourguide.com",
+"titlu": "8 dintre cele mai frumoase locuri de vizitat în Croația, pe ..."
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.alohotels.ro",
+"titlu": "Top 15 cele mai frumoase locuri de vizitat in Croația"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.tripzaza.com",
+"titlu": "Cele mai bune 15 atracții în Croația 2026 (Multe fotografii)"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "8,2 K+",
+"titlu": "Top 10 Locuri de Vizitat in CROATIA - Ghid de Obiective ..."
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://pinandtrip.com",
+"titlu": "7 zile in Croatia – Circuit cu masina pe Coasta Marii Adriatice"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.eturia.ro",
+"titlu": "Obiective turistice Croatia"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.daltravel.ro",
+"titlu": "Vacanta in Croatia | Descopera lumea cu DalTravel"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://adevarul.ro",
+"titlu": "Top zece locuri de vizitat în Croația în 2025 - Adevarul"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://roxanabrumari.com",
+"titlu": "Calatoria în Croația. Cele Mai Frumoase Locuri de Vizitat"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://kids-exploring.com",
+"titlu": "30+ locuri minunate de vizitat în Croația"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://xplorer.ro",
+"titlu": "15 Obiective Turistice Croatia - Locuri Superbe de Vizitat"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.dertour.ro",
+"titlu": "Obiective turistice Croatia"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://www.infoturism.ro",
+"titlu": "Top 10 locuri de vizitat in Croatia"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://www.komoot.com",
+"titlu": "Atracții și locuri de vizitat în Croația - Top 20"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://igotravel.ro",
+"titlu": "Vacanță în Croația - informații și destinații turistice ..."
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://planuridevacanta.ro",
+"titlu": "Top 10 atractii turistice din Croatia - destinatii de vis la ..."
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://blogulmeudecalator.ro",
+"titlu": "6 locuri de vizitat în Croația - Blogul meu de călător"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://www.directbooking.ro",
+"titlu": "Obiective turistice Croatia | Atractii Croatia"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://toplocuri.ro",
+"titlu": "15 obiective turistice, cu prețuri 2026–2027 și traseu"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://blog.vola.ro",
+"titlu": "Destinații superbe din Croația, pentru o vacanță inedită ..."
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.ghidultauonline.ro",
+"titlu": "TOP 14 locuri de vizitat in Croatia! MUST-SEE"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://christiantour.ro",
+"titlu": "Top 12 lucruri de facut in Croatia"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://www.unde-si-cand.net",
+"titlu": "58 locuri de vizitat în Croația: hartă și itinerariu personalizat"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://crovillas.com",
+"titlu": "Cele mai importante atracții turistice din Croația - Crovillas"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.libertatea.ro",
+"titlu": "Locuri de vizitat în Croația - cele mai apreciate obiective ..."
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://www.getyourguide.com",
+"titlu": "Cele mai bune tururi în Croația și activități în 2026"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://traveltalks.esky.ro",
+"titlu": "Croația - obiective turistice, vreme și ce să vizitezi"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "https://www.adriatic.hr",
+"titlu": "Cele mai bune 5 destinații din Croația pentru vara ..."
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://calatoriaperfecta.ro",
+"titlu": "Croatia - 10 locuri de vizitat! - Călătoria Perfectă"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://www.jeka.ro",
+"titlu": "Obiective Turistice Croatia"
+}
+]
+}

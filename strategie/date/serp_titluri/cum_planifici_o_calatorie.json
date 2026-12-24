@@ -1,0 +1,74 @@
+{
+"tipuri": [
+"ai_overview",
+"organic"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.romania.axa",
+"titlu": "Planificarea unei călătorii - AXA"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.hotelizvoare.ro",
+"titlu": "Ghidul călătorului: cum să îți faci un plan de călătorie perfect?"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.fabricadevacante.ro",
+"titlu": "Cum sa iti planifici vacanta pe cont propriu"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.la-doi-pasi.ro",
+"titlu": "Cum să planifici o călătorie memorabilă"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://support.moovitapp.com",
+"titlu": "Planificați o călătorie & Obțineți Indicații"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://2ride.eu",
+"titlu": "Planificarea unei călătorii - 2RIDE"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://ziare.com",
+"titlu": "Cum să planifici o călătorie perfectă: Sfaturi și trucuri ..."
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.ahatravel.ro",
+"titlu": "Cum să organizezi o vacanță reușită: ghid practic de ..."
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://jolar.ro",
+"titlu": "26 de sfaturi pentru calatorii lipsite de griji"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://wanderlog.com",
+"titlu": "Planificator de călătorii Wanderlog: aplicație gratuită ..."
+}
+]
+}

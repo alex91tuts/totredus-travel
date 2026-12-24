@@ -1,0 +1,220 @@
+{
+"tipuri": [
+"ai_overview",
+"local_pack",
+"compare_sites",
+"organic"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "www.google.com",
+"titlu": "Petralona Cave"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "www.google.com",
+"titlu": "Kallithea"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "www.google.com",
+"titlu": "Chaniotis"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.libertatea.ro",
+"titlu": "Ce să vizitezi în Halkidiki - obiective turistice"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.alohotels.ro",
+"titlu": "Top 20 locuri de vizitat în Halkidiki în prima ta vacanță"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.getyourguide.com",
+"titlu": "Cele mai bune tururi în Halkidiki și activități în 2026"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.komsitravel.ro",
+"titlu": "obiective turistice. Ce poti vizita in insorita Grecie?"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.directbooking.ro",
+"titlu": "Atractii Halkidiki - Obiective turistice"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.captaintravel.ro",
+"titlu": "Obiective turistice Halkidiki"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://instatravel.ro",
+"titlu": "Ce trebuie să știi înainte să pleci în Halkidiki - Sithonia?"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://travelplanner.ro",
+"titlu": "Top 15 locuri instagramabile de pe bratul Sithonia Halkidiki"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://tuktuk.ro",
+"titlu": "Top 10 lucruri de făcut și văzut în Halkidiki"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://europatravel.ro",
+"titlu": "Oferte vacante si sejururi in Halkidiki - Kassandra"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://kassandra.discoverhalkidiki.com",
+"titlu": "Vizitarea obiectivelor turistice"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://amfostacolo.ro",
+"titlu": "HALKIDIKI [peninsula] / GRECIA — atracţii turistice"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://iturist.ro",
+"titlu": "Peninsula Halkidiki: Tot ce trebuie să știi pentru ... - iTurist.ro"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://lipa-lipa.ro",
+"titlu": "Vacanță în Halkidiki, ghidul nostru de călătorie"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://vacantareusita.ro",
+"titlu": "Hai-hui prin Halkidiki - generalitati - Vacanță Reușită"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://grecia.de-weekend.ro",
+"titlu": "Halkidiki - Ghid Turistic Grecia"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://www.tui.ro",
+"titlu": "Ghid Complet Plaje Halkidiki: Kassandra, Sithonia & Hartă"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "27 K+",
+"titlu": "TOP 10 PLAJE HALKIDIKI KASSANDRA DE VIZITAT ..."
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "http://tourex.ro",
+"titlu": "Halkidiki - Obiective si atractii turistice din Halkidiki, Grecia"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.infotour.ro",
+"titlu": "Obiective si atractii turistice din Halkidiki, Grecia"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.booktravel.ro",
+"titlu": "Halkidiki: ce vizitezi, plaje, stațiuni și cum ajungi"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://cursurigreaca.ro",
+"titlu": "Ce poți vizita în Halkidiki – atracții turistice și locuri de văzut"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://blog.tomistravel.ro",
+"titlu": "Top 10 obiective istorice de neratat în Halkidiki - Grecia"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.explorehalkidiki.info",
+"titlu": "Halkidiki… un loc fermecător!"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.popingreece.com",
+"titlu": "Secretele Sithonia, Halkidiki - plaje și atracții turistice"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://www.infoturism.ro",
+"titlu": "Ghid Halkidiki Kassandra Obiective turistice"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://www.holidayoffice.ro",
+"titlu": "Halkidiki – top 3 atracții turistice"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "https://nikana.gr",
+"titlu": "Locuri liniștite în Halkidiki – Vacanță fără aglomerație"
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://christiantour.ro",
+"titlu": "Top 5 lucruri de facut in Halkidiki - ghid de calatorie"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "34,7 K+",
+"titlu": "TOP 10 PLAJE Halkidiki SITHONIA, LOCURI INCREDIBILE ..."
+}
+]
+}

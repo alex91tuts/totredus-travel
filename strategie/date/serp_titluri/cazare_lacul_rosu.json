@@ -1,0 +1,222 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"hotels_pack",
+"product_considerations",
+"images",
+"related_searches"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.turistinfo.ro",
+"titlu": "Cazare Lacu Roșu - 43 proprietăți, preț mic"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.booking.com",
+"titlu": "Cele mai bune 10 cazare din Lacul Roşu, România"
+},
+{
+"tip": "hotels_pack",
+"rank": 1,
+"site": "",
+"titlu": "Hoteluri | Lacu Roșu"
+},
+{
+"tip": "product_considerations",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.kerengo.ro",
+"titlu": "Cazare din Lacu Roșu - Kerengo.ro"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.portalturism.ro",
+"titlu": "Unități cazare Lacu Roșu - PortalTurism"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://romania.directbooking.ro",
+"titlu": "Oferte cazare Lacu Rosu, Transilvania Romania iarna 2027"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.cazaretransilvania.ro",
+"titlu": "hoteluri, apartamente, pensiuni | cazari in Lacu Rosu"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.romaniacazari.ro",
+"titlu": "Cazare Lacu Roșu | cabana, pensiuni, hoteluri"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://cazare-lacu-rosu.ro",
+"titlu": "Cazare Lacu Roșu - Căsuţele Suhardul Mic"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.airbnb.com.ro",
+"titlu": "Locuințe de vacanță în Lacu Roșu, România - Airbnb"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.turistinfo.ro",
+"titlu": "Cazare Lacu Roșu - 13 proprietăți, preț mic"
+},
+{
+"tip": "related_searches",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://www.booking.com",
+"titlu": "Cele mai bune 10 pensiuni din Lacul Roşu, România"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://travelminit.ro",
+"titlu": "Unități de cazare în Lacu Roșu (România) - Travelminit.ro"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://hotellacurosu.ro",
+"titlu": "Hotel & Restaurant Lacu Roșu"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://www.trivago.ro",
+"titlu": "Hotel Lacu Rosu - Harghita Băi"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://www.altours.ro",
+"titlu": "Cazare Lacu Rosu - Bicaz | Oferte Hoteluri"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.olx.ro",
+"titlu": "lacul rosu - Cazare si proprietati de inchiriat"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://www.lacurosu.info",
+"titlu": "Cazare Lacul Rosu - pensiune Lacu Rosu"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://vacanteprinromania.ro",
+"titlu": "Cazare Lacul Roșu: 6 pensiuni, cabane și hoteluri lângă ..."
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://www.romaniacazari.ro",
+"titlu": "Cazare la Lacu Roșu - Hotel*** - Județul Harghita"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://lacurosu.ro",
+"titlu": "Acasă - Lacul Roșu și Cheile Bicazului - Cazare, obiective ..."
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://romania.directbooking.ro",
+"titlu": "Hotel Lacu Rosu"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://www.cazare.online",
+"titlu": "Cazare Lacu Rosu - Cheile Bicazului 2026 – 18 unități de…"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://travelminit.ro",
+"titlu": "Unități de cazare în Lacu Roșu (România) - ciubăr"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.booking.com",
+"titlu": "Cele mai bune 10 cabane din Lacul Roşu, România"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.cazarebicaz.ro",
+"titlu": "Cazare Bicaz - Cazare Cheile Bicazului"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://ro.planetofhotels.com",
+"titlu": "Hoteluri în Lacul Roşu, România - Harghita - Planet of Hotels"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://www.cazaretransilvania.ro",
+"titlu": "pensiune Lacu Rosu Cheile Bicazului | Vila Bradul"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "20+",
+"titlu": "Pensiunea TEO este situata la 900 m departare de ..."
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://www.google.ro",
+"titlu": "Hotel Lacu Roșu – hoteluri Google"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://cazare7.ro",
+"titlu": "Oferte de cazare în Lacu Rosu - Cheile Bicazului"
+}
+]
+}
