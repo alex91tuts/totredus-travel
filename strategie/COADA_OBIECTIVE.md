@@ -226,15 +226,15 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 217 | ✍ 24.12 | muzeul-ceh-al-muzicii-praga | Muzeul Ceh al Muzicii | PRAGA | 0/0/16 | content/posts/ro/cehia/praga/muzeul-ceh-al-muzicii-praga.mdx |
 | 218 | ✍ 24.12 | memorialul-national-al-eroilor-terorii-heydrich-praga | Memorialul Național al Eroilor Terorii Heydrich | PRAGA | 0/0/15 | content/posts/ro/cehia/praga/memorialul-national-al-eroilor-terorii-heydrich-praga.mdx |
 | 219 | ✍ 23.12 | schitul-agapia-veche | 'Schitul Agapia Veche' | AGAPIA | 0/0/14 | content/posts/ro/Romania/Neamt/Agapia/schitul-agapia-veche.mdx |
-| 220 | ◐ 24.12 02:24 | cimitirul-vechi-evreiesc-din-praga | Cimitirul Vechi Evreiesc din Praga | PRAGA | 0/0/13 | content/posts/ro/cehia/praga/cimitirul-vechi-evreiesc-din-praga.mdx |
+| 220 | ✍ 24.12 | cimitirul-vechi-evreiesc-din-praga | Cimitirul Vechi Evreiesc din Praga | PRAGA | 0/0/13 | content/posts/ro/cehia/praga/cimitirul-vechi-evreiesc-din-praga.mdx |
 | 221 | ✍ 24.12 | coloana-ciumei | Coloana Ciumei | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/coloana-ciumei.mdx |
 | 222 | ✍ 24.12 | muzeul-fotoatelier-seidel | Muzeul Fotoatelier Seidel | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/muzeul-fotoatelier-seidel.mdx |
 | 223 | ✍ 23.12 | casa-memoriala-veronica-micle | 'Casa Memorială „Veronica Micle”' | TARGU NEAMT | 0/0/12 | content/posts/ro/Romania/Neamt/targu-neamt/casa-memoriala-veronica-micle.mdx |
-| 224 | ◐ 24.12 02:24 | memorialul-jan-palach-praga | Memorialul Jan Palach | PRAGA | 0/0/11 | content/posts/ro/cehia/praga/memorialul-jan-palach-praga.mdx |
+| 224 | ✍ 24.12 | memorialul-jan-palach-praga | Memorialul Jan Palach | PRAGA | 0/0/11 | content/posts/ro/cehia/praga/memorialul-jan-palach-praga.mdx |
 | 225 | ✍ 24.12 | bucharest-mall | Bucharest Mall | BUCURESTI | 0/0/10 | content/posts/ro/Romania/bucuresti/bucharest-mall.mdx |
 | 226 | ✍ 24.12 | muzeul-nicolae-minovici | Muzeul Nicolae Minovici | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-nicolae-minovici.mdx |
 | 227 | ✍ 24.12 | muzeul-theodor-aman | Muzeul Theodor Aman | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-theodor-aman.mdx |
-| 228 | ◐ 24.12 02:24 | palatul-sternberg-praga | Palatul Sternberg | PRAGA | 0/0/9 | content/posts/ro/cehia/praga/palatul-sternberg-praga.mdx |
+| 228 | ✍ 24.12 | palatul-sternberg-praga | Palatul Sternberg | PRAGA | 0/0/9 | content/posts/ro/cehia/praga/palatul-sternberg-praga.mdx |
 | 229 | ✍ 24.12 | statuia-lui-corneliu-coposu | Statuia lui Corneliu Coposu | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/statuia-lui-corneliu-coposu.mdx |
 | 230 | ✍ 24.12 | monumentul-eroilor-aerului | Monumentul Eroilor Aerului | BUCURESTI | 0/0/7 | content/posts/ro/Romania/bucuresti/monumentul-eroilor-aerului.mdx |
 | 231 | ✍ 23.12 | muzeul-de-istorie-si-arheologie-piatra-neamt | 'Muzeul de Istorie și Arheologie Piatra Neamț' | PIATRA NEAMT | 0/0/7 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-istorie-si-arheologie-piatra-neamt.mdx |
@@ -245,10 +245,10 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 236 | ◐ 24.12 02:38 | manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga | Mănăstirea Sfânta Agnes din Boemia - Galeria Națională Praga | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga.mdx |
 | 237 | ✍ 23.12 | muzeul-de-etnografie-din-piatra-neamt | 'Muzeul de Etnografie din Piatra Neamț' | PIATRA NEAMT | 0/0/5 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-etnografie-din-piatra-neamt.mdx |
 | 238 | ✍ 24.12 | muzeul-george-severeanu | Muzeul George Severeanu | BUCURESTI | 0/0/5 | content/posts/ro/Romania/bucuresti/muzeul-george-severeanu.mdx |
-| 239 | ☐ | muzeul-karel-zeman-praga | Muzeul Karel Zeman | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/muzeul-karel-zeman-praga.mdx |
-| 240 | ☐ | muzeul-razboiului-rece-praga | Muzeul Războiului Rece | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/muzeul-razboiului-rece-praga.mdx |
+| 239 | ◐ 24.12 02:57 | muzeul-karel-zeman-praga | Muzeul Karel Zeman | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/muzeul-karel-zeman-praga.mdx |
+| 240 | ◐ 24.12 02:57 | muzeul-razboiului-rece-praga | Muzeul Războiului Rece | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/muzeul-razboiului-rece-praga.mdx |
 | 241 | ✍ 23.12 | casa-memoriala-alexandru-vlahuta-din-agapia | 'Casa Memorială „Alexandru Vlahuță” din Agapia' | AGAPIA | 0/0/4 | content/posts/ro/Romania/Neamt/Agapia/casa-memoriala-alexandru-vlahuta-din-agapia.mdx |
-| 242 | ☐ | casa-municipala-praga | Casa Municipală | PRAGA | 0/0/4 | content/posts/ro/cehia/praga/casa-municipala-praga.mdx |
+| 242 | ◐ 24.12 02:57 | casa-municipala-praga | Casa Municipală | PRAGA | 0/0/4 | content/posts/ro/cehia/praga/casa-municipala-praga.mdx |
 | 243 | ☐ | monumentul-national-de-pe-vitkov-praga | Monumentul Național de pe Vítkov | PRAGA | 0/0/4 | content/posts/ro/cehia/praga/monumentul-national-de-pe-vitkov-praga.mdx |
 | 244 | ✍ 24.12 | muzeul-moldavitelor | Muzeul Moldavitelor | CESKY KRUMLOV | 0/0/4 | content/posts/ro/cehia/cesky-krumlov/muzeul-moldavitelor.mdx |
 | 245 | ⚠ dublură cu palatul-sutu | muzeul-municipiului-bucuresti | Muzeul Municipiului București | BUCURESTI | 0/0/4 | content/posts/ro/Romania/bucuresti/muzeul-municipiului-bucuresti.mdx |
