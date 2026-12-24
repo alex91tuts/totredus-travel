@@ -276,7 +276,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 267 | ◐ 24.12 03:58 | casele-latran | Casele Latran | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/casele-latran.mdx |
 | 268 | ✍ 24.12 | castelul-troja-praga | Castelul Troja | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/castelul-troja-praga.mdx |
 | 269 | ✍ 24.12 | centrul-de-arta-contemporana-dox-praga | Centrul de Artă Contemporană DOX | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/centrul-de-arta-contemporana-dox-praga.mdx |
-| 270 | ◐ 24.12 03:46 | centrul-de-arta-egon-schiele | Centrul de Artă Egon Schiele | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/centrul-de-arta-egon-schiele.mdx |
+| 270 | ✍ 24.12 | centrul-de-arta-egon-schiele | Centrul de Artă Egon Schiele | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/centrul-de-arta-egon-schiele.mdx |
 | 271 | ◐ 24.12 03:58 | centrul-de-informare-cesky-krumlov | Centrul de Informare Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/centrul-de-informare-cesky-krumlov.mdx |
 | 272 | ✍ 24.12 | cimitirul-olšany-praga | Cimitirul Olšany | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/cimitirul-olšany-praga.mdx |
 | 273 | ✍ 24.12 | curtea-týn-ungelt-praga | Curtea Týn Ungelt | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/curtea-týn-ungelt-praga.mdx |
@@ -288,9 +288,9 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 279 | ◐ 24.12 03:58 | gradina-seminarului | Grădina Seminarului | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/gradina-seminarului.mdx |
 | 280 | ◐ 24.12 03:55 | hotelul-ruze-fostul-colegiu-iezuit | Hotelul Ruze - Fostul Colegiu Iezuit | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/hotelul-ruze-fostul-colegiu-iezuit.mdx |
 | 281 | ◐ 24.12 03:58 | lavka-pod-zamkem | Lavka pod Zamkem | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/lavka-pod-zamkem.mdx |
-| 282 | ◐ 24.12 03:46 | manastirea-minoritilor | Mănăstirea Minoritilor | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/manastirea-minoritilor.mdx |
+| 282 | ✍ 24.12 | manastirea-minoritilor | Mănăstirea Minoritilor | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/manastirea-minoritilor.mdx |
 | 283 | ⚠ închis definitiv | manifesto-florenc-praga | Manifesto Florenc | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/manifesto-florenc-praga.mdx |
-| 284 | ◐ 24.12 03:46 | mina-de-grafit-grafitovy-dul-cesky-krumlov | Mină de Grafit - Grafitový Důl Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/mina-de-grafit-grafitovy-dul-cesky-krumlov.mdx |
+| 284 | ✍ 24.12 | mina-de-grafit-grafitovy-dul-cesky-krumlov | Mină de Grafit - Grafitový Důl Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/mina-de-grafit-grafitovy-dul-cesky-krumlov.mdx |
 | 285 | ◐ 24.12 03:55 | moara-krumlov | Moara Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/moara-krumlov.mdx |
 | 286 | ⚠ probabil închis definitiv | muzeul-3d-din-cesky-krumlov | Muzeul 3D din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-3d-din-cesky-krumlov.mdx |
 | 287 | ✍ 24.12 | muzeul-de-arta-piatra-neamt | 'Muzeul de Artă Piatra Neamț' | PIATRA NEAMT | 0/0/0 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-arta-piatra-neamt.mdx |
@@ -309,7 +309,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 300 | ◐ 24.12 03:55 | parcul-mestsky | Parcul Mestsky | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/parcul-mestsky.mdx |
 | 301 | ✍ 24.12 | piata-svornosti | Piața Svornosti | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/piata-svornosti.mdx |
 | 302 | ✍ 24.12 | pivovar-eggenberg | Pivovar Eggenberg | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/pivovar-eggenberg.mdx |
-| 303 | ◐ 24.12 03:46 | sinagoga-din-cesky-krumlov | Sinagoga din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/sinagoga-din-cesky-krumlov.mdx |
+| 303 | ✍ 24.12 | sinagoga-din-cesky-krumlov | Sinagoga din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/sinagoga-din-cesky-krumlov.mdx |
 | 304 | ✍ 24.12 | strada-celetná-praga | Strada Celetná | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/strada-celetná-praga.mdx |
 | 305 | ◐ 24.12 03:58 | strada-siroka-cesky-krumlov | Strada Siroka Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/strada-siroka-cesky-krumlov.mdx |
 | 306 | ✍ 24.12 | teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov | Teatrul în aer liber cu scenă rotativă din Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov.mdx |
