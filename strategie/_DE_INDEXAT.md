@@ -43,3 +43,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/cum-ajungi-din-aeroport-in-dubrovnik — [NOU] Aeroport Dubrovnik: cobori la Poarta Ploče, la întoarcere urci la telecabină
 - https://toplocuri.ro/obiective-turistice-madrid — [NOU] Top 15 atracții din Madrid
 - https://toplocuri.ro/cazare-madrid — [NOU] Zone centrale unde să stai în Madrid
+- https://toplocuri.ro/obiective-turistice-bologna — [NOU] Ce merită văzut în Bologna în una sau două zile
+- https://toplocuri.ro/cazare-bologna — [NOU] Unde te cazezi în Bologna, în centru sau lângă gară

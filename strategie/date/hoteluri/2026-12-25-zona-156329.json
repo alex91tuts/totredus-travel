@@ -1,0 +1,166 @@
+{
+ "hotels near Bologna Centrale station": [
+  {
+   "nume": "Hotel Panorama",
+   "stele": 1,
+   "nota": 4.2,
+   "recenzii": 470,
+   "pret_noapte": 70,
+   "lat": 44.495121399999995,
+   "lng": 11.3395557
+  },
+  {
+   "nume": "4 Star Bologna - Suite SPA, Rooms & Apartments - Self Check-in",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 525,
+   "pret_noapte": 146,
+   "lat": 44.503813699999995,
+   "lng": 11.349490699999999
+  },
+  {
+   "nume": "Hotel Internazionale",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1630,
+   "pret_noapte": 180,
+   "lat": 44.5009844,
+   "lng": 11.3442055
+  },
+  {
+   "nume": "Club del Sole Bologna Easy Camping Village",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 2166,
+   "pret_noapte": 22,
+   "lat": 44.5240078,
+   "lng": 11.3743132
+  },
+  {
+   "nume": "B&B HOTEL Bologna",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 2288,
+   "pret_noapte": 89,
+   "lat": 44.559156699999996,
+   "lng": 11.376781099999999
+  },
+  {
+   "nume": "Hotiday Bologna Arena",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 34,
+   "pret_noapte": 113,
+   "lat": 44.523958799999996,
+   "lng": 11.3742704
+  },
+  {
+   "nume": "Grand Hotel Elite",
+   "stele": 4,
+   "nota": 3.6,
+   "recenzii": 1564,
+   "pret_noapte": 108,
+   "lat": 44.5016009,
+   "lng": 11.320254199999999
+  },
+  {
+   "nume": "Hilton Garden Inn Bologna North",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 435,
+   "pret_noapte": 165,
+   "lat": 44.5274827,
+   "lng": 11.4165256
+  },
+  {
+   "nume": "Buon Hotel Bologna Centro",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 226,
+   "pret_noapte": 133,
+   "lat": 44.496252899999995,
+   "lng": 11.340226999999999
+  },
+  {
+   "nume": "Bohoostel",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 169,
+   "pret_noapte": 95,
+   "lat": 44.504623099999996,
+   "lng": 11.3261959
+  },
+  {
+   "nume": "Grand Central Room",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 255,
+   "pret_noapte": 114,
+   "lat": 44.4889411,
+   "lng": 11.33269
+  },
+  {
+   "nume": "Casita de Luna Bologna",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 14,
+   "pret_noapte": 97,
+   "lat": 44.476959799999996,
+   "lng": 11.382609200000001
+  },
+  {
+   "nume": "B&B Elegance",
+   "stele": 3,
+   "nota": 2.9,
+   "recenzii": 169,
+   "pret_noapte": 80,
+   "lat": 44.498821299999996,
+   "lng": 11.3567924
+  },
+  {
+   "nume": "Living Place Hotel Bologna",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 4581,
+   "pret_noapte": 113,
+   "lat": 44.491904399999996,
+   "lng": 11.418371599999999
+  },
+  {
+   "nume": "Hotel Ideale Bologna",
+   "stele": 1,
+   "nota": 3.8,
+   "recenzii": 20,
+   "pret_noapte": 118,
+   "lat": 44.5111892,
+   "lng": 11.3437175
+  },
+  {
+   "nume": "Il Delfino a Bologna",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 95,
+   "pret_noapte": 63,
+   "lat": 44.4924043,
+   "lng": 11.379095999999999
+  },
+  {
+   "nume": "Hotel NH Bologna Villanova",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 2266,
+   "pret_noapte": 139,
+   "lat": 44.4906991,
+   "lng": 11.418078
+  },
+  {
+   "nume": "Starhotels Excelsior",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2816,
+   "pret_noapte": 217,
+   "lat": 44.504982999999996,
+   "lng": 11.342545000000001
+  }
+ ]
+}

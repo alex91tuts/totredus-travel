@@ -1,0 +1,166 @@
+{
+ "hotels in Bologna city centre": [
+  {
+   "nume": "Hotel Panorama",
+   "stele": 1,
+   "nota": 4.2,
+   "recenzii": 470,
+   "pret_noapte": 77,
+   "lat": 44.495121399999995,
+   "lng": 11.3395557
+  },
+  {
+   "nume": "Il Delfino a Bologna",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 95,
+   "pret_noapte": 63,
+   "lat": 44.4924043,
+   "lng": 11.379095999999999
+  },
+  {
+   "nume": "B&B Elegance",
+   "stele": 3,
+   "nota": 2.9,
+   "recenzii": 169,
+   "pret_noapte": 80,
+   "lat": 44.498821299999996,
+   "lng": 11.3567924
+  },
+  {
+   "nume": "B&B HOTEL Bologna",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 2288,
+   "pret_noapte": 117,
+   "lat": 44.559156699999996,
+   "lng": 11.376781099999999
+  },
+  {
+   "nume": "Saragozza Guest House",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 3,
+   "pret_noapte": 58,
+   "lat": 44.489834699999996,
+   "lng": 11.3199662
+  },
+  {
+   "nume": "Nosadillo Hostel",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 434,
+   "pret_noapte": 58,
+   "lat": 44.4925117,
+   "lng": 11.335416799999999
+  },
+  {
+   "nume": "Hotel Wagon-Lit",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 152,
+   "pret_noapte": 93,
+   "lat": 44.4919686,
+   "lng": 11.3761051
+  },
+  {
+   "nume": "Grand Hotel Elite",
+   "stele": 4,
+   "nota": 3.6,
+   "recenzii": 1564,
+   "pret_noapte": 120,
+   "lat": 44.5016009,
+   "lng": 11.320254199999999
+  },
+  {
+   "nume": "4 Star Bologna - Suite SPA, Rooms & Apartments - Self Check-in",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 525,
+   "pret_noapte": 146,
+   "lat": 44.503813699999995,
+   "lng": 11.349490699999999
+  },
+  {
+   "nume": "Bohoostel",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 169,
+   "pret_noapte": 95,
+   "lat": 44.504623099999996,
+   "lng": 11.3261959
+  },
+  {
+   "nume": "Bologna Center Town",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 406,
+   "pret_noapte": 127,
+   "lat": 44.4992401,
+   "lng": 11.3384012
+  },
+  {
+   "nume": "Grand Central Room",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 255,
+   "pret_noapte": 114,
+   "lat": 44.4889411,
+   "lng": 11.33269
+  },
+  {
+   "nume": "Bed & Breakfast apartment with a kitchen",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 7,
+   "pret_noapte": 74,
+   "lat": 44.533924899999995,
+   "lng": 11.3566451
+  },
+  {
+   "nume": "Club del Sole Bologna Easy Camping Village",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 2166,
+   "pret_noapte": 22,
+   "lat": 44.5240078,
+   "lng": 11.3743132
+  },
+  {
+   "nume": "Bologna Città Turrita Home",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 28,
+   "pret_noapte": 101,
+   "lat": 44.503397299999996,
+   "lng": 11.3687419
+  },
+  {
+   "nume": "Casa Munay Bed & Breakfast",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 212,
+   "pret_noapte": 91,
+   "lat": 44.4924129,
+   "lng": 11.3669023
+  },
+  {
+   "nume": "Hotel Maggiore Bologna",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1843,
+   "pret_noapte": 155,
+   "lat": 44.5052364,
+   "lng": 11.3084466
+  },
+  {
+   "nume": "Hotel del Borgo",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 898,
+   "pret_noapte": 120,
+   "lat": 44.5204678,
+   "lng": 11.2667745
+  }
+ ]
+}

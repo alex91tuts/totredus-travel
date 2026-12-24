@@ -1,0 +1,142 @@
+{
+ "Art Hotel Commercianti Bologna": [
+  {
+   "nume": "Art Hotel Commercianti",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 692,
+   "pret_noapte": 375,
+   "lat": 44.49264540000001,
+   "lng": 11.342545000000001
+  }
+ ],
+ "Art Hotel Orologio Bologna": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 111,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Hotel Corona d'Oro Bologna": [
+  {
+   "nume": "Roua Muntelui",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 356,
+   "pret_noapte": 21,
+   "lat": 46.3786968,
+   "lng": 23.277825
+  }
+ ],
+ "Albergo delle Drapperie Bologna": [
+  {
+   "nume": "Pensiunea El Passo",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 642,
+   "pret_noapte": 34,
+   "lat": 46.559509299999995,
+   "lng": 24.5776272
+  }
+ ],
+ "Hotel Touring Bologna": [],
+ "Hotel Porta San Mamolo Bologna": [
+  {
+   "nume": "4 Star Bologna - Suite SPA, Rooms & Apartments - Self Check-in",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 525,
+   "pret_noapte": 146,
+   "lat": 44.503813699999995,
+   "lng": 11.349490699999999
+  }
+ ],
+ "Hotel San Donato Bologna Centro": [],
+ "Albergo Rossini 1936 Bologna": [],
+ "Hotel Accademia Bologna": [
+  {
+   "nume": "Hotel Accademia",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 705,
+   "pret_noapte": 177,
+   "lat": 44.497619,
+   "lng": 11.348187999999999
+  }
+ ],
+ "Albergo Garisenda Bologna": [],
+ "Hotel Cavour Bologna": [],
+ "Grand Hotel Majestic gia Baglioni Bologna": [],
+ "PHI Hotel Bologna": [],
+ "I Portici Hotel Bologna": [
+  {
+   "nume": "Pensiunea El Passo",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 642,
+   "pret_noapte": 30,
+   "lat": 46.559509299999995,
+   "lng": 24.5776272
+  }
+ ],
+ "Royal Hotel Carlton Bologna": [
+  {
+   "nume": "Royal Hotel Carlton",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3426,
+   "pret_noapte": 357,
+   "lat": 44.5025171,
+   "lng": 11.342291699999999
+  }
+ ],
+ "NH Bologna De La Gare": [],
+ "The Social Hub Bologna": [],
+ "Dopa Hostel Bologna": [],
+ "Combo Bologna": [],
+ "Hotel Il Guercino Bologna": [
+  {
+   "nume": "Roata Panoramică Praid",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 173,
+   "pret_noapte": 28,
+   "lat": 46.55151,
+   "lng": 25.127218
+  }
+ ],
+ "Casa Bertagni Bologna": [],
+ "Hotel University Bologna": [],
+ "Hotel Metropolitan Bologna": [
+  {
+   "nume": "Hotel Metropolitan",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 939,
+   "pret_noapte": 0,
+   "lat": 44.498474699999996,
+   "lng": 11.343129800000002
+  }
+ ],
+ "Zanhotel Regina Bologna": [],
+ "Mercure Bologna Centro": [],
+ "Hotel Brun Bologna": [],
+ "Hotel Roma Bologna": [],
+ "Casa Tulù Bologna": [],
+ "Bologna Art Hotel Novecento": [
+  {
+   "nume": "Art Hotel Commercianti",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 692,
+   "pret_noapte": 421,
+   "lat": 44.49264540000001,
+   "lng": 11.342545000000001
+  }
+ ],
+ "Residenza Bianconcini Bologna": []
+}

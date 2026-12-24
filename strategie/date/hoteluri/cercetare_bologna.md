@@ -1,0 +1,6 @@
+# Bologna: date cazare (25.12.2026)
+Google Hotels (DataForSEO), 9–12 aprilie 2027 [15–18 aprilie, cu Exposanità/Cosmofarma], 2 adulți, €/noapte; nota (recenzii):
+Commercianti 231 [375–421], 4,7 (692) | Orologio 327 [316], 4,6 (442) | Drapperie 213, 4,5 (536) | Corona d'Oro 448 [648–710; 15–18.01: 253], 4,5 (493) | Cavour 192, 4,4 (822) | Acquaderni 235, 4,7 (448) | Touring 280 [509], 4,6 (1245) | Porta San Mamolo 227 [298], 4,4 (654) | University 125 [156–172], 4,3 (570) | Casa Bertagni 249, 4,9 (143) | Dopa 118 [161–173], 4,5 (600) | Internazionale 155 [180], 4,3 (1630) | Carlton 181 [357], 4,4 (3426) | Excelsior 180 [217–239; 15–18.01: 100], 4,4 (2816) | Social Hub 140 [184–201], 4,3 (2113) | Combo 85, 4,4 (2712)
+Slug-uri Booking neevidente: orologiohotel, albergo-delle-draperie, hoteltouringbologna, royalcarlton, excelsior, we-bologna (Combo).
+Surse zone/hoteluri: Places of Juma, Untold Italy, We Are Craving Adventure, Miss Tourist, The Intrepid Guide, Destinationless Travel, TheHotelGuru.
+Taxa de sejur 2026: bolognawelcome.com (DG/PRO/2025/283); 2027 nepublicat. Plafon de nopți: neconfirmat (regulament 2015: 5; Holidu: 4). Târguri: bolognafiere.it/calendario. Marconi Express: marconiexpress.it. ZTL: bolognawelcome.com. Taxi: estimări din surse secundare. Wizz Air Craiova–Bologna suspendată din 24.10.2026.

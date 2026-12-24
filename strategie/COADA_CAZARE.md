@@ -111,8 +111,8 @@ Modelele: obiective = `obiective-turistice-roma.mdx` (obiective.md), cazare = `c
 | 97 | ✅ 24.12.2026 | 6 | Dubrovnik | transfer (nou) | Cum ajungi de la aeroport în Dubrovnik | aeroport dubrovnik (1.600), zracna luka dubrovnik (1.600) | cum-ajungi-din-aeroport-in-dubrovnik | autobuzul Platanus/Atlas, taxi, transfer |
 | 98 | ✅ 25.12.2026 | 7 | Madrid | obiective (nou) | Obiective turistice Madrid | obiective turistice madrid (390), ce sa vizitezi in madrid | obiective-turistice-madrid | SERP slab (site-uri străine). Prado, Reina Sofía, Palatul Regal, Retiro, Bernabéu; ore gratuite oficiale |
 | 99 | ✅ 25.12.2026 | 7 | Madrid | cazare (nou) | Unde să stai în Madrid | cazare madrid (1.300) | cazare-madrid | zone: Sol/Centro, Huertas, Malasaña, Salamanca, La Latina, lângă Atocha |
-| 100 | ☐ | 7 | Bologna | obiective (nou) | Obiective turistice Bologna | obiective turistice bologna (170) | obiective-turistice-bologna | SERP slab. Piazza Maggiore, Due Torri, Archiginnasio, porticuri, San Luca; legătură cu excursii-de-o-zi-din-florenta |
-| 101 | ☐ | 7 | Bologna | cazare (nou) | Unde să stai în Bologna | cazare bologna (880) | cazare-bologna | zone: centru, Università, lângă gară, Bolognina |
+| 100 | ✅ 25.12.2026 | 7 | Bologna | obiective (nou) | Obiective turistice Bologna | obiective turistice bologna (170) | obiective-turistice-bologna | SERP slab. Piazza Maggiore, Due Torri, Archiginnasio, porticuri, San Luca; legătură cu excursii-de-o-zi-din-florenta |
+| 101 | ✅ 25.12.2026 | 7 | Bologna | cazare (nou) | Unde să stai în Bologna | cazare bologna (880) | cazare-bologna | zone: centru, Università, lângă gară, Bolognina |
 
 ## Etapa 2: restul ghidurilor, rescriere completă cu cazare și experiențe
 
