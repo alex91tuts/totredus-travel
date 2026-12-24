@@ -304,13 +304,13 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 295 | ⚠ dublură cu muzeul-torturii-din-cesky-krumlov | muzeul-torturii | Muzeul Torturii | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii.mdx |
 | 296 | ✍ 24.12 | muzeul-torturii-din-cesky-krumlov | Muzeul Torturii din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii-din-cesky-krumlov.mdx |
 | 297 | ✍ 24.12 | muzeul-țaranului-roman | Muzeul Țăranului Român | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-țaranului-roman.mdx |
-| 298 | ◐ 24.12 03:46 | nový-svět-praga | Nový Svět | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/nový-svět-praga.mdx |
+| 298 | ✍ 24.12 | nový-svět-praga | Nový Svět | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/nový-svět-praga.mdx |
 | 299 | ✍ 24.12 | opera-nationala-bucuresti | Opera Națională București | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/opera-nationala-bucuresti.mdx |
 | 300 | ◐ 24.12 03:55 | parcul-mestsky | Parcul Mestsky | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/parcul-mestsky.mdx |
 | 301 | ✍ 24.12 | piata-svornosti | Piața Svornosti | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/piata-svornosti.mdx |
 | 302 | ✍ 24.12 | pivovar-eggenberg | Pivovar Eggenberg | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/pivovar-eggenberg.mdx |
 | 303 | ◐ 24.12 03:46 | sinagoga-din-cesky-krumlov | Sinagoga din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/sinagoga-din-cesky-krumlov.mdx |
-| 304 | ◐ 24.12 03:46 | strada-celetná-praga | Strada Celetná | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/strada-celetná-praga.mdx |
+| 304 | ✍ 24.12 | strada-celetná-praga | Strada Celetná | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/strada-celetná-praga.mdx |
 | 305 | ◐ 24.12 03:58 | strada-siroka-cesky-krumlov | Strada Siroka Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/strada-siroka-cesky-krumlov.mdx |
 | 306 | ✍ 24.12 | teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov | Teatrul în aer liber cu scenă rotativă din Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov.mdx |
 | 307 | ◐ 24.12 03:58 | vitkuv-hradek | Vitkův Hrádek | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/vitkuv-hradek.mdx |

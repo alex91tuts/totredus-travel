@@ -50,3 +50,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | 1 martie 2027 | dealul-petřín-praga | prețul biletelor comune turn + labirint; funicularul (revizie 8–25 martie) |
 | la publicare | galeria-nationala-din-praga | ce e închis în Veletržní palác (secțiune + „Pe scurt”); intrarea gratuită în prima duminică |
 | la publicare | cimitirul-olšany-praga | stația de metrou Flora s-a redeschis? (estimat sfârșitul lui februarie 2027) |
+| la publicare | strada-celetná-praga | programul obișnuit la Grand Café Orient (22:00?) |
