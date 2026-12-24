@@ -48,3 +48,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | la publicare | muzeul-kgb-praga | mai e deschis la Zborovská 10? program și preț (n-are site) |
 | la publicare | rudolfinum-praga | prețurile la repetițiile generale |
 | 1 martie 2027 | dealul-petřín-praga | prețul biletelor comune turn + labirint; funicularul (revizie 8–25 martie) |
+| la publicare | galeria-nationala-din-praga | ce e închis în Veletržní palác (secțiune + „Pe scurt”); intrarea gratuită în prima duminică |

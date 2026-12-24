@@ -283,13 +283,13 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 274 | ✍ 24.12 | dealul-petřín-praga | Dealul Petřín | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/dealul-petřín-praga.mdx |
 | 275 | ◐ 24.12 03:36 | divoka-sarka-praga | Divoka Sarka | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/divoka-sarka-praga.mdx |
 | 276 | ◐ 24.12 03:58 | galeria-de-arta-miroslav-paral | Galeria de Artă Miroslav Paral | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galeria-de-arta-miroslav-paral.mdx |
-| 277 | ◐ 24.12 03:39 | galeria-nationala-din-praga | Galeria Națională din Praga | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/galeria-nationala-din-praga.mdx |
+| 277 | ✍ 24.12 | galeria-nationala-din-praga | Galeria Națională din Praga | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/galeria-nationala-din-praga.mdx |
 | 278 | ◐ 24.12 03:58 | galerie-marie | Galerie Marie | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galerie-marie.mdx |
 | 279 | ◐ 24.12 03:58 | gradina-seminarului | Grădina Seminarului | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/gradina-seminarului.mdx |
 | 280 | ◐ 24.12 03:55 | hotelul-ruze-fostul-colegiu-iezuit | Hotelul Ruze - Fostul Colegiu Iezuit | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/hotelul-ruze-fostul-colegiu-iezuit.mdx |
 | 281 | ◐ 24.12 03:58 | lavka-pod-zamkem | Lavka pod Zamkem | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/lavka-pod-zamkem.mdx |
 | 282 | ◐ 24.12 03:46 | manastirea-minoritilor | Mănăstirea Minoritilor | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/manastirea-minoritilor.mdx |
-| 283 | ◐ 24.12 03:39 | manifesto-florenc-praga | Manifesto Florenc | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/manifesto-florenc-praga.mdx |
+| 283 | ⚠ închis definitiv | manifesto-florenc-praga | Manifesto Florenc | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/manifesto-florenc-praga.mdx |
 | 284 | ◐ 24.12 03:46 | mina-de-grafit-grafitovy-dul-cesky-krumlov | Mină de Grafit - Grafitový Důl Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/mina-de-grafit-grafitovy-dul-cesky-krumlov.mdx |
 | 285 | ◐ 24.12 03:55 | moara-krumlov | Moara Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/moara-krumlov.mdx |
 | 286 | ⚠ probabil închis definitiv | muzeul-3d-din-cesky-krumlov | Muzeul 3D din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-3d-din-cesky-krumlov.mdx |
@@ -298,7 +298,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 289 | ✍ 24.12 | muzeul-de-istorie-si-etnografie-targu-neamt | 'Muzeul de Istorie și Etnografie Târgu Neamț' | TARGU NEAMT | 0/0/0 | content/posts/ro/Romania/Neamt/targu-neamt/muzeul-de-istorie-si-etnografie-targu-neamt.mdx |
 | 290 | ✍ 24.12 | muzeul-memorial-calistrat-hogas-piatra-neamt | 'Muzeul Memorial „Calistrat Hogaș” Piatra Neamț' | PIATRA NEAMT | 0/0/0 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-memorial-calistrat-hogas-piatra-neamt.mdx |
 | 291 | ◐ 24.12 03:55 | muzeul-motocicletelor-istorice | Muzeul Motocicletelor Istorice | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-motocicletelor-istorice.mdx |
-| 292 | ◐ 24.12 03:39 | muzeul-national-al-filmului-nafilm-praga | Muzeul Național al Filmului NaFilM | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/muzeul-national-al-filmului-nafilm-praga.mdx |
+| 292 | ✍ 24.12 | muzeul-national-al-filmului-nafilm-praga | Muzeul Național al Filmului NaFilM | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/muzeul-national-al-filmului-nafilm-praga.mdx |
 | 293 | ✍ 24.12 | muzeul-national-al-hartilor-si-cartii-vechi | Muzeul Național al Hărților și Cărții Vechi | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-national-al-hartilor-si-cartii-vechi.mdx |
 | 294 | ✍ 24.12 | muzeul-theodor-pallady | Muzeul Theodor Pallady | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-theodor-pallady.mdx |
 | 295 | ⚠ dublură cu muzeul-torturii-din-cesky-krumlov | muzeul-torturii | Muzeul Torturii | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii.mdx |
