@@ -42,3 +42,6 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | la publicare | muzeul-regional-din-cesky-krumlov | pauza de iarnă începe pe 13.01.2027; s-a redeschis? |
 | la publicare | muzeul-țaranului-roman | cele 5 ore fixe de intrare în expoziția permanentă |
 | la publicare | muzeul-theodor-pallady | s-a redeschis? (titlu, intro, „Pe scurt”); la fel Zambaccian și MNAR |
+| la publicare | galeria-figurilor-de-otel-praga | mai e deschisă? biletele online sunt anunțate doar până pe 28.02.2027 |
+| la publicare | monumentul-national-de-pe-vitkov-praga | belvederea și mausoleul: tot închise? |
+| aprilie 2027 | muzeul-aviatiei-kbely-praga | data deschiderii sezonului (anunțat pentru mai) |
