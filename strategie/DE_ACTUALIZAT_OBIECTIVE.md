@@ -24,31 +24,31 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | martie–aprilie 2027 | castelul-cesky-krumlov | tarifele și programul pe 2027 (muzeu, turn, traseul I în iunie) |
 | aprilie 2027 | varful-toaca-masivul-ceahlau, rezervatia-de-zimbri | traseele închise de Salvamont; bilet și program la zimbri |
 | 15 ianuarie 2027 | muzeul-national-de-istorie-a-romaniei | coiful de la Coțofenești: a fost expus? ; apoi programul de vară |
-| la publicare | muzeul-militar-national-regele-ferdinand-i | ce secții s-au redeschis (parcul de tehnică, Armament, Uniforme) |
+| ianuarie 2027 | muzeul-militar-national-regele-ferdinand-i | ce secții s-au redeschis (parcul de tehnică, Armament, Uniforme) |
 | iunie 2027 | parcul-circului-de-stat | au revenit lotușii? ; a început renovarea Circului Metropolitan? |
 | primăvara 2027 | biserica-sfantul-nicolae-din-bucuresti | resfințirea și sfârșitul lucrărilor la curte |
 | decembrie 2028 | observatorul-astronomic-amiral-vasile-urseanu | tabelul planetelor acoperă doar 2027–2028 |
 | 20 aprilie 2027 | muzeul-de-arta-recenta-mare | expoziția principală se termină pe 25.04.2027: titlul secțiunii, excerpt, text |
 | vara 2027 | catedrala-patriarhala-din-bucuresti | restaurarea picturii din pridvor |
-| la publicare | muzeul-curtea-veche | stadiul lucrărilor de punere în siguranță, dată de redeschidere |
-| la publicare | muzeul-national-de-arta-al-romaniei | Galeria de Artă Decorativă, Zambaccian, Pallady: tot închise? |
-| la publicare | muzeul-ferestroika | s-a redeschis după renovare? preț 35 sau 39 € |
-| la publicare | parcul-izvor | castelul de joacă s-a redeschis? |
+| ianuarie 2027 | muzeul-curtea-veche | stadiul lucrărilor de punere în siguranță, dată de redeschidere |
+| ianuarie 2027 | muzeul-national-de-arta-al-romaniei | Galeria de Artă Decorativă, Zambaccian, Pallady: tot închise? |
+| ianuarie 2027 | muzeul-ferestroika | s-a redeschis după renovare? preț 35 sau 39 € |
+| ianuarie 2027 | parcul-izvor | castelul de joacă s-a redeschis? |
 | ianuarie 2027, apoi anual | muzeul-george-enescu | a început șantierul? termen nou de redeschidere |
-| la publicare | muzeul-ceh-al-muzicii-praga | s-a redeschis după 1 ianuarie 2027? dacă da, rescrie introducerea, „Pe scurt” și prima întrebare |
-| la publicare | muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck | s-a redeschis? (titlul și prima frază spun că e închis) |
-| la publicare | muzeul-nicolae-minovici | s-a redeschis? (titlul, intro, „Pe scurt” și prima întrebare spun că e închis) |
+| ianuarie 2027 | muzeul-ceh-al-muzicii-praga | s-a redeschis după 1 ianuarie 2027? dacă da, rescrie introducerea, „Pe scurt” și prima întrebare |
+| ianuarie 2027 | muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck | s-a redeschis? (titlul și prima frază spun că e închis) |
+| ianuarie 2027 | muzeul-nicolae-minovici | s-a redeschis? (titlul, intro, „Pe scurt” și prima întrebare spun că e închis) |
 | la 6 luni | teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov | hotărâri noi despre mutare și UNESCO |
-| la publicare | muzeul-regional-din-cesky-krumlov | pauza de iarnă începe pe 13.01.2027; s-a redeschis? |
-| la publicare | muzeul-țaranului-roman | cele 5 ore fixe de intrare în expoziția permanentă |
-| la publicare | muzeul-theodor-pallady | s-a redeschis? (titlu, intro, „Pe scurt”); la fel Zambaccian și MNAR |
-| la publicare | galeria-figurilor-de-otel-praga | mai e deschisă? biletele online sunt anunțate doar până pe 28.02.2027 |
-| la publicare | monumentul-national-de-pe-vitkov-praga | belvederea și mausoleul: tot închise? |
+| ianuarie 2027 | muzeul-regional-din-cesky-krumlov | pauza de iarnă începe pe 13.01.2027; s-a redeschis? |
+| ianuarie 2027 | muzeul-țaranului-roman | cele 5 ore fixe de intrare în expoziția permanentă |
+| ianuarie 2027 | muzeul-theodor-pallady | s-a redeschis? (titlu, intro, „Pe scurt”); la fel Zambaccian și MNAR |
+| ianuarie 2027 | galeria-figurilor-de-otel-praga | mai e deschisă? biletele online sunt anunțate doar până pe 28.02.2027 |
+| ianuarie 2027 | monumentul-national-de-pe-vitkov-praga | belvederea și mausoleul: tot închise? |
 | aprilie 2027 | muzeul-aviatiei-kbely-praga | data deschiderii sezonului (anunțat pentru mai) |
-| la publicare | muzeul-kgb-praga | mai e deschis la Zborovská 10? program și preț (n-are site) |
-| la publicare | rudolfinum-praga | prețurile la repetițiile generale |
+| ianuarie 2027 | muzeul-kgb-praga | mai e deschis la Zborovská 10? program și preț (n-are site) |
+| ianuarie 2027 | rudolfinum-praga | prețurile la repetițiile generale |
 | 1 martie 2027 | dealul-petřín-praga | prețul biletelor comune turn + labirint; funicularul (revizie 8–25 martie) |
-| la publicare | galeria-nationala-din-praga | ce e închis în Veletržní palác (secțiune + „Pe scurt”); intrarea gratuită în prima duminică |
-| la publicare | cimitirul-olšany-praga | stația de metrou Flora s-a redeschis? (estimat sfârșitul lui februarie 2027) |
-| la publicare | strada-celetná-praga | programul obișnuit la Grand Café Orient (22:00?) |
-| la publicare | centrul-de-arta-egon-schiele, sinagoga-din-cesky-krumlov, manastirea-minoritilor, mina-de-grafit-grafitovy-dul-cesky-krumlov | prețurile și programul pe 2027 |
+| ianuarie 2027 | galeria-nationala-din-praga | ce e închis în Veletržní palác (secțiune + „Pe scurt”); intrarea gratuită în prima duminică |
+| ianuarie 2027 | cimitirul-olšany-praga | stația de metrou Flora s-a redeschis? (estimat sfârșitul lui februarie 2027) |
+| ianuarie 2027 | strada-celetná-praga | programul obișnuit la Grand Café Orient (22:00?) |
+| ianuarie 2027 | centrul-de-arta-egon-schiele, sinagoga-din-cesky-krumlov, manastirea-minoritilor, mina-de-grafit-grafitovy-dul-cesky-krumlov | prețurile și programul pe 2027 |
