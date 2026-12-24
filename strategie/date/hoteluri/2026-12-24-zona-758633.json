@@ -1,0 +1,328 @@
+{
+ "hotels in Dubrovnik Old Town": [
+  {
+   "nume": "Dominus Little Palace Hotel",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 83,
+   "pret_noapte": 237,
+   "lat": 42.640318699999995,
+   "lng": 18.1076048
+  },
+  {
+   "nume": "Rilati Old Town Palace",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 78,
+   "pret_noapte": 185,
+   "lat": 42.6398703,
+   "lng": 18.1092466
+  },
+  {
+   "nume": "Nautica Rooms North & South, Dubrovnik",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 11,
+   "pret_noapte": 158,
+   "lat": 42.641664600000006,
+   "lng": 18.109146799999998
+  },
+  {
+   "nume": "Palacio Celeste Dubrovnik",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 23,
+   "pret_noapte": 0,
+   "lat": 42.641195599999996,
+   "lng": 18.1087225
+  },
+  {
+   "nume": "Guesthouse Rustico, Dubrovnik",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 74,
+   "pret_noapte": 160,
+   "lat": 42.6403155,
+   "lng": 18.107032699999998
+  },
+  {
+   "nume": "House Tereza",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 16,
+   "pret_noapte": 193,
+   "lat": 42.641855799999995,
+   "lng": 18.1093442
+  },
+  {
+   "nume": "Heritage Villa Nobile",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 55,
+   "pret_noapte": 397,
+   "lat": 42.6426267,
+   "lng": 18.10654
+  },
+  {
+   "nume": "7 Oaks Noble House",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 24,
+   "pret_noapte": 331,
+   "lat": 42.641671099999996,
+   "lng": 18.109263
+  },
+  {
+   "nume": "Prijeko Palace",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 120,
+   "pret_noapte": 331,
+   "lat": 42.641821799999995,
+   "lng": 18.108916699999998
+  },
+  {
+   "nume": "Two Friends Dubrovnik Palace, Dubrovnik",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 26,
+   "pret_noapte": 158,
+   "lat": 42.642099,
+   "lng": 18.10925
+  },
+  {
+   "nume": "The Byron Dubrovnik",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 55,
+   "pret_noapte": 370,
+   "lat": 42.6394606,
+   "lng": 18.110700299999998
+  },
+  {
+   "nume": "The Pucic Palace",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 241,
+   "pret_noapte": 451,
+   "lat": 42.6404614,
+   "lng": 18.109747499999997
+  },
+  {
+   "nume": "Fresh Sheets Kathedral Dubrovnik",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 42.6400991,
+   "lng": 18.1102185
+  },
+  {
+   "nume": "Bed&Breakfast Andio",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 118,
+   "pret_noapte": 175,
+   "lat": 42.641594999999995,
+   "lng": 18.109118
+  },
+  {
+   "nume": "Soleil Luxury Rooms Old Town",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 22,
+   "pret_noapte": 0,
+   "lat": 42.6415966,
+   "lng": 18.1098878
+  },
+  {
+   "nume": "Casa Rosa Dubrovnik",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 31,
+   "pret_noapte": 259,
+   "lat": 42.6399429,
+   "lng": 18.1120323
+  },
+  {
+   "nume": "The Marmorosch Bucharest, Autograph Collection",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2589,
+   "pret_noapte": 235,
+   "lat": 44.4338677,
+   "lng": 26.0988686
+  },
+  {
+   "nume": "Casa Timiş - Wellness & Spa Resort",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1889,
+   "pret_noapte": 142,
+   "lat": 44.9810648,
+   "lng": 26.1226081
+  },
+  {
+   "nume": "Alpin Resort Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 6282,
+   "pret_noapte": 158,
+   "lat": 45.596280799999995,
+   "lng": 25.5512779
+  },
+  {
+   "nume": "Balvanyos Resort",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 3550,
+   "pret_noapte": 145,
+   "lat": 46.1166704,
+   "lng": 25.944185899999997
+  },
+  {
+   "nume": "Dana",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1383,
+   "pret_noapte": 21,
+   "lat": 43.8467878,
+   "lng": 28.5906687
+  },
+  {
+   "nume": "Grand Hotel Minerva Resort & SPA",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2398,
+   "pret_noapte": 140,
+   "lat": 44.8777507,
+   "lng": 22.4156966
+  },
+  {
+   "nume": "JW Marriott Bucharest Grand Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 12115,
+   "pret_noapte": 210,
+   "lat": 44.4256044,
+   "lng": 26.0768937
+  },
+  {
+   "nume": "Grand Hotel Italia",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 5654,
+   "pret_noapte": 134,
+   "lat": 46.752095499999996,
+   "lng": 23.6060333
+  },
+  {
+   "nume": "Fortuna",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1223,
+   "pret_noapte": 147,
+   "lat": 46.155042099999996,
+   "lng": 25.871087499999998
+  },
+  {
+   "nume": "Hotel President",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 5498,
+   "pret_noapte": 140,
+   "lat": 46.9805797,
+   "lng": 21.9837496
+  },
+  {
+   "nume": "Radisson Blu Hotel, Cluj",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 872,
+   "pret_noapte": 150,
+   "lat": 46.767465099999995,
+   "lng": 23.5736051
+  },
+  {
+   "nume": "Academy Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 632,
+   "pret_noapte": 28,
+   "lat": 43.846488,
+   "lng": 28.598827999999997
+  },
+  {
+   "nume": "Pullman Bucharest World Trade Center",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 7110,
+   "pret_noapte": 114,
+   "lat": 44.4758571,
+   "lng": 26.0698567
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 94,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Teleferic Grand Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 4477,
+   "pret_noapte": 169,
+   "lat": 45.5890051,
+   "lng": 25.551868499999998
+  },
+  {
+   "nume": "Hotel Palace",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 2031,
+   "pret_noapte": 145,
+   "lat": 45.3546529,
+   "lng": 25.551841399999997
+  },
+  {
+   "nume": "FARMHOUSE MOUNTAIN SANCTUARY,ROSIA MONTANA PRECIOUS HOLIDAY WITH ANIMALS",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 17,
+   "lat": 46.3065185546875,
+   "lng": 23.120849609375
+  },
+  {
+   "nume": "ibis Styles Venus",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 382,
+   "pret_noapte": 28,
+   "lat": 43.847086,
+   "lng": 28.598007799999998
+  },
+  {
+   "nume": "ZEUS Essence Bucharest Opera",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 552,
+   "pret_noapte": 184,
+   "lat": 44.4369253,
+   "lng": 26.094320399999997
+  },
+  {
+   "nume": "Luxury Apartment",
+   "stele": 0,
+   "nota": 4.85,
+   "recenzii": 113,
+   "pret_noapte": 65,
+   "lat": 44.855926513671875,
+   "lng": 24.86556053161621
+  }
+ ]
+}

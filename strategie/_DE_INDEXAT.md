@@ -39,3 +39,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/cazare-florenta — [NOU] Cazare în Florența: pe ce mal al râului Arno merită să stai
 - https://toplocuri.ro/excursii-de-o-zi-din-florenta — [NOU] Excursii de o zi din Florența: pentru Cinque Terre pleci la 7
 - https://toplocuri.ro/obiective-turistice-dubrovnik — [NOU] Obiective turistice Dubrovnik: locurile unde s-a filmat Game of Thrones și alte atracții
+- https://toplocuri.ro/cazare-dubrovnik — [NOU] Cazare în Dubrovnik: trepte între ziduri, plajă în Lapad, feribot în Gruž
+- https://toplocuri.ro/cum-ajungi-din-aeroport-in-dubrovnik — [NOU] Aeroport Dubrovnik: cobori la Poarta Ploče, la întoarcere urci la telecabină

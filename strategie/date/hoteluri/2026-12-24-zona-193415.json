@@ -1,0 +1,328 @@
+{
+ "hotels in Cavtat": [
+  {
+   "nume": "Hotel Cavtat",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1039,
+   "pret_noapte": 292,
+   "lat": 42.5812071,
+   "lng": 18.2214343
+  },
+  {
+   "nume": "Villa Alegria Cavtat",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 13,
+   "pret_noapte": 206,
+   "lat": 42.579369199999995,
+   "lng": 18.2233539
+  },
+  {
+   "nume": "Remisens Hotel Albatros",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1986,
+   "pret_noapte": 215,
+   "lat": 42.5843146,
+   "lng": 18.225856999999998
+  },
+  {
+   "nume": "Hotel Seventh",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 120,
+   "pret_noapte": 0,
+   "lat": 42.5802838,
+   "lng": 18.221031699999997
+  },
+  {
+   "nume": "Hotel Villa Pattiera",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 80,
+   "pret_noapte": 227,
+   "lat": 42.5807824,
+   "lng": 18.2176462
+  },
+  {
+   "nume": "Remisens Hotel Epidaurus",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 1913,
+   "pret_noapte": 221,
+   "lat": 42.587371499999996,
+   "lng": 18.227035
+  },
+  {
+   "nume": "Villa Royal",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 116,
+   "pret_noapte": 133,
+   "lat": 42.5804816,
+   "lng": 18.2222778
+  },
+  {
+   "nume": "Castelletto Hotel 3 stars",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 135,
+   "pret_noapte": 122,
+   "lat": 42.579307299999996,
+   "lng": 18.2219217
+  },
+  {
+   "nume": "Villa Markoc",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 70,
+   "pret_noapte": 204,
+   "lat": 42.5789099,
+   "lng": 18.2246329
+  },
+  {
+   "nume": "Hotel Vallum",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 86,
+   "pret_noapte": 256,
+   "lat": 42.5887015,
+   "lng": 18.2267582
+  },
+  {
+   "nume": "Villa Kipre",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 35,
+   "pret_noapte": 134,
+   "lat": 42.5802957,
+   "lng": 18.2222702
+  },
+  {
+   "nume": "Villa Anka",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 68,
+   "pret_noapte": 0,
+   "lat": 42.5784806,
+   "lng": 18.2188077
+  },
+  {
+   "nume": "Apartments Didan",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 42,
+   "pret_noapte": 0,
+   "lat": 42.587917399999995,
+   "lng": 18.2279743
+  },
+  {
+   "nume": "Boutique B&B Villa Faggioni",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 68,
+   "pret_noapte": 180,
+   "lat": 42.582546799999996,
+   "lng": 18.2167414
+  },
+  {
+   "nume": "Apartments Garden-Cavtat, Cavtat",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 7,
+   "pret_noapte": 0,
+   "lat": 42.578606,
+   "lng": 18.218812
+  },
+  {
+   "nume": "Apartments Kralj",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 50,
+   "pret_noapte": 0,
+   "lat": 42.5843376,
+   "lng": 18.2151037
+  },
+  {
+   "nume": "Apartments Villa Agava",
+   "stele": 0,
+   "nota": 4.8615384,
+   "recenzii": 39,
+   "pret_noapte": 164,
+   "lat": 42.583641052246094,
+   "lng": 18.216049194335938
+  },
+  {
+   "nume": "Apartments Stane",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 12,
+   "pret_noapte": 125,
+   "lat": 42.574546813964844,
+   "lng": 18.225509643554688
+  },
+  {
+   "nume": "Nice Apartment & Room in Cavtat",
+   "stele": 0,
+   "nota": 4.45,
+   "recenzii": 69,
+   "pret_noapte": 65,
+   "lat": 42.57859420776367,
+   "lng": 18.224475860595703
+  },
+  {
+   "nume": "\"Villa AnMari\" The Cavtat View Residence - Standard Apartment - Ground Floor",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 8,
+   "pret_noapte": 190,
+   "lat": 42.579620361328125,
+   "lng": 18.21933937072754
+  },
+  {
+   "nume": "Manini Residence Cavtat",
+   "stele": 0,
+   "nota": 4.75,
+   "recenzii": 10,
+   "pret_noapte": 228,
+   "lat": 42.58334732055664,
+   "lng": 18.216552734375
+  },
+  {
+   "nume": "Guesthouse Marija",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 8,
+   "pret_noapte": 80,
+   "lat": 42.5803505,
+   "lng": 18.218162
+  },
+  {
+   "nume": "Apartments Liza Cavtat",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 19,
+   "pret_noapte": 0,
+   "lat": 42.5758924,
+   "lng": 18.2232905
+  },
+  {
+   "nume": "Cavtat . Apartment.",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 42.5824365,
+   "lng": 18.224327799999998
+  },
+  {
+   "nume": "Apartment Mengula, Cavtat",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 42.582719999999995,
+   "lng": 18.216915
+  },
+  {
+   "nume": "Villa Markoc",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 70,
+   "pret_noapte": 204,
+   "lat": 42.5789128,
+   "lng": 18.224644599999998
+  },
+  {
+   "nume": "Villa Tiha",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 54,
+   "pret_noapte": 0,
+   "lat": 42.582879999999996,
+   "lng": 18.223171999999998
+  },
+  {
+   "nume": "MIRUS D.O.O.",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 42.5807643,
+   "lng": 18.2212653
+  },
+  {
+   "nume": "Villa Agava",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 10,
+   "pret_noapte": 0,
+   "lat": 42.5838083,
+   "lng": 18.2158955
+  },
+  {
+   "nume": "Cavtat Cozy Retreat Close to Beach",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 42.584699,
+   "lng": 18.215766
+  },
+  {
+   "nume": "Country house",
+   "stele": 0,
+   "nota": 3.7,
+   "recenzii": 184,
+   "pret_noapte": 75,
+   "lat": 42.575849399999996,
+   "lng": 18.2436916
+  },
+  {
+   "nume": "Sunset Villa Cavtat",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 12,
+   "pret_noapte": 0,
+   "lat": 42.585960199999995,
+   "lng": 18.2335221
+  },
+  {
+   "nume": "Bacan Serviced Apartments",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 80,
+   "pret_noapte": 111,
+   "lat": 42.5786308,
+   "lng": 18.221463
+  },
+  {
+   "nume": "Apartment Penetra, Cavtat",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 42.578671,
+   "lng": 18.227532999999998
+  },
+  {
+   "nume": "Haus Am Meer",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 49,
+   "pret_noapte": 0,
+   "lat": 42.5796406,
+   "lng": 18.2216636
+  },
+  {
+   "nume": "Apartment Ana, Cavtat",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 0,
+   "lat": 42.5747516,
+   "lng": 18.2252079
+  }
+ ]
+}

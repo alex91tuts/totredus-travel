@@ -1,0 +1,301 @@
+{
+ "hotels in Ploče Dubrovnik": [
+  {
+   "nume": "Akademis Garište-hotel & restaurant",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 19,
+   "pret_noapte": 326,
+   "lat": 42.641295,
+   "lng": 18.107683299999998
+  },
+  {
+   "nume": "Blue Lagune",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 46,
+   "pret_noapte": 0,
+   "lat": 42.6433459,
+   "lng": 18.1135576
+  },
+  {
+   "nume": "Rilati Old Town Palace",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 78,
+   "pret_noapte": 185,
+   "lat": 42.6398703,
+   "lng": 18.1092466
+  },
+  {
+   "nume": "Artium Luxury Apartment",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 5,
+   "pret_noapte": 0,
+   "lat": 42.640002599999995,
+   "lng": 18.1087638
+  },
+  {
+   "nume": "Hotel Hamlet",
+   "stele": 4,
+   "nota": 3,
+   "recenzii": 127,
+   "pret_noapte": 0,
+   "lat": 42.641717199999995,
+   "lng": 18.108519899999997
+  },
+  {
+   "nume": "Rooms Raic",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 68,
+   "pret_noapte": 153,
+   "lat": 42.642865799999996,
+   "lng": 18.1185987
+  },
+  {
+   "nume": "Villa Sigurata",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 59,
+   "pret_noapte": 150,
+   "lat": 42.6394099,
+   "lng": 18.1102277
+  },
+  {
+   "nume": "Soleil Luxury Rooms Old Town",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 22,
+   "pret_noapte": 0,
+   "lat": 42.6415966,
+   "lng": 18.1098878
+  },
+  {
+   "nume": "Perla Apartments And Rooms",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 22,
+   "pret_noapte": 248,
+   "lat": 42.6418033,
+   "lng": 18.1087952
+  },
+  {
+   "nume": "Nautica Rooms North & South, Dubrovnik",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 11,
+   "pret_noapte": 158,
+   "lat": 42.641664600000006,
+   "lng": 18.109146799999998
+  },
+  {
+   "nume": "HERITAGE VILLA SPINDLER by DuHomes",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 16,
+   "pret_noapte": 0,
+   "lat": 42.6435318,
+   "lng": 18.1085119
+  },
+  {
+   "nume": "Amorino of Dubrovnik Apartments",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 48,
+   "pret_noapte": 259,
+   "lat": 42.641042999999996,
+   "lng": 18.1214271
+  },
+  {
+   "nume": "Dominus Little Palace Hotel",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 83,
+   "pret_noapte": 245,
+   "lat": 42.640318699999995,
+   "lng": 18.1076048
+  },
+  {
+   "nume": "Citrus & Azur",
+   "stele": 0,
+   "nota": 4.65,
+   "recenzii": 15,
+   "pret_noapte": 102,
+   "lat": 42.63962936401367,
+   "lng": 18.12620735168457
+  },
+  {
+   "nume": "Turtle Apartments - Duplex Studio",
+   "stele": 0,
+   "nota": 4.929317,
+   "recenzii": 278,
+   "pret_noapte": 117,
+   "lat": 42.64332962036133,
+   "lng": 18.108779907226562
+  },
+  {
+   "nume": "Blue Star Apartment with balcony and sea view",
+   "stele": 0,
+   "nota": 0,
+   "recenzii": 0,
+   "pret_noapte": 159,
+   "lat": 42.64105987548828,
+   "lng": 18.127063751220703
+  },
+  {
+   "nume": "Kaboga Palace Luxury apartment",
+   "stele": 0,
+   "nota": 4.8353505,
+   "recenzii": 157,
+   "pret_noapte": 540,
+   "lat": 42.64057540893555,
+   "lng": 18.109424591064453
+  },
+  {
+   "nume": "Beautiful Nest Rooms - Double Room with Balcony and Sea View (Br. 1)",
+   "stele": 0,
+   "nota": 4.66514,
+   "recenzii": 107,
+   "pret_noapte": 100,
+   "lat": 42.64299392700195,
+   "lng": 18.117692947387695
+  },
+  {
+   "nume": "Villa Vega",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 0,
+   "lat": 42.6438041,
+   "lng": 18.1130879
+  },
+  {
+   "nume": "Villa Sigurata",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 105,
+   "pret_noapte": 140,
+   "lat": 42.640885499999996,
+   "lng": 18.107706399999998
+  },
+  {
+   "nume": "Celenga Apartments",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 56,
+   "pret_noapte": 0,
+   "lat": 42.640431199999995,
+   "lng": 18.108102
+  },
+  {
+   "nume": "SUNce Palace Apartments",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 77,
+   "pret_noapte": 0,
+   "lat": 42.6407874,
+   "lng": 18.1085863
+  },
+  {
+   "nume": "Scalini Palace",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 122,
+   "pret_noapte": 373,
+   "lat": 42.6413751,
+   "lng": 18.1099162
+  },
+  {
+   "nume": "Villa Four Winds",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 63,
+   "pret_noapte": 0,
+   "lat": 42.6423438,
+   "lng": 18.109441699999998
+  },
+  {
+   "nume": "Hostel Villa Angelina Old Town Dubrovnik",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 647,
+   "pret_noapte": 0,
+   "lat": 42.6398054,
+   "lng": 18.109775
+  },
+  {
+   "nume": "Guesthouse Biba",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 42,
+   "pret_noapte": 171,
+   "lat": 42.6435215,
+   "lng": 18.1118997
+  },
+  {
+   "nume": "Dubrovnik Old Town Hostel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 247,
+   "pret_noapte": 0,
+   "lat": 42.641867,
+   "lng": 18.108363
+  },
+  {
+   "nume": "Apartments Villa Maja",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 2,
+   "pret_noapte": 113,
+   "lat": 42.6417772,
+   "lng": 18.1101578
+  },
+  {
+   "nume": "The City Place",
+   "stele": 1,
+   "nota": 3.9,
+   "recenzii": 13,
+   "pret_noapte": 108,
+   "lat": 42.6413651,
+   "lng": 18.110395
+  },
+  {
+   "nume": "Apartments Pully",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 16,
+   "pret_noapte": 165,
+   "lat": 42.6390999,
+   "lng": 18.127066199999998
+  },
+  {
+   "nume": "Casa Rosa Dubrovnik",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 31,
+   "pret_noapte": 259,
+   "lat": 42.6399429,
+   "lng": 18.1120323
+  },
+  {
+   "nume": "Apartments Dubrovnik-Center (Lavanda and Old port)",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 20,
+   "pret_noapte": 0,
+   "lat": 42.6416779,
+   "lng": 18.1184688
+  },
+  {
+   "nume": "San Rocco Palace",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 16,
+   "pret_noapte": 359,
+   "lat": 42.641864,
+   "lng": 18.109182
+  }
+ ]
+}

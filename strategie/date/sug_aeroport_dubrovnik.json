@@ -1,0 +1,8 @@
+{
+"transport aeroport dubrovnik": {
+"vol": 10,
+"cpc": 0.06,
+"kd": null,
+"intent": "informational"
+}
+}

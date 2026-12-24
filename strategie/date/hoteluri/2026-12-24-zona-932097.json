@@ -1,0 +1,166 @@
+{
+ "hotels in Babin Kuk Dubrovnik": [
+  {
+   "nume": "Valamar Lacroma Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 4119,
+   "pret_noapte": 215,
+   "lat": 42.6601384,
+   "lng": 18.0624203
+  },
+  {
+   "nume": "Boutique & Beach Hotel Villa Wolff",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 72,
+   "pret_noapte": 183,
+   "lat": 42.6560527,
+   "lng": 18.0695169
+  },
+  {
+   "nume": "President Hotel, Valamar Collection",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 3019,
+   "pret_noapte": 309,
+   "lat": 42.6612588,
+   "lng": 18.058961699999998
+  },
+  {
+   "nume": "Valamar Argosy Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2435,
+   "pret_noapte": 232,
+   "lat": 42.662141899999995,
+   "lng": 18.0607558
+  },
+  {
+   "nume": "Grand Hotel Park",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1680,
+   "pret_noapte": 156,
+   "lat": 42.655176,
+   "lng": 18.0729678
+  },
+  {
+   "nume": "Hotel Dubrovnik",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 826,
+   "pret_noapte": 131,
+   "lat": 42.656081199999996,
+   "lng": 18.0727278
+  },
+  {
+   "nume": "Villa Katarina Dubrovnik",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 86,
+   "pret_noapte": 165,
+   "lat": 42.6572831,
+   "lng": 18.0676
+  },
+  {
+   "nume": "Hotel Perla Dubrovik Croatia",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 334,
+   "pret_noapte": 136,
+   "lat": 42.6559832,
+   "lng": 18.0724354
+  },
+  {
+   "nume": "Hotel Neptun",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1274,
+   "pret_noapte": 297,
+   "lat": 42.6597661,
+   "lng": 18.0582451
+  },
+  {
+   "nume": "Royal Blue Hotel",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 611,
+   "pret_noapte": 288,
+   "lat": 42.659893,
+   "lng": 18.057900099999998
+  },
+  {
+   "nume": "Hotel D-Elegant Dubrovnik",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 277,
+   "pret_noapte": 187,
+   "lat": 42.6602809,
+   "lng": 18.0750767
+  },
+  {
+   "nume": "Guest House Misita, Dubrovnik",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 34,
+   "pret_noapte": 101,
+   "lat": 42.658203,
+   "lng": 18.074288
+  },
+  {
+   "nume": "Coral of Dubrovnik",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 140,
+   "lat": 42.658758899999995,
+   "lng": 18.0749842
+  },
+  {
+   "nume": "Sunny Dubrovnik by Valamar",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2207,
+   "pret_noapte": 233,
+   "lat": 42.6617506,
+   "lng": 18.065258099999998
+  },
+  {
+   "nume": "Villa Antea",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 155,
+   "pret_noapte": 123,
+   "lat": 42.6601917,
+   "lng": 18.0715222
+  },
+  {
+   "nume": "Pervanovo Apartments",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 94,
+   "pret_noapte": 142,
+   "lat": 42.660965399999995,
+   "lng": 18.0702322
+  },
+  {
+   "nume": "Hotel Sumratin",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 263,
+   "pret_noapte": 287,
+   "lat": 42.6556061,
+   "lng": 18.0740051
+  },
+  {
+   "nume": "Royal Hotels & Resort Dubrovnik",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 293,
+   "pret_noapte": 0,
+   "lat": 42.6588439,
+   "lng": 18.0602607
+  }
+ ]
+}

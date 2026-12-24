@@ -1,0 +1,98 @@
+{
+"dubrovnik cazare": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare dubrovnik": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare dubrovnik croatia": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare croatia dubrovnik": {
+"vol": 1000,
+"cpc": 0.37,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare dubrovnik mare": {
+"vol": 50,
+"cpc": 0.47,
+"kd": null,
+"intent": "navigational"
+},
+"cazare dubrovnik all inclusive": {
+"vol": 20,
+"cpc": 0.36,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina dubrovnik": {
+"vol": 20,
+"cpc": 0.26,
+"kd": null,
+"intent": "transactional"
+},
+"cazare dubrovnik airbnb": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare dubrovnik booking": {
+"vol": 10,
+"cpc": 0.27,
+"kd": null,
+"intent": "transactional"
+},
+"dubrovnik croatia cazare": {
+"vol": 10,
+"cpc": 0.51,
+"kd": 0,
+"intent": "transactional"
+},
+"dubrovnik cazare ieftina": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare langa dubrovnik": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"dubrovnik cazare am fost acolo": {
+"vol": 10,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"cazare dubrovnik apartamente": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare dubrovnik forum": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare dubrovnik 2019": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+}
+}

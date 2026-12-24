@@ -1,0 +1,222 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"images",
+"google_reviews",
+"third_party_reviews",
+"knowledge_graph"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.skyscanner.ro",
+"titlu": "Sosiri și plecări de la Dubrovnik (DBV) | Starea zborului în ..."
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://ro.wikipedia.org",
+"titlu": "Aeroportul Dubrovnik"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.dbv.hr",
+"titlu": "Putnici - Zračna luka Ruđer Bošković - Dubrovnik"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.ro.kayak.com",
+"titlu": "Aeroportul Dubrovnik (DBV): zboruri și starea lor"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://maps.google.com",
+"titlu": "Dubrovnik Airport - Google Maps"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.kiwi.com",
+"titlu": "Zboruri din Aeroportul Dubrovnik (DBV)"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://zbordirect.com",
+"titlu": "Aeroportul Dubrovnik (DBV)"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.esky.md",
+"titlu": "Aeroportul Dubrovnik Ruđer Bošković - eSky.md"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.skyscanner.net",
+"titlu": "Dubrovnik Airport (DBV) Arrivals and Departures"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.airportdubrovnik.com",
+"titlu": "Dubrovnik Airport Croatia"
+},
+{
+"tip": "knowledge_graph",
+"rank": 1,
+"site": "",
+"titlu": "Dubrovnik Airport"
+},
+{
+"tip": "google_reviews",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "third_party_reviews",
+"rank": 1,
+"site": "",
+"titlu": "Kiwi.com"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "5,5 K+",
+"titlu": "Dubrovnik Airport"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.dubrovnik-travel.net",
+"titlu": "Dubrovnik Airport"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://www.dbv.hr",
+"titlu": "Passengers - Airport Dubrovnik - Ruđer Bošković"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://www.omio.com",
+"titlu": "Dubrovnik Airport DBV: Plecări, sosiri și transferuri"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://ancapavel.ro",
+"titlu": "Vacanță în Dubrovnik, Croația"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.tripadvisor.com",
+"titlu": "Airport Dubrovnik-Dubrovnik (with Reviews)"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://www.flightradar24.com",
+"titlu": "Dubrovnik Rudjer Boskovic Airport"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://en.wikipedia.org",
+"titlu": "Dubrovnik Airport"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://mapy.com",
+"titlu": "Aeroportul Dubrovnik (DBV) (Terminal aeroportuar)"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.croatianvillas.com",
+"titlu": "Dubrovnik Airport Guide, Croatia"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.infotour.ro",
+"titlu": "Aeroportul Dubrovnik"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://www.easemytrip.com",
+"titlu": "Dubrovnik Airport Details & Flights"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://www.avionio.com",
+"titlu": "Aeroportul Dubrovnik (DBV) — Sosiri online azi"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.jakdolece.pl",
+"titlu": "Aeroportul Dubrovnik: sosiri azi în timp real"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://airmundo.com",
+"titlu": "Dubrovnik Airport, Croatia (DBV)"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "7,6 K+",
+"titlu": "【Dubrovnik Airport】🇭🇷Explore Dubrovnik Airport in Croatia ..."
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://flighty.com",
+"titlu": "Dubrovnik (DBV) Airport Delays"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "https://aerotur.aero",
+"titlu": "Airport of the city Dubrovnik"
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://www.wego.ie",
+"titlu": "Dubrovnik Airport, Croatia"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://www.flightaware.com",
+"titlu": "Rudjer Boskovic Airport (Dubrovnik) DBV"
+}
+]
+}

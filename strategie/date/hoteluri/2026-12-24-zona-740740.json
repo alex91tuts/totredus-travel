@@ -1,0 +1,301 @@
+{
+ "hotels in Gruž Dubrovnik": [
+  {
+   "nume": "Hotel Adria",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2434,
+   "pret_noapte": 155,
+   "lat": 42.658102299999996,
+   "lng": 18.0920411
+  },
+  {
+   "nume": "Hotel Porto",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 455,
+   "pret_noapte": 145,
+   "lat": 42.651894899999995,
+   "lng": 18.0879782
+  },
+  {
+   "nume": "Villa Amfora, Dubrovnik",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 98,
+   "pret_noapte": 102,
+   "lat": 42.6574889,
+   "lng": 18.088013
+  },
+  {
+   "nume": "ORA Luxury Rooms, Dubrovnik",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 29,
+   "pret_noapte": 150,
+   "lat": 42.663621899999995,
+   "lng": 18.083316099999998
+  },
+  {
+   "nume": "Berkeley Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 516,
+   "pret_noapte": 148,
+   "lat": 42.6588036,
+   "lng": 18.0883662
+  },
+  {
+   "nume": "Guest House Bradas, Dubrovnik",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 60,
+   "pret_noapte": 79,
+   "lat": 42.6528797,
+   "lng": 18.094379999999997
+  },
+  {
+   "nume": "Rooms Batina, Dubrovnik",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 32,
+   "pret_noapte": 77,
+   "lat": 42.650537,
+   "lng": 18.098969999999998
+  },
+  {
+   "nume": "Rooms Edna, Dubrovnik",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 57,
+   "pret_noapte": 100,
+   "lat": 42.6566119,
+   "lng": 18.0884716
+  },
+  {
+   "nume": "Icy House",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 146,
+   "pret_noapte": 102,
+   "lat": 42.6509691,
+   "lng": 18.0977794
+  },
+  {
+   "nume": "Sea Breeze Hostel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 188,
+   "pret_noapte": 78,
+   "lat": 42.656771,
+   "lng": 18.0885248
+  },
+  {
+   "nume": "Guesthouse S&L",
+   "stele": 2,
+   "nota": 4.9,
+   "recenzii": 55,
+   "pret_noapte": 133,
+   "lat": 42.6553634,
+   "lng": 18.091426
+  },
+  {
+   "nume": "Studio Apartment Elezovic",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 26,
+   "pret_noapte": 131,
+   "lat": 42.6606639,
+   "lng": 18.0907807
+  },
+  {
+   "nume": "Rooftop & Rooms Dubrovnik",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 10,
+   "pret_noapte": 146,
+   "lat": 42.649944999999995,
+   "lng": 18.097775
+  },
+  {
+   "nume": "City Hotel Dubrovnik",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 492,
+   "pret_noapte": 0,
+   "lat": 42.6518186,
+   "lng": 18.088366699999998
+  },
+  {
+   "nume": "Guest House Cesic, Dubrovnik",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 91,
+   "pret_noapte": 108,
+   "lat": 42.6490565,
+   "lng": 18.091697
+  },
+  {
+   "nume": "Kusalo Guesthouse, Dubrovnik",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 101,
+   "pret_noapte": 118,
+   "lat": 42.652021999999995,
+   "lng": 18.0930705
+  },
+  {
+   "nume": "City Hotel Dubrovnik",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 492,
+   "pret_noapte": 0,
+   "lat": 42.6518186,
+   "lng": 18.088366699999998
+  },
+  {
+   "nume": "Hostel Sol",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 411,
+   "pret_noapte": 113,
+   "lat": 42.6602302,
+   "lng": 18.0859241
+  },
+  {
+   "nume": "Hostel Dubrovnik Budget Accommodation",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 11,
+   "pret_noapte": 65,
+   "lat": 42.6524511,
+   "lng": 18.0950015
+  },
+  {
+   "nume": "Sobe Na Konalu",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 59,
+   "pret_noapte": 93,
+   "lat": 42.6512838,
+   "lng": 18.0985431
+  },
+  {
+   "nume": "Apartments Adaleta",
+   "stele": 2,
+   "nota": 3.7,
+   "recenzii": 38,
+   "pret_noapte": 101,
+   "lat": 42.6569425,
+   "lng": 18.0916672
+  },
+  {
+   "nume": "Guesthouse Ivona",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 35,
+   "pret_noapte": 78,
+   "lat": 42.6588278,
+   "lng": 18.0892546
+  },
+  {
+   "nume": "Villa Ivan, Dubrovnik",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 41,
+   "pret_noapte": 155,
+   "lat": 42.6553635,
+   "lng": 18.0939422
+  },
+  {
+   "nume": "Urban&Veggie rooms",
+   "stele": 0,
+   "nota": 3.1,
+   "recenzii": 8,
+   "pret_noapte": 113,
+   "lat": 42.655049999999996,
+   "lng": 18.088058
+  },
+  {
+   "nume": "Heritage Villa Baković Dubrovnik",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 11,
+   "pret_noapte": 0,
+   "lat": 42.6542014,
+   "lng": 18.0841572
+  },
+  {
+   "nume": "Duprovnik View Apartments",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 50,
+   "pret_noapte": 173,
+   "lat": 42.653937,
+   "lng": 18.0954347
+  },
+  {
+   "nume": "Bokun Guesthouse",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 100,
+   "pret_noapte": 0,
+   "lat": 42.6541119,
+   "lng": 18.0890825
+  },
+  {
+   "nume": "Anchi Guesthouse & Bag Storage",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 233,
+   "pret_noapte": 177,
+   "lat": 42.6615915,
+   "lng": 18.0854765
+  },
+  {
+   "nume": "Garden Studios",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 7,
+   "pret_noapte": 0,
+   "lat": 42.659233799999996,
+   "lng": 18.0895242
+  },
+  {
+   "nume": "Adriatic Pearl",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 19,
+   "pret_noapte": 0,
+   "lat": 42.66556,
+   "lng": 18.081274399999998
+  },
+  {
+   "nume": "House Smajić, Dubrovnik",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 62,
+   "pret_noapte": 0,
+   "lat": 42.661578399999996,
+   "lng": 18.0908955
+  },
+  {
+   "nume": "Inat",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 1,
+   "pret_noapte": 0,
+   "lat": 42.6512222,
+   "lng": 18.098592999999997
+  },
+  {
+   "nume": "Boutique Villa Root",
+   "stele": 0,
+   "nota": 2.7,
+   "recenzii": 12,
+   "pret_noapte": 0,
+   "lat": 42.655003199999996,
+   "lng": 18.088013
+  }
+ ]
+}

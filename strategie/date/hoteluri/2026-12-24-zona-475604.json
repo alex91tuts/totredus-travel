@@ -1,0 +1,166 @@
+{
+ "hotels in Lapad Dubrovnik": [
+  {
+   "nume": "Valamar Lacroma Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 4119,
+   "pret_noapte": 202,
+   "lat": 42.6601384,
+   "lng": 18.0624203
+  },
+  {
+   "nume": "Grand Hotel Park",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1680,
+   "pret_noapte": 152,
+   "lat": 42.655176,
+   "lng": 18.0729678
+  },
+  {
+   "nume": "Boutique & Beach Hotel Villa Wolff",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 72,
+   "pret_noapte": 176,
+   "lat": 42.6560527,
+   "lng": 18.0695169
+  },
+  {
+   "nume": "Hotel L a p a d",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1456,
+   "pret_noapte": 194,
+   "lat": 42.657251599999995,
+   "lng": 18.081669299999998
+  },
+  {
+   "nume": "Hotel Vis",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 1611,
+   "pret_noapte": 138,
+   "lat": 42.653135999999996,
+   "lng": 18.067835
+  },
+  {
+   "nume": "President Hotel, Valamar Collection",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 3019,
+   "pret_noapte": 291,
+   "lat": 42.6612588,
+   "lng": 18.058961699999998
+  },
+  {
+   "nume": "Valamar Argosy Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2435,
+   "pret_noapte": 220,
+   "lat": 42.662141899999995,
+   "lng": 18.0607558
+  },
+  {
+   "nume": "Royal Blue Hotel",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 611,
+   "pret_noapte": 288,
+   "lat": 42.659893,
+   "lng": 18.057900099999998
+  },
+  {
+   "nume": "Hotel Perla Dubrovik Croatia",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 334,
+   "pret_noapte": 129,
+   "lat": 42.6559832,
+   "lng": 18.0724354
+  },
+  {
+   "nume": "Villa Katarina Dubrovnik",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 86,
+   "pret_noapte": 165,
+   "lat": 42.6572831,
+   "lng": 18.0676
+  },
+  {
+   "nume": "Hotel Uvala",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 668,
+   "pret_noapte": 194,
+   "lat": 42.652705999999995,
+   "lng": 18.0685879
+  },
+  {
+   "nume": "Sunny Dubrovnik by Valamar",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2207,
+   "pret_noapte": 208,
+   "lat": 42.6617506,
+   "lng": 18.065258099999998
+  },
+  {
+   "nume": "Valamar Tirena Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1573,
+   "pret_noapte": 197,
+   "lat": 42.661265199999995,
+   "lng": 18.063317899999998
+  },
+  {
+   "nume": "Hotel Neptun",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1274,
+   "pret_noapte": 282,
+   "lat": 42.6597661,
+   "lng": 18.0582451
+  },
+  {
+   "nume": "Hotel Splendid",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 672,
+   "pret_noapte": 163,
+   "lat": 42.6533843,
+   "lng": 18.0651302
+  },
+  {
+   "nume": "Hotel Dubrovnik",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 826,
+   "pret_noapte": 129,
+   "lat": 42.656081199999996,
+   "lng": 18.0727278
+  },
+  {
+   "nume": "Hotel Komodor",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 741,
+   "pret_noapte": 131,
+   "lat": 42.6539045,
+   "lng": 18.0707447
+  },
+  {
+   "nume": "Hotel Porto",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 455,
+   "pret_noapte": 175,
+   "lat": 42.651894899999995,
+   "lng": 18.0879782
+  }
+ ]
+}
