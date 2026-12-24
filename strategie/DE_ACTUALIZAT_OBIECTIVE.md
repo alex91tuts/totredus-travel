@@ -33,3 +33,5 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | la publicare | muzeul-curtea-veche | stadiul lucrărilor de punere în siguranță, dată de redeschidere |
 | la publicare | muzeul-national-de-arta-al-romaniei | Galeria de Artă Decorativă, Zambaccian, Pallady: tot închise? |
 | la publicare | muzeul-ferestroika | s-a redeschis după renovare? preț 35 sau 39 € |
+| la publicare | parcul-izvor | castelul de joacă s-a redeschis? |
+| ianuarie 2027, apoi anual | muzeul-george-enescu | a început șantierul? termen nou de redeschidere |
