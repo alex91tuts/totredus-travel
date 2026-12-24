@@ -235,7 +235,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 226 | ✍ 24.12 | muzeul-nicolae-minovici | Muzeul Nicolae Minovici | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-nicolae-minovici.mdx |
 | 227 | ✍ 24.12 | muzeul-theodor-aman | Muzeul Theodor Aman | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-theodor-aman.mdx |
 | 228 | ◐ 24.12 02:24 | palatul-sternberg-praga | Palatul Sternberg | PRAGA | 0/0/9 | content/posts/ro/cehia/praga/palatul-sternberg-praga.mdx |
-| 229 | ◐ 24.12 02:19 | statuia-lui-corneliu-coposu | Statuia lui Corneliu Coposu | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/statuia-lui-corneliu-coposu.mdx |
+| 229 | ✍ 24.12 | statuia-lui-corneliu-coposu | Statuia lui Corneliu Coposu | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/statuia-lui-corneliu-coposu.mdx |
 | 230 | ✍ 24.12 | monumentul-eroilor-aerului | Monumentul Eroilor Aerului | BUCURESTI | 0/0/7 | content/posts/ro/Romania/bucuresti/monumentul-eroilor-aerului.mdx |
 | 231 | ✍ 23.12 | muzeul-de-istorie-si-arheologie-piatra-neamt | 'Muzeul de Istorie și Arheologie Piatra Neamț' | PIATRA NEAMT | 0/0/7 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-istorie-si-arheologie-piatra-neamt.mdx |
 | 232 | ✍ 24.12 | klet | Klet' | CESKY KRUMLOV | 0/0/6 | content/posts/ro/cehia/cesky-krumlov/klet.mdx |
@@ -244,7 +244,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 235 | ✍ 24.12 | gradina-castelului | Grădina Castelului | CESKY KRUMLOV | 0/0/5 | content/posts/ro/cehia/cesky-krumlov/gradina-castelului.mdx |
 | 236 | ◐ 24.12 02:38 | manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga | Mănăstirea Sfânta Agnes din Boemia - Galeria Națională Praga | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga.mdx |
 | 237 | ✍ 23.12 | muzeul-de-etnografie-din-piatra-neamt | 'Muzeul de Etnografie din Piatra Neamț' | PIATRA NEAMT | 0/0/5 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-etnografie-din-piatra-neamt.mdx |
-| 238 | ◐ 24.12 02:19 | muzeul-george-severeanu | Muzeul George Severeanu | BUCURESTI | 0/0/5 | content/posts/ro/Romania/bucuresti/muzeul-george-severeanu.mdx |
+| 238 | ✍ 24.12 | muzeul-george-severeanu | Muzeul George Severeanu | BUCURESTI | 0/0/5 | content/posts/ro/Romania/bucuresti/muzeul-george-severeanu.mdx |
 | 239 | ☐ | muzeul-karel-zeman-praga | Muzeul Karel Zeman | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/muzeul-karel-zeman-praga.mdx |
 | 240 | ☐ | muzeul-razboiului-rece-praga | Muzeul Războiului Rece | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/muzeul-razboiului-rece-praga.mdx |
 | 241 | ✍ 23.12 | casa-memoriala-alexandru-vlahuta-din-agapia | 'Casa Memorială „Alexandru Vlahuță” din Agapia' | AGAPIA | 0/0/4 | content/posts/ro/Romania/Neamt/Agapia/casa-memoriala-alexandru-vlahuta-din-agapia.mdx |
@@ -258,7 +258,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 249 | ☐ | muzeul-legendelor-filmului-din-praga | Muzeul Legendelor Filmului din Praga | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/muzeul-legendelor-filmului-din-praga.mdx |
 | 250 | ☐ | rudolfinum-praga | Rudolfinum | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/rudolfinum-praga.mdx |
 | 251 | ☐ | zidul-foamei-praga | Zidul Foamei | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/zidul-foamei-praga.mdx |
-| 252 | ◐ 24.12 02:19 | casa-filipescu-cesianu | Casa Filipescu-Cesianu | BUCURESTI | 0/0/2 | content/posts/ro/Romania/bucuresti/casa-filipescu-cesianu.mdx |
+| 252 | ✍ 24.12 | casa-filipescu-cesianu | Casa Filipescu-Cesianu | BUCURESTI | 0/0/2 | content/posts/ro/Romania/bucuresti/casa-filipescu-cesianu.mdx |
 | 253 | ☐ | gradina-vrtba-praga | Grădina Vrtba | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/gradina-vrtba-praga.mdx |
 | 254 | ☐ | muzeul-kgb-praga | Muzeul KGB | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/muzeul-kgb-praga.mdx |
 | 255 | ◐ 24.12 02:34 | muzeul-national-tehnic-profesor-inginer-dimitrie-leonida | Muzeul Național Tehnic Profesor Inginer Dimitrie Leonida | BUCURESTI | 0/0/2 | content/posts/ro/Romania/bucuresti/muzeul-national-tehnic-profesor-inginer-dimitrie-leonida.mdx |
@@ -299,8 +299,8 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 290 | ✍ 24.12 | muzeul-memorial-calistrat-hogas-piatra-neamt | 'Muzeul Memorial „Calistrat Hogaș” Piatra Neamț' | PIATRA NEAMT | 0/0/0 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-memorial-calistrat-hogas-piatra-neamt.mdx |
 | 291 | ☐ | muzeul-motocicletelor-istorice | Muzeul Motocicletelor Istorice | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-motocicletelor-istorice.mdx |
 | 292 | ☐ | muzeul-national-al-filmului-nafilm-praga | Muzeul Național al Filmului NaFilM | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/muzeul-national-al-filmului-nafilm-praga.mdx |
-| 293 | ☐ | muzeul-national-al-hartilor-si-cartii-vechi | Muzeul Național al Hărților și Cărții Vechi | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-national-al-hartilor-si-cartii-vechi.mdx |
-| 294 | ☐ | muzeul-theodor-pallady | Muzeul Theodor Pallady | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-theodor-pallady.mdx |
+| 293 | ◐ 24.12 02:42 | muzeul-national-al-hartilor-si-cartii-vechi | Muzeul Național al Hărților și Cărții Vechi | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-national-al-hartilor-si-cartii-vechi.mdx |
+| 294 | ◐ 24.12 02:42 | muzeul-theodor-pallady | Muzeul Theodor Pallady | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-theodor-pallady.mdx |
 | 295 | ☐ | muzeul-torturii | Muzeul Torturii | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii.mdx |
 | 296 | ☐ | muzeul-torturii-din-cesky-krumlov | Muzeul Torturii din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii-din-cesky-krumlov.mdx |
 | 297 | ◐ 24.12 02:34 | muzeul-țaranului-roman | Muzeul Țăranului Român | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-țaranului-roman.mdx |
