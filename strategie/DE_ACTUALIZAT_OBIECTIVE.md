@@ -35,3 +35,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | la publicare | muzeul-ferestroika | s-a redeschis după renovare? preț 35 sau 39 € |
 | la publicare | parcul-izvor | castelul de joacă s-a redeschis? |
 | ianuarie 2027, apoi anual | muzeul-george-enescu | a început șantierul? termen nou de redeschidere |
+| la publicare | muzeul-ceh-al-muzicii-praga | s-a redeschis după 1 ianuarie 2027? dacă da, rescrie introducerea, „Pe scurt” și prima întrebare |
