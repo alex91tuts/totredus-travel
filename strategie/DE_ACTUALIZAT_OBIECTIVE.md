@@ -39,3 +39,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | la publicare | muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck | s-a redeschis? (titlul și prima frază spun că e închis) |
 | la publicare | muzeul-nicolae-minovici | s-a redeschis? (titlul, intro, „Pe scurt” și prima întrebare spun că e închis) |
 | la 6 luni | teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov | hotărâri noi despre mutare și UNESCO |
+| la publicare | muzeul-regional-din-cesky-krumlov | pauza de iarnă începe pe 13.01.2027; s-a redeschis? |
