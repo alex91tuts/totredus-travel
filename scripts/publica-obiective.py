@@ -1,13 +1,14 @@
 """Publică 4–5 obiective pe zi din strategie/COADA_OBIECTIVE.md (cerința lui Alex, 23.12.2026).
 
   python -X utf8 scripts/publica-obiective.py            # ia primele 4–5 rânduri ✍ (scrise), publică
+  python -X utf8 scripts/publica-obiective.py --toate    # toată coada odată (acordul lui Alex, 24.12.2026)
   python -X utf8 scripts/publica-obiective.py --test     # doar build și verificări, pe toate ciornele, fără publicare
   python -X utf8 scripts/publica-obiective.py --stare SLUG "✍"   # schimbă starea unui rând
   python -X utf8 scripts/publica-obiective.py --sumar
 
 Ciornele stau în strategie/ciorne-obiective/<slug>.mdx. Stări: ☐ de făcut, ◐ în lucru, ✍ scris, ✅ publicat, ⚠ de hotărât.
 """
-import datetime as dt, os, random, re, shutil, subprocess, sys, time, urllib.request
+import concurrent.futures as cf, datetime as dt, os, random, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 os.chdir(R)
@@ -32,6 +33,23 @@ def stare(slug, noua):
 def run(cmd, timeout=1200):
     p = subprocess.run(cmd, shell=True, capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=timeout)
     return p.returncode, (p.stdout or '') + (p.stderr or '')
+
+def arg(cmd, fisiere, bucata=60):
+    """Comanda, pe bucăți de fișiere (linia de comandă din Windows are limită)."""
+    for i in range(0, len(fisiere), bucata):
+        p = subprocess.run(cmd + fisiere[i:i + bucata], capture_output=True, text=True, encoding='utf-8', errors='replace')
+        if p.returncode: return p.returncode, p.stdout + p.stderr
+    return 0, ''
+
+def live(slug):
+    q = urllib.request.Request('https://toplocuri.ro/' + urllib.parse.quote(slug), headers={'User-Agent': 'Mozilla/5.0'})
+    for _ in range(3):
+        try:
+            with urllib.request.urlopen(q, timeout=30) as x: return x.status
+        except urllib.error.HTTPError as e: cod = e.code
+        except OSError: cod = 0
+        time.sleep(3)
+    return cod
 
 def probleme(r):
     """Verificări pe pagina construită."""
@@ -59,7 +77,7 @@ def main():
         return print(k)
     test = a[:1] == ['--test']
     scrise = [r for r in rs if r['stare'].startswith('✍') and (CIORNE / f"{r['slug']}.mdx").exists()]
-    if test: lot = scrise
+    if test or a[:1] == ['--toate']: lot = scrise
     else:
         azi = sum(r['stare'] == f'✅ {AZI}' for r in rs)
         lot = scrise[:max(0, random.choice([4, 5]) - azi)]
@@ -75,7 +93,9 @@ def main():
             c = CIORNE / f"{r['slug']}.mdx"; s = c.read_text(encoding='utf-8')
             c.write_text(re.sub(r'^preturi-verificate:.*\n', '', s, flags=re.M), encoding='utf-8', newline='\n')
             shutil.copy(c, r['fisier'])
-            if not test: run(f'python -X utf8 scripts/data-actualizare.py "{r["fisier"]}"')  # doar în datele structurate
+        if not test:  # date-modified, doar în datele structurate
+            cod, log = arg(['python', '-X', 'utf8', 'scripts/data-actualizare.py'], [r['fisier'] for r in lot])
+            if cod: sys.exit('Datele n-au putut fi puse:\n' + log[-2000:])
         cod, log = run('npm run build')
         if cod: sys.exit('Build căzut:\n' + log[-3000:])
         rele = [(r, probleme(r)) for r in lot]; rele = [x for x in rele if x[1]]
@@ -95,9 +115,11 @@ def main():
         if cod: sys.exit('Deploy căzut:\n' + log[-2000:])
         publicat = True
         time.sleep(5); fisiere = []
+        with cf.ThreadPoolExecutor(8) as ex: coduri = list(ex.map(lambda r: live(r['slug']), lot))
+        print('live 200:', coduri.count(200), 'din', len(lot))
+        for r, c in zip(lot, coduri):
+            if c != 200 or len(lot) < 10: print(c, 'https://toplocuri.ro/' + r['slug'])
         for r in lot:
-            q = urllib.request.Request('https://toplocuri.ro/' + r['slug'], headers={'User-Agent': 'Mozilla/5.0'})
-            with urllib.request.urlopen(q, timeout=30) as x: print(x.status, 'https://toplocuri.ro/' + r['slug'])
             stare(r['slug'], f'✅ {AZI}'); c = CIORNE / f"{r['slug']}.mdx"
             s = c.read_text(encoding='utf-8'); c.unlink()
             fisiere += [r['fisier'], str(c.relative_to(R)).replace('\\', '/')]
@@ -105,7 +127,8 @@ def main():
         with JURNAL.open('a', encoding='utf-8') as j:
             j.write(f"- {dt.datetime.now():%d.%m.%Y %H:%M} — publicate din coada de obiective: {', '.join(r['slug'] for r in lot)}\n")
         fisiere += ['strategie/COADA_OBIECTIVE.md', 'strategie/JURNAL_RESCRIERI.md']
-        for f in fisiere: run(f'git add -A -- "{f}"')
+        cod, log = arg(['git', 'add', '-A', '--'], sorted(set(fisiere)))
+        if cod: print('git add:', log[-800:])
         msg = R / '.git/MESAJ_OBIECTIVE'
         msg.write_text(f'Publică {len(lot)} obiective rescrise\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n', encoding='utf-8')
         print(run(f'git commit -q -F "{msg}" && git push -q')[1] or 'commit și push făcute')
