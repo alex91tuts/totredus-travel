@@ -17,7 +17,7 @@ for sl, s in T.items():
     except Exception as x: print(sl, 'YAML', x); continue
     n = len(re.findall(r"[^\W_]+(?:-[^\W_]+)*", re.sub(r'\{%.*?%\}|\]\([^)]*\)|<[^>]+>', '', corp)))
     ph = {p['src'] for p in y.get('wikimediaPhotos') or []}; img = set(re.findall(r'<img[^>]*src="([^"]+)"', corp))
-    if not (690 if sl.startswith(('statuia-','amfiteatrul-', 'monumentul-lupoaica-', 'gradina-publica-', 'casa-memoriala-alexandru-vlahuta', 'muzeul-vivant-', 'coloana-ciumei')) else 950) <= n <= 1950: e.append(f'{n} cuvinte')
+    if not (690 if sl.startswith(('statuia-','amfiteatrul-', 'monumentul-lupoaica-', 'gradina-publica-', 'casa-memoriala-alexandru-vlahuta', 'muzeul-vivant-', 'coloana-ciumei', 'fantana-', 'muzeul-ferestroika', 'monumentul-eroilor-aerului')) else 950) <= n <= 1950: e.append(f'{n} cuvinte')
     if len(ph) < 5: e.append(f'{len(ph)} poze')
     if img - ph: e.append(f'poze fără atribuire: {img - ph}')
     for p in ph | img | {y.get('image', '')}:

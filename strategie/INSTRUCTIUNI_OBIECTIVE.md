@@ -36,6 +36,7 @@ Repo: `C:\Users\alexp\apps\totredus-travel`. Scrii în română. Primești 1–3
 - 1.300–1.800 de cuvinte (fără carduri), 8–11 poze (minimum 5), toate în `wikimediaPhotos` și existente pe disc.
 - Titlurile H2 sunt ale locului și diferă de la un articol la altul.
 - Titlul articolului (`title`) spune ceva propriu locului: fără formule repetate („bilete, program și ce vezi”, „ghid complet pentru…”). Verifici cu `python -X utf8 scripts/verifica-titluri.py strategie/ciorne-obiective/<slug>.mdx`; dacă scrie SCHIMBĂ, îl rescrii.
+- Nu scrii în text că lipsesc poze cu locul sau că pozele sunt din altă parte ca explicație generală; legenda spune doar ce se vede și unde.
 - `{% include contacte-atractie.html %}` la început; include-urile pe un singur rând; `## Întrebări frecvente` cu `###`.
 - YAML valid (`python -c "import yaml"` pe frontmatter).
 

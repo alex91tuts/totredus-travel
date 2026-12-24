@@ -196,12 +196,12 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 187 | ➜ palatul-bancii-nationale-a-romaniei | muzeul-bancii-nationale-a-romaniei | Muzeul Băncii Naționale a României | BUCURESTI | 0/0/38 | content/posts/ro/Romania/bucuresti/muzeul-bancii-nationale-a-romaniei.mdx |
 | 188 | ◐ 24.12 01:44 | muzeul-george-enescu | Muzeul George Enescu | BUCURESTI | 0/0/36 | content/posts/ro/Romania/bucuresti/muzeul-george-enescu.mdx |
 | 189 | ✍ 23.12 | piata-de-fermieri-naplavka-praga | Piața de fermieri Náplavka | PRAGA | 0/0/35 | content/posts/ro/cehia/praga/piata-de-fermieri-naplavka-praga.mdx |
-| 190 | ◐ 24.12 01:46 | fantana-vioara-sparta | Fântâna Vioara Spartă | BUCURESTI | 0/0/34 | content/posts/ro/Romania/bucuresti/fantana-vioara-sparta.mdx |
+| 190 | ✍ 24.12 | fantana-vioara-sparta | Fântâna Vioara Spartă | BUCURESTI | 0/0/34 | content/posts/ro/Romania/bucuresti/fantana-vioara-sparta.mdx |
 | 191 | ✍ 23.12 | cartierul-mic-mala-strana-praga | Cartierul Mic (Mala Strana) | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/cartierul-mic-mala-strana-praga.mdx |
 | 192 | ✍ 23.12 | muzeul-de-arta-a-iluziilor-din-praga | Muzeul de Artă a Iluziilor din Praga | PRAGA | 0/0/32 | content/posts/ro/cehia/praga/muzeul-de-arta-a-iluziilor-din-praga.mdx |
-| 193 | ◐ 24.12 01:46 | muzeul-national-al-satului-dimitrie-gusti | Muzeul Național al Satului Dimitrie Gusti | BUCURESTI | 0/0/31 | content/posts/ro/Romania/bucuresti/muzeul-national-al-satului-dimitrie-gusti.mdx |
+| 193 | ✍ 24.12 | muzeul-national-al-satului-dimitrie-gusti | Muzeul Național al Satului Dimitrie Gusti | BUCURESTI | 0/0/31 | content/posts/ro/Romania/bucuresti/muzeul-national-al-satului-dimitrie-gusti.mdx |
 | 194 | ✍ 23.12 | pestera-munticelu | 'Peștera Munticelu' | Bicaz | 0/0/30 | content/posts/ro/Romania/Neamt/Bicaz/pestera-munticelu.mdx |
-| 195 | ◐ 24.12 01:46 | muzeul-ferestroika | Muzeul Ferestroika | BUCURESTI | 0/0/28 | content/posts/ro/Romania/bucuresti/muzeul-ferestroika.mdx |
+| 195 | ✍ 24.12 | muzeul-ferestroika | Muzeul Ferestroika | BUCURESTI | 0/0/28 | content/posts/ro/Romania/bucuresti/muzeul-ferestroika.mdx |
 | 196 | ✍ 23.12 | biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga | Biserica Sfânta Maria Victorioasă și Pruncul Iisus din Praga | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfanta-maria-victorioasa-si-pruncul-iisus-din-praga.mdx |
 | 197 | ✍ 23.12 | biserica-sfantul-iacob-praga | Biserica Sfântul Iacob | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/biserica-sfantul-iacob-praga.mdx |
 | 198 | ✍ 23.12 | memorialul-victimelor-comunismului-praga | Memorialul Victimelor Comunismului | PRAGA | 0/0/27 | content/posts/ro/cehia/praga/memorialul-victimelor-comunismului-praga.mdx |
@@ -232,11 +232,11 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 223 | ✍ 23.12 | casa-memoriala-veronica-micle | 'Casa Memorială „Veronica Micle”' | TARGU NEAMT | 0/0/12 | content/posts/ro/Romania/Neamt/targu-neamt/casa-memoriala-veronica-micle.mdx |
 | 224 | ☐ | memorialul-jan-palach-praga | Memorialul Jan Palach | PRAGA | 0/0/11 | content/posts/ro/cehia/praga/memorialul-jan-palach-praga.mdx |
 | 225 | ◐ 24.12 01:57 | bucharest-mall | Bucharest Mall | BUCURESTI | 0/0/10 | content/posts/ro/Romania/bucuresti/bucharest-mall.mdx |
-| 226 | ☐ | muzeul-nicolae-minovici | Muzeul Nicolae Minovici | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-nicolae-minovici.mdx |
-| 227 | ☐ | muzeul-theodor-aman | Muzeul Theodor Aman | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-theodor-aman.mdx |
+| 226 | ◐ 24.12 02:15 | muzeul-nicolae-minovici | Muzeul Nicolae Minovici | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-nicolae-minovici.mdx |
+| 227 | ◐ 24.12 02:15 | muzeul-theodor-aman | Muzeul Theodor Aman | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/muzeul-theodor-aman.mdx |
 | 228 | ☐ | palatul-sternberg-praga | Palatul Sternberg | PRAGA | 0/0/9 | content/posts/ro/cehia/praga/palatul-sternberg-praga.mdx |
 | 229 | ☐ | statuia-lui-corneliu-coposu | Statuia lui Corneliu Coposu | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/statuia-lui-corneliu-coposu.mdx |
-| 230 | ☐ | monumentul-eroilor-aerului | Monumentul Eroilor Aerului | BUCURESTI | 0/0/7 | content/posts/ro/Romania/bucuresti/monumentul-eroilor-aerului.mdx |
+| 230 | ◐ 24.12 02:15 | monumentul-eroilor-aerului | Monumentul Eroilor Aerului | BUCURESTI | 0/0/7 | content/posts/ro/Romania/bucuresti/monumentul-eroilor-aerului.mdx |
 | 231 | ✍ 23.12 | muzeul-de-istorie-si-arheologie-piatra-neamt | 'Muzeul de Istorie și Arheologie Piatra Neamț' | PIATRA NEAMT | 0/0/7 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-istorie-si-arheologie-piatra-neamt.mdx |
 | 232 | ✍ 24.12 | klet | Klet' | CESKY KRUMLOV | 0/0/6 | content/posts/ro/cehia/cesky-krumlov/klet.mdx |
 | 233 | ☐ | muzeul-comunismului-praga | Muzeul Comunismului | PRAGA | 0/0/6 | content/posts/ro/cehia/praga/muzeul-comunismului-praga.mdx |

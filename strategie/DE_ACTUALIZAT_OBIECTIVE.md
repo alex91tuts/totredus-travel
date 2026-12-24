@@ -32,3 +32,4 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | vara 2027 | catedrala-patriarhala-din-bucuresti | restaurarea picturii din pridvor |
 | la publicare | muzeul-curtea-veche | stadiul lucrărilor de punere în siguranță, dată de redeschidere |
 | la publicare | muzeul-national-de-arta-al-romaniei | Galeria de Artă Decorativă, Zambaccian, Pallady: tot închise? |
+| la publicare | muzeul-ferestroika | s-a redeschis după renovare? preț 35 sau 39 € |
