@@ -37,3 +37,5 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | ianuarie 2027, apoi anual | muzeul-george-enescu | a început șantierul? termen nou de redeschidere |
 | la publicare | muzeul-ceh-al-muzicii-praga | s-a redeschis după 1 ianuarie 2027? dacă da, rescrie introducerea, „Pe scurt” și prima întrebare |
 | la publicare | muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck | s-a redeschis? (titlul și prima frază spun că e închis) |
+| la publicare | muzeul-nicolae-minovici | s-a redeschis? (titlul, intro, „Pe scurt” și prima întrebare spun că e închis) |
+| la 6 luni | teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov | hotărâri noi despre mutare și UNESCO |
