@@ -1,0 +1,166 @@
+{
+ "Posada del León de Oro": [
+  {
+   "nume": "Pensiune Vadu Izei",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 438,
+   "pret_noapte": 35,
+   "lat": 47.8741902,
+   "lng": 23.9323449
+  },
+  {
+   "nume": "Pensiunea Colt Alb",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 129,
+   "pret_noapte": 29,
+   "lat": 46.350026899999996,
+   "lng": 25.4313487
+  },
+  {
+   "nume": "Pensiunea La Domeniu",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 272,
+   "pret_noapte": 33,
+   "lat": 46.6183319,
+   "lng": 27.029642100000004
+  },
+  {
+   "nume": "Casa Irinuca",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 235,
+   "pret_noapte": 26,
+   "lat": 47.5681977,
+   "lng": 25.469103500000003
+  },
+  {
+   "nume": "Zaivan Retreat",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 101,
+   "pret_noapte": 34,
+   "lat": 45.17463430000001,
+   "lng": 25.669202499999997
+  },
+  {
+   "nume": "Cabana Victor vadu izei",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 139,
+   "pret_noapte": 33,
+   "lat": 47.8757606,
+   "lng": 23.88
+  },
+  {
+   "nume": "Agropensiunea Maria",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 134,
+   "pret_noapte": 41,
+   "lat": 47.630308199999995,
+   "lng": 23.683797800000004
+  },
+  {
+   "nume": "Pensiunea Poienita Apusenilor Albac",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 186,
+   "pret_noapte": 41,
+   "lat": 46.4525885,
+   "lng": 22.9502755
+  },
+  {
+   "nume": "Restaurant Pensiune la Maria",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 802,
+   "pret_noapte": 38,
+   "lat": 46.892982499999995,
+   "lng": 26.019441099999998
+  },
+  {
+   "nume": "Casa Cristina",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 157,
+   "pret_noapte": 39,
+   "lat": 47.529493699999996,
+   "lng": 25.4381773
+  },
+  {
+   "nume": "Éva Vendégház",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 76,
+   "pret_noapte": 41,
+   "lat": 46.3762586,
+   "lng": 25.223346400000004
+  },
+  {
+   "nume": "Pensiunea Sofia",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 67,
+   "pret_noapte": 37,
+   "lat": 47.84431610000001,
+   "lng": 23.995449999999998
+  },
+  {
+   "nume": "Pensiunea Sarmis",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1371,
+   "pret_noapte": 42,
+   "lat": 45.5129169,
+   "lng": 22.782398999999998
+  },
+  {
+   "nume": "Pensiunea Poiana Izvoarelor",
+   "stele": 4,
+   "nota": 3.8,
+   "recenzii": 1964,
+   "pret_noapte": 40,
+   "lat": 47.364137,
+   "lng": 25.292086299999998
+  },
+  {
+   "nume": "Casa Topliceanu",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 132,
+   "pret_noapte": 43,
+   "lat": 45.4184075,
+   "lng": 25.544178799999997
+  },
+  {
+   "nume": "Pensiunea Arthur",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 286,
+   "pret_noapte": 40,
+   "lat": 45.0541981,
+   "lng": 24.3281623
+  },
+  {
+   "nume": "StudioRasnov",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 44,
+   "pret_noapte": 38,
+   "lat": 45.5930642,
+   "lng": 25.4623986
+  },
+  {
+   "nume": "Katalin",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 73,
+   "pret_noapte": 41,
+   "lat": 45.6191104,
+   "lng": 25.7078617
+  }
+ ]
+}

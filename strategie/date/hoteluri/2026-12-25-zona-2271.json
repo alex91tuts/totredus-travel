@@ -1,0 +1,166 @@
+{
+ "boutique hotels Calle Atocha Madrid": [
+  {
+   "nume": "Hostal atocha 28",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 28,
+   "pret_noapte": 105,
+   "lat": 40.4134862,
+   "lng": -3.7018117999999998
+  },
+  {
+   "nume": "Hostal Atocha Almudena Martín",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 695,
+   "pret_noapte": 110,
+   "lat": 40.4133845,
+   "lng": -3.7010844
+  },
+  {
+   "nume": "B&B Hotel Madrid Centro Plaza Mayor",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 2146,
+   "pret_noapte": 163,
+   "lat": 40.4146193,
+   "lng": -3.705511
+  },
+  {
+   "nume": "CoolRooms Palacio de Atocha",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1099,
+   "pret_noapte": 337,
+   "lat": 40.4132015,
+   "lng": -3.7010965000000002
+  },
+  {
+   "nume": "Marina Rooms by GAMAHOSTELS",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 181,
+   "pret_noapte": 0,
+   "lat": 40.415199,
+   "lng": -3.7031487
+  },
+  {
+   "nume": "Atocha Hotel Madrid, Tapestry Collection by Hilton",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 710,
+   "pret_noapte": 249,
+   "lat": 40.4106312,
+   "lng": -3.6952776999999997
+  },
+  {
+   "nume": "Hotel Catalonia Puerta Del Sol",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1532,
+   "pret_noapte": 200,
+   "lat": 40.414026,
+   "lng": -3.7028643000000003
+  },
+  {
+   "nume": "Hostal Madrid Cervelo",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 780,
+   "pret_noapte": 0,
+   "lat": 40.4133845,
+   "lng": -3.7010844
+  },
+  {
+   "nume": "Madrid Downtown Hostel",
+   "stele": 0,
+   "nota": 3.3,
+   "recenzii": 505,
+   "pret_noapte": 35,
+   "lat": 40.412321999999996,
+   "lng": -3.699991
+  },
+  {
+   "nume": "Ch las Artes de Atocha",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 12,
+   "pret_noapte": 120,
+   "lat": 40.4111044,
+   "lng": -3.6957970999999996
+  },
+  {
+   "nume": "Axel Hotel Madrid",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2742,
+   "pret_noapte": 0,
+   "lat": 40.4131766,
+   "lng": -3.700576
+  },
+  {
+   "nume": "Hotel Mayerling Madrid - WEB OFICIAL",
+   "stele": 1,
+   "nota": 4.4,
+   "recenzii": 677,
+   "pret_noapte": 164,
+   "lat": 40.4135017,
+   "lng": -3.7049505999999996
+  },
+  {
+   "nume": "ITC Mora",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 1366,
+   "pret_noapte": 144,
+   "lat": 40.4112575,
+   "lng": -3.6931116999999998
+  },
+  {
+   "nume": "Mediodía Hotel",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 4069,
+   "pret_noapte": 152,
+   "lat": 40.4084225,
+   "lng": -3.6930039
+  },
+  {
+   "nume": "Hostal Castilla I - ATOCHA",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 264,
+   "pret_noapte": 108,
+   "lat": 40.4134757,
+   "lng": -3.7009466000000004
+  },
+  {
+   "nume": "URBANSEA Atocha 113",
+   "stele": 1,
+   "nota": 4,
+   "recenzii": 942,
+   "pret_noapte": 154,
+   "lat": 40.4103365,
+   "lng": -3.6946246
+  },
+  {
+   "nume": "Hostal Barrera",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 281,
+   "pret_noapte": 0,
+   "lat": 40.4106063,
+   "lng": -3.6959335
+  },
+  {
+   "nume": "DAS CARRETAS",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 42,
+   "pret_noapte": 0,
+   "lat": 40.4156829,
+   "lng": -3.7031286999999993
+  }
+ ]
+}

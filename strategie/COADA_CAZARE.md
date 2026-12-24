@@ -109,8 +109,8 @@ Modelele: obiective = `obiective-turistice-roma.mdx` (obiective.md), cazare = `c
 | 95 | ✅ 24.12.2026 | 6 | Dubrovnik | obiective (nou) | Obiective turistice Dubrovnik | obiective turistice dubrovnik (50), game of thrones dubrovnik (320), plaje dubrovnik (590) | obiective-turistice-dubrovnik | SERP slab. Zidurile (bilet oficial), Stradun, telecabina, Lokrum, plaje; legătură cu locuri-de-vizitat-croatia |
 | 96 | ✅ 24.12.2026 | 6 | Dubrovnik | cazare (nou) | Unde să stai în Dubrovnik | cazare dubrovnik (1.000) | cazare-dubrovnik | zone: Orașul vechi, Ploče, Lapad, Babin Kuk, Gruž, Cavtat |
 | 97 | ✅ 24.12.2026 | 6 | Dubrovnik | transfer (nou) | Cum ajungi de la aeroport în Dubrovnik | aeroport dubrovnik (1.600), zracna luka dubrovnik (1.600) | cum-ajungi-din-aeroport-in-dubrovnik | autobuzul Platanus/Atlas, taxi, transfer |
-| 98 | ☐ | 7 | Madrid | obiective (nou) | Obiective turistice Madrid | obiective turistice madrid (390), ce sa vizitezi in madrid | obiective-turistice-madrid | SERP slab (site-uri străine). Prado, Reina Sofía, Palatul Regal, Retiro, Bernabéu; ore gratuite oficiale |
-| 99 | ☐ | 7 | Madrid | cazare (nou) | Unde să stai în Madrid | cazare madrid (1.300) | cazare-madrid | zone: Sol/Centro, Huertas, Malasaña, Salamanca, La Latina, lângă Atocha |
+| 98 | ✅ 25.12.2026 | 7 | Madrid | obiective (nou) | Obiective turistice Madrid | obiective turistice madrid (390), ce sa vizitezi in madrid | obiective-turistice-madrid | SERP slab (site-uri străine). Prado, Reina Sofía, Palatul Regal, Retiro, Bernabéu; ore gratuite oficiale |
+| 99 | ✅ 25.12.2026 | 7 | Madrid | cazare (nou) | Unde să stai în Madrid | cazare madrid (1.300) | cazare-madrid | zone: Sol/Centro, Huertas, Malasaña, Salamanca, La Latina, lângă Atocha |
 | 100 | ☐ | 7 | Bologna | obiective (nou) | Obiective turistice Bologna | obiective turistice bologna (170) | obiective-turistice-bologna | SERP slab. Piazza Maggiore, Due Torri, Archiginnasio, porticuri, San Luca; legătură cu excursii-de-o-zi-din-florenta |
 | 101 | ☐ | 7 | Bologna | cazare (nou) | Unde să stai în Bologna | cazare bologna (880) | cazare-bologna | zone: centru, Università, lângă gară, Bolognina |
 

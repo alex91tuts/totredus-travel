@@ -1,0 +1,166 @@
+{
+ "hotels Paseo del Prado Madrid": [
+  {
+   "nume": "Brătescu Mansion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 744,
+   "pret_noapte": 143,
+   "lat": 45.5126552,
+   "lng": 25.3735882
+  },
+  {
+   "nume": "Pensiunea Cleopatra",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 354,
+   "pret_noapte": 32,
+   "lat": 46.5538233,
+   "lng": 24.5686757
+  },
+  {
+   "nume": "Main Square",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 492,
+   "pret_noapte": 32,
+   "lat": 45.6419807,
+   "lng": 25.588198499999997
+  },
+  {
+   "nume": "Bacolux Craiovița, Craiova",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 762,
+   "pret_noapte": 79,
+   "lat": 44.3366506,
+   "lng": 23.7651861
+  },
+  {
+   "nume": "Pensiunea ANA",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 889,
+   "pret_noapte": 34,
+   "lat": 46.9524721,
+   "lng": 26.494070699999998
+  },
+  {
+   "nume": "Hotel Poarta Transilvaniei",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 978,
+   "pret_noapte": 32,
+   "lat": 47.1628559,
+   "lng": 24.530809599999998
+  },
+  {
+   "nume": "Pensiunea La Iani",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 387,
+   "pret_noapte": 28,
+   "lat": 44.2139988,
+   "lng": 28.630205099999998
+  },
+  {
+   "nume": "Vidra Dacica",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 79,
+   "pret_noapte": 30,
+   "lat": 46.36852,
+   "lng": 22.8900546
+  },
+  {
+   "nume": "Calea Victoriei 54",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 122,
+   "pret_noapte": 27,
+   "lat": 44.4366753,
+   "lng": 26.0981268
+  },
+  {
+   "nume": "Bavaria Blu Hotel & Conference Center",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1741,
+   "pret_noapte": 70,
+   "lat": 44.2200014,
+   "lng": 28.6350977
+  },
+  {
+   "nume": "Pensiunea El Ryo",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 402,
+   "pret_noapte": 33,
+   "lat": 45.2395086,
+   "lng": 24.341250499999997
+  },
+  {
+   "nume": "Hotel Bohemia",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 735,
+   "pret_noapte": 76,
+   "lat": 46.567772999999995,
+   "lng": 26.8910603
+  },
+  {
+   "nume": "Casa Barocă",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 226,
+   "pret_noapte": 28,
+   "lat": 46.2188753,
+   "lng": 24.7921476
+  },
+  {
+   "nume": "Imperial",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 693,
+   "pret_noapte": 77,
+   "lat": 46.2251554,
+   "lng": 24.798147399999998
+  },
+  {
+   "nume": "Casa CĂLDURA Rodica strada Caraiman,nr.21",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 133,
+   "pret_noapte": 34,
+   "lat": 45.411166699999995,
+   "lng": 25.5295567
+  },
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 392,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  },
+  {
+   "nume": "Pensiunea El Passo",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 642,
+   "pret_noapte": 34,
+   "lat": 46.559509299999995,
+   "lng": 24.5776272
+  },
+  {
+   "nume": "Casa Roth",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 187,
+   "pret_noapte": 32,
+   "lat": 45.6404407,
+   "lng": 25.589065899999998
+  }
+ ]
+}

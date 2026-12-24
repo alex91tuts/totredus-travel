@@ -41,3 +41,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/obiective-turistice-dubrovnik — [NOU] Obiective turistice Dubrovnik: locurile unde s-a filmat Game of Thrones și alte atracții
 - https://toplocuri.ro/cazare-dubrovnik — [NOU] Cazare în Dubrovnik: trepte între ziduri, plajă în Lapad, feribot în Gruž
 - https://toplocuri.ro/cum-ajungi-din-aeroport-in-dubrovnik — [NOU] Aeroport Dubrovnik: cobori la Poarta Ploče, la întoarcere urci la telecabină
+- https://toplocuri.ro/obiective-turistice-madrid — [NOU] Top 15 atracții din Madrid
+- https://toplocuri.ro/cazare-madrid — [NOU] Zone centrale unde să stai în Madrid

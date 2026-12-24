@@ -1,0 +1,166 @@
+{
+ "hotels in Goya Madrid Spain": [
+  {
+   "nume": "Novotel Madrid Center",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 10035,
+   "pret_noapte": 236,
+   "lat": 40.4216398,
+   "lng": -3.6722838
+  },
+  {
+   "nume": "Numa Madrid Goya",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 76,
+   "pret_noapte": 201,
+   "lat": 40.428311799999996,
+   "lng": -3.6721997
+  },
+  {
+   "nume": "Apartamentos Goya 75",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 583,
+   "pret_noapte": 116,
+   "lat": 40.4253546,
+   "lng": -3.6787346999999997
+  },
+  {
+   "nume": "Feelathome Goya Apartments",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 44,
+   "pret_noapte": 0,
+   "lat": 40.4260778,
+   "lng": -3.6750598999999995
+  },
+  {
+   "nume": "Boutique Urban Madrid Serrano",
+   "stele": 3,
+   "nota": 2.7,
+   "recenzii": 890,
+   "pret_noapte": 101,
+   "lat": 40.4348866,
+   "lng": -3.6850671999999998
+  },
+  {
+   "nume": "Apart-Hotel Serrano Recoletos",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 1163,
+   "pret_noapte": 131,
+   "lat": 40.422775099999996,
+   "lng": -3.6900326999999997
+  },
+  {
+   "nume": "voco Madrid - Retiro by IHG",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 797,
+   "pret_noapte": 169,
+   "lat": 40.4133419,
+   "lng": -3.6680110999999997
+  },
+  {
+   "nume": "Feelathome Ventas Suites",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 96,
+   "pret_noapte": 136,
+   "lat": 40.4309684,
+   "lng": -3.6661821999999997
+  },
+  {
+   "nume": "DoubleTree by Hilton Madrid Principe de Vergara",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 35,
+   "pret_noapte": 244,
+   "lat": 40.4367266,
+   "lng": -3.6790311
+  },
+  {
+   "nume": "ibis Madrid Centro las Ventas",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 2979,
+   "pret_noapte": 138,
+   "lat": 40.430594299999996,
+   "lng": -3.6643197
+  },
+  {
+   "nume": "H10 Puerta de Alcalá",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3445,
+   "pret_noapte": 191,
+   "lat": 40.422182,
+   "lng": -3.681154
+  },
+  {
+   "nume": "Crowne Plaza Madrid Centre Retiro, an IHG Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 5265,
+   "pret_noapte": 218,
+   "lat": 40.4130323,
+   "lng": -3.669223
+  },
+  {
+   "nume": "Boutique Urban Madrid Génova",
+   "stele": 3,
+   "nota": 2.8,
+   "recenzii": 710,
+   "pret_noapte": 101,
+   "lat": 40.4285475,
+   "lng": -3.6943732
+  },
+  {
+   "nume": "Ayala 63 - The ARC Collection",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 49,
+   "pret_noapte": 0,
+   "lat": 40.4275634,
+   "lng": -3.6772782
+  },
+  {
+   "nume": "Hyatt Regency Hesperia Madrid",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2158,
+   "pret_noapte": 0,
+   "lat": 40.4388581,
+   "lng": -3.6915107999999996
+  },
+  {
+   "nume": "Hotel Vincci Soma",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 3420,
+   "pret_noapte": 332,
+   "lat": 40.4250624,
+   "lng": -3.6781603999999994
+  },
+  {
+   "nume": "Limehome Madrid Ventas",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 13,
+   "pret_noapte": 142,
+   "lat": 40.428273000000004,
+   "lng": -3.6638756
+  },
+  {
+   "nume": "Hostal La Nava",
+   "stele": 1,
+   "nota": 4.2,
+   "recenzii": 851,
+   "pret_noapte": 118,
+   "lat": 40.4267386,
+   "lng": -3.6718880000000005
+  }
+ ]
+}

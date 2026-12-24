@@ -1,0 +1,221 @@
+{
+"tipuri": [
+"ai_overview",
+"hotels_pack",
+"organic",
+"paid",
+"related_searches"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "hotels_pack",
+"rank": 1,
+"site": "",
+"titlu": "Hoteluri | Madrid"
+},
+{
+"tip": "hotels_pack",
+"rank": 2,
+"site": "",
+"titlu": "Site-uri web ale hotelurilor"
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.booking.com",
+"titlu": "Cele mai bune 10 hoteluri din Madrid, Spania (Prețuri de ..."
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.ro.kayak.com",
+"titlu": "Hoteluri din Madrid de la 8 €/noapte"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://christiantour.ro",
+"titlu": "Oferte, cazare, sejururi, vacante Madrid 2027"
+},
+{
+"tip": "paid",
+"rank": 1,
+"site": "http://www.booking.com",
+"titlu": "Cazare in Madrid - Rezervați acum - Cel mai bun preț garantat"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.agoda.com",
+"titlu": "hoteluri și cazare ieftină Madrid"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://www.trivago.ro",
+"titlu": "Hoteluri în Madrid de la 214 lei"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://www.airbnb.com.ro",
+"titlu": "Locuințe de vacanță în Madrid, Spania - Airbnb"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.momondo.ro",
+"titlu": "Madrid, Spania - Găsește hoteluri ieftine cu ..."
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.booking.com",
+"titlu": "Cele mai bune cazări din Community of Madrid, Spania"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.cozycozy.com",
+"titlu": "Cazare și Airbnb în Madrid la cel mai bun preț"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://www.skyscanner.ro",
+"titlu": "Caută hoteluri și locuri de cazare în Madrid de la 219 lei"
+},
+{
+"tip": "related_searches",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://www.veltravel.ro",
+"titlu": "Cazare in Madrid"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.vola.ro",
+"titlu": "Oferte de cazare în Madrid - Hoteluri"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://spania.directbooking.ro",
+"titlu": "Oferte Cazare Regiunea Madrid Spania 2027"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://ro.lastminute.com",
+"titlu": "Cazare Madrid 2026/2027 | Hoteluri ieftine în Madrid"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://www.momondo.ro",
+"titlu": "Hoteluri în Centro, în Madrid - Găsește oferte ieftine la ..."
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.booking.com",
+"titlu": "Căutați hoteluri în Community of Madrid, Spania"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://www.esky.ro",
+"titlu": "Căutare hoteluri în Madrid - Rezervare"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://www.aerotravel.ro",
+"titlu": "Hoteluri Madrid 2026"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://housinganywhere.com",
+"titlu": "Cazare de închiriat în Madrid, Spania"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://ro.planetofhotels.com",
+"titlu": "Hoteluri în Madrid, Spania - Planet of Hotels"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://traveltheme.com",
+"titlu": "Hoteluri Madrid, Spania | Rezervă Online"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://www.airbnb.com.ro",
+"titlu": "Locuințe de vacanță în Centro Madrid, Spania - Airbnb"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://www.booking.com",
+"titlu": "Cele mai bune hoteluri din Madrid centru, Madrid, Spania"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.hostelsclub.com",
+"titlu": "Cele mai bune pensiuni din Madrid începînd de la 9.99 EUR"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.karpaten.ro",
+"titlu": "Vacanta Madrid – Zone, Ghid și Preturi"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://amfostacolo.ro",
+"titlu": "Cazare MADRID - hoteluri, pensiuni, vile, apartamente ..."
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://spania.directbooking.ro",
+"titlu": "Cazare Hoteluri Madrid, Regiunea Madrid Spania 2027"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "https://www.idealista.com",
+"titlu": "Case și apartamente de închiriat în Madrid, Spania"
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://www.vacanta-eurotrip.ro",
+"titlu": "City Break Madrid | Zbor + Hotel de weekend - Eurotrip"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://www.helloholidays.ro",
+"titlu": "Cazari Madrid Centro — 610 hoteluri"
+}
+]
+}

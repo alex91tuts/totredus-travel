@@ -1,0 +1,166 @@
+{
+ "hotels Antón Martín Madrid Spain": [
+  {
+   "nume": "Vértice Roomspace Madrid",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 5231,
+   "pret_noapte": 58,
+   "lat": 40.332333399999996,
+   "lng": -3.7027643
+  },
+  {
+   "nume": "The Hat Madrid",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 4886,
+   "pret_noapte": 71,
+   "lat": 40.41431,
+   "lng": -3.70707
+  },
+  {
+   "nume": "ibis budget Madrid Albasanz",
+   "stele": 1,
+   "nota": 4.2,
+   "recenzii": 461,
+   "pret_noapte": 75,
+   "lat": 40.438893199999995,
+   "lng": -3.6232048
+  },
+  {
+   "nume": "B&B HOTEL MADRID Carabanchel",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 1041,
+   "pret_noapte": 69,
+   "lat": 40.3686686,
+   "lng": -3.7423990999999996
+  },
+  {
+   "nume": "LooP Alcalá Only Adults",
+   "stele": 0,
+   "nota": 3.1,
+   "recenzii": 103,
+   "pret_noapte": 63,
+   "lat": 40.438054799999996,
+   "lng": -3.6320400999999998
+  },
+  {
+   "nume": "B&B HOTEL Madrid Alcorcón",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 1642,
+   "pret_noapte": 71,
+   "lat": 40.3435878,
+   "lng": -3.8094259999999998
+  },
+  {
+   "nume": "ibis budget Madrid Calle Alcalá",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 3389,
+   "pret_noapte": 81,
+   "lat": 40.439320699999996,
+   "lng": -3.6269130999999994
+  },
+  {
+   "nume": "ibis budget Madrid Getafe",
+   "stele": 1,
+   "nota": 4.4,
+   "recenzii": 4038,
+   "pret_noapte": 73,
+   "lat": 40.2762356,
+   "lng": -3.6952143
+  },
+  {
+   "nume": "The Loft House Madrid",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 723,
+   "pret_noapte": 74,
+   "lat": 40.410109,
+   "lng": -3.7005002000000005
+  },
+  {
+   "nume": "11th Príncipe by Splendom Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 283,
+   "pret_noapte": 49,
+   "lat": 40.4157472,
+   "lng": -3.7001222
+  },
+  {
+   "nume": "B&B HOTEL Madrid San Fermin",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 294,
+   "pret_noapte": 90,
+   "lat": 40.366982,
+   "lng": -3.6933719999999997
+  },
+  {
+   "nume": "Rox Madrid",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 736,
+   "pret_noapte": 59,
+   "lat": 40.4184699,
+   "lng": -3.7085254999999995
+  },
+  {
+   "nume": "Holiday Inn Express Madrid - Rivas",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2755,
+   "pret_noapte": 103,
+   "lat": 40.3528507,
+   "lng": -3.5483933999999997
+  },
+  {
+   "nume": "ibis Madrid Alcobendas",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 2891,
+   "pret_noapte": 93,
+   "lat": 40.5301749,
+   "lng": -3.6511717
+  },
+  {
+   "nume": "Safestay Madrid Central",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 2515,
+   "pret_noapte": 61,
+   "lat": 40.427967599999995,
+   "lng": -3.6982627
+  },
+  {
+   "nume": "Hotel Dinastia",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 1434,
+   "pret_noapte": 70,
+   "lat": 40.3173177,
+   "lng": -3.7424956999999996
+  },
+  {
+   "nume": "Hotel Dorsett",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 729,
+   "pret_noapte": 79,
+   "lat": 40.3215892,
+   "lng": -3.743341
+  },
+  {
+   "nume": "Exe Convention Plaza Madrid",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 2883,
+   "pret_noapte": 93,
+   "lat": 40.514627499999996,
+   "lng": -3.6733518
+  }
+ ]
+}

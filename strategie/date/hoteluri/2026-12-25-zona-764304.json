@@ -1,0 +1,157 @@
+{
+ "hotels Cava Baja Madrid": [
+  {
+   "nume": "Brătescu Mansion",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 744,
+   "pret_noapte": 143,
+   "lat": 45.5126552,
+   "lng": 25.3735882
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 99,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Crowne Plaza Constanta - Mamaia Beach",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 434,
+   "pret_noapte": 125,
+   "lat": 44.2724116,
+   "lng": 28.620519599999998
+  },
+  {
+   "nume": "Resort EuroPark Fundata",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 2161,
+   "pret_noapte": 57,
+   "lat": 45.433255599999995,
+   "lng": 25.2978521
+  },
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 69,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  },
+  {
+   "nume": "SUNSET RESORT",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 21,
+   "pret_noapte": 0,
+   "lat": 45.073678799999996,
+   "lng": 29.2240499
+  },
+  {
+   "nume": "Zaivan Retreat",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 101,
+   "pret_noapte": 34,
+   "lat": 45.17463430000001,
+   "lng": 25.669202499999997
+  },
+  {
+   "nume": "Cascada Hotel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 438,
+   "pret_noapte": 64,
+   "lat": 45.2032751,
+   "lng": 24.242155399999998
+  },
+  {
+   "nume": "Septimia Resort",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 3519,
+   "pret_noapte": 0,
+   "lat": 46.3133382,
+   "lng": 25.287988000000002
+  },
+  {
+   "nume": "Conacul Bernady Gyorgy",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 28,
+   "pret_noapte": 0,
+   "lat": 46.60372650000001,
+   "lng": 25.0897941
+  },
+  {
+   "nume": "Millennium Hub&Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 502,
+   "pret_noapte": 84,
+   "lat": 44.1898664,
+   "lng": 28.650648099999994
+  },
+  {
+   "nume": "The wolf creek",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 12,
+   "pret_noapte": 0,
+   "lat": 45.907778199999996,
+   "lng": 22.3684571
+  },
+  {
+   "nume": "Bodó Garden - Lemnia",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 55,
+   "pret_noapte": 0,
+   "lat": 46.079287699999995,
+   "lng": 26.264820999999998
+  },
+  {
+   "nume": "CASA CRISTIAN 4* cazare & restaurant",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 29,
+   "pret_noapte": 71,
+   "lat": 45.599707699999996,
+   "lng": 22.9601319
+  },
+  {
+   "nume": "Hotel Opera",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 371,
+   "pret_noapte": 92,
+   "lat": 45.7531282,
+   "lng": 21.2236849
+  },
+  {
+   "nume": "Porumbacu Garden",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 142,
+   "pret_noapte": 0,
+   "lat": 45.707704299999996,
+   "lng": 24.477549099999997
+  },
+  {
+   "nume": "La Ceaune & Hanul Ceaunelor Voronet",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 354,
+   "pret_noapte": 50,
+   "lat": 47.5199788,
+   "lng": 25.8653074
+  }
+ ]
+}

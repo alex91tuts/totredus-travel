@@ -1,0 +1,166 @@
+{
+ "hotels in Chueca Madrid": [
+  {
+   "nume": "Only YOU Boutique Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 3081,
+   "pret_noapte": 296,
+   "lat": 40.4222542,
+   "lng": -3.6957011999999994
+  },
+  {
+   "nume": "Password to Madrid Chueca",
+   "stele": 4,
+   "nota": 2.8,
+   "recenzii": 16,
+   "pret_noapte": 159,
+   "lat": 40.4233603,
+   "lng": -3.7008091
+  },
+  {
+   "nume": "B&B HOTEL Madrid Centro Fuencarral 52",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1763,
+   "pret_noapte": 119,
+   "lat": 40.423513,
+   "lng": -3.7005735000000004
+  },
+  {
+   "nume": "POSTCODE Chueca",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 20,
+   "pret_noapte": 315,
+   "lat": 40.4204577,
+   "lng": -3.6974834000000003
+  },
+  {
+   "nume": "Mante House",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 8,
+   "pret_noapte": 202,
+   "lat": 40.422256399999995,
+   "lng": -3.7026419
+  },
+  {
+   "nume": "Queen’s House Chueca, Madrid",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 22,
+   "pret_noapte": 165,
+   "lat": 40.4215644,
+   "lng": -3.6980226999999997
+  },
+  {
+   "nume": "B&B HOTEL",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 511,
+   "pret_noapte": 138,
+   "lat": 40.4232124,
+   "lng": -3.7004522
+  },
+  {
+   "nume": "Jc Rooms Chueca",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1525,
+   "pret_noapte": 101,
+   "lat": 40.421008799999996,
+   "lng": -3.7003918999999996
+  },
+  {
+   "nume": "Petit Palace Chueca",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1806,
+   "pret_noapte": 164,
+   "lat": 40.420354499999995,
+   "lng": -3.7010851999999996
+  },
+  {
+   "nume": "7 Islas Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1497,
+   "pret_noapte": 178,
+   "lat": 40.421205199999996,
+   "lng": -3.7019282
+  },
+  {
+   "nume": "Hostal Chueca",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 1743,
+   "pret_noapte": 48,
+   "lat": 40.4232997,
+   "lng": -3.6988252999999998
+  },
+  {
+   "nume": "Woohoo Rooms Chueca",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 308,
+   "pret_noapte": 149,
+   "lat": 40.4207667,
+   "lng": -3.6983834
+  },
+  {
+   "nume": "H10 Villa de la Reina Boutique Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1765,
+   "pret_noapte": 216,
+   "lat": 40.4200443,
+   "lng": -3.7002791999999998
+  },
+  {
+   "nume": "Amazinn Places Madrid Chueca",
+   "stele": 0,
+   "nota": 2,
+   "recenzii": 3,
+   "pret_noapte": 223,
+   "lat": 40.4207447,
+   "lng": -3.700320799999999
+  },
+  {
+   "nume": "Slow suites chueca",
+   "stele": 4,
+   "nota": 3.2,
+   "recenzii": 16,
+   "pret_noapte": 194,
+   "lat": 40.4216694,
+   "lng": -3.69934
+  },
+  {
+   "nume": "Madrid SmartRentals Chueca II",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 445,
+   "pret_noapte": 130,
+   "lat": 40.42250980000001,
+   "lng": -3.7000009999999994
+  },
+  {
+   "nume": "Trees Coliving Chueca",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 17,
+   "pret_noapte": 0,
+   "lat": 40.421858,
+   "lng": -3.6997212
+  },
+  {
+   "nume": "Hotel du Temps (Madrid)",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 128,
+   "pret_noapte": 213,
+   "lat": 40.4211677,
+   "lng": -3.7030048
+  }
+ ]
+}

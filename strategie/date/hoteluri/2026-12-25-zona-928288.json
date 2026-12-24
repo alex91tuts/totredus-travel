@@ -1,0 +1,166 @@
+{
+ "hotels Plaza Mayor Madrid": [
+  {
+   "nume": "Hotel Eurostars Plaza Mayor",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1847,
+   "pret_noapte": 150,
+   "lat": 40.4130792,
+   "lng": -3.703986
+  },
+  {
+   "nume": "Hotel Dorsett",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 729,
+   "pret_noapte": 79,
+   "lat": 40.3215892,
+   "lng": -3.743341
+  },
+  {
+   "nume": "ibis Madrid Alcobendas",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 2891,
+   "pret_noapte": 80,
+   "lat": 40.5301749,
+   "lng": -3.6511717
+  },
+  {
+   "nume": "The Hat Madrid",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 4886,
+   "pret_noapte": 71,
+   "lat": 40.41431,
+   "lng": -3.70707
+  },
+  {
+   "nume": "Vértice Roomspace Madrid",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 5231,
+   "pret_noapte": 59,
+   "lat": 40.332333399999996,
+   "lng": -3.7027643
+  },
+  {
+   "nume": "Exe Convention Plaza Madrid",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 2883,
+   "pret_noapte": 87,
+   "lat": 40.514627499999996,
+   "lng": -3.6733518
+  },
+  {
+   "nume": "Sercotel AB Rivas",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 2501,
+   "pret_noapte": 75,
+   "lat": 40.3392299,
+   "lng": -3.5327482
+  },
+  {
+   "nume": "ibis budget Madrid Calle Alcalá",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 3389,
+   "pret_noapte": 69,
+   "lat": 40.439320699999996,
+   "lng": -3.6269130999999994
+  },
+  {
+   "nume": "Globales Acis y Galatea",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 903,
+   "pret_noapte": 78,
+   "lat": 40.45039010000001,
+   "lng": -3.6130130000000005
+  },
+  {
+   "nume": "ibis Madrid Calle Alcalá",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 3863,
+   "pret_noapte": 83,
+   "lat": 40.4393557,
+   "lng": -3.6263109000000004
+  },
+  {
+   "nume": "Plaza Mayor Suites & Apartments",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 402,
+   "pret_noapte": 174,
+   "lat": 40.4142594,
+   "lng": -3.7064735000000004
+  },
+  {
+   "nume": "B&B Hotel Madrid Centro Plaza Mayor",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 2146,
+   "pret_noapte": 154,
+   "lat": 40.4146193,
+   "lng": -3.705511
+  },
+  {
+   "nume": "Zel Madrid",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 2825,
+   "pret_noapte": 0,
+   "lat": 40.419961,
+   "lng": -3.702185
+  },
+  {
+   "nume": "Hotel Dinastia",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 1434,
+   "pret_noapte": 65,
+   "lat": 40.3173177,
+   "lng": -3.7424956999999996
+  },
+  {
+   "nume": "Hotel Madrid Río",
+   "stele": 2,
+   "nota": 3.5,
+   "recenzii": 2499,
+   "pret_noapte": 89,
+   "lat": 40.3886679,
+   "lng": -3.7004043999999996
+  },
+  {
+   "nume": "11th Príncipe by Splendom Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 283,
+   "pret_noapte": 49,
+   "lat": 40.4157472,
+   "lng": -3.7001222
+  },
+  {
+   "nume": "ibis budget Madrid Albasanz",
+   "stele": 1,
+   "nota": 4.2,
+   "recenzii": 461,
+   "pret_noapte": 73,
+   "lat": 40.438893199999995,
+   "lng": -3.6232048
+  },
+  {
+   "nume": "Hostal Mayor",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 373,
+   "pret_noapte": 126,
+   "lat": 40.4163652,
+   "lng": -3.7055735999999992
+  }
+ ]
+}

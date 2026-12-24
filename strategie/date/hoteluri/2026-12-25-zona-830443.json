@@ -1,0 +1,166 @@
+{
+ "hotels near Puerta del Sol Madrid": [
+  {
+   "nume": "Hotel Moderno",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 2435,
+   "pret_noapte": 144,
+   "lat": 40.4170417,
+   "lng": -3.7048905
+  },
+  {
+   "nume": "Hotel Atlántico",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1556,
+   "pret_noapte": 168,
+   "lat": 40.4204053,
+   "lng": -3.7045863000000003
+  },
+  {
+   "nume": "Hotel Mirador Puerta del Sol",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 287,
+   "pret_noapte": 141,
+   "lat": 40.4175441,
+   "lng": -3.7028006999999996
+  },
+  {
+   "nume": "Woohoo Rooms Boutique Sol",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 290,
+   "pret_noapte": 134,
+   "lat": 40.416315600000004,
+   "lng": -3.7030524
+  },
+  {
+   "nume": "Hotel Catalonia Puerta Del Sol",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1532,
+   "pret_noapte": 182,
+   "lat": 40.414026,
+   "lng": -3.7028643000000003
+  },
+  {
+   "nume": "Hotel Petit Palace Puerta del Sol",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1169,
+   "pret_noapte": 165,
+   "lat": 40.4170258,
+   "lng": -3.7050916999999997
+  },
+  {
+   "nume": "Hotel Victoria 4",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1426,
+   "pret_noapte": 157,
+   "lat": 40.416379,
+   "lng": -3.701742399999999
+  },
+  {
+   "nume": "B&B HOTEL Madrid Centro Puerta del Sol",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 2965,
+   "pret_noapte": 190,
+   "lat": 40.4176607,
+   "lng": -3.7027403
+  },
+  {
+   "nume": "Hotel Quatro Puerta Del Sol",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1700,
+   "pret_noapte": 159,
+   "lat": 40.4170692,
+   "lng": -3.6999198999999994
+  },
+  {
+   "nume": "Hotel Europa",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 3143,
+   "pret_noapte": 168,
+   "lat": 40.4175032,
+   "lng": -3.7033914999999995
+  },
+  {
+   "nume": "Globales Acis y Galatea",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 903,
+   "pret_noapte": 72,
+   "lat": 40.45039010000001,
+   "lng": -3.6130130000000005
+  },
+  {
+   "nume": "Hotel Ateneo Puerta del Sol",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 703,
+   "pret_noapte": 158,
+   "lat": 40.4182378,
+   "lng": -3.7024151
+  },
+  {
+   "nume": "Hotel Dorsett",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 729,
+   "pret_noapte": 72,
+   "lat": 40.3215892,
+   "lng": -3.743341
+  },
+  {
+   "nume": "Madridcito B&B",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 163,
+   "pret_noapte": 91,
+   "lat": 40.4180078,
+   "lng": -3.7025434999999995
+  },
+  {
+   "nume": "Petit Palace Plaza del Carmen",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1167,
+   "pret_noapte": 136,
+   "lat": 40.4190328,
+   "lng": -3.7029893
+  },
+  {
+   "nume": "Petit Palace Preciados",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1547,
+   "pret_noapte": 161,
+   "lat": 40.4181053,
+   "lng": -3.7043429
+  },
+  {
+   "nume": "The Hat Madrid",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 4886,
+   "pret_noapte": 71,
+   "lat": 40.41431,
+   "lng": -3.70707
+  },
+  {
+   "nume": "Plaza Mayor Suites & Apartments",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 402,
+   "pret_noapte": 158,
+   "lat": 40.4142594,
+   "lng": -3.7064735000000004
+  }
+ ]
+}

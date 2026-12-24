@@ -1,0 +1,166 @@
+{
+ "hotels Calle Goya Serrano Madrid": [
+  {
+   "nume": "Hotel Atlántico",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1556,
+   "pret_noapte": 168,
+   "lat": 40.4204053,
+   "lng": -3.7045863000000003
+  },
+  {
+   "nume": "11th Príncipe by Splendom Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 283,
+   "pret_noapte": 44,
+   "lat": 40.4157472,
+   "lng": -3.7001222
+  },
+  {
+   "nume": "Hotel Eurostars Plaza Mayor",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1847,
+   "pret_noapte": 136,
+   "lat": 40.4130792,
+   "lng": -3.703986
+  },
+  {
+   "nume": "Hotel Moderno",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 2435,
+   "pret_noapte": 144,
+   "lat": 40.4170417,
+   "lng": -3.7048905
+  },
+  {
+   "nume": "Petit Palace Plaza del Carmen",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1167,
+   "pret_noapte": 136,
+   "lat": 40.4190328,
+   "lng": -3.7029893
+  },
+  {
+   "nume": "Intelier Palacio San Martín",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1477,
+   "pret_noapte": 181,
+   "lat": 40.4186427,
+   "lng": -3.7067589
+  },
+  {
+   "nume": "Pestana Collection Plaza Mayor",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1298,
+   "pret_noapte": 236,
+   "lat": 40.414784999999995,
+   "lng": -3.7071859999999996
+  },
+  {
+   "nume": "Globales Acis y Galatea",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 903,
+   "pret_noapte": 72,
+   "lat": 40.45039010000001,
+   "lng": -3.6130130000000005
+  },
+  {
+   "nume": "Petit Palace Alcalá",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1596,
+   "pret_noapte": 168,
+   "lat": 40.418320099999995,
+   "lng": -3.6993136
+  },
+  {
+   "nume": "Hotel Regente Madrid",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 3311,
+   "pret_noapte": 131,
+   "lat": 40.4197096,
+   "lng": -3.7043006
+  },
+  {
+   "nume": "Hotel Urban",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 2194,
+   "pret_noapte": 225,
+   "lat": 40.416444899999995,
+   "lng": -3.6986025999999996
+  },
+  {
+   "nume": "UMusic Hotel Madrid",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1513,
+   "pret_noapte": 192,
+   "lat": 40.4153449,
+   "lng": -3.7041017
+  },
+  {
+   "nume": "Hotel Quatro Puerta Del Sol",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1700,
+   "pret_noapte": 163,
+   "lat": 40.4170692,
+   "lng": -3.6999198999999994
+  },
+  {
+   "nume": "Hyatt Centric Gran Via Madrid",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 2522,
+   "pret_noapte": 323,
+   "lat": 40.419935599999995,
+   "lng": -3.7038052999999995
+  },
+  {
+   "nume": "Petit Palace Tres Cruces",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1579,
+   "pret_noapte": 122,
+   "lat": 40.4193518,
+   "lng": -3.7028045000000005
+  },
+  {
+   "nume": "Hotel Catalonia Las Cortes",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1635,
+   "pret_noapte": 205,
+   "lat": 40.4146326,
+   "lng": -3.6994388000000002
+  },
+  {
+   "nume": "Hotel Regina Madrid",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 3095,
+   "pret_noapte": 244,
+   "lat": 40.417913299999995,
+   "lng": -3.6998775000000004
+  },
+  {
+   "nume": "Hotel Boutique Traveler 360",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 80,
+   "pret_noapte": 55,
+   "lat": 40.4332753,
+   "lng": -3.6434932000000004
+  }
+ ]
+}

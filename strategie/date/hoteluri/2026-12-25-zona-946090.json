@@ -1,0 +1,166 @@
+{
+ "hotels Gran Via Madrid": [
+  {
+   "nume": "Hotel Atlántico",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1556,
+   "pret_noapte": 168,
+   "lat": 40.4204053,
+   "lng": -3.7045863000000003
+  },
+  {
+   "nume": "Pestana CR7 Gran Vía Madrid",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 3315,
+   "pret_noapte": 199,
+   "lat": 40.419993,
+   "lng": -3.703249
+  },
+  {
+   "nume": "Hotel Negresco Gran Vía Madrid",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 554,
+   "pret_noapte": 90,
+   "lat": 40.419603099999996,
+   "lng": -3.704204
+  },
+  {
+   "nume": "Hyatt Centric Gran Via Madrid",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 2522,
+   "pret_noapte": 323,
+   "lat": 40.419935599999995,
+   "lng": -3.7038052999999995
+  },
+  {
+   "nume": "Petit Palace Cliper Gran Vía",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1712,
+   "pret_noapte": 131,
+   "lat": 40.4197001,
+   "lng": -3.7036048999999998
+  },
+  {
+   "nume": "Globales Acis y Galatea",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 903,
+   "pret_noapte": 72,
+   "lat": 40.45039010000001,
+   "lng": -3.6130130000000005
+  },
+  {
+   "nume": "The Hat Madrid",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 4886,
+   "pret_noapte": 71,
+   "lat": 40.41431,
+   "lng": -3.70707
+  },
+  {
+   "nume": "Petit Palace Alcalá",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1596,
+   "pret_noapte": 168,
+   "lat": 40.418320099999995,
+   "lng": -3.6993136
+  },
+  {
+   "nume": "Hotel Eurostars Plaza Mayor",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1847,
+   "pret_noapte": 136,
+   "lat": 40.4130792,
+   "lng": -3.703986
+  },
+  {
+   "nume": "11th Príncipe by Splendom Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 283,
+   "pret_noapte": 44,
+   "lat": 40.4157472,
+   "lng": -3.7001222
+  },
+  {
+   "nume": "Woohoo Rooms Boutique Sol",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 290,
+   "pret_noapte": 134,
+   "lat": 40.416315600000004,
+   "lng": -3.7030524
+  },
+  {
+   "nume": "suites you gran vía",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 264,
+   "pret_noapte": 115,
+   "lat": 40.419750199999996,
+   "lng": -3.7002221
+  },
+  {
+   "nume": "Hotel Catalonia Puerta Del Sol",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1532,
+   "pret_noapte": 182,
+   "lat": 40.414026,
+   "lng": -3.7028643000000003
+  },
+  {
+   "nume": "Plaza Mayor Suites & Apartments",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 402,
+   "pret_noapte": 158,
+   "lat": 40.4142594,
+   "lng": -3.7064735000000004
+  },
+  {
+   "nume": "Hotel Regente Madrid",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 3311,
+   "pret_noapte": 131,
+   "lat": 40.4197096,
+   "lng": -3.7043006
+  },
+  {
+   "nume": "Hotel Boutique Traveler 360",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 80,
+   "pret_noapte": 55,
+   "lat": 40.4332753,
+   "lng": -3.6434932000000004
+  },
+  {
+   "nume": "Hotel Dorsett",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 729,
+   "pret_noapte": 72,
+   "lat": 40.3215892,
+   "lng": -3.743341
+  },
+  {
+   "nume": "Petit Palace Plaza del Carmen",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1167,
+   "pret_noapte": 136,
+   "lat": 40.4190328,
+   "lng": -3.7029893
+  }
+ ]
+}

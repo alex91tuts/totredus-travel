@@ -1,0 +1,166 @@
+{
+ "hotels in Salamanca district Madrid": [
+  {
+   "nume": "Feelathome Ventas Suites",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 96,
+   "pret_noapte": 118,
+   "lat": 40.4309684,
+   "lng": -3.6661821999999997
+  },
+  {
+   "nume": "H10 Puerta de Alcalá",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3445,
+   "pret_noapte": 165,
+   "lat": 40.422182,
+   "lng": -3.681154
+  },
+  {
+   "nume": "Bedsone Center",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 203,
+   "pret_noapte": 57,
+   "lat": 40.4424871,
+   "lng": -3.6631191
+  },
+  {
+   "nume": "Novotel Madrid Center",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 10035,
+   "pret_noapte": 196,
+   "lat": 40.4216398,
+   "lng": -3.6722838
+  },
+  {
+   "nume": "InterContinental Madrid by IHG",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 5054,
+   "pret_noapte": 272,
+   "lat": 40.43651,
+   "lng": -3.69006
+  },
+  {
+   "nume": "Wipton by Petit Palace",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 707,
+   "pret_noapte": 241,
+   "lat": 40.424027200000005,
+   "lng": -3.6854173999999995
+  },
+  {
+   "nume": "Tótem Madrid Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 638,
+   "pret_noapte": 281,
+   "lat": 40.426529699999996,
+   "lng": -3.6854560999999997
+  },
+  {
+   "nume": "Relais & Châteaux Hotel Heritage Madrid",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 439,
+   "pret_noapte": 331,
+   "lat": 40.434877,
+   "lng": -3.6789438000000003
+  },
+  {
+   "nume": "Hotel Fénix Gran Meliá - The Leading Hotels of the World",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1837,
+   "pret_noapte": 364,
+   "lat": 40.426552,
+   "lng": -3.68921
+  },
+  {
+   "nume": "Iconic Suites",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 107,
+   "pret_noapte": 106,
+   "lat": 40.4431533,
+   "lng": -3.6744630999999996
+  },
+  {
+   "nume": "Hotel NH Madrid Balboa",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1465,
+   "pret_noapte": 173,
+   "lat": 40.43589,
+   "lng": -3.681832
+  },
+  {
+   "nume": "Hotel Puerta America Madrid",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 6904,
+   "pret_noapte": 126,
+   "lat": 40.4406864,
+   "lng": -3.6701104
+  },
+  {
+   "nume": "VP Jardín de Recoletos",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 700,
+   "pret_noapte": 255,
+   "lat": 40.422307499999995,
+   "lng": -3.6891681000000003
+  },
+  {
+   "nume": "Hotel Atipico Madrid",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 547,
+   "pret_noapte": 126,
+   "lat": 40.42884,
+   "lng": -3.6666512
+  },
+  {
+   "nume": "Apartamentos Goya 75",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 583,
+   "pret_noapte": 91,
+   "lat": 40.4253546,
+   "lng": -3.6787346999999997
+  },
+  {
+   "nume": "abba Madrid Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2863,
+   "pret_noapte": 159,
+   "lat": 40.438834,
+   "lng": -3.6727229999999995
+  },
+  {
+   "nume": "Hyatt Regency Hesperia Madrid",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2158,
+   "pret_noapte": 0,
+   "lat": 40.4388581,
+   "lng": -3.6915107999999996
+  },
+  {
+   "nume": "Hotel One Shot Recoletos",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 726,
+   "pret_noapte": 166,
+   "lat": 40.4209045,
+   "lng": -3.6913681
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "hotels Paseo Infanta Isabel Atocha Madrid": [
+  {
+   "nume": "Hotel PAX Atocha",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 294,
+   "pret_noapte": 146,
+   "lat": 40.401726,
+   "lng": -3.6891694000000004
+  },
+  {
+   "nume": "8Rooms Madrid",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 586,
+   "pret_noapte": 104,
+   "lat": 40.406566399999996,
+   "lng": -3.6828852999999993
+  },
+  {
+   "nume": "LATROUPE Prado Hostel Madrid",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1001,
+   "pret_noapte": 59,
+   "lat": 40.4068438,
+   "lng": -3.6930579999999997
+  },
+  {
+   "nume": "ITC Mora",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 1366,
+   "pret_noapte": 131,
+   "lat": 40.4112575,
+   "lng": -3.6931116999999998
+  },
+  {
+   "nume": "Hotel NH Madrid Atocha",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1781,
+   "pret_noapte": 184,
+   "lat": 40.407689999999995,
+   "lng": -3.689457
+  },
+  {
+   "nume": "11th Príncipe by Splendom Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 283,
+   "pret_noapte": 49,
+   "lat": 40.4157472,
+   "lng": -3.7001222
+  },
+  {
+   "nume": "Mediodía Hotel",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 4069,
+   "pret_noapte": 152,
+   "lat": 40.4084225,
+   "lng": -3.6930039
+  },
+  {
+   "nume": "Colectia Stays Atocha",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 451,
+   "pret_noapte": 161,
+   "lat": 40.4095261,
+   "lng": -3.6938362000000002
+  },
+  {
+   "nume": "CC Atocha",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 876,
+   "pret_noapte": 126,
+   "lat": 40.405572899999996,
+   "lng": -3.6948451999999996
+  },
+  {
+   "nume": "Only You Hotel, Atocha",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 6954,
+   "pret_noapte": 219,
+   "lat": 40.4072946,
+   "lng": -3.688325
+  },
+  {
+   "nume": "Bob W Madrid Atocha",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 785,
+   "pret_noapte": 143,
+   "lat": 40.402984,
+   "lng": -3.6976761000000002
+  },
+  {
+   "nume": "Hostal Bruña Paseo del Prado",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 592,
+   "pret_noapte": 134,
+   "lat": 40.4126031,
+   "lng": -3.6943886000000004
+  },
+  {
+   "nume": "Hotel Agumar Atocha",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 5745,
+   "pret_noapte": 193,
+   "lat": 40.4070045,
+   "lng": -3.6832013
+  },
+  {
+   "nume": "FAR HOME ATOCHA",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 1426,
+   "pret_noapte": 71,
+   "lat": 40.4132944,
+   "lng": -3.7008818
+  },
+  {
+   "nume": "Numa Madrid Atocha",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 31,
+   "pret_noapte": 157,
+   "lat": 40.4052333,
+   "lng": -3.694629
+  },
+  {
+   "nume": "Hotel One Shot Prado",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 657,
+   "pret_noapte": 159,
+   "lat": 40.415146400000005,
+   "lng": -3.6981344
+  },
+  {
+   "nume": "The Loft House Madrid",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 723,
+   "pret_noapte": 74,
+   "lat": 40.410109,
+   "lng": -3.7005002000000005
+  },
+  {
+   "nume": "Emba Room",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 72,
+   "pret_noapte": 99,
+   "lat": 40.4000066,
+   "lng": -3.6995538999999997
+  }
+ ]
+}

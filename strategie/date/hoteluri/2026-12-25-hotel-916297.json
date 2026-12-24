@@ -1,0 +1,148 @@
+{
+ "Hotel Atlántico Madrid": [
+  {
+   "nume": "Hotel Atlántico",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1556,
+   "pret_noapte": 186,
+   "lat": 40.4204053,
+   "lng": -3.7045863000000003
+  }
+ ],
+ "Hotel Catalonia Puerta del Sol Madrid": [
+  {
+   "nume": "Hotel Acapulco",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1356,
+   "pret_noapte": 34,
+   "lat": 44.07071200000001,
+   "lng": 28.6384416
+  }
+ ],
+ "Hotel Moderno Madrid": [
+  {
+   "nume": "Hotel Moderno",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 2435,
+   "pret_noapte": 189,
+   "lat": 40.4170417,
+   "lng": -3.7048905
+  }
+ ],
+ "The Hat Madrid": [],
+ "Pestana Plaza Mayor Madrid": [],
+ "Room Mate Alba Madrid": [],
+ "Catalonia Las Cortes Madrid": [],
+ "Casual del Teatro Madrid": [],
+ "Hostal Persal Madrid": [],
+ "7 Islas Hotel Madrid": [
+  {
+   "nume": "LooP Alcalá Only Adults",
+   "stele": 0,
+   "nota": 3.1,
+   "recenzii": 103,
+   "pret_noapte": 69,
+   "lat": 40.438054799999996,
+   "lng": -3.6320400999999998
+  }
+ ],
+ "B&B HOTEL Madrid Centro Fuencarral 52": [
+  {
+   "nume": "B&B HOTEL Madrid Centro Fuencarral 52",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1763,
+   "pret_noapte": 173,
+   "lat": 40.423513,
+   "lng": -3.7005735000000004
+  }
+ ],
+ "Onefam Madrid Hostel": [
+  {
+   "nume": "Curtea Brâncovenească",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 1293,
+   "pret_noapte": 33,
+   "lat": 44.186550499999996,
+   "lng": 28.6461264
+  }
+ ],
+ "Only YOU Boutique Hotel Madrid": [
+  {
+   "nume": "7 Islas Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1497,
+   "pret_noapte": 206,
+   "lat": 40.421205199999996,
+   "lng": -3.7019282
+  }
+ ],
+ "H10 Villa de la Reina Madrid": [],
+ "VP Jardín de Recoletos Madrid": [],
+ "Tótem Madrid Hotel": [
+  {
+   "nume": "Hotel Acapulco",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1356,
+   "pret_noapte": 34,
+   "lat": 44.07071200000001,
+   "lng": 28.6384416
+  }
+ ],
+ "Catalonia Goya Madrid": [],
+ "Hotel Heritage Madrid Relais Chateaux": [],
+ "Posada del León de Oro Madrid": [],
+ "Posada del Dragón Madrid": [],
+ "Hotel Porcel Ganivet Madrid": [
+  {
+   "nume": "The Hat Madrid",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 4886,
+   "pret_noapte": 99,
+   "lat": 40.41431,
+   "lng": -3.70707
+  }
+ ],
+ "2060 The Newton Hostel Madrid": [
+  {
+   "nume": "2060 The Newton Hostel",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 3285,
+   "pret_noapte": 93,
+   "lat": 40.4118849,
+   "lng": -3.7034371999999993
+  }
+ ],
+ "Only YOU Hotel Atocha Madrid": [],
+ "Catalonia Atocha Madrid": [],
+ "Hotel PAX Atocha Madrid": [
+  {
+   "nume": "Hotel PAX Atocha",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 294,
+   "pret_noapte": 157,
+   "lat": 40.401726,
+   "lng": -3.6891694000000004
+  }
+ ],
+ "Dear Hotel Madrid": [
+  {
+   "nume": "Eurostars Madrid Congress",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2563,
+   "pret_noapte": 77,
+   "lat": 40.5344775,
+   "lng": -3.6214348
+  }
+ ]
+}

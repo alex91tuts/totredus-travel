@@ -1,0 +1,166 @@
+{
+ "hotels La Latina Cava Baja Madrid Spain": [
+  {
+   "nume": "The Hat Madrid",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 4886,
+   "pret_noapte": 71,
+   "lat": 40.41431,
+   "lng": -3.70707
+  },
+  {
+   "nume": "abracadabra suites you",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 381,
+   "pret_noapte": 70,
+   "lat": 40.4123015,
+   "lng": -3.7136921999999997
+  },
+  {
+   "nume": "Plaza Mayor Suites & Apartments",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 402,
+   "pret_noapte": 174,
+   "lat": 40.4142594,
+   "lng": -3.7064735000000004
+  },
+  {
+   "nume": "Hotel Eurostars Plaza Mayor",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1847,
+   "pret_noapte": 176,
+   "lat": 40.4130792,
+   "lng": -3.703986
+  },
+  {
+   "nume": "Apartamentos Cava Baja",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 48,
+   "pret_noapte": 192,
+   "lat": 40.413310599999996,
+   "lng": -3.708052
+  },
+  {
+   "nume": "4 Bears Sharehome",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 226,
+   "pret_noapte": 111,
+   "lat": 40.4112777,
+   "lng": -3.7040746
+  },
+  {
+   "nume": "Hotel One Shot La Latina",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 61,
+   "pret_noapte": 147,
+   "lat": 40.409868599999996,
+   "lng": -3.7130491
+  },
+  {
+   "nume": "B&B Hotel Madrid Centro Plaza Mayor",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 2146,
+   "pret_noapte": 163,
+   "lat": 40.4146193,
+   "lng": -3.705511
+  },
+  {
+   "nume": "L & H Latina",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1139,
+   "pret_noapte": 165,
+   "lat": 40.4091561,
+   "lng": -3.7114746000000003
+  },
+  {
+   "nume": "Posada del León de Oro",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1607,
+   "pret_noapte": 0,
+   "lat": 40.4131869,
+   "lng": -3.7085254999999995
+  },
+  {
+   "nume": "Hotel porcel ganivet",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 2996,
+   "pret_noapte": 151,
+   "lat": 40.4082199,
+   "lng": -3.7107675999999996
+  },
+  {
+   "nume": "Hotel Cortezo",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2122,
+   "pret_noapte": 172,
+   "lat": 40.41367220000001,
+   "lng": -3.7035722
+  },
+  {
+   "nume": "MH Apartments Central Madrid",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 259,
+   "pret_noapte": 188,
+   "lat": 40.4126389,
+   "lng": -3.7048698999999994
+  },
+  {
+   "nume": "Ok Hostel Madrid",
+   "stele": 1,
+   "nota": 4.6,
+   "recenzii": 3129,
+   "pret_noapte": 67,
+   "lat": 40.411146099999996,
+   "lng": -3.7067866
+  },
+  {
+   "nume": "Petit Palace Plaza Mayor",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1446,
+   "pret_noapte": 214,
+   "lat": 40.4160136,
+   "lng": -3.7091000999999997
+  },
+  {
+   "nume": "Modular Rooms Hotels",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 361,
+   "pret_noapte": 50,
+   "lat": 40.4118145,
+   "lng": -3.7047978
+  },
+  {
+   "nume": "Hostal Inter Plaza Mayor",
+   "stele": 2,
+   "nota": 2.8,
+   "recenzii": 937,
+   "pret_noapte": 68,
+   "lat": 40.415495299999996,
+   "lng": -3.7062003999999997
+  },
+  {
+   "nume": "The Central House Lavapiés",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 1643,
+   "pret_noapte": 93,
+   "lat": 40.410761,
+   "lng": -3.7059615999999997
+  }
+ ]
+}

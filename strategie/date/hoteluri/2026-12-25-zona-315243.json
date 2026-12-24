@@ -1,0 +1,166 @@
+{
+ "hotels in Barrio de las Letras Huertas Madrid": [
+  {
+   "nume": "Artistic Bed and Breakfast",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 261,
+   "pret_noapte": 150,
+   "lat": 40.4139166,
+   "lng": -3.6981951999999993
+  },
+  {
+   "nume": "Hotel Villa Real",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1451,
+   "pret_noapte": 185,
+   "lat": 40.4155273,
+   "lng": -3.6970423
+  },
+  {
+   "nume": "Hotel Catalonia Puerta Del Sol",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 1532,
+   "pret_noapte": 182,
+   "lat": 40.414026,
+   "lng": -3.7028643000000003
+  },
+  {
+   "nume": "11th Príncipe by Splendom Suites",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 283,
+   "pret_noapte": 44,
+   "lat": 40.4157472,
+   "lng": -3.7001222
+  },
+  {
+   "nume": "Room Mate Collection Alba",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 851,
+   "pret_noapte": 187,
+   "lat": 40.413722,
+   "lng": -3.7003329999999997
+  },
+  {
+   "nume": "Hotel One Shot Prado",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 657,
+   "pret_noapte": 133,
+   "lat": 40.415146400000005,
+   "lng": -3.6981344
+  },
+  {
+   "nume": "Room Mate Alicia, Madrid",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 772,
+   "pret_noapte": 177,
+   "lat": 40.4144797,
+   "lng": -3.7001102
+  },
+  {
+   "nume": "Hotel Catalonia Las Cortes",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 1635,
+   "pret_noapte": 205,
+   "lat": 40.4146326,
+   "lng": -3.6994388000000002
+  },
+  {
+   "nume": "Hotel Urban",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 2194,
+   "pret_noapte": 225,
+   "lat": 40.416444899999995,
+   "lng": -3.6986025999999996
+  },
+  {
+   "nume": "Hostal Evoke Madrid",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 291,
+   "pret_noapte": 130,
+   "lat": 40.413329999999995,
+   "lng": -3.7010199999999998
+  },
+  {
+   "nume": "Hostal atocha 28",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 28,
+   "pret_noapte": 95,
+   "lat": 40.4134862,
+   "lng": -3.7018117999999998
+  },
+  {
+   "nume": "Soho Boutique Congreso",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 758,
+   "pret_noapte": 182,
+   "lat": 40.416781199999996,
+   "lng": -3.6974334
+  },
+  {
+   "nume": "Calamo Guesthouse",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 118,
+   "pret_noapte": 152,
+   "lat": 40.4139166,
+   "lng": -3.6981951999999993
+  },
+  {
+   "nume": "Casual del Teatro Madrid",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 1605,
+   "pret_noapte": 140,
+   "lat": 40.4164019,
+   "lng": -3.6995696000000002
+  },
+  {
+   "nume": "Hotel NH Collection Madrid Palacio de Tepa",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1571,
+   "pret_noapte": 288,
+   "lat": 40.413835,
+   "lng": -3.7016169999999997
+  },
+  {
+   "nume": "Hotel Quatro Puerta Del Sol",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 1700,
+   "pret_noapte": 163,
+   "lat": 40.4170692,
+   "lng": -3.6999198999999994
+  },
+  {
+   "nume": "Hotel Vincci Soho",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4176,
+   "pret_noapte": 285,
+   "lat": 40.4148722,
+   "lng": -3.6984037999999995
+  },
+  {
+   "nume": "Hotel Madrid Reina Victoria",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2565,
+   "pret_noapte": 0,
+   "lat": 40.4146362,
+   "lng": -3.7013804
+  }
+ ]
+}

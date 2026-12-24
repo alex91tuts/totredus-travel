@@ -1,0 +1,166 @@
+{
+ "hotels in Malasana Madrid": [
+  {
+   "nume": "LETOH Gran Via",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 798,
+   "pret_noapte": 121,
+   "lat": 40.4224836,
+   "lng": -3.7108312
+  },
+  {
+   "nume": "Inhala Hotel Garden",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 7086,
+   "pret_noapte": 152,
+   "lat": 40.4206587,
+   "lng": -3.7085482
+  },
+  {
+   "nume": "Pestana CR7 Gran Vía Madrid",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 3315,
+   "pret_noapte": 223,
+   "lat": 40.419993,
+   "lng": -3.703249
+  },
+  {
+   "nume": "Onefam Madrid Hostel",
+   "stele": 2,
+   "nota": 4.6,
+   "recenzii": 745,
+   "pret_noapte": 43,
+   "lat": 40.427878799999995,
+   "lng": -3.7076841000000003
+  },
+  {
+   "nume": "Hotel Indigo Madrid - Princesa by IHG",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1631,
+   "pret_noapte": 188,
+   "lat": 40.43057,
+   "lng": -3.7168999999999994
+  },
+  {
+   "nume": "Hotel Emperador",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 5035,
+   "pret_noapte": 196,
+   "lat": 40.421408199999995,
+   "lng": -3.7081698999999997
+  },
+  {
+   "nume": "Hotel Sterling Gran Vía",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2483,
+   "pret_noapte": 141,
+   "lat": 40.4230619,
+   "lng": -3.7076458000000003
+  },
+  {
+   "nume": "ibis Styles Madrid centro Maravillas",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 634,
+   "pret_noapte": 176,
+   "lat": 40.4287138,
+   "lng": -3.7029410000000005
+  },
+  {
+   "nume": "Room Mate Macarena, Madrid Gran Vía",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 2351,
+   "pret_noapte": 202,
+   "lat": 40.4206305,
+   "lng": -3.7068784999999997
+  },
+  {
+   "nume": "Hotel Casón del Tormes",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1292,
+   "pret_noapte": 133,
+   "lat": 40.422335,
+   "lng": -3.7116089999999997
+  },
+  {
+   "nume": "B&B HOTEL Madrid Centro Fuencarral 52",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1763,
+   "pret_noapte": 130,
+   "lat": 40.423513,
+   "lng": -3.7005735000000004
+  },
+  {
+   "nume": "Petit Palace Alcalá",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1596,
+   "pret_noapte": 213,
+   "lat": 40.418320099999995,
+   "lng": -3.6993136
+  },
+  {
+   "nume": "HOTEL EXE MONCLOA",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 3426,
+   "pret_noapte": 160,
+   "lat": 40.433759699999996,
+   "lng": -3.717466
+  },
+  {
+   "nume": "Muralto Madrid Princesa",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 920,
+   "pret_noapte": 128,
+   "lat": 40.4291433,
+   "lng": -3.7168522999999998
+  },
+  {
+   "nume": "Líbere Madrid Malasaña",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 323,
+   "pret_noapte": 237,
+   "lat": 40.4273737,
+   "lng": -3.7027209
+  },
+  {
+   "nume": "Hotel Boutique | Vitium Urban Suites",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 932,
+   "pret_noapte": 127,
+   "lat": 40.42231470000001,
+   "lng": -3.7095800999999997
+  },
+  {
+   "nume": "Dear Hotel Madrid",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 8052,
+   "pret_noapte": 184,
+   "lat": 40.4233742,
+   "lng": -3.7104263
+  },
+  {
+   "nume": "Hotel Riu Plaza España",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 15134,
+   "pret_noapte": 277,
+   "lat": 40.4240286,
+   "lng": -3.7111637
+  }
+ ]
+}
