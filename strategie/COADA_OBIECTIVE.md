@@ -228,7 +228,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 219 | ✍ 23.12 | schitul-agapia-veche | 'Schitul Agapia Veche' | AGAPIA | 0/0/14 | content/posts/ro/Romania/Neamt/Agapia/schitul-agapia-veche.mdx |
 | 220 | ☐ | cimitirul-vechi-evreiesc-din-praga | Cimitirul Vechi Evreiesc din Praga | PRAGA | 0/0/13 | content/posts/ro/cehia/praga/cimitirul-vechi-evreiesc-din-praga.mdx |
 | 221 | ✍ 24.12 | coloana-ciumei | Coloana Ciumei | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/coloana-ciumei.mdx |
-| 222 | ◐ 24.12 01:40 | muzeul-fotoatelier-seidel | Muzeul Fotoatelier Seidel | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/muzeul-fotoatelier-seidel.mdx |
+| 222 | ✍ 24.12 | muzeul-fotoatelier-seidel | Muzeul Fotoatelier Seidel | CESKY KRUMLOV | 0/0/13 | content/posts/ro/cehia/cesky-krumlov/muzeul-fotoatelier-seidel.mdx |
 | 223 | ✍ 23.12 | casa-memoriala-veronica-micle | 'Casa Memorială „Veronica Micle”' | TARGU NEAMT | 0/0/12 | content/posts/ro/Romania/Neamt/targu-neamt/casa-memoriala-veronica-micle.mdx |
 | 224 | ☐ | memorialul-jan-palach-praga | Memorialul Jan Palach | PRAGA | 0/0/11 | content/posts/ro/cehia/praga/memorialul-jan-palach-praga.mdx |
 | 225 | ◐ 24.12 01:57 | bucharest-mall | Bucharest Mall | BUCURESTI | 0/0/10 | content/posts/ro/Romania/bucuresti/bucharest-mall.mdx |
@@ -238,10 +238,10 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 229 | ☐ | statuia-lui-corneliu-coposu | Statuia lui Corneliu Coposu | BUCURESTI | 0/0/9 | content/posts/ro/Romania/bucuresti/statuia-lui-corneliu-coposu.mdx |
 | 230 | ☐ | monumentul-eroilor-aerului | Monumentul Eroilor Aerului | BUCURESTI | 0/0/7 | content/posts/ro/Romania/bucuresti/monumentul-eroilor-aerului.mdx |
 | 231 | ✍ 23.12 | muzeul-de-istorie-si-arheologie-piatra-neamt | 'Muzeul de Istorie și Arheologie Piatra Neamț' | PIATRA NEAMT | 0/0/7 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-istorie-si-arheologie-piatra-neamt.mdx |
-| 232 | ◐ 24.12 01:40 | klet | Klet' | CESKY KRUMLOV | 0/0/6 | content/posts/ro/cehia/cesky-krumlov/klet.mdx |
+| 232 | ✍ 24.12 | klet | Klet' | CESKY KRUMLOV | 0/0/6 | content/posts/ro/cehia/cesky-krumlov/klet.mdx |
 | 233 | ☐ | muzeul-comunismului-praga | Muzeul Comunismului | PRAGA | 0/0/6 | content/posts/ro/cehia/praga/muzeul-comunismului-praga.mdx |
 | 234 | ☐ | muzeul-tehnic-national-praga | Muzeul Tehnic Național | PRAGA | 0/0/6 | content/posts/ro/cehia/praga/muzeul-tehnic-national-praga.mdx |
-| 235 | ◐ 24.12 01:40 | gradina-castelului | Grădina Castelului | CESKY KRUMLOV | 0/0/5 | content/posts/ro/cehia/cesky-krumlov/gradina-castelului.mdx |
+| 235 | ✍ 24.12 | gradina-castelului | Grădina Castelului | CESKY KRUMLOV | 0/0/5 | content/posts/ro/cehia/cesky-krumlov/gradina-castelului.mdx |
 | 236 | ☐ | manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga | Mănăstirea Sfânta Agnes din Boemia - Galeria Națională Praga | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga.mdx |
 | 237 | ✍ 23.12 | muzeul-de-etnografie-din-piatra-neamt | 'Muzeul de Etnografie din Piatra Neamț' | PIATRA NEAMT | 0/0/5 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-etnografie-din-piatra-neamt.mdx |
 | 238 | ☐ | muzeul-george-severeanu | Muzeul George Severeanu | BUCURESTI | 0/0/5 | content/posts/ro/Romania/bucuresti/muzeul-george-severeanu.mdx |
@@ -250,7 +250,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 241 | ✍ 23.12 | casa-memoriala-alexandru-vlahuta-din-agapia | 'Casa Memorială „Alexandru Vlahuță” din Agapia' | AGAPIA | 0/0/4 | content/posts/ro/Romania/Neamt/Agapia/casa-memoriala-alexandru-vlahuta-din-agapia.mdx |
 | 242 | ☐ | casa-municipala-praga | Casa Municipală | PRAGA | 0/0/4 | content/posts/ro/cehia/praga/casa-municipala-praga.mdx |
 | 243 | ☐ | monumentul-national-de-pe-vitkov-praga | Monumentul Național de pe Vítkov | PRAGA | 0/0/4 | content/posts/ro/cehia/praga/monumentul-national-de-pe-vitkov-praga.mdx |
-| 244 | ☐ | muzeul-moldavitelor | Muzeul Moldavitelor | CESKY KRUMLOV | 0/0/4 | content/posts/ro/cehia/cesky-krumlov/muzeul-moldavitelor.mdx |
+| 244 | ◐ 24.12 02:10 | muzeul-moldavitelor | Muzeul Moldavitelor | CESKY KRUMLOV | 0/0/4 | content/posts/ro/cehia/cesky-krumlov/muzeul-moldavitelor.mdx |
 | 245 | ⚠ dublură cu palatul-sutu | muzeul-municipiului-bucuresti | Muzeul Municipiului București | BUCURESTI | 0/0/4 | content/posts/ro/Romania/bucuresti/muzeul-municipiului-bucuresti.mdx |
 | 246 | ☐ | galeria-figurilor-de-otel-praga | Galeria Figurilor de Oțel | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/galeria-figurilor-de-otel-praga.mdx |
 | 247 | ☐ | muzeul-aviatiei-kbely-praga | Muzeul Aviației Kbely | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/muzeul-aviatiei-kbely-praga.mdx |
@@ -267,7 +267,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 258 | ☐ | fosta-berarie-cesky-krumlov | Fosta Berărie Cesky Krumlov | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/fosta-berarie-cesky-krumlov.mdx |
 | 259 | ☐ | muzeul-comertului-cesky-krumlov | Muzeul Comerțului Český Krumlov | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/muzeul-comertului-cesky-krumlov.mdx |
 | 260 | ☐ | muzeul-regional-din-cesky-krumlov | Muzeul Regional din Cesky Krumlov | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/muzeul-regional-din-cesky-krumlov.mdx |
-| 261 | ☐ | teatrul-castelului | Teatrul Castelului | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/teatrul-castelului.mdx |
+| 261 | ◐ 24.12 02:10 | teatrul-castelului | Teatrul Castelului | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/teatrul-castelului.mdx |
 | 262 | ☐ | biserica-maicii-domnului-din-zapada-praga | Biserica Maicii Domnului din Zăpadă | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/biserica-maicii-domnului-din-zapada-praga.mdx |
 | 263 | ☐ | biserica-sfantul-iost | Biserica Sfântul Ioșt | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/biserica-sfantul-iost.mdx |
 | 264 | ☐ | biserica-sfantul-vitus | Biserica Sfântul Vitus | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/biserica-sfantul-vitus.mdx |
@@ -312,5 +312,5 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 303 | ☐ | sinagoga-din-cesky-krumlov | Sinagoga din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/sinagoga-din-cesky-krumlov.mdx |
 | 304 | ☐ | strada-celetná-praga | Strada Celetná | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/strada-celetná-praga.mdx |
 | 305 | ☐ | strada-siroka-cesky-krumlov | Strada Siroka Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/strada-siroka-cesky-krumlov.mdx |
-| 306 | ☐ | teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov | Teatrul în aer liber cu scenă rotativă din Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov.mdx |
+| 306 | ◐ 24.12 02:10 | teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov | Teatrul în aer liber cu scenă rotativă din Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov.mdx |
 | 307 | ☐ | vitkuv-hradek | Vitkův Hrádek | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/vitkuv-hradek.mdx |
