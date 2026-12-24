@@ -261,7 +261,7 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 252 | ◐ 24.12 02:19 | casa-filipescu-cesianu | Casa Filipescu-Cesianu | BUCURESTI | 0/0/2 | content/posts/ro/Romania/bucuresti/casa-filipescu-cesianu.mdx |
 | 253 | ☐ | gradina-vrtba-praga | Grădina Vrtba | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/gradina-vrtba-praga.mdx |
 | 254 | ☐ | muzeul-kgb-praga | Muzeul KGB | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/muzeul-kgb-praga.mdx |
-| 255 | ☐ | muzeul-national-tehnic-profesor-inginer-dimitrie-leonida | Muzeul Național Tehnic Profesor Inginer Dimitrie Leonida | BUCURESTI | 0/0/2 | content/posts/ro/Romania/bucuresti/muzeul-national-tehnic-profesor-inginer-dimitrie-leonida.mdx |
+| 255 | ◐ 24.12 02:34 | muzeul-national-tehnic-profesor-inginer-dimitrie-leonida | Muzeul Național Tehnic Profesor Inginer Dimitrie Leonida | BUCURESTI | 0/0/2 | content/posts/ro/Romania/bucuresti/muzeul-national-tehnic-profesor-inginer-dimitrie-leonida.mdx |
 | 256 | ✍ 23.12 | muzeul-vivant-din-agapia | 'Muzeul Vivant din Agapia' | AGAPIA | 0/0/2 | content/posts/ro/Romania/Neamt/Agapia/muzeul-vivant-din-agapia.mdx |
 | 257 | ⚠ dublură cu monumentul-national-cultural-vysehrad-praga | zidurile-cetatii-vysehrad-praga | Zidurile cetății Vysehrad | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/zidurile-cetatii-vysehrad-praga.mdx |
 | 258 | ☐ | fosta-berarie-cesky-krumlov | Fosta Berărie Cesky Krumlov | CESKY KRUMLOV | 0/0/1 | content/posts/ro/cehia/cesky-krumlov/fosta-berarie-cesky-krumlov.mdx |
@@ -303,9 +303,9 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 294 | ☐ | muzeul-theodor-pallady | Muzeul Theodor Pallady | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-theodor-pallady.mdx |
 | 295 | ☐ | muzeul-torturii | Muzeul Torturii | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii.mdx |
 | 296 | ☐ | muzeul-torturii-din-cesky-krumlov | Muzeul Torturii din Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/muzeul-torturii-din-cesky-krumlov.mdx |
-| 297 | ☐ | muzeul-țaranului-roman | Muzeul Țăranului Român | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-țaranului-roman.mdx |
+| 297 | ◐ 24.12 02:34 | muzeul-țaranului-roman | Muzeul Țăranului Român | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/muzeul-țaranului-roman.mdx |
 | 298 | ☐ | nový-svět-praga | Nový Svět | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/nový-svět-praga.mdx |
-| 299 | ☐ | opera-nationala-bucuresti | Opera Națională București | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/opera-nationala-bucuresti.mdx |
+| 299 | ◐ 24.12 02:34 | opera-nationala-bucuresti | Opera Națională București | BUCURESTI | 0/0/0 | content/posts/ro/Romania/bucuresti/opera-nationala-bucuresti.mdx |
 | 300 | ☐ | parcul-mestsky | Parcul Mestsky | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/parcul-mestsky.mdx |
 | 301 | ✍ 24.12 | piata-svornosti | Piața Svornosti | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/piata-svornosti.mdx |
 | 302 | ☐ | pivovar-eggenberg | Pivovar Eggenberg | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/pivovar-eggenberg.mdx |
