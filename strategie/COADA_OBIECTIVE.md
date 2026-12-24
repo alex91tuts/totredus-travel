@@ -239,10 +239,10 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 230 | ✍ 24.12 | monumentul-eroilor-aerului | Monumentul Eroilor Aerului | BUCURESTI | 0/0/7 | content/posts/ro/Romania/bucuresti/monumentul-eroilor-aerului.mdx |
 | 231 | ✍ 23.12 | muzeul-de-istorie-si-arheologie-piatra-neamt | 'Muzeul de Istorie și Arheologie Piatra Neamț' | PIATRA NEAMT | 0/0/7 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-istorie-si-arheologie-piatra-neamt.mdx |
 | 232 | ✍ 24.12 | klet | Klet' | CESKY KRUMLOV | 0/0/6 | content/posts/ro/cehia/cesky-krumlov/klet.mdx |
-| 233 | ◐ 24.12 02:38 | muzeul-comunismului-praga | Muzeul Comunismului | PRAGA | 0/0/6 | content/posts/ro/cehia/praga/muzeul-comunismului-praga.mdx |
-| 234 | ◐ 24.12 02:38 | muzeul-tehnic-national-praga | Muzeul Tehnic Național | PRAGA | 0/0/6 | content/posts/ro/cehia/praga/muzeul-tehnic-national-praga.mdx |
+| 233 | ✍ 24.12 | muzeul-comunismului-praga | Muzeul Comunismului | PRAGA | 0/0/6 | content/posts/ro/cehia/praga/muzeul-comunismului-praga.mdx |
+| 234 | ✍ 24.12 | muzeul-tehnic-national-praga | Muzeul Tehnic Național | PRAGA | 0/0/6 | content/posts/ro/cehia/praga/muzeul-tehnic-national-praga.mdx |
 | 235 | ✍ 24.12 | gradina-castelului | Grădina Castelului | CESKY KRUMLOV | 0/0/5 | content/posts/ro/cehia/cesky-krumlov/gradina-castelului.mdx |
-| 236 | ◐ 24.12 02:38 | manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga | Mănăstirea Sfânta Agnes din Boemia - Galeria Națională Praga | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga.mdx |
+| 236 | ✍ 24.12 | manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga | Mănăstirea Sfânta Agnes din Boemia - Galeria Națională Praga | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/manastirea-sfanta-agnes-din-boemia-galeria-nationala-praga.mdx |
 | 237 | ✍ 23.12 | muzeul-de-etnografie-din-piatra-neamt | 'Muzeul de Etnografie din Piatra Neamț' | PIATRA NEAMT | 0/0/5 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-etnografie-din-piatra-neamt.mdx |
 | 238 | ✍ 24.12 | muzeul-george-severeanu | Muzeul George Severeanu | BUCURESTI | 0/0/5 | content/posts/ro/Romania/bucuresti/muzeul-george-severeanu.mdx |
 | 239 | ◐ 24.12 02:57 | muzeul-karel-zeman-praga | Muzeul Karel Zeman | PRAGA | 0/0/5 | content/posts/ro/cehia/praga/muzeul-karel-zeman-praga.mdx |
@@ -255,12 +255,12 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 246 | ◐ 24.12 03:03 | galeria-figurilor-de-otel-praga | Galeria Figurilor de Oțel | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/galeria-figurilor-de-otel-praga.mdx |
 | 247 | ◐ 24.12 03:03 | muzeul-aviatiei-kbely-praga | Muzeul Aviației Kbely | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/muzeul-aviatiei-kbely-praga.mdx |
 | 248 | ✍ 23.12 | muzeul-de-arta-eneolitica-cucuteni-din-piatra-neamt | 'Muzeul de Artă Eneolitică | PIATRA NEAMT | 0/0/3 | content/posts/ro/Romania/Neamt/piatra-neamt/muzeul-de-arta-eneolitica-cucuteni-din-piatra-neamt.mdx |
-| 249 | ☐ | muzeul-legendelor-filmului-din-praga | Muzeul Legendelor Filmului din Praga | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/muzeul-legendelor-filmului-din-praga.mdx |
-| 250 | ☐ | rudolfinum-praga | Rudolfinum | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/rudolfinum-praga.mdx |
+| 249 | ◐ 24.12 03:11 | muzeul-legendelor-filmului-din-praga | Muzeul Legendelor Filmului din Praga | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/muzeul-legendelor-filmului-din-praga.mdx |
+| 250 | ◐ 24.12 03:11 | rudolfinum-praga | Rudolfinum | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/rudolfinum-praga.mdx |
 | 251 | ☐ | zidul-foamei-praga | Zidul Foamei | PRAGA | 0/0/3 | content/posts/ro/cehia/praga/zidul-foamei-praga.mdx |
 | 252 | ✍ 24.12 | casa-filipescu-cesianu | Casa Filipescu-Cesianu | BUCURESTI | 0/0/2 | content/posts/ro/Romania/bucuresti/casa-filipescu-cesianu.mdx |
 | 253 | ☐ | gradina-vrtba-praga | Grădina Vrtba | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/gradina-vrtba-praga.mdx |
-| 254 | ☐ | muzeul-kgb-praga | Muzeul KGB | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/muzeul-kgb-praga.mdx |
+| 254 | ◐ 24.12 03:11 | muzeul-kgb-praga | Muzeul KGB | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/muzeul-kgb-praga.mdx |
 | 255 | ✍ 24.12 | muzeul-national-tehnic-profesor-inginer-dimitrie-leonida | Muzeul Național Tehnic Profesor Inginer Dimitrie Leonida | BUCURESTI | 0/0/2 | content/posts/ro/Romania/bucuresti/muzeul-national-tehnic-profesor-inginer-dimitrie-leonida.mdx |
 | 256 | ✍ 23.12 | muzeul-vivant-din-agapia | 'Muzeul Vivant din Agapia' | AGAPIA | 0/0/2 | content/posts/ro/Romania/Neamt/Agapia/muzeul-vivant-din-agapia.mdx |
 | 257 | ⚠ dublură cu monumentul-national-cultural-vysehrad-praga | zidurile-cetatii-vysehrad-praga | Zidurile cetății Vysehrad | PRAGA | 0/0/2 | content/posts/ro/cehia/praga/zidurile-cetatii-vysehrad-praga.mdx |
