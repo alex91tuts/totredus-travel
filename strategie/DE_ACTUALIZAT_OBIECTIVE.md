@@ -45,3 +45,5 @@ Pagini scrise corect la data publicării, dar care trebuie revăzute la termenul
 | la publicare | galeria-figurilor-de-otel-praga | mai e deschisă? biletele online sunt anunțate doar până pe 28.02.2027 |
 | la publicare | monumentul-national-de-pe-vitkov-praga | belvederea și mausoleul: tot închise? |
 | aprilie 2027 | muzeul-aviatiei-kbely-praga | data deschiderii sezonului (anunțat pentru mai) |
+| la publicare | muzeul-kgb-praga | mai e deschis la Zborovská 10? program și preț (n-are site) |
+| la publicare | rudolfinum-praga | prețurile la repetițiile generale |
