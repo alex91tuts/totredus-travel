@@ -277,15 +277,15 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 268 | ✍ 24.12 | castelul-troja-praga | Castelul Troja | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/castelul-troja-praga.mdx |
 | 269 | ✍ 24.12 | centrul-de-arta-contemporana-dox-praga | Centrul de Artă Contemporană DOX | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/centrul-de-arta-contemporana-dox-praga.mdx |
 | 270 | ✍ 24.12 | centrul-de-arta-egon-schiele | Centrul de Artă Egon Schiele | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/centrul-de-arta-egon-schiele.mdx |
-| 271 | ◐ 24.12 03:58 | centrul-de-informare-cesky-krumlov | Centrul de Informare Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/centrul-de-informare-cesky-krumlov.mdx |
+| 271 | ✍ 24.12 | centrul-de-informare-cesky-krumlov | Centrul de Informare Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/centrul-de-informare-cesky-krumlov.mdx |
 | 272 | ✍ 24.12 | cimitirul-olšany-praga | Cimitirul Olšany | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/cimitirul-olšany-praga.mdx |
 | 273 | ✍ 24.12 | curtea-týn-ungelt-praga | Curtea Týn Ungelt | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/curtea-týn-ungelt-praga.mdx |
 | 274 | ✍ 24.12 | dealul-petřín-praga | Dealul Petřín | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/dealul-petřín-praga.mdx |
 | 275 | ✍ 24.12 | divoka-sarka-praga | Divoka Sarka | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/divoka-sarka-praga.mdx |
-| 276 | ◐ 24.12 03:58 | galeria-de-arta-miroslav-paral | Galeria de Artă Miroslav Paral | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galeria-de-arta-miroslav-paral.mdx |
+| 276 | ⚠ probabil închisă (sculptorul a murit în 2022) | galeria-de-arta-miroslav-paral | Galeria de Artă Miroslav Paral | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galeria-de-arta-miroslav-paral.mdx |
 | 277 | ✍ 24.12 | galeria-nationala-din-praga | Galeria Națională din Praga | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/galeria-nationala-din-praga.mdx |
-| 278 | ◐ 24.12 03:58 | galerie-marie | Galerie Marie | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galerie-marie.mdx |
-| 279 | ◐ 24.12 03:58 | gradina-seminarului | Grădina Seminarului | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/gradina-seminarului.mdx |
+| 278 | ⚠ azi doar cazare, nu galerie | galerie-marie | Galerie Marie | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/galerie-marie.mdx |
+| 279 | ✍ 24.12 | gradina-seminarului | Grădina Seminarului | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/gradina-seminarului.mdx |
 | 280 | ◐ 24.12 03:55 | hotelul-ruze-fostul-colegiu-iezuit | Hotelul Ruze - Fostul Colegiu Iezuit | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/hotelul-ruze-fostul-colegiu-iezuit.mdx |
 | 281 | ◐ 24.12 03:58 | lavka-pod-zamkem | Lavka pod Zamkem | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/lavka-pod-zamkem.mdx |
 | 282 | ✍ 24.12 | manastirea-minoritilor | Mănăstirea Minoritilor | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/manastirea-minoritilor.mdx |
@@ -313,4 +313,4 @@ Trafic: clicuri / vizite / afișări în 30 de zile, la 23.12.2026. ☐ de făcu
 | 304 | ✍ 24.12 | strada-celetná-praga | Strada Celetná | PRAGA | 0/0/0 | content/posts/ro/cehia/praga/strada-celetná-praga.mdx |
 | 305 | ◐ 24.12 03:58 | strada-siroka-cesky-krumlov | Strada Siroka Cesky Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/strada-siroka-cesky-krumlov.mdx |
 | 306 | ✍ 24.12 | teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov | Teatrul în aer liber cu scenă rotativă din Český Krumlov | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/teatrul-in-aer-liber-cu-scena-rotativa-din-cesky-krumlov.mdx |
-| 307 | ◐ 24.12 03:58 | vitkuv-hradek | Vitkův Hrádek | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/vitkuv-hradek.mdx |
+| 307 | ✍ 24.12 | vitkuv-hradek | Vitkův Hrádek | CESKY KRUMLOV | 0/0/0 | content/posts/ro/cehia/cesky-krumlov/vitkuv-hradek.mdx |
