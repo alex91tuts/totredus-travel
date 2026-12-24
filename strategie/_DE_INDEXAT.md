@@ -37,3 +37,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/excursii-de-o-zi-din-napoli — [NOU] Excursii de o zi din Napoli: Coasta Amalfi, Capri, Pompei
 - https://toplocuri.ro/obiective-turistice-florenta — [NOU] Obiective turistice Florența: 463 de trepte în Dom, alte atracții și locuri de vizitat
 - https://toplocuri.ro/cazare-florenta — [NOU] Cazare în Florența: pe ce mal al râului Arno merită să stai
+- https://toplocuri.ro/excursii-de-o-zi-din-florenta — [NOU] Excursii de o zi din Florența: pentru Cinque Terre pleci la 7
+- https://toplocuri.ro/obiective-turistice-dubrovnik — [NOU] Obiective turistice Dubrovnik: locurile unde s-a filmat Game of Thrones și alte atracții
