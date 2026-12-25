@@ -2,18 +2,6 @@
 
 Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (la final). Rutina `totredus-indexare` (21:30) le trimite de sus în jos, după articolele noi de pe totredus, și șterge ce a fost trimis sau e deja pe Google. Proprietatea din Search Console: `sc-domain:toplocuri.ro`.
 
-- https://toplocuri.ro/cum-ajungi-din-aeroport-in-lisabona — [NOU] Aeroport Lisabona: cum ajungi în centru cu metroul, autobuzul sau taxiul cu preț fix, cu prețurile din 2026
-- https://toplocuri.ro/cazare-malta — [NOU] Cazare în Malta: în ce zonă să stai și 18 hoteluri bune pentru fiecare buget
-- https://toplocuri.ro/obiective-turistice-malta — [NOU] Obiective turistice Malta: 13 locuri de vizitat, cu prețuri, program și bilete
-- https://toplocuri.ro/cum-ajungi-din-aeroport-in-malta — [NOU] Aeroport Malta: cum ajungi de la Luqa în Valletta, Sliema sau St Julian's, cu autobuzul TD, taxiul sau transferul
-- https://toplocuri.ro/gozo-si-comino — [NOU] Gozo, Comino și Laguna Albastră: feribot, prețuri și ce vezi
-- https://toplocuri.ro/cazare-thassos — [NOU] Cazare în Thassos: în ce zonă să stai și 14 hoteluri bune pentru fiecare buget
-- https://toplocuri.ro/obiective-turistice-thassos — [NOU] Obiective turistice Thassos: 12 locuri de vizitat, de la Giola la satele de munte
-- https://toplocuri.ro/obiective-turistice-valencia — [NOU] Obiective turistice Valencia: 14 locuri de vizitat, cu prețuri, program și bilete
-- https://toplocuri.ro/plaje-thassos — [NOU] Plaje Thassos: cele mai frumoase 16 plaje, de la Golden Beach la Aliki și Saliara
-- https://toplocuri.ro/cazare-valencia — [NOU] Cazare în Valencia: în ce zonă să stai și 18 cazări bune pentru fiecare buget
-- https://toplocuri.ro/cum-ajungi-din-aeroport-in-valencia — [NOU] Aeroport Valencia: cum ajungi în centru cu metroul L3 și L5, autobuzul 150, taxiul sau transferul
-- https://toplocuri.ro/cazare-bari — [NOU] Cazare în Bari: în ce zonă să stai și 19 cazări bune pentru fiecare buget
 - https://toplocuri.ro/obiective-turistice-bari — [NOU] Obiective turistice Bari: 13 locuri de vizitat, cu prețuri, program și bilete
 - https://toplocuri.ro/excursii-de-o-zi-din-bari — [NOU] Excursii de o zi din Bari: Alberobello, Polignano, Matera
 - https://toplocuri.ro/cazare-salonic — [NOU] Cazare în Salonic: în ce zonă să stai și 14 hoteluri bune pentru fiecare buget
