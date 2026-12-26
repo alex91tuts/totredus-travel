@@ -2,17 +2,6 @@
 
 Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (la final). Rutina `totredus-indexare` (21:30) le trimite de sus în jos, după articolele noi de pe totredus, și șterge ce a fost trimis sau e deja pe Google. Proprietatea din Search Console: `sc-domain:toplocuri.ro`.
 
-- https://toplocuri.ro/obiective-turistice-bari — [NOU] Obiective turistice Bari: 13 locuri de vizitat, cu prețuri, program și bilete
-- https://toplocuri.ro/excursii-de-o-zi-din-bari — [NOU] Excursii de o zi din Bari: Alberobello, Polignano, Matera
-- https://toplocuri.ro/cazare-salonic — [NOU] Cazare în Salonic: în ce zonă să stai și 14 hoteluri bune pentru fiecare buget
-- https://toplocuri.ro/obiective-turistice-salonic — [NOU] Obiective turistice Salonic: 15 locuri de vizitat, cu prețuri, program și bilete
-- https://toplocuri.ro/cazare-halkidiki — [NOU] Cazare în Halkidiki: Kassandra sau Sithonia, stațiunile pe rând și 16 hoteluri bune pentru fiecare buget
-- https://toplocuri.ro/plaje-salonic — [NOU] Plaje Salonic: 7 plaje lângă oraș, de la Perea și Agia Triada la Epanomi, și cum ajungi
-- https://toplocuri.ro/obiective-turistice-halkidiki — [NOU] Obiective turistice Halkidiki: 13 locuri de vizitat, de la Muntele Athos la Peștera Petralona
-- https://toplocuri.ro/plaje-halkidiki — [NOU] Plaje Halkidiki: cele mai frumoase 18 plaje din Sithonia, Kassandra și Ammouliani
-- https://toplocuri.ro/obiective-turistice-malaga — [NOU] Obiective turistice Málaga: 15 locuri de vizitat, cu prețuri, program și bilete
-- https://toplocuri.ro/cazare-malaga — [NOU] Cazare în Málaga: în ce zonă să stai și 15 hoteluri bune pentru fiecare buget
-- https://toplocuri.ro/cum-ajungi-din-aeroport-in-malaga — [NOU] Aeroport Málaga: cum ajungi în centru cu trenul C1, autobuzul A, taxiul sau mașina închiriată
 - https://toplocuri.ro/excursii-de-o-zi-din-malaga — [NOU] Excursii de o zi din Málaga: Granada, Ronda, Nerja
 - https://toplocuri.ro/obiective-turistice-cracovia — [NOU] Obiective turistice Cracovia: 15 locuri de vizitat, cu prețuri, program și bilete
 - https://toplocuri.ro/cazare-cracovia — [NOU] Cazare în Cracovia: în ce zonă să stai și 14 hoteluri bune pentru fiecare buget
