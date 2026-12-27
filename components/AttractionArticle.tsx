@@ -138,7 +138,7 @@ export default function AttractionArticle({ post, relatedPosts, locale, guide = 
             {trip && (
               <a className={styles.trip} href={ro ? '/about' : '/en/about'}>
                 <Camera size={15} aria-hidden="true" />
-                {ro ? `Am fost aici în ${trip}. Pozele semnate cu numele noastre sunt din acel drum.` : `We were here in ${trip}. The photos are ours.`}
+                {ro ? `Am fost aici în ${trip}. Pozele sunt ale noastre.` : `We were here in ${trip}. The photos are ours.`}
               </a>
             )}
             {(author || date || showUpdate || pricesChecked) && (
