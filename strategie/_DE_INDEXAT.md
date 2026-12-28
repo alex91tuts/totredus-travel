@@ -10,3 +10,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/cazare-chisinau — [NOU] Hoteluri bune în Chișinău, de la 45 € pe noapte
 - https://toplocuri.ro/en/where-to-stay-in-bucharest — [NOU] The best areas to stay in Bucharest, with 15 hotels
 - https://toplocuri.ro/en/day-trips-from-bucharest — [NOU] Best day trips from Bucharest by train, car or tour
+- https://toplocuri.ro/obiective-turistice-venetia — [NOU] Veneția în 3 zile, de la San Marco la Burano
+- https://toplocuri.ro/cazare-venetia — [NOU] Unde să te cazezi, în Veneția sau în Mestre

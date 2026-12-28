@@ -122,8 +122,8 @@ Regula de ritm: **o singură destinație nouă pe zi, doar două articole: locur
 |---|---|---|---|---|---|---|---|---|
 | 102 | ✅ 28.12.2026 | 1 | Chișinău | obiective (nou) | Obiective turistice Chișinău | obiective turistice chisinau (total obiective 330) | obiective-turistice-chisinau | bloguri RO bune în primele 10; Mileștii Mici, Cricova |
 | 103 | ✅ 28.12.2026 | 1 | Chișinău | cazare (nou) | Unde să stai în Chișinău | cazare chisinau (2400) | cazare-chisinau | bloguri RO bune în primele 10; Mileștii Mici, Cricova |
-| 104 | ☐ | 2 | Veneția | obiective (nou) | Obiective turistice Veneția | obiective turistice venetia (total obiective 260) | obiective-turistice-venetia | taxa de acces 2027 din sursa oficială; Mestre ca zonă de cazare |
-| 105 | ☐ | 2 | Veneția | cazare (nou) | Unde să stai în Veneția | cazare venetia (1900) | cazare-venetia | taxa de acces 2027 din sursa oficială; Mestre ca zonă de cazare |
+| 104 | ✅ 29.12.2026 | 2 | Veneția | obiective (nou) | Obiective turistice Veneția | obiective turistice venetia (total obiective 260) | obiective-turistice-venetia | taxa de acces 2027 din sursa oficială; Mestre ca zonă de cazare |
+| 105 | ✅ 29.12.2026 | 2 | Veneția | cazare (nou) | Unde să stai în Veneția | cazare venetia (1900) | cazare-venetia | taxa de acces 2027 din sursa oficială; Mestre ca zonă de cazare |
 | 106 | ☐ | 3 | Paris | obiective (nou) | Obiective turistice Paris | obiective turistice paris (total obiective 550) | obiective-turistice-paris | concurență mai mare; bilete oficiale Turnul Eiffel, Luvru |
 | 107 | ☐ | 3 | Paris | cazare (nou) | Unde să stai în Paris | cazare paris (2900) | cazare-paris | concurență mai mare; bilete oficiale Turnul Eiffel, Luvru |
 | 108 | ☐ | 4 | Atena | obiective (nou) | Obiective turistice Atena | obiective turistice atena (total obiective 330) | obiective-turistice-atena | Acropola: interval orar obligatoriu, preț oficial; Pireu |

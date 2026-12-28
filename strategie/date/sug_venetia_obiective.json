@@ -1,0 +1,104 @@
+{
+"venetia obiective turistice": {
+"vol": 260,
+"cpc": 0.16,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice venetia": {
+"vol": 210,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"harta obiective turistice venetia": {
+"vol": 40,
+"cpc": 0.2,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice venetia si imprejurimi": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "informational"
+},
+"venetia italia obiective turistice": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice din venetia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"top 10 obiective turistice venetia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"venetia obiective turistice harta": {
+"vol": 10,
+"cpc": 0.7,
+"kd": null,
+"intent": "informational"
+},
+"venetia obiective turistice preturi": {
+"vol": 10,
+"cpc": 0.05,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice venetia italia": {
+"vol": 10,
+"cpc": 0.04,
+"kd": null,
+"intent": "informational"
+},
+"harta venetia obiective turistice": {
+"vol": 10,
+"cpc": 0.32,
+"kd": null,
+"intent": "informational"
+},
+"venetia obiective turistice wikipedia": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"venetia obiective turistice forum": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice venetia palatul dogilor": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice venetia wikipedia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"preturi obiective turistice venetia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"obiective turistice venetia infotour": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

@@ -1,0 +1,224 @@
+{
+ "Hotel Flora Venice": [
+  {
+   "nume": "Hotel Rivamare",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 284,
+   "pret_noapte": 65,
+   "lat": 45.402713999999996,
+   "lng": 12.364652399999999
+  }
+ ],
+ "Novecento Boutique Hotel Venice": [
+  {
+   "nume": "Cima Rosa Bed & Breakfast",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 107,
+   "pret_noapte": 273,
+   "lat": 45.4416922,
+   "lng": 12.330033300000002
+  }
+ ],
+ "Hotel Serenissima Venice": [
+  {
+   "nume": "Hotel Rivamare",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 284,
+   "pret_noapte": 73,
+   "lat": 45.402713999999996,
+   "lng": 12.364652399999999
+  }
+ ],
+ "Hotel Firenze Venice San Marco": [
+  {
+   "nume": "Hotel Mezzo Pozzo",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 381,
+   "pret_noapte": 116,
+   "lat": 45.440841299999995,
+   "lng": 12.3368995
+  }
+ ],
+ "Pensione Accademia Villa Maravege Venice": [],
+ "Ca' Pisani Hotel Venice": [
+  {
+   "nume": "Eden Hill Retreat & Spa - Adults Only",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 69,
+   "pret_noapte": 381,
+   "lat": 45.4778076,
+   "lng": 25.3744007
+  }
+ ],
+ "Hotel American Dinesen Venice": [
+  {
+   "nume": "Hilton Garden Inn Venice Mestre San Giuliano",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2845,
+   "pret_noapte": 103,
+   "lat": 45.480001,
+   "lng": 12.270112399999999
+  }
+ ],
+ "Palazzo Veneziano Venice": [],
+ "Al Ponte Antico Hotel Venice": [
+  {
+   "nume": "Outlet Sweet Venice",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 88,
+   "pret_noapte": 92,
+   "lat": 45.4841626,
+   "lng": 12.2386255
+  }
+ ],
+ "Arcadia Boutique Hotel Venice": [
+  {
+   "nume": "Aqvatonic Med Spa - Steaua De Mare",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 3528,
+   "pret_noapte": 43,
+   "lat": 44.076592399999996,
+   "lng": 28.6371686
+  }
+ ],
+ "Hotel Abbazia Venice": [
+  {
+   "nume": "Hotel Abbazia",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1348,
+   "pret_noapte": 272,
+   "lat": 45.442037,
+   "lng": 12.321724
+  }
+ ],
+ "Hotel Giorgione Venice": [
+  {
+   "nume": "Hilton Garden Inn Venice Mestre San Giuliano",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2845,
+   "pret_noapte": 103,
+   "lat": 45.480001,
+   "lng": 12.270112399999999
+  }
+ ],
+ "Combo Venezia": [],
+ "H10 Palazzo Canova Venice": [],
+ "Pensione Guerrato Venice": [],
+ "Antica Locanda Sturion Venice": [],
+ "Hotel Olimpia Venice": [
+  {
+   "nume": "Hotel Acapulco",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1357,
+   "pret_noapte": 34,
+   "lat": 44.07071200000001,
+   "lng": 28.6384416
+  }
+ ],
+ "Hotel Antiche Figure Venice": [
+  {
+   "nume": "Hotel Antiche Figure",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 968,
+   "pret_noapte": 278,
+   "lat": 45.4402225,
+   "lng": 12.322095899999999
+  }
+ ],
+ "Hotel Dalla Mora Venice": [
+  {
+   "nume": "Hotel Dalla Mora",
+   "stele": 1,
+   "nota": 4.4,
+   "recenzii": 492,
+   "pret_noapte": 0,
+   "lat": 45.436352299999996,
+   "lng": 12.3229614
+  }
+ ],
+ "Palazzo Odoni Venice": [],
+ "Hotel La Residenza Venice": [
+  {
+   "nume": "Dream Suites",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 11,
+   "pret_noapte": 225,
+   "lat": 45.4449726,
+   "lng": 12.3231149
+  }
+ ],
+ "Ruzzini Palace Hotel Venice": [
+  {
+   "nume": "Hotel Grande Italia 4S",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 956,
+   "pret_noapte": 113,
+   "lat": 45.2233312,
+   "lng": 12.280494299999999
+  }
+ ],
+ "Hotel Nuovo Teson Venice": [
+  {
+   "nume": "Hotel Grande Italia 4S",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 956,
+   "pret_noapte": 112,
+   "lat": 45.2233312,
+   "lng": 12.280494299999999
+  }
+ ],
+ "Hotel Indigo Venice Sant'Elena": [],
+ "Hotel Casa Verardo Venice": [
+  {
+   "nume": "Hotel Grande Italia 4S",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 956,
+   "pret_noapte": 99,
+   "lat": 45.2233312,
+   "lng": 12.280494299999999
+  }
+ ],
+ "Hotel Plaza Venice Mestre": [
+  {
+   "nume": "Hotel Plaza Venice",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 3933,
+   "pret_noapte": 90,
+   "lat": 45.482708599999995,
+   "lng": 12.2327363
+  }
+ ],
+ "Leonardo Royal Hotel Venice Mestre": [],
+ "Best Western Plus Hotel Bologna Mestre": [],
+ "Anda Venice Hostel": [],
+ "Hotel Sant'Antonin Venice": [
+  {
+   "nume": "Hilton Garden Inn Venice Mestre San Giuliano",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2845,
+   "pret_noapte": 103,
+   "lat": 45.480001,
+   "lng": 12.270112399999999
+  }
+ ],
+ "Ca' San Rocco Venice": [],
+ "Generator Venice": []
+}

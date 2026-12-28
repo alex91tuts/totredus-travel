@@ -1,0 +1,194 @@
+{
+"cazare venetia": {
+"vol": 1900,
+"cpc": 0.54,
+"kd": 0,
+"intent": "commercial"
+},
+"venetia cazare": {
+"vol": 210,
+"cpc": 0.47,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare venetia italia": {
+"vol": 210,
+"cpc": 0.75,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare venetia airbnb": {
+"vol": 140,
+"cpc": 0.5,
+"kd": 20,
+"intent": "transactional"
+},
+"venetia cazare ieftina": {
+"vol": 70,
+"cpc": 0.46,
+"kd": 15,
+"intent": "commercial"
+},
+"cazare venetia recomandari": {
+"vol": 70,
+"cpc": 0.39,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare langa venetia": {
+"vol": 50,
+"cpc": 0.76,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare venetia booking": {
+"vol": 50,
+"cpc": 0.36,
+"kd": 0,
+"intent": "transactional"
+},
+"cazare ieftina venetia": {
+"vol": 50,
+"cpc": 0.63,
+"kd": 15,
+"intent": "commercial"
+},
+"cazare venetia centru": {
+"vol": 50,
+"cpc": 1.26,
+"kd": 1,
+"intent": "navigational"
+},
+"cazare venetia mestre": {
+"vol": 20,
+"cpc": 0.74,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare venetia ieftina": {
+"vol": 20,
+"cpc": 0.51,
+"kd": 15,
+"intent": "commercial"
+},
+"cazare venetia am fost acolo": {
+"vol": 20,
+"cpc": 0.77,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina langa venetia": {
+"vol": 20,
+"cpc": 2.5,
+"kd": null,
+"intent": "commercial"
+},
+"cazare venetia treviso": {
+"vol": 20,
+"cpc": 0.47,
+"kd": null,
+"intent": "navigational"
+},
+"cazare venetia direct booking": {
+"vol": 10,
+"cpc": 0.02,
+"kd": null,
+"intent": "transactional"
+},
+"cazare venetia pensiuni": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare venetia forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare italia venetia": {
+"vol": 10,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare langa venetia ieftin": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare venetia piata san marco": {
+"vol": 10,
+"cpc": 0.24,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina mestre venetia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare mestre venetia": {
+"vol": 10,
+"cpc": 0.31,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare venetia apartamente": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina venetia forum": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina venetia 2018": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare insula lido venetia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"oferta last minute cazare venetia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"venetia de jos cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare venetia de sus": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"recomandari cazare venetia": {
+"vol": null,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare plaja venetia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}
