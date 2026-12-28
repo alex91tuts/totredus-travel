@@ -1,0 +1,152 @@
+{
+"cazare chisinau": {
+"vol": 2400,
+"cpc": 0.31,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare chisinau centru": {
+"vol": 320,
+"cpc": 0.5,
+"kd": 0,
+"intent": "navigational"
+},
+"chisinau cazare": {
+"vol": 110,
+"cpc": 0.34,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare chisinau apartament": {
+"vol": 110,
+"cpc": 0.4,
+"kd": 0,
+"intent": "navigational"
+},
+"cazare chisinau hotel": {
+"vol": 90,
+"cpc": 0.94,
+"kd": null,
+"intent": "navigational"
+},
+"cazare in chisinau": {
+"vol": 90,
+"cpc": 0.36,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare chisinau pensiune": {
+"vol": 40,
+"cpc": 0.23,
+"kd": 0,
+"intent": "informational"
+},
+"cazare chisinau moldova": {
+"vol": 40,
+"cpc": 0.28,
+"kd": null,
+"intent": "navigational"
+},
+"cazare hotel chisinau": {
+"vol": 40,
+"cpc": 0.89,
+"kd": null,
+"intent": "commercial"
+},
+"cazare chisinau pensiuni": {
+"vol": 40,
+"cpc": 0.23,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare chisinau cu mic dejun": {
+"vol": 30,
+"cpc": 0.53,
+"kd": null,
+"intent": "informational"
+},
+"cazare chisinau cu piscina": {
+"vol": 30,
+"cpc": 0.29,
+"kd": null,
+"intent": "commercial"
+},
+"cazare chisinau cu piscina interioara": {
+"vol": 20,
+"cpc": 0.42,
+"kd": null,
+"intent": "transactional"
+},
+"cazare chisinau ieftina": {
+"vol": 20,
+"cpc": 0.26,
+"kd": null,
+"intent": "commercial"
+},
+"cazare chisinau airbnb": {
+"vol": 20,
+"cpc": 0.53,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina chisinau": {
+"vol": 20,
+"cpc": 0.47,
+"kd": null,
+"intent": "commercial"
+},
+"cazare republica moldova chisinau": {
+"vol": 20,
+"cpc": 0.17,
+"kd": null,
+"intent": "transactional"
+},
+"lucru in chisinau cu cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare chisinau turist info": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare chisinau forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare chisinau booking": {
+"vol": 10,
+"cpc": 0.64,
+"kd": null,
+"intent": "transactional"
+},
+"cazare chisinau direct booking": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"pret cazare chisinau": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare vila chisinau": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare revelion chisinau": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+}
+}

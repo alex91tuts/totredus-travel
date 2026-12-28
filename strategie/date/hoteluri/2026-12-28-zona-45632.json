@@ -1,0 +1,157 @@
+{
+ "hotels in Chisinau center Stefan cel Mare": [
+  {
+   "nume": "Hotel Acapulco",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1357,
+   "pret_noapte": 34,
+   "lat": 44.07071200000001,
+   "lng": 28.6384416
+  },
+  {
+   "nume": "La Ceaune & Hanul Ceaunelor Voronet",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 360,
+   "pret_noapte": 56,
+   "lat": 47.5199788,
+   "lng": 25.8653074
+  },
+  {
+   "nume": "Calea Victoriei 54",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 122,
+   "pret_noapte": 27,
+   "lat": 44.4366753,
+   "lng": 26.0981268
+  },
+  {
+   "nume": "RED HOUSE",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 317,
+   "pret_noapte": 33,
+   "lat": 44.7441372,
+   "lng": 22.398970499999997
+  },
+  {
+   "nume": "Pensiunea Orient Braila",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 233,
+   "pret_noapte": 32,
+   "lat": 45.2858478,
+   "lng": 27.9609348
+  },
+  {
+   "nume": "Casa Barocă",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 226,
+   "pret_noapte": 28,
+   "lat": 46.2188753,
+   "lng": 24.7921476
+  },
+  {
+   "nume": "Millennium Hub&Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 502,
+   "pret_noapte": 84,
+   "lat": 44.1898664,
+   "lng": 28.650648099999994
+  },
+  {
+   "nume": "The Mountain View",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 28,
+   "pret_noapte": 69,
+   "lat": 45.5020458,
+   "lng": 25.2722446
+  },
+  {
+   "nume": "Cabana Ciresarii",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 60,
+   "pret_noapte": 56,
+   "lat": 45.5287077,
+   "lng": 25.3777929
+  },
+  {
+   "nume": "Casa Maria City Apartments",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 50,
+   "pret_noapte": 45,
+   "lat": 45.754827299999995,
+   "lng": 21.271791
+  },
+  {
+   "nume": "Casa Transilvania",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 315,
+   "pret_noapte": 30,
+   "lat": 47.7976217,
+   "lng": 22.888023999999998
+  },
+  {
+   "nume": "Pensiunea El Passo",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 642,
+   "pret_noapte": 34,
+   "lat": 46.559509299999995,
+   "lng": 24.5776272
+  },
+  {
+   "nume": "Cascada Hotel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 440,
+   "pret_noapte": 69,
+   "lat": 45.2032751,
+   "lng": 24.242155399999998
+  },
+  {
+   "nume": "Horvath Panzió",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 154,
+   "pret_noapte": 29,
+   "lat": 46.5543341,
+   "lng": 25.126975299999998
+  },
+  {
+   "nume": "Pensiunea VOX",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 51,
+   "pret_noapte": 34,
+   "lat": 47.6429206,
+   "lng": 24.539571499999997
+  },
+  {
+   "nume": "Casa Gore",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 108,
+   "pret_noapte": 33,
+   "lat": 43.953383599999995,
+   "lng": 28.6322622
+  },
+  {
+   "nume": "Thaya Rooms",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 79,
+   "pret_noapte": 52,
+   "lat": 43.8138487,
+   "lng": 28.5772864
+  }
+ ]
+}

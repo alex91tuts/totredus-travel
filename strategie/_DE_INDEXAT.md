@@ -23,3 +23,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/obiective-turistice-bologna — [NOU] Ce merită văzut în Bologna în una sau două zile
 - https://toplocuri.ro/cazare-bologna — [NOU] Unde te cazezi în Bologna, în centru sau lângă gară
 - https://toplocuri.ro/en/things-to-do-in-bucharest — [NOU] 15 best things to do in Bucharest
+- https://toplocuri.ro/obiective-turistice-chisinau — [NOU] Ce să faci în Chișinău într-un weekend prelungit
+- https://toplocuri.ro/cazare-chisinau — [NOU] Hoteluri bune în Chișinău, de la 45 € pe noapte

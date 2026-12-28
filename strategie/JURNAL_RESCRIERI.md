@@ -166,3 +166,5 @@
 - 28.12.2026 05:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
 - 28.12.2026 12:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
 - 28.12.2026 13:14 — EN things-to-do-in-bucharest (hub, model): 9 carduri de tur, circa 3.500 de cuvinte; publicat din sesiunea principală
+- 28.12.2026 15:43 — rândul 102, obiective-turistice-chisinau (nou): 5 carduri de tur (GetYourGuide; Viator a răspuns 403), circa 3.800 de cuvinte; neconfirmate oficial: programul Turnului de Apă (spus în articol), data ofertei SMART Prietenia, zborurile directe (surse secundare)
+- 28.12.2026 15:43 — rândul 103, cazare-chisinau (nou): 15 carduri de hotel, 0 de tur (GetYourGuide a cerut verificare anti-bot), circa 1.950 de cuvinte fără carduri; notele sunt de pe Booking, nu Google; taxa de cazare 2027 e din presa locală (logos-pres.md); titlul schimbat înainte de publicare, semăna cu al perechii

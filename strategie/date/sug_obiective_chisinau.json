@@ -1,0 +1,62 @@
+{
+"obiective turistice chisinau": {
+"vol": 260,
+"cpc": 0.67,
+"kd": 0,
+"intent": "informational"
+},
+"chisinau obiective turistice": {
+"vol": 140,
+"cpc": 0.97,
+"kd": 0,
+"intent": "informational"
+},
+"harta obiective turistice chisinau": {
+"vol": 70,
+"cpc": 0.29,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice chisinau si imprejurimi": {
+"vol": 70,
+"cpc": 0.5,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice in chisinau": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta chisinau obiective turistice": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice chisinau 2018": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice albita chisinau": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice chisinau 2017": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice langa chisinau": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

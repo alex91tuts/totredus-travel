@@ -1,0 +1,166 @@
+{
+ "hotels in Chisinau Moldova": [
+  {
+   "nume": "Hotel Tulip Residence & Spa",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 906,
+   "pret_noapte": 42,
+   "lat": 46.9920681,
+   "lng": 28.8370711
+  },
+  {
+   "nume": "London Boutique Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 532,
+   "pret_noapte": 67,
+   "lat": 47.0139966,
+   "lng": 28.8426151
+  },
+  {
+   "nume": "T.A. Collection Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 321,
+   "pret_noapte": 65,
+   "lat": 47.0163656,
+   "lng": 28.8438793
+  },
+  {
+   "nume": "Hotel Jumbo",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 946,
+   "pret_noapte": 76,
+   "lat": 47.0022588,
+   "lng": 28.8602355
+  },
+  {
+   "nume": "Flowers Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 761,
+   "pret_noapte": 70,
+   "lat": 47.015856199999995,
+   "lng": 28.8491079
+  },
+  {
+   "nume": "Aria Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 928,
+   "pret_noapte": 67,
+   "lat": 47.0290209,
+   "lng": 28.788039400000002
+  },
+  {
+   "nume": "Park Lane Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 420,
+   "pret_noapte": 66,
+   "lat": 47.023343800000006,
+   "lng": 28.8180652
+  },
+  {
+   "nume": "Chișinău Hotel",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 1429,
+   "pret_noapte": 75,
+   "lat": 47.0132753,
+   "lng": 28.8490578
+  },
+  {
+   "nume": "Art-Rustic Boutique Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 315,
+   "pret_noapte": 45,
+   "lat": 47.027293,
+   "lng": 28.8446911
+  },
+  {
+   "nume": "Lotus Hotel Chisinau",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 96,
+   "pret_noapte": 65,
+   "lat": 46.992394,
+   "lng": 28.784876599999997
+  },
+  {
+   "nume": "Hotel Olsi",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 815,
+   "pret_noapte": 58,
+   "lat": 47.0130005,
+   "lng": 28.832830500000004
+  },
+  {
+   "nume": "Regency Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 743,
+   "pret_noapte": 110,
+   "lat": 47.0251143,
+   "lng": 28.821508899999998
+  },
+  {
+   "nume": "Mercure Chisinau Center Jazz Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 740,
+   "pret_noapte": 97,
+   "lat": 47.0247222,
+   "lng": 28.8383333
+  },
+  {
+   "nume": "Bristol Central Park Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1403,
+   "pret_noapte": 84,
+   "lat": 47.0247997,
+   "lng": 28.8369095
+  },
+  {
+   "nume": "Gregory Hotel",
+   "stele": 5,
+   "nota": 4.9,
+   "recenzii": 611,
+   "pret_noapte": 116,
+   "lat": 47.020736199999995,
+   "lng": 28.825789900000004
+  },
+  {
+   "nume": "Pensiunea TaviAda",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 174,
+   "pret_noapte": 33,
+   "lat": 47.0093363,
+   "lng": 28.823564899999997
+  },
+  {
+   "nume": "Villa Rossa Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 201,
+   "pret_noapte": 87,
+   "lat": 46.9915361,
+   "lng": 28.8515522
+  },
+  {
+   "nume": "Berd's Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 791,
+   "pret_noapte": 181,
+   "lat": 47.0174246,
+   "lng": 28.8540386
+  }
+ ]
+}

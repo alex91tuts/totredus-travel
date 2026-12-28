@@ -1,0 +1,48 @@
+{
+ "Courtyard by Marriott Chisinau": [
+  {
+   "nume": "Courtyard by Marriott",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 364,
+   "pret_noapte": 108,
+   "lat": 46.7668323,
+   "lng": 23.5930632
+  }
+ ],
+ "Radisson Blu Leogrand Hotel Chisinau": [
+  {
+   "nume": "Radisson Blu Hotel, Cluj",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 873,
+   "pret_noapte": 98,
+   "lat": 46.767465099999995,
+   "lng": 23.5736051
+  }
+ ],
+ "Klassik Hotel Chisinau airport": [],
+ "Aquaperla Hotel & SPA Chisinau": [],
+ "Art Hotel Chisinau": [],
+ "Nobil Luxury Boutique Hotel Chisinau": [],
+ "Chateau Vartely Orhei": [],
+ "Castel Mimi": [],
+ "Hostel Chisinau Amazing Ionika": [],
+ "Zimbru Hotel Chisinau": [],
+ "Hotel Codru Chisinau": [
+  {
+   "nume": "d'or Hotel",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 115,
+   "pret_noapte": 0,
+   "lat": 46.9903048,
+   "lng": 28.820657899999997
+  }
+ ],
+ "Cosmos Hotel Chisinau": [],
+ "Vila Verde Chisinau": [],
+ "City Park Hotel Chisinau": [],
+ "Diplomat Club Chisinau": [],
+ "Hotel Tulip Residence Chisinau": []
+}
