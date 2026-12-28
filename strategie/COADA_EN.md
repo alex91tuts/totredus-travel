@@ -56,8 +56,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 44 | ☐ | obiectiv | Bellu Cemetery | bellu cemetery (4.400) | bellu-cemetery | cimitirul-bellu |  |
 | 45 | ☐ | obiective | Bucharest architecture: Little Paris to brutalism | bucharest architecture (590), little paris bucharest (480) | bucharest-architecture | - |  |
 | 46 | ☐ | obiective | Bucharest with kids | bucharest with kids | bucharest-with-kids | ce-sa-faci-in-bucuresti-cu-copiii |  |
-| 47 | ✅ 28.12.2026 | obiective | Unusual things to do | unusual things to do in bucharest (170), hidden gems bucharest (210) | unusual-things-to-do-in-bucharest | locuri-ciudate-de-vizitat-in-bucuresti |  |
-| 48 | ✅ 28.12.2026 | obiective | Free things to do | free things to do in bucharest (70) | free-things-to-do-in-bucharest | - |  |
+| 47 | ☐ | obiective | Unusual things to do | unusual things to do in bucharest (170), hidden gems bucharest (210) | unusual-things-to-do-in-bucharest | locuri-ciudate-de-vizitat-in-bucuresti |  |
+| 48 | ☐ | obiective | Free things to do | free things to do in bucharest (70) | free-things-to-do-in-bucharest | - |  |
 | 49 | ☐ | mâncare | Coffee shops and brunch | bucharest coffee shops (480), bucharest brunch (5.400) | bucharest-coffee-shops | - | 2+ surse pe local |
 | 50 | ☐ | cumpărături | Shopping, malls and souvenirs | bucharest shopping (1.300), bucharest souvenirs (480), bucharest malls | bucharest-shopping | - |  |
 | 51 | ☐ | obiectiv (rescriere) | AFI Cotroceni | afi cotroceni | afi-cotroceni | - | pagină veche cu descriere în română; rescriere completă, același slug |
