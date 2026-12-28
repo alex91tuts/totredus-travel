@@ -138,3 +138,31 @@
 - 25.12.2026 00:48 — rândul 99 (cazare nou, Madrid) — cazare-madrid — 18 cazări (16 hoteluri, 2 hosteluri), 0 tururi + widget zboruri — ~2.600 cuvinte fără carduri — 54 poze Booking + 7 Commons; neconfirmate oficial: lipsa taxei de sejur (Europa Press, 21.07.2026, poziția primăriei), taxiul de 34 € din 2027 (scris ca propunere), metroul de la aeroport 4,50 € (sumă calculată), autobuzul expres 5 € (o pagină mai veche arată 5,10 €), regimul mașinilor cu numere românești (pagina primăriei dă 403), companiile aeriene (Wikipedia; rutele diferă puțin de cele din articolul de obiective, unde apare și Brașov); de actualizat: ianuarie 2027 (taxi, metrou, autobuz), martie (prețuri), după septembrie 2027 (perioadele scumpe); link din cazare-barcelona; DataForSEO a ajuns la ~18,5 $ luna asta după raportul agentului, peste plafonul de 5 $, fără ca scriptul să se oprească
 - 25.12.2026 01:44 — rândul 100 (obiective nou, Bologna) — obiective-turistice-bologna — 0 hoteluri, 5 tururi (Viator, fără notă) + widget zboruri bologna_it — ~3.990 cuvinte fără carduri — 17 poze Commons + 5 de tur; GetYourGuide a blocat accesul (403); Museo Ducati 18 € doar dintr-un rezumat de căutare al paginii oficiale (accesul direct blocat); prețul Pinacotecii și programul muzeelor civice și al bazilicii San Domenico sunt de pe Bologna Welcome, nu de pe site-urile proprii; duratele și prețurile trenurilor de pe Trainline; San Luca Sky Experience: preț negăsit, lăsat afară; câteva detalii istorice din Wikipedia; Ryanair din București doar din site-uri terțe la acest agent, confirmat de cel de la cazare; de actualizat: ianuarie 2027 (Pinacoteca, Marconi Express, TPER), 1 martie 2027 (Turnul cu Ceas), primăvara 2027 (Garisenda și Asinelli, închis acum); link din excursii-de-o-zi-din-florenta
 - 25.12.2026 01:44 — rândul 101 (cazare nou, Bologna) — cazare-bologna — 16 hoteluri, 0 tururi + widget zboruri — ~2.830 cuvinte fără carduri — 48 poze Booking + 7 Commons; taxa de sejur pe 2027 nepublicată (în articol sunt tarifele 2026), numărul maxim de nopți taxate lăsat afară (sursele se contrazic); rutele Wizz Air pe 2027 neconfirmate (text general; articolul de obiective dă și Wizz Air din București); prețurile camerelor sunt minimele Google Hotels pentru 9–12 aprilie 2027, Booking arăta uneori mai mult (Commercianti 313 € față de 231 €); Casa Bertagni are 143 de recenzii, sub pragul de 150; minusurile de la Drapperie și Internazionale vin din câte o recenzie; de actualizat: ianuarie 2027 (taxa de sejur, Marconi Express), după 15 martie (renovarea Hotel Touring), în 2027 (tramvaiul), toamna 2027 (târgurile din 2028); link din cazare-florenta
+- 25.12.2026 02:16 — coadă terminată: toate cele 101 rânduri din COADA_CAZARE.md sunt ✅, nimic de scris
+- 25.12.2026 05:16 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 25.12.2026 12:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 25.12.2026 15:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 26.12.2026 00:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 26.12.2026 01:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 26.12.2026 02:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 26.12.2026 03:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 26.12.2026 04:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 26.12.2026 05:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 26.12.2026 12:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 26.12.2026 15:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 27.12.2026 00:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 27.12.2026 01:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 27.12.2026 02:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 27.12.2026 03:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 27.12.2026 04:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 27.12.2026 05:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 27.12.2026 12:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 27.12.2026 15:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 28.12.2026 00:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 28.12.2026 01:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 28.12.2026 02:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 28.12.2026 03:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 28.12.2026 04:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 28.12.2026 05:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 28.12.2026 12:15 — coadă terminată: niciun rând ☐ în COADA_CAZARE.md, nimic de scris
+- 28.12.2026 13:14 — EN things-to-do-in-bucharest (hub, model): 9 carduri de tur, circa 3.500 de cuvinte; publicat din sesiunea principală

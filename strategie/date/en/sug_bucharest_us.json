@@ -1,0 +1,4202 @@
+{
+"romania bucharest": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 36,
+"intent": "informational"
+},
+"bucharest in romanian": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 15,
+"intent": "informational"
+},
+"bucharest romania": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 36,
+"intent": "informational"
+},
+"bucharest romania city": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 35,
+"intent": "informational"
+},
+"romania #bucharest": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"romania capital bucharest": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"bucharest": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"bucharest europe": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"city of bucharest": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"bucharest bucharest": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"bucharest ro": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 54,
+"intent": "informational"
+},
+"bucharest bucharest romania": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"bucharest romania capital": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"city of bucharest romania": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 33,
+"intent": "informational"
+},
+"bucharest roma": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"bucharest romania europe": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"bucharest in romania": {
+"vol": 74000,
+"cpc": 2.3,
+"kd": 46,
+"intent": "informational"
+},
+"bucharest grill": {
+"vol": 49500,
+"cpc": 2.1,
+"kd": 6,
+"intent": "navigational"
+},
+"time in bucharest": {
+"vol": 8100,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"bucharest time": {
+"vol": 8100,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"bucharest romania time": {
+"vol": 8100,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"time in bucharest romania": {
+"vol": 8100,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"time now in bucharest": {
+"vol": 8100,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"time in romania bucharest": {
+"vol": 8100,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"romania bucharest time": {
+"vol": 8100,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"time in bucharest now": {
+"vol": 8100,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"weather for romania bucharest": {
+"vol": 6600,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"weather for bucharest romania": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"weather-bucharest": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"weather romania bucharest": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"weather in bucharest": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bucharest weather": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"romania bucharest weather": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"weather in romania bucharest": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"weather bucharest": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"romania weather bucharest": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"weather in bucharest romania": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bucharest romania weather": {
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather bucharest romania": {
+"vol": 6600,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bucharest grill near me": {
+"vol": 5400,
+"cpc": 0.9,
+"kd": 2,
+"intent": "transactional"
+},
+"bucharest open": {
+"vol": 5400,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"bucharest open tennis": {
+"vol": 5400,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"airport bucharest henri coanda": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 18,
+"intent": "informational"
+},
+"bucharest otp airport": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 20,
+"intent": "navigational"
+},
+"airport bucharest otp": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 14,
+"intent": "navigational"
+},
+"bucharest airport henri coanda": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 17,
+"intent": "navigational"
+},
+"otopeni airport bucharest": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 40,
+"intent": "informational"
+},
+"airport bucharest otopeni": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 14,
+"intent": "informational"
+},
+"otp bucharest airport": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 14,
+"intent": "navigational"
+},
+"bucharest henri coanda international airport": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 14,
+"intent": "informational"
+},
+"bucharest henri coanda airport": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 17,
+"intent": "informational"
+},
+"otp bucharest": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 14,
+"intent": "informational"
+},
+"bucharest henri coandă international airport": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 14,
+"intent": "navigational"
+},
+"bucharest airport otopeni": {
+"vol": 4400,
+"cpc": 1.39,
+"kd": 19,
+"intent": "informational"
+},
+"bucharest livernois": {
+"vol": 3600,
+"cpc": 1.63,
+"kd": 2,
+"intent": "informational"
+},
+"bucharest palace ceausescu": {
+"vol": 3600,
+"cpc": 1.54,
+"kd": 23,
+"intent": "informational"
+},
+"bucharest grill on livernois": {
+"vol": 3600,
+"cpc": 1.63,
+"kd": 5,
+"intent": "navigational"
+},
+"where is bucharest": {
+"vol": 3600,
+"cpc": 1.61,
+"kd": 17,
+"intent": "informational"
+},
+"bucharest ceausescu palace": {
+"vol": 3600,
+"cpc": 1.54,
+"kd": 14,
+"intent": "informational"
+},
+"bucharest grill livernois": {
+"vol": 3600,
+"cpc": 1.63,
+"kd": 2,
+"intent": "navigational"
+},
+"where bucharest": {
+"vol": 3600,
+"cpc": 1.61,
+"kd": 25,
+"intent": "informational"
+},
+"where is bucharest romania": {
+"vol": 3600,
+"cpc": 1.61,
+"kd": 14,
+"intent": "informational"
+},
+"bucharest is where": {
+"vol": 3600,
+"cpc": 1.61,
+"kd": 10,
+"intent": "informational"
+},
+"where is bucharest in romania": {
+"vol": 3600,
+"cpc": 1.61,
+"kd": 26,
+"intent": "informational"
+},
+"ceausescu palace bucharest": {
+"vol": 3600,
+"cpc": 1.54,
+"kd": 22,
+"intent": "informational"
+},
+"bucharest grill piquette": {
+"vol": 3600,
+"cpc": 0.36,
+"kd": 3,
+"intent": "transactional"
+},
+"bucharest near me": {
+"vol": 2900,
+"cpc": 2.65,
+"kd": 8,
+"intent": "navigational"
+},
+"bucharest grill royal oak": {
+"vol": 2900,
+"cpc": 4.12,
+"kd": 0,
+"intent": "navigational"
+},
+"atp bucharest": {
+"vol": 2900,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bucharest restaurant near me": {
+"vol": 2900,
+"cpc": 2.65,
+"kd": 4,
+"intent": "commercial"
+},
+"palace of the parliament in bucharest romania": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"flights to romania bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"flights bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "commercial"
+},
+"house of the people bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"bucharest therme": {
+"vol": 2400,
+"cpc": 1.96,
+"kd": 1,
+"intent": "informational"
+},
+"air tickets to bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"romania bucharest flights": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest grill northwestern hwy": {
+"vol": 2400,
+"cpc": 3.53,
+"kd": 0,
+"intent": "navigational"
+},
+"palace of parliament bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "navigational"
+},
+"flights to bucharest romania": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"palace of the parliament house of the people bucharest romania": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"people's palace in bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"flight to bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"palace of the parliament in bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"flying to bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"parliament palace bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "navigational"
+},
+"fly to bucharest romania": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest palace of parliament": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "navigational"
+},
+"bucharest house of the people": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 9,
+"intent": "informational"
+},
+"palace of parliament in bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 7,
+"intent": "informational"
+},
+"bucharest romania palace of the parliament": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "navigational"
+},
+"fly to bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"people's house bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"bucharest romania flights": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "commercial"
+},
+"thermes bucharest": {
+"vol": 2400,
+"cpc": 1.96,
+"kd": 5,
+"intent": "informational"
+},
+"flight to romania bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"palace of the people bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"people's palace bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"palace of the parliament bucharest romania": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 12,
+"intent": "navigational"
+},
+"bucharest flights": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest palace": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 23,
+"intent": "informational"
+},
+"flight to bucharest romania": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"people palace bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 13,
+"intent": "informational"
+},
+"fly bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest flight": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"parliament bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 7,
+"intent": "informational"
+},
+"airfare to bucharest romania": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"flight bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "informational"
+},
+"palace of the parliament bucharest": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"bucharest parliament building": {
+"vol": 2400,
+"cpc": 2.36,
+"kd": 11,
+"intent": "informational"
+},
+"flights to bucharest": {
+"vol": 2400,
+"cpc": 1.5,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest michael jackson": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "informational"
+},
+"live in bucharest the dangerous tour": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 11,
+"intent": "informational"
+},
+"bucharest jw marriott": {
+"vol": 1900,
+"cpc": 3.11,
+"kd": 6,
+"intent": "navigational"
+},
+"jw marriott hotel bucharest": {
+"vol": 1900,
+"cpc": 3.11,
+"kd": 5,
+"intent": "navigational"
+},
+"bucharest grill mack ave": {
+"vol": 1900,
+"cpc": 0.51,
+"kd": 3,
+"intent": "navigational"
+},
+"michael jackson live at bucharest": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "informational"
+},
+"jw marriott bucharest": {
+"vol": 1900,
+"cpc": 3.11,
+"kd": 4,
+"intent": "navigational"
+},
+"jw marriott bucharest romania": {
+"vol": 1900,
+"cpc": 3.11,
+"kd": 6,
+"intent": "navigational"
+},
+"michael jackson live in bucharest the dangerous tour": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "informational"
+},
+"michael jackson: live in bucharest": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "informational"
+},
+"michael jackson live in bucharest": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "informational"
+},
+"bucharest grill hall road": {
+"vol": 1900,
+"cpc": 2.93,
+"kd": 4,
+"intent": "navigational"
+},
+"michael jackson live from bucharest": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "informational"
+},
+"dangerous tour live in bucharest": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "informational"
+},
+"michael jackson live concert in bucharest": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "transactional"
+},
+"grand hotel marriott bucharest": {
+"vol": 1900,
+"cpc": 3.11,
+"kd": 6,
+"intent": "navigational"
+},
+"steaua bucharest fc": {
+"vol": 1900,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+"jw marriott bucharest grand hotel": {
+"vol": 1900,
+"cpc": 3.11,
+"kd": 6,
+"intent": "navigational"
+},
+"bucharest fc": {
+"vol": 1900,
+"cpc": null,
+"kd": 20,
+"intent": "informational"
+},
+"michael jackson live in bucharest: the dangerous tour": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "informational"
+},
+"steaua bucharest football club": {
+"vol": 1900,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+"michael jackson live bucharest": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 10,
+"intent": "informational"
+},
+"bucharest grill detroit": {
+"vol": 1900,
+"cpc": 4.21,
+"kd": 5,
+"intent": "navigational"
+},
+"live in bucharest: the dangerous tour": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 10,
+"intent": "informational"
+},
+"michael jackson dangerous tour live in bucharest": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 17,
+"intent": "informational"
+},
+"hotel jw marriott bucharest": {
+"vol": 1900,
+"cpc": 3.11,
+"kd": 6,
+"intent": "navigational"
+},
+"jw marriott grand hotel bucharest": {
+"vol": 1900,
+"cpc": 3.11,
+"kd": 6,
+"intent": "navigational"
+},
+"michael jackson bucharest": {
+"vol": 1900,
+"cpc": 0.12,
+"kd": 16,
+"intent": "informational"
+},
+"bucharest things to see": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest henri coanda international airport otp": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 21,
+"intent": "informational"
+},
+"what time is it in bucharest": {
+"vol": 1600,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"bucharest otopeni": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 18,
+"intent": "informational"
+},
+"what is the time in bucharest": {
+"vol": 1600,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"otopeni bucharest airport": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 18,
+"intent": "informational"
+},
+"attractions in bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 6,
+"intent": "informational"
+},
+"things to do in bucharest romania": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"otp bucharest otopeni": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 33,
+"intent": "informational"
+},
+"to do in bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 6,
+"intent": "informational"
+},
+"bucharest what to see and do": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 6,
+"intent": "informational"
+},
+"things to see and do in bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 6,
+"intent": "informational"
+},
+"bucharest airport otp": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 18,
+"intent": "navigational"
+},
+"things to do in bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest airports": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 21,
+"intent": "informational"
+},
+"things to do bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest h coanda airport": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 21,
+"intent": "navigational"
+},
+"what is the time in bucharest romania": {
+"vol": 1600,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"activities to do in bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest must do": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest tourist attractions": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 7,
+"intent": "informational"
+},
+"things to do in romania bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 5,
+"intent": "informational"
+},
+"romania bucharest airport": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 1,
+"intent": "informational"
+},
+"attractions in bucharest romania": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest attractions": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 6,
+"intent": "informational"
+},
+"bucharest otopeni airport": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 16,
+"intent": "informational"
+},
+"what time is it in bucharest romania": {
+"vol": 1600,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"things to do romania bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"things to see in bucharest romania": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 1,
+"intent": "informational"
+},
+"bucharest airport": {
+"vol": 1600,
+"cpc": 3.61,
+"kd": 21,
+"intent": "informational"
+},
+"stuff to do in bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest what to see": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"tourist attractions bucharest": {
+"vol": 1600,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+"what time is it now in bucharest romania": {
+"vol": 1600,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"osho bucharest": {
+"vol": 1300,
+"cpc": 0.78,
+"kd": 0,
+"intent": "informational"
+},
+"map of bucharest romania": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 9,
+"intent": "informational"
+},
+"romania bucharest map": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 10,
+"intent": "informational"
+},
+"bucharest in detroit": {
+"vol": 1000,
+"cpc": 1.39,
+"kd": 6,
+"intent": "informational"
+},
+"restaurants in bucharest romania": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest hotel": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "navigational"
+},
+"pgl bucharest 2026": {
+"vol": 1000,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"bucharest on map": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"romanian restaurants in bucharest": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"romania hotels bucharest": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest restaurant": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest restaurants": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest romania hotel": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest detroit michigan": {
+"vol": 1000,
+"cpc": 1.39,
+"kd": 5,
+"intent": "informational"
+},
+"map bucharest city": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 0,
+"intent": "navigational"
+},
+"map bucharest": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 6,
+"intent": "informational"
+},
+"romania bucharest hotels": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 1,
+"intent": "commercial"
+},
+"restaurants bucharest romania": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"maps of bucharest": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"hotel romania bucharest": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "navigational"
+},
+"hotels bucharest romania": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest detroit": {
+"vol": 1000,
+"cpc": 1.39,
+"kd": 5,
+"intent": "informational"
+},
+"bucharest romania city map": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 9,
+"intent": "informational"
+},
+"hotel bucharest romania": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"romania hotel bucharest": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 10,
+"intent": "commercial"
+},
+"bucharest city map": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"hotels in bucharest romania": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"map of bucharest": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 7,
+"intent": "informational"
+},
+"hotel bucuresti bucharest": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 6,
+"intent": "commercial"
+},
+"hotels in romania bucharest": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest romania restaurants": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest on map of europe": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 12,
+"intent": "informational"
+},
+"hotel in bucharest romania": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest maps": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"map of bucharest city": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 9,
+"intent": "informational"
+},
+"romanian restaurants bucharest": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"restaurant in bucharest": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+"hotels romania bucharest": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"restaurants in bucharest": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"maps bucharest": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 0,
+"intent": "informational"
+},
+"romania map bucharest": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 13,
+"intent": "informational"
+},
+"bucharest map europe": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 12,
+"intent": "informational"
+},
+"romania bucharest hotel": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 4,
+"intent": "commercial"
+},
+"bucharest hotels": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"romanian restaurant bucharest": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest romania hotels": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"hotel in romania bucharest": {
+"vol": 1000,
+"cpc": 3.16,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest on a map": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 9,
+"intent": "informational"
+},
+"bucharest romania map": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 10,
+"intent": "informational"
+},
+"restaurants in romania bucharest": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest detroit mi": {
+"vol": 1000,
+"cpc": 1.39,
+"kd": 5,
+"intent": "informational"
+},
+"romania bucharest restaurants": {
+"vol": 1000,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest map": {
+"vol": 1000,
+"cpc": 0.08,
+"kd": 5,
+"intent": "informational"
+},
+"pgl masters bucharest 2026": {
+"vol": 880,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+"current time bucharest romania": {
+"vol": 880,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"university of bucharest bucharest romania": {
+"vol": 880,
+"cpc": null,
+"kd": 15,
+"intent": "informational"
+},
+"bucharest population": {
+"vol": 880,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"bucharest current time": {
+"vol": 880,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"university of bucharest romania": {
+"vol": 880,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+"university of medicine and pharmacy \"carol davila\" bucharest": {
+"vol": 880,
+"cpc": null,
+"kd": 9,
+"intent": "navigational"
+},
+"population of bucharest": {
+"vol": 880,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"university of bucharest": {
+"vol": 880,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+"university of medicine and pharmacy carol davila of bucharest": {
+"vol": 880,
+"cpc": null,
+"kd": 10,
+"intent": "navigational"
+},
+"current time bucharest": {
+"vol": 880,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"current time in bucharest": {
+"vol": 880,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"bucharest grill menu": {
+"vol": 880,
+"cpc": 1.29,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest romania population": {
+"vol": 880,
+"cpc": null,
+"kd": 22,
+"intent": "informational"
+},
+"current time in romania bucharest": {
+"vol": 880,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"bucharest romania time now": {
+"vol": 720,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"bucharest royal oak": {
+"vol": 720,
+"cpc": 5.71,
+"kd": 0,
+"intent": "informational"
+},
+"time now in bucharest romania": {
+"vol": 720,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"pgl bucharest": {
+"vol": 720,
+"cpc": null,
+"kd": 29,
+"intent": "informational"
+},
+"bucharest time now": {
+"vol": 720,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"car rent bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "commercial"
+},
+"renting a car in bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 11,
+"intent": "transactional"
+},
+"bucharest rent car": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "transactional"
+},
+"car hire bucharest romania": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest pronunciation": {
+"vol": 590,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"bucharest romania car rental": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "transactional"
+},
+"rent a car romania bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 11,
+"intent": "transactional"
+},
+"rent a car bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"car rental bucharest romania": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "commercial"
+},
+"rental cars in bucharest romania": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 11,
+"intent": "transactional"
+},
+"car rentals bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 11,
+"intent": "commercial"
+},
+"car for rent bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"rent car bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "commercial"
+},
+"what to do in bucharest": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"what is there to do in bucharest romania": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"intercontinental athenee palace bucharest by ihg": {
+"vol": 590,
+"cpc": 3.23,
+"kd": 21,
+"intent": "informational"
+},
+"hotel grand bucharest": {
+"vol": 590,
+"cpc": 3.41,
+"kd": 24,
+"intent": "navigational"
+},
+"rent car romania bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"what to see in bucharest": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"what to visit in bucharest": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 1,
+"intent": "informational"
+},
+"bucharest car hire": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "commercial"
+},
+"rental car bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"rent a car in romania bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"car rental in bucharest romania": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"bucharest on livernois": {
+"vol": 590,
+"cpc": 1.83,
+"kd": 0,
+"intent": "informational"
+},
+"car rentals in bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "transactional"
+},
+"what to do bucharest": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest pronounce": {
+"vol": 590,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest car rentals": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "commercial"
+},
+"what to see and do in bucharest": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"rental car in bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"car rentals in bucharest romania": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 15,
+"intent": "transactional"
+},
+"bucharest rent a car": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"bucharest romania pronunciation": {
+"vol": 590,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"hire car bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"rental cars bucharest romania": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "transactional"
+},
+"car hire romania bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "transactional"
+},
+"what to see in bucharest romania": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"rent a car in bucharest romania": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"intercontinental athénée palace bucharest by ihg": {
+"vol": 590,
+"cpc": 3.23,
+"kd": 21,
+"intent": "informational"
+},
+"car hire bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "commercial"
+},
+"grand hotel bucharest romania": {
+"vol": 590,
+"cpc": 3.41,
+"kd": 24,
+"intent": "navigational"
+},
+"rent car in bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"what to do in bucharest romania": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"car rent in romania bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"car rental in bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"car rental bucharest city": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"car rental bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "commercial"
+},
+"bucharest bar and grill": {
+"vol": 590,
+"cpc": 4.8,
+"kd": 4,
+"intent": "navigational"
+},
+"bucharest car rental": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 7,
+"intent": "commercial"
+},
+"grand hotel bucharest": {
+"vol": 590,
+"cpc": 3.41,
+"kd": 24,
+"intent": "navigational"
+},
+"bucharest grill southfield": {
+"vol": 590,
+"cpc": 4.08,
+"kd": 5,
+"intent": "navigational"
+},
+"what is there to do in bucharest": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"pronounce bucharest": {
+"vol": 590,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"bucharest grill on jefferson": {
+"vol": 590,
+"cpc": 0.68,
+"kd": 6,
+"intent": "navigational"
+},
+"rental car romania bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"car rental romania bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"bucharest grand hotel": {
+"vol": 590,
+"cpc": 3.41,
+"kd": 24,
+"intent": "navigational"
+},
+"car rental in romania bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "transactional"
+},
+"romania car rental bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"car hire in bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "transactional"
+},
+"what to do in romania bucharest": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest grill jefferson": {
+"vol": 590,
+"cpc": 0.68,
+"kd": 6,
+"intent": "navigational"
+},
+"rental cars in bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 0,
+"intent": "transactional"
+},
+"rental car in bucharest romania": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 14,
+"intent": "transactional"
+},
+"hilton garden inn bucharest old town": {
+"vol": 590,
+"cpc": 3.6,
+"kd": 3,
+"intent": "navigational"
+},
+"bucharest rental car": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"rent cars bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "transactional"
+},
+"rental cars bucharest": {
+"vol": 590,
+"cpc": 4.89,
+"kd": 4,
+"intent": "commercial"
+},
+"bucharest what to visit": {
+"vol": 590,
+"cpc": 0.77,
+"kd": 5,
+"intent": "informational"
+},
+"bucharest romania things to do": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"to see in bucharest": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 2,
+"intent": "informational"
+},
+"bucharest menu": {
+"vol": 480,
+"cpc": 1.46,
+"kd": 0,
+"intent": "informational"
+},
+"budapest vs bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"downtown bucharest": {
+"vol": 480,
+"cpc": 2.88,
+"kd": 6,
+"intent": "informational"
+},
+"bucharest radisson blu hotel": {
+"vol": 480,
+"cpc": 4.45,
+"kd": 5,
+"intent": "navigational"
+},
+"bucharest airport code": {
+"vol": 480,
+"cpc": 12.6,
+"kd": 1,
+"intent": "informational"
+},
+"airport code bucharest romania": {
+"vol": 480,
+"cpc": 12.6,
+"kd": 7,
+"intent": "informational"
+},
+"bucharest intercontinental hotel": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 21,
+"intent": "navigational"
+},
+"clubs bucharest romania": {
+"vol": 480,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"intercontinental hotel bucharest": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 21,
+"intent": "navigational"
+},
+"bucharest old town": {
+"vol": 480,
+"cpc": 7.08,
+"kd": 6,
+"intent": "informational"
+},
+"bucharest to do": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"clubbing in bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"tourist attractions in bucharest": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"hotel intercontinental bucharest": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 38,
+"intent": "navigational"
+},
+"to do in bucharest romania": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"national arena bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"nightlife bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"intercontinental hotels bucharest": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 21,
+"intent": "commercial"
+},
+"bucharest romania nightlife": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest downtown": {
+"vol": 480,
+"cpc": 2.88,
+"kd": 7,
+"intent": "navigational"
+},
+"nightlife in bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hilton garden inn bucharest airport": {
+"vol": 480,
+"cpc": 3.42,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest romania what to do": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"national arena stadium bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"old town bucharest romania": {
+"vol": 480,
+"cpc": 7.08,
+"kd": 6,
+"intent": "informational"
+},
+"romania nightlife bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"night clubs bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"hotels in bucharest": {
+"vol": 480,
+"cpc": 3.91,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest what to do": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"is bucharest safe": {
+"vol": 480,
+"cpc": 0.01,
+"kd": 2,
+"intent": "informational"
+},
+"attractions bucharest": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"romania airport code bucharest": {
+"vol": 480,
+"cpc": 12.6,
+"kd": 17,
+"intent": "informational"
+},
+"intercontinental bucharest hotel": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 21,
+"intent": "navigational"
+},
+"bucharest southfield": {
+"vol": 480,
+"cpc": 4.99,
+"kd": 5,
+"intent": "navigational"
+},
+"battle of bucharest 1989": {
+"vol": 480,
+"cpc": 2.68,
+"kd": 21,
+"intent": "informational"
+},
+"hotel radisson bucharest": {
+"vol": 480,
+"cpc": 4.45,
+"kd": 5,
+"intent": "navigational"
+},
+"bucharest by night": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest at night": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"romanian athenaeum bucharest": {
+"vol": 480,
+"cpc": 1.72,
+"kd": 16,
+"intent": "navigational"
+},
+"club in bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+"athenaeum bucharest": {
+"vol": 480,
+"cpc": 1.72,
+"kd": 16,
+"intent": "navigational"
+},
+"intercontinental hotel romania bucharest": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 21,
+"intent": "navigational"
+},
+"bucharest things to do": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"romania bucharest nightlife": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"romania bucharest airport code": {
+"vol": 480,
+"cpc": 12.6,
+"kd": 8,
+"intent": "informational"
+},
+"night club bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 2,
+"intent": "navigational"
+},
+"intercontinental bucharest romania": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 21,
+"intent": "navigational"
+},
+"bucharest romania airport code": {
+"vol": 480,
+"cpc": 12.6,
+"kd": 1,
+"intent": "informational"
+},
+"the romanian athenaeum bucharest": {
+"vol": 480,
+"cpc": 0.25,
+"kd": 16,
+"intent": "informational"
+},
+"budapest to bucharest": {
+"vol": 480,
+"cpc": 9.1,
+"kd": 0,
+"intent": "informational"
+},
+"old bucharest": {
+"vol": 480,
+"cpc": 7.08,
+"kd": 6,
+"intent": "informational"
+},
+"bucharest things to.do": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest nightlife": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest things to see and do": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"nightlife in bucharest romania": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel intercontinental bucharest romania": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 21,
+"intent": "navigational"
+},
+"battle of bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"radisson blu hotel bucharest": {
+"vol": 480,
+"cpc": 4.45,
+"kd": 6,
+"intent": "navigational"
+},
+"romania bucharest things to do": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest intercontinental": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 21,
+"intent": "navigational"
+},
+"bucharest clubbing": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"airport code for bucharest": {
+"vol": 480,
+"cpc": 12.6,
+"kd": 1,
+"intent": "informational"
+},
+"old town in bucharest": {
+"vol": 480,
+"cpc": 7.08,
+"kd": 6,
+"intent": "informational"
+},
+"night clubs in bucharest romania": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest club": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"airport code for bucharest romania": {
+"vol": 480,
+"cpc": 12.6,
+"kd": 1,
+"intent": "informational"
+},
+"intercontinental bucharest": {
+"vol": 480,
+"cpc": 2.21,
+"kd": 21,
+"intent": "navigational"
+},
+"airport code bucharest": {
+"vol": 480,
+"cpc": 12.6,
+"kd": 1,
+"intent": "informational"
+},
+"clubs in bucharest": {
+"vol": 480,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bucharest to see": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 11,
+"intent": "informational"
+},
+"nightlife bucharest romania": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"things to see in bucharest": {
+"vol": 480,
+"cpc": 0.9,
+"kd": 5,
+"intent": "informational"
+},
+"bucharest clubs": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest vs budapest": {
+"vol": 480,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"novotel bucharest city centre bucharest": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"intercontinental athénée palace bucharest": {
+"vol": 390,
+"cpc": 3,
+"kd": 21,
+"intent": "navigational"
+},
+"bucharest grill grosse pointe": {
+"vol": 390,
+"cpc": null,
+"kd": 4,
+"intent": "navigational"
+},
+"bucharest top restaurants": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest trip": {
+"vol": 390,
+"cpc": 3.52,
+"kd": 0,
+"intent": "informational"
+},
+"local time in bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"intercontinental athenee palace bucharest": {
+"vol": 390,
+"cpc": 3,
+"kd": 21,
+"intent": "navigational"
+},
+"bucharest to brasov": {
+"vol": 390,
+"cpc": 1.32,
+"kd": 0,
+"intent": "informational"
+},
+"in what country is bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 25,
+"intent": "informational"
+},
+"hotel novotel bucharest city centre": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"best romanian restaurants in bucharest": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest brasov train": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"novotel bucharest city centre hotel": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"train romania bucharest to brasov": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"hotel novotel bucharest": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest is in what country": {
+"vol": 390,
+"cpc": null,
+"kd": 23,
+"intent": "informational"
+},
+"novotel bucharest city centre bucharest romania": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"best restaurants bucharest": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"novotel bucharest city": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest best restaurants": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest to brasov by train": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"best romanian restaurants bucharest": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "commercial"
+},
+"brasov from bucharest": {
+"vol": 390,
+"cpc": 1.32,
+"kd": 0,
+"intent": "informational"
+},
+"travel to bucharest": {
+"vol": 390,
+"cpc": 3.52,
+"kd": 17,
+"intent": "informational"
+},
+"hotel europa bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest romania temperature": {
+"vol": 390,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"bucharest local time": {
+"vol": 390,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"novotel bucharest city centre": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"europa hotel bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest romania travel": {
+"vol": 390,
+"cpc": 3.52,
+"kd": 0,
+"intent": "informational"
+},
+"temperatures in bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"bucharest romania old town": {
+"vol": 390,
+"cpc": 0.22,
+"kd": 9,
+"intent": "informational"
+},
+"hotel europa royale bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"temperature in bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"travel bucharest": {
+"vol": 390,
+"cpc": 3.52,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest radisson blu": {
+"vol": 390,
+"cpc": 4.53,
+"kd": 5,
+"intent": "navigational"
+},
+"bucharest to brasov train": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"top restaurants bucharest": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"best restaurant in bucharest romania": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest budapest": {
+"vol": 390,
+"cpc": 7.56,
+"kd": 0,
+"intent": "informational"
+},
+"novotel city centre bucharest": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 2,
+"intent": "navigational"
+},
+"temperature bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"novotel bucharest": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"old town bucharest": {
+"vol": 390,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"train from bucharest to brasov": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"europa royale bucharest hotel bucharest romania": {
+"vol": 390,
+"cpc": null,
+"kd": 4,
+"intent": "transactional"
+},
+"europa royale bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"best restaurants bucharest romania": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"best restaurants in bucharest": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"radisson blu bucharest": {
+"vol": 390,
+"cpc": 4.53,
+"kd": 8,
+"intent": "navigational"
+},
+"bucharest on jefferson": {
+"vol": 390,
+"cpc": 0.59,
+"kd": 4,
+"intent": "navigational"
+},
+"bucharest trips": {
+"vol": 390,
+"cpc": 3.52,
+"kd": 3,
+"intent": "informational"
+},
+"best restaurants in bucharest romania": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "commercial"
+},
+"trains bucharest to brasov": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"train bucharest brasov": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"best romanian restaurant bucharest": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest brasov": {
+"vol": 390,
+"cpc": 1.32,
+"kd": 0,
+"intent": "informational"
+},
+"control club bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+"trains from bucharest to brasov": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"what country is bucharest in": {
+"vol": 390,
+"cpc": null,
+"kd": 25,
+"intent": "informational"
+},
+"bucharest train to brasov": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest hotel europa royale": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"train bucharest to brasov": {
+"vol": 390,
+"cpc": 2.18,
+"kd": 0,
+"intent": "informational"
+},
+"hotel novotel bucharest city center": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"traveling to bucharest": {
+"vol": 390,
+"cpc": 3.52,
+"kd": 8,
+"intent": "informational"
+},
+"bucharest temperature": {
+"vol": 390,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"marmorosch bucharest": {
+"vol": 390,
+"cpc": 3.24,
+"kd": 2,
+"intent": "navigational"
+},
+"bucharest travel": {
+"vol": 390,
+"cpc": 3.52,
+"kd": 0,
+"intent": "informational"
+},
+"europa royale bucharest hotel": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"europa royale hotel bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"best restaurant bucharest": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest city trip": {
+"vol": 390,
+"cpc": 3.52,
+"kd": 0,
+"intent": "informational"
+},
+"good restaurants in bucharest": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"europa bucharest": {
+"vol": 390,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+"bucharest grill locations": {
+"vol": 390,
+"cpc": 0.34,
+"kd": 7,
+"intent": "commercial"
+},
+"novotel hotel bucharest": {
+"vol": 390,
+"cpc": 3.84,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest romania local time": {
+"vol": 390,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"bucharest to budapest": {
+"vol": 390,
+"cpc": 7.56,
+"kd": 0,
+"intent": "informational"
+},
+"temperature in bucharest romania": {
+"vol": 390,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"top restaurants in bucharest": {
+"vol": 390,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+"flight new york bucharest": {
+"vol": 320,
+"cpc": 3.03,
+"kd": 0,
+"intent": "transactional"
+},
+"moxy bucharest old town": {
+"vol": 320,
+"cpc": 2.55,
+"kd": 0,
+"intent": "navigational"
+},
+"rent a car from bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"best hotel bucharest": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"budapest to bucharest by train": {
+"vol": 320,
+"cpc": 1.98,
+"kd": 0,
+"intent": "informational"
+},
+"nyc to bucharest flights": {
+"vol": 320,
+"cpc": 3.03,
+"kd": 0,
+"intent": "transactional"
+},
+"nyc bucharest flights": {
+"vol": 320,
+"cpc": 3.03,
+"kd": 0,
+"intent": "informational"
+},
+"car rental romania bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"kiss fm bucharest": {
+"vol": 320,
+"cpc": null,
+"kd": 100,
+"intent": "informational"
+},
+"rental cars bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest airport rental car": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest otopeni airport code": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest best hotel": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"rent a car bucharest otopeni airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"shawarma bucharest": {
+"vol": 320,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"rental car bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"best hotels in bucharest": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"budapest bucharest train": {
+"vol": 320,
+"cpc": 1.98,
+"kd": 0,
+"intent": "informational"
+},
+"best hotels in bucharest romania": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"what time is it in romania bucharest": {
+"vol": 320,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"new york to bucharest flight": {
+"vol": 320,
+"cpc": 3.03,
+"kd": 0,
+"intent": "transactional"
+},
+"best hotel in bucharest romania": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"grand hotel continental bucharest": {
+"vol": 320,
+"cpc": 3.29,
+"kd": 0,
+"intent": "navigational"
+},
+"train budapest to bucharest": {
+"vol": 320,
+"cpc": 1.98,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest airport car rental companies": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "commercial"
+},
+"best hotel bucharest romania": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"rent a car romania bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"sheraton bucharest hotel": {
+"vol": 320,
+"cpc": 3.77,
+"kd": 0,
+"intent": "navigational"
+},
+"rent a car bucharest otp": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"gaia club bucharest": {
+"vol": 320,
+"cpc": 2.18,
+"kd": 2,
+"intent": "navigational"
+},
+"best hotels bucharest": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"top hotels in bucharest": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"rental car bucharest otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest grosse pointe": {
+"vol": 320,
+"cpc": 1.19,
+"kd": 6,
+"intent": "informational"
+},
+"new york bucharest flight": {
+"vol": 320,
+"cpc": 3.03,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest grand hotel continental": {
+"vol": 320,
+"cpc": 3.29,
+"kd": 0,
+"intent": "navigational"
+},
+"us embassy bucharest": {
+"vol": 320,
+"cpc": null,
+"kd": 18,
+"intent": "navigational"
+},
+"train from budapest to bucharest": {
+"vol": 320,
+"cpc": 1.98,
+"kd": 0,
+"intent": "informational"
+},
+"car hire bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"car rental otopeni bucharest": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"rent a car bucharest airport otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"car hire bucharest airport romania": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest us embassy": {
+"vol": 320,
+"cpc": null,
+"kd": 18,
+"intent": "navigational"
+},
+"car rental bucharest airport otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"car hire bucharest otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"nicest hotel in bucharest": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"rent a car in bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"car rentals bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"grand hotel continental bucharest romania": {
+"vol": 320,
+"cpc": 3.29,
+"kd": 0,
+"intent": "navigational"
+},
+"car hire in bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest grill detroit menu": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest airport car rentals": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest romania us embassy": {
+"vol": 320,
+"cpc": null,
+"kd": 11,
+"intent": "navigational"
+},
+"hotel sheraton bucharest": {
+"vol": 320,
+"cpc": 3.77,
+"kd": 8,
+"intent": "navigational"
+},
+"new york to bucharest flights": {
+"vol": 320,
+"cpc": 3.03,
+"kd": 0,
+"intent": "transactional"
+},
+"best hotels bucharest romania": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"budapest to bucharest train": {
+"vol": 320,
+"cpc": 1.98,
+"kd": 0,
+"intent": "informational"
+},
+"budapest-bucharest train": {
+"vol": 320,
+"cpc": 1.98,
+"kd": 0,
+"intent": "informational"
+},
+"car rental in bucharest otopeni airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"stavropoleos monastery bucharest": {
+"vol": 320,
+"cpc": 2.05,
+"kd": 0,
+"intent": "informational"
+},
+"rental cars in bucharest otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest grill clinton township": {
+"vol": 320,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+"bucharest best hotels": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"best hotel in bucharest": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"car rental bucharest airport: otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"dimitrie gusti national village museum bucharest": {
+"vol": 320,
+"cpc": 0.14,
+"kd": 10,
+"intent": "informational"
+},
+"gaia boutique club bucharest": {
+"vol": 320,
+"cpc": 2.18,
+"kd": 0,
+"intent": "navigational"
+},
+"trains from budapest to bucharest": {
+"vol": 320,
+"cpc": 1.98,
+"kd": 4,
+"intent": "informational"
+},
+"rent a car bucharest otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"new york bucharest flights": {
+"vol": 320,
+"cpc": 3.03,
+"kd": 0,
+"intent": "transactional"
+},
+"car rental bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest airport car rental": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"rental cars bucharest otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"rent car bucharest otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"grand continental hotel bucharest": {
+"vol": 320,
+"cpc": 3.29,
+"kd": 0,
+"intent": "navigational"
+},
+"car rental otp bucharest": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"car rental from bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest grill st clair shores": {
+"vol": 320,
+"cpc": 1.47,
+"kd": 7,
+"intent": "commercial"
+},
+"bucharest grill menu detroit": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"rent a car bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"car rental in bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest shawarma": {
+"vol": 320,
+"cpc": null,
+"kd": 3,
+"intent": "informational"
+},
+"us embassy bucharest romania": {
+"vol": 320,
+"cpc": null,
+"kd": 11,
+"intent": "navigational"
+},
+"car rental bucharest otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"hire car bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"car rental bucharest otp": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest top hotels": {
+"vol": 320,
+"cpc": 2.57,
+"kd": 0,
+"intent": "commercial"
+},
+"rent a car in bucharest otopeni": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"flights new york bucharest": {
+"vol": 320,
+"cpc": 3.03,
+"kd": 0,
+"intent": "transactional"
+},
+"car hire bucharest otopeni airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"rent car bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest airport car hire": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"rent car in bucharest airport": {
+"vol": 320,
+"cpc": 10.59,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest romania pictures": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"food in bucharest romania": {
+"vol": 260,
+"cpc": 2.75,
+"kd": 0,
+"intent": "informational"
+},
+"meteo bucharest romania": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather bucharest today": {
+"vol": 260,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"hilton palace bucharest": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"athenee palace hilton bucharest hotel": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"bucharest photos": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest country": {
+"vol": 260,
+"cpc": null,
+"kd": 24,
+"intent": "informational"
+},
+"subway bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest timezone": {
+"vol": 260,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"time zone bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"bucharest spa": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 5,
+"intent": "commercial"
+},
+"bucharest weather forecast": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest pictures": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"photos of bucharest romania": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"athénée palace hilton bucharest": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"bucharest spas": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 5,
+"intent": "commercial"
+},
+"bucharest current weather": {
+"vol": 260,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"hotel athenee palace hilton bucharest": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"spa bucharest": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 5,
+"intent": "commercial"
+},
+"flights from chicago to bucharest": {
+"vol": 260,
+"cpc": 2.92,
+"kd": 0,
+"intent": "transactional"
+},
+"cismigiu park bucharest": {
+"vol": 260,
+"cpc": 0.05,
+"kd": 2,
+"intent": "informational"
+},
+"bucharest grill livernois menu": {
+"vol": 260,
+"cpc": 0.99,
+"kd": 0,
+"intent": "informational"
+},
+"caru cu bere bucharest": {
+"vol": 260,
+"cpc": 0.66,
+"kd": 15,
+"intent": "informational"
+},
+"food in bucharest": {
+"vol": 260,
+"cpc": 2.75,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest hilton": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"spas in bucharest romania": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 5,
+"intent": "commercial"
+},
+"bucharest forecast": {
+"vol": 260,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"spa in bucharest": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 5,
+"intent": "commercial"
+},
+"chicago bucharest flights": {
+"vol": 260,
+"cpc": 2.92,
+"kd": 0,
+"intent": "informational"
+},
+"weather forecast for bucharest romania": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"forecast bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"pictures of bucharest romania": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"hilton athenee bucharest": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"river cruise budapest to bucharest": {
+"vol": 260,
+"cpc": 12.23,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest romania images": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"food bucharest": {
+"vol": 260,
+"cpc": 2.75,
+"kd": 0,
+"intent": "informational"
+},
+"weather in bucharest today": {
+"vol": 260,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"cafe van gogh bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"flights from chicago to bucharest romania": {
+"vol": 260,
+"cpc": 2.92,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest early intervention project": {
+"vol": 260,
+"cpc": 10.99,
+"kd": 0,
+"intent": "informational"
+},
+"flights chicago to bucharest": {
+"vol": 260,
+"cpc": 2.92,
+"kd": 0,
+"intent": "informational"
+},
+"chicago to bucharest flights": {
+"vol": 260,
+"cpc": 2.92,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest hilton athenee palace": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 10,
+"intent": "navigational"
+},
+"weather today bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"new york bucharest": {
+"vol": 260,
+"cpc": 1.75,
+"kd": 0,
+"intent": "informational"
+},
+"country capital bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 31,
+"intent": "informational"
+},
+"spa in bucharest romania": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 5,
+"intent": "commercial"
+},
+"cismigiu park bucharest romania": {
+"vol": 260,
+"cpc": 0.05,
+"kd": 3,
+"intent": "informational"
+},
+"bucharest st clair shores": {
+"vol": 260,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"budapest to bucharest river cruises": {
+"vol": 260,
+"cpc": 12.23,
+"kd": 0,
+"intent": "informational"
+},
+"hilton bucharest athenee palace": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"bucharest images": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"metro bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather for bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"sector 2 bucharest romania": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"athénée palace bucharest": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"bucharest romania time zone": {
+"vol": 260,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"bucharest time difference": {
+"vol": 260,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"bucharest which country": {
+"vol": 260,
+"cpc": null,
+"kd": 32,
+"intent": "informational"
+},
+"bucharest photography": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"meteo bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"12 08 east of bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+"athenee palace hilton bucharest": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"cismigiu gardens bucharest": {
+"vol": 260,
+"cpc": 0.05,
+"kd": 2,
+"intent": "informational"
+},
+"budapest bucharest river cruise": {
+"vol": 260,
+"cpc": 12.23,
+"kd": 0,
+"intent": "informational"
+},
+"budapest to bucharest river cruise": {
+"vol": 260,
+"cpc": 12.23,
+"kd": 0,
+"intent": "transactional"
+},
+"new york to bucharest": {
+"vol": 260,
+"cpc": 1.75,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest weather today": {
+"vol": 260,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"bucharest north": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"weather forecast bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"river cruises from budapest to bucharest": {
+"vol": 260,
+"cpc": 12.23,
+"kd": 0,
+"intent": "informational"
+},
+"athenee palace bucharest": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"eating in bucharest": {
+"vol": 260,
+"cpc": 2.75,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest earthquake 1977": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"grand cafe van gogh bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest metro": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest time zone": {
+"vol": 260,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"river cruise from budapest to bucharest": {
+"vol": 260,
+"cpc": 12.23,
+"kd": 0,
+"intent": "transactional"
+},
+"van gogh cafe bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"nyc to bucharest": {
+"vol": 260,
+"cpc": 1.75,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest subway": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"12:08 east of bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+"bucharest weather now": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest jefferson": {
+"vol": 260,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"bucharest food": {
+"vol": 260,
+"cpc": 2.75,
+"kd": 0,
+"intent": "informational"
+},
+"therme bucharest tickets": {
+"vol": 260,
+"cpc": 1.37,
+"kd": 10,
+"intent": "transactional"
+},
+"bucharest romania forecast": {
+"vol": 260,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+"bucharest romania weather forecast": {
+"vol": 260,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"hotel athenee palace bucharest": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"river cruises budapest to bucharest": {
+"vol": 260,
+"cpc": 12.23,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest romania photos": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"flights chicago bucharest": {
+"vol": 260,
+"cpc": 2.92,
+"kd": 0,
+"intent": "informational"
+},
+"weather forecast for bucharest": {
+"vol": 260,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"romania bucharest time zone": {
+"vol": 260,
+"cpc": null,
+"kd": 13,
+"intent": "informational"
+},
+"images of bucharest romania": {
+"vol": 260,
+"cpc": 4.92,
+"kd": 0,
+"intent": "informational"
+},
+"spas in bucharest": {
+"vol": 260,
+"cpc": 0.52,
+"kd": 5,
+"intent": "commercial"
+},
+"hilton hotel bucharest romania": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 4,
+"intent": "navigational"
+},
+"athenee palace hotel bucharest": {
+"vol": 260,
+"cpc": 5.24,
+"kd": 35,
+"intent": "navigational"
+},
+"currency bucharest": {
+"vol": 210,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+"bucharest to sofia by train": {
+"vol": 210,
+"cpc": 1.49,
+"kd": 0,
+"intent": "informational"
+},
+"apartment for rent bucharest": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest to transylvania romania": {
+"vol": 210,
+"cpc": 3.65,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest museums": {
+"vol": 210,
+"cpc": 0.3,
+"kd": 3,
+"intent": "informational"
+},
+"bucharest to transylvania": {
+"vol": 210,
+"cpc": 3.65,
+"kd": 0,
+"intent": "informational"
+},
+"bucharest baneasa international airport": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"mercure city center bucharest": {
+"vol": 210,
+"cpc": 1.48,
+"kd": 0,
+"intent": "navigational"
+},
+"bucharest is in which country": {
+"vol": 210,
+"cpc": null,
+"kd": 22,
+"intent": "informational"
+},
+"michael jackson live bucharest 1992": {
+"vol": 210,
+"cpc": 0.19,
+"kd": 18,
+"intent": "informational"
+},
+"bucharest luxury hotel": {
+"vol": 210,
+"cpc": 1.77,
+"kd": 7,
+"intent": "commercial"
+},
+"rent apartment bucharest": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "commercial"
+},
+"apartments in bucharest for rent": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "transactional"
+},
+"train from bucharest to budapest": {
+"vol": 210,
+"cpc": 2.01,
+"kd": 2,
+"intent": "informational"
+},
+"bucharest piquette": {
+"vol": 210,
+"cpc": 2.17,
+"kd": 0,
+"intent": "navigational"
+},
+"flats to rent in bucharest": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest airports romania": {
+"vol": 210,
+"cpc": 4.04,
+"kd": 21,
+"intent": "informational"
+},
+"bucharest to budapest train": {
+"vol": 210,
+"cpc": 2.01,
+"kd": 2,
+"intent": "informational"
+},
+"lax to bucharest romania": {
+"vol": 210,
+"cpc": 2.5,
+"kd": 0,
+"intent": "informational"
+},
+"rent in bucharest romania": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "commercial"
+},
+"transylvania from bucharest": {
+"vol": 210,
+"cpc": 3.65,
+"kd": 0,
+"intent": "informational"
+},
+"sheraton bucharest hotel bucharest romania": {
+"vol": 210,
+"cpc": 4.18,
+"kd": 8,
+"intent": "navigational"
+},
+"christmas markets bucharest": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"apartments in bucharest romania for rent": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "transactional"
+},
+"bucharest romania airport": {
+"vol": 210,
+"cpc": 4.04,
+"kd": 21,
+"intent": "informational"
+},
+"corinthia grand hotel du boulevard bucharest": {
+"vol": 210,
+"cpc": 6.26,
+"kd": 2,
+"intent": "navigational"
+},
+"bucharest capital of romania": {
+"vol": 210,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+"bucharest capital of which country": {
+"vol": 210,
+"cpc": null,
+"kd": 33,
+"intent": "informational"
+},
+"museum bucharest": {
+"vol": 210,
+"cpc": 0.3,
+"kd": 3,
+"intent": "informational"
+},
+"bucharest grill detroit mi": {
+"vol": 210,
+"cpc": 12.25,
+"kd": 2,
+"intent": "navigational"
+},
+"bucharest apartment rentals": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "commercial"
+},
+"bucharest băneasa aurel vlaicu international airport": {
+"vol": 210,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+"bucharest apartments for rent": {
+"vol": 210,
+"cpc": 0.78,
+"kd": 0,
+"intent": "transactional"
+},
+"marriott bucharest": {
+"vol": 210,
+"cpc": 1.78,
+"kd": 10,
+"intent": "navigational"
+},
+"romania airport bucharest": {
+"vol": 210,
+"cpc": 4.04,
+"kd": 21,
+"intent": "informational"
+},
+"bucharest marriott hotel": {
+"vol": 210,
+"cpc": 1.78,
+"kd": 1,
+"intent": "navigational"
+}
+}

@@ -125,7 +125,7 @@ export function renderTour(attributes: ReadonlyMap<string, string>, slug: string
 export function renderFlights(attributes: ReadonlyMap<string, string>, locale: Locale) {
   const to = attributes.get('la')?.trim()
   const from = attributes.get('de')?.trim() || 'OTP'
-  if (!to || !/^[a-z_]+$/i.test(to) || !/^[A-Z]{3}$/.test(from)) return ''
+  if (!to || !/^[a-z_]+$/i.test(to) || !/^([A-Z]{3}|[a-z]+_[a-z]{2})$/.test(from)) return ''
   const ro = locale === 'ro'
   const params = new URLSearchParams({
     currency: 'eur', trs: '616730', shmarker: '208457', powered_by: 'true', locale: ro ? 'ro' : 'en',

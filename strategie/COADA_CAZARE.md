@@ -1,6 +1,6 @@
 # Coada TopLocuri: cazare + experiențe pe destinațiile existente (decis cu Alex, 14.12.2026)
 
-Rutina `toplocuri-rescriere` ia de aici, de sus în jos, primele două rânduri ☐ (în Etapa 3, cu regula de 2 destinații pe zi).
+Rutina `toplocuri-rescriere` ia de aici, de sus în jos, primele două rânduri ☐ (din 28.12.2026: Etapa 4, o destinație pe zi).
 Rețete: skill `toplocuri-writer` (cazare.md, obiective.md, excursii.md, inedite.md). Model pentru cazare în România: `content/posts/ro/unde-te-cazezi-in-rasnov.mdx`.
 Reguli: URL-urile existente nu se schimbă. Rescriere = același fișier și slug, `date` original păstrat, `date-modified` prin `scripts/data-actualizare.py`. Articol nou = `scripts/data-actualizare.py --nou`.
 Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ blocat (cu motivul)
@@ -113,6 +113,55 @@ Modelele: obiective = `obiective-turistice-roma.mdx` (obiective.md), cazare = `c
 | 99 | ✅ 25.12.2026 | 7 | Madrid | cazare (nou) | Unde să stai în Madrid | cazare madrid (1.300) | cazare-madrid | zone: Sol/Centro, Huertas, Malasaña, Salamanca, La Latina, lângă Atocha |
 | 100 | ✅ 25.12.2026 | 7 | Bologna | obiective (nou) | Obiective turistice Bologna | obiective turistice bologna (170) | obiective-turistice-bologna | SERP slab. Piazza Maggiore, Due Torri, Archiginnasio, porticuri, San Luca; legătură cu excursii-de-o-zi-din-florenta |
 | 101 | ✅ 25.12.2026 | 7 | Bologna | cazare (nou) | Unde să stai în Bologna | cazare bologna (880) | cazare-bologna | zone: centru, Università, lângă gară, Bolognina |
+
+## Etapa 4: o destinație pe zi, două articole (decis cu Alex, 28.12.2026)
+
+Regula de ritm: **o singură destinație nouă pe zi, doar două articole: locuri de vizitat + cazare.** Fără excursii, plaje sau transfer. O rulare le face pe amândouă. Ordinea combină volumul din `strategie/date/destinatii/vol_destinatii.json` cu cât de greu e SERP-ul; SERP-ul se verifică la scriere. Aceleași modele ca în Etapa 3.
+
+| # | Stare | Zi | Destinație | Tip | Articol | Interogare (vol/lună) | Fișier / slug | Note |
+|---|---|---|---|---|---|---|---|---|
+| 102 | ☐ | 1 | Chișinău | obiective (nou) | Obiective turistice Chișinău | obiective turistice chisinau (total obiective 330) | obiective-turistice-chisinau | bloguri RO bune în primele 10; Mileștii Mici, Cricova |
+| 103 | ☐ | 1 | Chișinău | cazare (nou) | Unde să stai în Chișinău | cazare chisinau (2400) | cazare-chisinau | bloguri RO bune în primele 10; Mileștii Mici, Cricova |
+| 104 | ☐ | 2 | Veneția | obiective (nou) | Obiective turistice Veneția | obiective turistice venetia (total obiective 260) | obiective-turistice-venetia | taxa de acces 2027 din sursa oficială; Mestre ca zonă de cazare |
+| 105 | ☐ | 2 | Veneția | cazare (nou) | Unde să stai în Veneția | cazare venetia (1900) | cazare-venetia | taxa de acces 2027 din sursa oficială; Mestre ca zonă de cazare |
+| 106 | ☐ | 3 | Paris | obiective (nou) | Obiective turistice Paris | obiective turistice paris (total obiective 550) | obiective-turistice-paris | concurență mai mare; bilete oficiale Turnul Eiffel, Luvru |
+| 107 | ☐ | 3 | Paris | cazare (nou) | Unde să stai în Paris | cazare paris (2900) | cazare-paris | concurență mai mare; bilete oficiale Turnul Eiffel, Luvru |
+| 108 | ☐ | 4 | Atena | obiective (nou) | Obiective turistice Atena | obiective turistice atena (total obiective 330) | obiective-turistice-atena | Acropola: interval orar obligatoriu, preț oficial; Pireu |
+| 109 | ☐ | 4 | Atena | cazare (nou) | Unde să stai în Atena | cazare atena (1000) | cazare-atena | Acropola: interval orar obligatoriu, preț oficial; Pireu |
+| 110 | ☐ | 5 | Londra | obiective (nou) | Obiective turistice Londra | obiective turistice londra (total obiective 390) | obiective-turistice-londra | ETA pentru români, din gov.uk; muzee gratuite |
+| 111 | ☐ | 5 | Londra | cazare (nou) | Unde să stai în Londra | cazare londra (1600) | cazare-londra | ETA pentru români, din gov.uk; muzee gratuite |
+| 112 | ☐ | 6 | Dubai | obiective (nou) | Obiective turistice Dubai | obiective turistice dubai (total obiective 150) | obiective-turistice-dubai | zone: Marina, Downtown, Deira, JBR |
+| 113 | ☐ | 6 | Dubai | cazare (nou) | Unde să stai în Dubai | cazare dubai (1900) | cazare-dubai | zone: Marina, Downtown, Deira, JBR |
+| 114 | ☐ | 7 | Belgrad | obiective (nou) | Obiective turistice Belgrad | obiective turistice belgrad (total obiective 200) | obiective-turistice-belgrad | drumul cu mașina din România; transport public gratuit, de verificat |
+| 115 | ☐ | 7 | Belgrad | cazare (nou) | Unde să stai în Belgrad | cazare belgrad (880) | cazare-belgrad | drumul cu mașina din România; transport public gratuit, de verificat |
+| 116 | ☐ | 8 | Tenerife | obiective (nou) | Obiective turistice Tenerife | obiective turistice tenerife (total obiective 130) | obiective-turistice-tenerife | sud sau nord; Teide: permis oficial |
+| 117 | ☐ | 8 | Tenerife | cazare (nou) | Unde să stai în Tenerife | cazare tenerife (1600) | cazare-tenerife | sud sau nord; Teide: permis oficial |
+| 118 | ☐ | 9 | Amsterdam | obiective (nou) | Obiective turistice Amsterdam | obiective turistice amsterdam (total obiective 170) | obiective-turistice-amsterdam | taxa turistică; Anne Frank se rezervă din timp |
+| 119 | ☐ | 9 | Amsterdam | cazare (nou) | Unde să stai în Amsterdam | cazare amsterdam (720) | cazare-amsterdam | taxa turistică; Anne Frank se rezervă din timp |
+| 120 | ☐ | 10 | Bruxelles | obiective (nou) | Obiective turistice Bruxelles | obiective turistice bruxelles (total obiective 210) | obiective-turistice-bruxelles | plus Bruges și Gent pe scurt |
+| 121 | ☐ | 10 | Bruxelles | cazare (nou) | Unde să stai în Bruxelles | cazare bruxelles (720) | cazare-bruxelles | plus Bruges și Gent pe scurt |
+| 122 | ☐ | 11 | Zakynthos | obiective (nou) | Obiective turistice Zakynthos | obiective turistice zakynthos (total obiective 50) | obiective-turistice-zakynthos | Navagio: accesul de verificat din surse oficiale |
+| 123 | ☐ | 11 | Zakynthos | cazare (nou) | Unde să stai în Zakynthos | cazare zakynthos (1300) | cazare-zakynthos | Navagio: accesul de verificat din surse oficiale |
+| 124 | ☐ | 12 | Lefkada | obiective (nou) | Obiective turistice Lefkada | obiective turistice lefkada (total obiective 40) | obiective-turistice-lefkada | cu mașina din România; Nidri, Agios Nikitas |
+| 125 | ☐ | 12 | Lefkada | cazare (nou) | Unde să stai în Lefkada | cazare lefkada (1900) | cazare-lefkada | cu mașina din România; Nidri, Agios Nikitas |
+| 126 | ☐ | 13 | Berlin | obiective (nou) | Obiective turistice Berlin | obiective turistice berlin (total obiective 250) | obiective-turistice-berlin | cupola Reichstag: înscriere gratuită |
+| 127 | ☐ | 13 | Berlin | cazare (nou) | Unde să stai în Berlin | cazare berlin (480) | cazare-berlin | cupola Reichstag: înscriere gratuită |
+| 128 | ☐ | 14 | Varșovia | obiective (nou) | Obiective turistice Varșovia | obiective turistice varsovia (total obiective 220) | obiective-turistice-varsovia |  |
+| 129 | ☐ | 14 | Varșovia | cazare (nou) | Unde să stai în Varșovia | cazare varsovia (480) | cazare-varsovia |  |
+| 130 | ☐ | 15 | Creta | obiective (nou) | Obiective turistice Creta | obiective turistice creta (total obiective 130) | obiective-turistice-creta | Chania, Rethymno, Heraklion; Elafonissi, Knossos |
+| 131 | ☐ | 15 | Creta | cazare (nou) | Unde să stai în Creta | cazare creta (880) | cazare-creta | Chania, Rethymno, Heraklion; Elafonissi, Knossos |
+| 132 | ☐ | 16 | Santorini | obiective (nou) | Obiective turistice Santorini | obiective turistice santorini (total obiective 30) | obiective-turistice-santorini | Fira, Oia, Imerovigli, Kamari |
+| 133 | ☐ | 16 | Santorini | cazare (nou) | Unde să stai în Santorini | cazare santorini (1000) | cazare-santorini | Fira, Oia, Imerovigli, Kamari |
+| 134 | ☐ | 17 | Antalya | obiective (nou) | Obiective turistice Antalya | obiective turistice antalya (total obiective 80) | obiective-turistice-antalya | Kaleiçi, Lara, Konyaaltı |
+| 135 | ☐ | 17 | Antalya | cazare (nou) | Unde să stai în Antalya | cazare antalya (720) | cazare-antalya | Kaleiçi, Lara, Konyaaltı |
+| 136 | ☐ | 18 | Sardinia | obiective (nou) | Obiective turistice Sardinia | obiective turistice sardinia (total obiective 80) | obiective-turistice-sardinia | Olbia, Alghero, Cagliari |
+| 137 | ☐ | 18 | Sardinia | cazare (nou) | Unde să stai în Sardinia | cazare sardinia (1000) | cazare-sardinia | Olbia, Alghero, Cagliari |
+| 138 | ☐ | 19 | Nisa | obiective (nou) | Obiective turistice Nisa | obiective turistice nisa (total obiective 90) | obiective-turistice-nisa | plus Monaco și Èze pe scurt |
+| 139 | ☐ | 19 | Nisa | cazare (nou) | Unde să stai în Nisa | cazare nisa (720) | cazare-nisa | plus Monaco și Èze pe scurt |
+| 140 | ☐ | 20 | München | obiective (nou) | Obiective turistice München | obiective turistice munchen (total obiective 170) | obiective-turistice-munchen |  |
+| 141 | ☐ | 20 | München | cazare (nou) | Unde să stai în München | cazare munchen (480) | cazare-munchen |  |
+| 142 | ☐ | 21 | Bratislava | obiective (nou) | Obiective turistice Bratislava | obiective turistice bratislava (total obiective 160) | obiective-turistice-bratislava |  |
+| 143 | ☐ | 21 | Bratislava | cazare (nou) | Unde să stai în Bratislava | cazare bratislava (480) | cazare-bratislava |  |
 
 ## Etapa 2: restul ghidurilor, rescriere completă cu cazare și experiențe
 
