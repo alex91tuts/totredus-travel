@@ -1,0 +1,31 @@
+{
+ "InterContinental Athénée Palace Bucharest by IHG": [
+  {
+   "nume": "InterContinental AthéNéE Palace Bucharest by IHG",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 1415,
+   "pret_noapte": 135,
+   "lat": 44.4410854,
+   "lng": 26.0959725
+  },
+  {
+   "nume": "Holiday Inn Bucharest - Times by IHG",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 864,
+   "pret_noapte": 113,
+   "lat": 44.43095400000001,
+   "lng": 26.136215999999997
+  },
+  {
+   "nume": "Crowne Plaza Bucharest",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 3587,
+   "pret_noapte": 111,
+   "lat": 44.479445,
+   "lng": 26.064474
+  }
+ ]
+}

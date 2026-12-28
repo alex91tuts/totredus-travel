@@ -1,0 +1,147 @@
+{
+ "Rembrandt Hotel Bucharest": [
+  {
+   "nume": "Rembrandt Old Town",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 476,
+   "pret_noapte": 102,
+   "lat": 44.4323641,
+   "lng": 26.1001811
+  }
+ ],
+ "Moxy Bucharest Old Town": [
+  {
+   "nume": "Moxy Bucharest Old Town",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1738,
+   "pret_noapte": 106,
+   "lat": 44.4331976,
+   "lng": 26.101586299999997
+  }
+ ],
+ "Hilton Garden Inn Bucharest Old Town": [
+  {
+   "nume": "Hilton Garden Inn Bucharest Old Town",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 4291,
+   "pret_noapte": 136,
+   "lat": 44.43309850000001,
+   "lng": 26.1006763
+  }
+ ],
+ "The Marmorosch Bucharest": [
+  {
+   "nume": "The Marmorosch Bucharest, Autograph Collection",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2602,
+   "pret_noapte": 221,
+   "lat": 44.4338724,
+   "lng": 26.0988719
+  }
+ ],
+ "Hotel Cismigiu Bucharest": [
+  {
+   "nume": "Cișmigiu",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1544,
+   "pret_noapte": 141,
+   "lat": 44.434807199999995,
+   "lng": 26.0948945
+  }
+ ],
+ "Epoque Hotel Bucharest": [
+  {
+   "nume": "Epoque Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1266,
+   "pret_noapte": 158,
+   "lat": 44.4368267,
+   "lng": 26.0868979
+  }
+ ],
+ "Grand Hotel Bucharest": [
+  {
+   "nume": "Grand Hotel Bucharest",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 7261,
+   "pret_noapte": 125,
+   "lat": 44.4371686,
+   "lng": 26.102331300000003
+  }
+ ],
+ "Novotel Bucharest City Centre": [
+  {
+   "nume": "Novotel Bucharest City Centre",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 9050,
+   "pret_noapte": 113,
+   "lat": 44.4368834,
+   "lng": 26.097283100000002
+  }
+ ],
+ "InterContinental Athenee Palace Bucharest": [],
+ "Hotel Lido by Phoenicia Bucharest": [
+  {
+   "nume": "Hotel Lido by Phoenicia",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1418,
+   "pret_noapte": 113,
+   "lat": 44.4414538,
+   "lng": 26.099121699999998
+  }
+ ],
+ "Hotel Berthelot Bucharest": [
+  {
+   "nume": "Berthelot Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1289,
+   "pret_noapte": 0,
+   "lat": 44.4421247,
+   "lng": 26.092630699999997
+  }
+ ],
+ "Hotel Christina Bucharest": [],
+ "Pullman Bucharest World Trade Center": [
+  {
+   "nume": "Pullman Bucharest World Trade Center",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 7115,
+   "pret_noapte": 84,
+   "lat": 44.4758571,
+   "lng": 26.0698567
+  }
+ ],
+ "Phoenicia Grand Hotel Bucharest": [
+  {
+   "nume": "Phoenicia Grand Hotel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4730,
+   "pret_noapte": 104,
+   "lat": 44.4912198,
+   "lng": 26.0874494
+  }
+ ],
+ "MyContinental Bucuresti Gara de Nord": [
+  {
+   "nume": "MyContinental Bucuresti Gara de Nord",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 2066,
+   "pret_noapte": 52,
+   "lat": 44.4462632,
+   "lng": 26.077921099999998
+  }
+ ]
+}

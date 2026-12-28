@@ -1,0 +1,13 @@
+{
+ "Hotel Christina Bucharest Ion Slatineanu": [
+  {
+   "nume": "Hotel Christina",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 611,
+   "pret_noapte": 86,
+   "lat": 44.4506401,
+   "lng": 26.097310099999998
+  }
+ ]
+}

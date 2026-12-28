@@ -25,3 +25,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/en/things-to-do-in-bucharest — [NOU] 15 best things to do in Bucharest
 - https://toplocuri.ro/obiective-turistice-chisinau — [NOU] Ce să faci în Chișinău într-un weekend prelungit
 - https://toplocuri.ro/cazare-chisinau — [NOU] Hoteluri bune în Chișinău, de la 45 € pe noapte
+- https://toplocuri.ro/en/where-to-stay-in-bucharest — [NOU] The best areas to stay in Bucharest, with 15 hotels
+- https://toplocuri.ro/en/day-trips-from-bucharest — [NOU] Best day trips from Bucharest by train, car or tour
