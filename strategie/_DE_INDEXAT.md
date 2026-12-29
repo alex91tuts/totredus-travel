@@ -14,3 +14,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/cazare-venetia — [NOU] Unde să te cazezi, în Veneția sau în Mestre
 - https://toplocuri.ro/en/bucharest-airport-to-city-center — [NOU] How to get from Bucharest Airport to the city centre
 - https://toplocuri.ro/en/therme-bucharest — [NOU] Therme Bucharest guide to tickets, zones and getting there
+- https://toplocuri.ro/en/bran-castle-from-bucharest — [NOU] How to visit Bran Castle from Bucharest
+- https://toplocuri.ro/en/bucharest-to-brasov — [NOU] Bucharest to Brașov by train, bus or car
