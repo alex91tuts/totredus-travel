@@ -1,0 +1,59 @@
+{
+ "RIN Airport Hotel Otopeni": [
+  {
+   "nume": "RIN Airport Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 4920,
+   "pret_noapte": 78,
+   "lat": 44.5619733,
+   "lng": 26.0660554
+  }
+ ],
+ "ibis Styles Bucharest Airport": [
+  {
+   "nume": "Ibis Styles Bucharest Airport",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1180,
+   "pret_noapte": 59,
+   "lat": 44.561734699999995,
+   "lng": 26.0702328
+  }
+ ],
+ "Hotel La Boheme Residence Corbeanca": [],
+ "Casa Vlasia Balotesti": [
+  {
+   "nume": "Casa Vlasia",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1648,
+   "pret_noapte": 0,
+   "lat": 44.6718577,
+   "lng": 26.1714509
+  }
+ ],
+ "Casa Comana Boutique Hotel": [],
+ "Angelo Airporthotel Bucharest": [
+  {
+   "nume": "Bucharest airport hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 227,
+   "pret_noapte": 63,
+   "lat": 44.5574357,
+   "lng": 26.0698919
+  }
+ ],
+ "Hilton Garden Inn Bucharest Airport": [
+  {
+   "nume": "Hilton Garden Inn Bucharest Airport",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 4136,
+   "pret_noapte": 117,
+   "lat": 44.574073299999995,
+   "lng": 26.076313
+  }
+ ]
+}

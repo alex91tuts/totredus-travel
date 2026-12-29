@@ -12,3 +12,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/en/day-trips-from-bucharest — [NOU] Best day trips from Bucharest by train, car or tour
 - https://toplocuri.ro/obiective-turistice-venetia — [NOU] Veneția în 3 zile, de la San Marco la Burano
 - https://toplocuri.ro/cazare-venetia — [NOU] Unde să te cazezi, în Veneția sau în Mestre
+- https://toplocuri.ro/en/bucharest-airport-to-city-center — [NOU] How to get from Bucharest Airport to the city centre
+- https://toplocuri.ro/en/therme-bucharest — [NOU] Therme Bucharest guide to tickets, zones and getting there
