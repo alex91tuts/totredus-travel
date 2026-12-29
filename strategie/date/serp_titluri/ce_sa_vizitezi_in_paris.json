@@ -1,0 +1,313 @@
+{
+"tipuri": [
+"ai_overview",
+"organic",
+"local_pack",
+"compare_sites",
+"people_also_ask",
+"video",
+"related_searches"
+],
+"rezultate": [
+{
+"tip": "ai_overview",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.alohotels.ro",
+"titlu": "Cele mai frumoase 15 locuri de vizitat în Paris ✔️"
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "google.com",
+"titlu": "Louvre Museum"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "google.com",
+"titlu": "Eiffel Tower"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "google.com",
+"titlu": "Notre-Dame Cathedral of Paris"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "google.com",
+"titlu": "Louvre Museum"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "google.com",
+"titlu": "Eiffel Tower"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "google.com",
+"titlu": "Notre-Dame Cathedral of Paris"
+},
+{
+"tip": "local_pack",
+"rank": 7,
+"site": "google.com",
+"titlu": "Musée du Louvre"
+},
+{
+"tip": "local_pack",
+"rank": 8,
+"site": "google.com",
+"titlu": "Château de Versailles"
+},
+{
+"tip": "local_pack",
+"rank": 9,
+"site": "google.com",
+"titlu": "Musée d'Orsay"
+},
+{
+"tip": "local_pack",
+"rank": 10,
+"site": "google.com",
+"titlu": "Muzeul Luvru"
+},
+{
+"tip": "local_pack",
+"rank": 11,
+"site": "google.com",
+"titlu": "Turnul Eiffel"
+},
+{
+"tip": "local_pack",
+"rank": 12,
+"site": "google.com",
+"titlu": "Catedrala Notre Dame"
+},
+{
+"tip": "local_pack",
+"rank": 13,
+"site": "www.google.com",
+"titlu": "Muzeul Luvru"
+},
+{
+"tip": "local_pack",
+"rank": 14,
+"site": "www.google.com",
+"titlu": "Turnul Eiffel"
+},
+{
+"tip": "local_pack",
+"rank": 15,
+"site": "www.google.com",
+"titlu": "Notre-Dame de Paris"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://www.tripzaza.com",
+"titlu": "Cele mai bune 30 atracții în Paris 2026 (Multe fotografii)"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://www.getyourguide.com",
+"titlu": "Lucruri de făcut în Paris pentru cei care vin prima dată"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://alinainwonderland.ro",
+"titlu": "Ce vizitam in Paris in 3 zile si multi pasi -"
+},
+{
+"tip": "people_also_ask",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://curatorial.ro",
+"titlu": "Explorator în Paris: 10+ obiective turistice care te vor inspira"
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://ro.wikipedia.org",
+"titlu": "Listă de atracții turistice din Paris"
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.getyourguide.com",
+"titlu": "5 zile în Paris: ce să vezi și unde să mergi"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://travelatoria.com",
+"titlu": "Top obiective turistice Paris: 19 locuri de neratat"
+},
+{
+"tip": "video",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://www.zepelintour.ro",
+"titlu": "Cele mai frumoase locuri de vizitat în Paris: Turnul Eiffel ..."
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "1,2 K+",
+"titlu": "Paris într-o zi 🇫🇷 Ce poți vedea GRATIS"
+},
+{
+"tip": "related_searches",
+"rank": 1,
+"site": "",
+"titlu": ""
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://descultaprintimisoara.ro",
+"titlu": "Desculță prin Paris. Ce să vizitezi în Orașul Luminilor (2)"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://curierulnational.ro",
+"titlu": "Top 10 atracții turistice din Paris pe care nu trebuie să le ..."
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "https://gainusa-calatoare.com",
+"titlu": "Paris, Franța - ghid pentru 3 zile - Găinușa călătoare"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://alltrippers.com",
+"titlu": "Ce să faci, să vezi și să vizitezi în Paris?"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://paristickets.tours",
+"titlu": "Informații despre o vizită la Paris în 2027"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://urmatoareavacanta.ro",
+"titlu": "Top Obiective Turistice în Paris - Ghid Complet Pentru 4 Zile"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://christiantour.ro",
+"titlu": "Top 10 lucruri de facut în Paris"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://blog.veltravel.ro",
+"titlu": "Ce vizitam in Paris in 3 zile – itinerariul ideal pentru o ..."
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://ro.aegeanair.com",
+"titlu": "Ghid turistic Paris | Descoperiți orașul Paris"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.calatorulmultumit.ro",
+"titlu": "Ghidul atractiilor turistice din Paris"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.klook.com",
+"titlu": "Paris: Cele mai bune locuri de vizitat și atracții de top"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://calatorhaihui.ro",
+"titlu": "Top 10 Atracții Paris: Turnul Eiffel, Luvru, Ghid 2026"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://wanderlog.com",
+"titlu": "Top 49 lucruri de făcut și atracții în Paris"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://madalinstancu.ro",
+"titlu": "7 Locuri de vazut in Paris"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.dertour.ro",
+"titlu": "Obiective turistice Paris"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "https://traveltalks.esky.ro",
+"titlu": "15 atracții și distracții gratuite în Paris"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://www.infoturism.ro",
+"titlu": "Top 10 atractii turistice in Paris"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "13,4 K+",
+"titlu": "Vacanta in Paris.Tot ce trebuie să vizitezi în Paris! Orașul ..."
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://floridincalimara.ro",
+"titlu": "Locuri frumoase din Paris. Ce am văzut în 2 zile"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://www.cestee.ro",
+"titlu": "53 cele mai bune locuri de văzut și vizitat în Paris (cu hartă)"
+}
+]
+}

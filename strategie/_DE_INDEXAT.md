@@ -16,3 +16,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/en/therme-bucharest — [NOU] Therme Bucharest guide to tickets, zones and getting there
 - https://toplocuri.ro/en/bran-castle-from-bucharest — [NOU] How to visit Bran Castle from Bucharest
 - https://toplocuri.ro/en/bucharest-to-brasov — [NOU] Bucharest to Brașov by train, bus or car
+- https://toplocuri.ro/obiective-turistice-paris — [NOU] 15 atracții din Paris pe care merită să le vezi
+- https://toplocuri.ro/cazare-paris — [NOU] În ce arondisment să stai în Paris
