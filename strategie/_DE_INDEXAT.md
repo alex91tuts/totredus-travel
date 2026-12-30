@@ -20,3 +20,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/cazare-paris — [NOU] În ce arondisment să stai în Paris
 - https://toplocuri.ro/en/palace-of-the-parliament — [NOU] Visiting the Palace of the Parliament in Bucharest
 - https://toplocuri.ro/en/is-bucharest-safe — [NOU] Is Bucharest safe for tourists? Crime, scams and nights out
+- https://toplocuri.ro/en/bucharest-itinerary — [NOU] Bucharest itinerary for 1, 2 or 3 days
+- https://toplocuri.ro/en/car-rental-bucharest — [NOU] Car rental in Bucharest and driving in Romania
