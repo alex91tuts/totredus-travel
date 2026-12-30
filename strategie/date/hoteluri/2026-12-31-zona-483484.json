@@ -1,0 +1,166 @@
+{
+ "hotels in Piraeus Greece": [
+  {
+   "nume": "Piraeus Theoxenia Hotel",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 1506,
+   "pret_noapte": 81,
+   "lat": 37.9455448,
+   "lng": 23.647078399999998
+  },
+  {
+   "nume": "The Alex, Monte Kastella",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 807,
+   "pret_noapte": 97,
+   "lat": 37.939665100000006,
+   "lng": 23.6615906
+  },
+  {
+   "nume": "The Port Square Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 632,
+   "pret_noapte": 86,
+   "lat": 37.9475468,
+   "lng": 23.6429427
+  },
+  {
+   "nume": "Gallery Suites & Residences Piraeus",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 711,
+   "pret_noapte": 68,
+   "lat": 37.9471223,
+   "lng": 23.644578199999998
+  },
+  {
+   "nume": "Athenarum Portus Life & Style Hotel Piraeus",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 425,
+   "pret_noapte": 76,
+   "lat": 37.9467263,
+   "lng": 23.643369099999997
+  },
+  {
+   "nume": "Mitsis N'U Piraeus Port",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 630,
+   "pret_noapte": 87,
+   "lat": 37.9462516,
+   "lng": 23.6430373
+  },
+  {
+   "nume": "Piraeus City Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1547,
+   "pret_noapte": 64,
+   "lat": 37.942178999999996,
+   "lng": 23.6443166
+  },
+  {
+   "nume": "Twinn, Downtown Piraeus",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 211,
+   "pret_noapte": 62,
+   "lat": 37.9446656,
+   "lng": 23.6482492
+  },
+  {
+   "nume": "Triton Hotel Piraeus",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1197,
+   "pret_noapte": 52,
+   "lat": 37.9455302,
+   "lng": 23.6445129
+  },
+  {
+   "nume": "Zea Urban Living",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 48,
+   "pret_noapte": 98,
+   "lat": 37.9427581,
+   "lng": 23.650458699999998
+  },
+  {
+   "nume": "Piraeus Port Hotel",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 990,
+   "pret_noapte": 58,
+   "lat": 37.9468247,
+   "lng": 23.648684799999998
+  },
+  {
+   "nume": "Argo Anita Hotel",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 1055,
+   "pret_noapte": 51,
+   "lat": 37.945696399999996,
+   "lng": 23.6475989
+  },
+  {
+   "nume": "Phidias Piraeus Hotel",
+   "stele": 2,
+   "nota": 4.7,
+   "recenzii": 1449,
+   "pret_noapte": 83,
+   "lat": 37.9395005,
+   "lng": 23.6470795
+  },
+  {
+   "nume": "Savoy Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1292,
+   "pret_noapte": 78,
+   "lat": 37.9369334,
+   "lng": 23.641930499999997
+  },
+  {
+   "nume": "Lilia Hotel",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 677,
+   "pret_noapte": 47,
+   "lat": 37.939461699999995,
+   "lng": 23.651076999999997
+  },
+  {
+   "nume": "FILON Hotel",
+   "stele": 2,
+   "nota": 4.5,
+   "recenzii": 1028,
+   "pret_noapte": 57,
+   "lat": 37.9393078,
+   "lng": 23.6417049
+  },
+  {
+   "nume": "Gallery Port Tower Piraeus Hotel",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 171,
+   "pret_noapte": 137,
+   "lat": 37.9451038,
+   "lng": 23.644669999999998
+  },
+  {
+   "nume": "Gallery Central Piraeus Port",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 227,
+   "pret_noapte": 117,
+   "lat": 37.9474891,
+   "lng": 23.6446794
+  }
+ ]
+}

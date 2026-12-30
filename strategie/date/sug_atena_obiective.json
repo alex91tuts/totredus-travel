@@ -1,0 +1,140 @@
+{
+"atena obiective turistice": {
+"vol": 320,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice atena": {
+"vol": 260,
+"cpc": 0.09,
+"kd": 0,
+"intent": "informational"
+},
+"harta obiective turistice atena": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice atena si imprejurimi": {
+"vol": 30,
+"cpc": 0.14,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice atena grecia": {
+"vol": 30,
+"cpc": 0.45,
+"kd": null,
+"intent": "informational"
+},
+"atena grecia obiective turistice": {
+"vol": 20,
+"cpc": 1.62,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice grecia atena": {
+"vol": 10,
+"cpc": 0.07,
+"kd": null,
+"intent": "informational"
+},
+"harta metrou atena cu obiective turistice": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice atena preturi": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta atena obiective turistice": {
+"vol": 10,
+"cpc": 0.86,
+"kd": null,
+"intent": "informational"
+},
+"grecia atena obiective turistice": {
+"vol": 10,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice atena copii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice din atena": {
+"vol": 10,
+"cpc": 0.66,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice atena harta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"atena obiective turistice forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice atena preturi 2019": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice atena wikipedia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"atena obiective turistice wikipedia": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"atena obiective turistice gratis": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice gratis atena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice atena preturi 2018": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice atena preturi 2017": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"obiective turistice langa atena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

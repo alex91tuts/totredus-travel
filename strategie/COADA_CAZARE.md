@@ -126,8 +126,8 @@ Regula de ritm: **o singură destinație nouă pe zi, doar două articole: locur
 | 105 | ✅ 29.12.2026 | 2 | Veneția | cazare (nou) | Unde să stai în Veneția | cazare venetia (1900) | cazare-venetia | taxa de acces 2027 din sursa oficială; Mestre ca zonă de cazare |
 | 106 | ✅ 30.12.2026 | 3 | Paris | obiective (nou) | Obiective turistice Paris | obiective turistice paris (total obiective 550) | obiective-turistice-paris | concurență mai mare; bilete oficiale Turnul Eiffel, Luvru |
 | 107 | ✅ 30.12.2026 | 3 | Paris | cazare (nou) | Unde să stai în Paris | cazare paris (2900) | cazare-paris | concurență mai mare; bilete oficiale Turnul Eiffel, Luvru |
-| 108 | ☐ | 4 | Atena | obiective (nou) | Obiective turistice Atena | obiective turistice atena (total obiective 330) | obiective-turistice-atena | Acropola: interval orar obligatoriu, preț oficial; Pireu |
-| 109 | ☐ | 4 | Atena | cazare (nou) | Unde să stai în Atena | cazare atena (1000) | cazare-atena | Acropola: interval orar obligatoriu, preț oficial; Pireu |
+| 108 | ✅ 31.12.2026 | 4 | Atena | obiective (nou) | Obiective turistice Atena | obiective turistice atena (total obiective 330) | obiective-turistice-atena | Acropola: interval orar obligatoriu, preț oficial; Pireu |
+| 109 | ✅ 31.12.2026 | 4 | Atena | cazare (nou) | Unde să stai în Atena | cazare atena (1000) | cazare-atena | Acropola: interval orar obligatoriu, preț oficial; Pireu |
 | 110 | ☐ | 5 | Londra | obiective (nou) | Obiective turistice Londra | obiective turistice londra (total obiective 390) | obiective-turistice-londra | ETA pentru români, din gov.uk; muzee gratuite |
 | 111 | ☐ | 5 | Londra | cazare (nou) | Unde să stai în Londra | cazare londra (1600) | cazare-londra | ETA pentru români, din gov.uk; muzee gratuite |
 | 112 | ☐ | 6 | Dubai | obiective (nou) | Obiective turistice Dubai | obiective turistice dubai (total obiective 150) | obiective-turistice-dubai | zone: Marina, Downtown, Deira, JBR |

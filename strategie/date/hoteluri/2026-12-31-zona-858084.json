@@ -1,0 +1,166 @@
+{
+ "hotels in Kolonaki Athens": [
+  {
+   "nume": "Periscope Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 460,
+   "pret_noapte": 136,
+   "lat": 37.97826390000001,
+   "lng": 23.743976900000003
+  },
+  {
+   "nume": "The Newel Kolonaki",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 42,
+   "pret_noapte": 200,
+   "lat": 37.977438,
+   "lng": 23.73831
+  },
+  {
+   "nume": "Project 3 Urban Chic Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 164,
+   "pret_noapte": 156,
+   "lat": 37.9780309,
+   "lng": 23.7414082
+  },
+  {
+   "nume": "COCO-MAT Hotel Athens",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 880,
+   "pret_noapte": 184,
+   "lat": 37.9779841,
+   "lng": 23.7441944
+  },
+  {
+   "nume": "AIRIO Athens Luxury Suites",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 167,
+   "pret_noapte": 57,
+   "lat": 37.9824413,
+   "lng": 23.7352115
+  },
+  {
+   "nume": "The Social Athens Hotel, a member of Radisson Individuals",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 268,
+   "pret_noapte": 150,
+   "lat": 37.978107699999995,
+   "lng": 23.737765099999997
+  },
+  {
+   "nume": "33 Solonos Suites",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 72,
+   "pret_noapte": 104,
+   "lat": 37.9791615,
+   "lng": 23.737623
+  },
+  {
+   "nume": "Coco-Mat Athens Jumelle",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 587,
+   "pret_noapte": 202,
+   "lat": 37.975747,
+   "lng": 23.743114799999997
+  },
+  {
+   "nume": "Elia Kolonaki Luxury Apartments",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 23,
+   "pret_noapte": 93,
+   "lat": 37.9780229,
+   "lng": 23.7412141
+  },
+  {
+   "nume": "The Modernist Athens",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 617,
+   "pret_noapte": 213,
+   "lat": 37.9773741,
+   "lng": 23.7493138
+  },
+  {
+   "nume": "St George Lycabettus Lifestyle Hotel",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 3066,
+   "pret_noapte": 177,
+   "lat": 37.9794114,
+   "lng": 23.7423026
+  },
+  {
+   "nume": "Suite 11 Boutique Apart-Hotel",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 6,
+   "pret_noapte": 123,
+   "lat": 37.980254699999996,
+   "lng": 23.737494899999998
+  },
+  {
+   "nume": "The Duke Boutique Suites",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 277,
+   "pret_noapte": 122,
+   "lat": 37.9810482,
+   "lng": 23.740082599999997
+  },
+  {
+   "nume": "CITYLUXE Suites & Rooms",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 81,
+   "pret_noapte": 116,
+   "lat": 37.9813536,
+   "lng": 23.736821
+  },
+  {
+   "nume": "Oniro City",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 278,
+   "pret_noapte": 181,
+   "lat": 37.9803645,
+   "lng": 23.7377526
+  },
+  {
+   "nume": "Milioni By Oniro",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 28,
+   "pret_noapte": 151,
+   "lat": 37.977299699999996,
+   "lng": 23.7396115
+  },
+  {
+   "nume": "MoRe by ZOIA Living",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 43,
+   "pret_noapte": 118,
+   "lat": 37.9787399,
+   "lng": 23.7452893
+  },
+  {
+   "nume": "Best Western Plus Embassy Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 504,
+   "pret_noapte": 137,
+   "lat": 37.983837199999996,
+   "lng": 23.755947799999998
+  }
+ ]
+}

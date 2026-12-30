@@ -2,3 +2,5 @@
 
 Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (la final). Rutina `totredus-indexare` (21:30) le trimite de sus în jos, după articolele noi de pe totredus, și șterge ce a fost trimis sau e deja pe Google. Proprietatea din Search Console: `sc-domain:toplocuri.ro`.
 
+- https://toplocuri.ro/obiective-turistice-atena — [NOU] Prima dată în Atena, de la Acropole până la Pireu
+- https://toplocuri.ro/cazare-atena — [NOU] În ce zonă să te cazezi în Atena

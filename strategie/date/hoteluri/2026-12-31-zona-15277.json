@@ -1,0 +1,157 @@
+{
+ "hotels in Koukaki Athens": [
+  {
+   "nume": "Grand Hyatt Athens",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 7591,
+   "pret_noapte": 127,
+   "lat": 37.9574651,
+   "lng": 23.718168
+  },
+  {
+   "nume": "NOHO Boutique Koukaki , premium living",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 164,
+   "pret_noapte": 74,
+   "lat": 37.9655975,
+   "lng": 23.723179899999998
+  },
+  {
+   "nume": "Coco-Mat Athens BC",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1881,
+   "pret_noapte": 139,
+   "lat": 37.967259899999995,
+   "lng": 23.729122399999998
+  },
+  {
+   "nume": "Supreme Luxury Suites by Athens Stay",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 159,
+   "pret_noapte": 79,
+   "lat": 37.9599496,
+   "lng": 23.717188099999998
+  },
+  {
+   "nume": "Neoma",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 449,
+   "pret_noapte": 168,
+   "lat": 37.9666709,
+   "lng": 23.7229329
+  },
+  {
+   "nume": "Acropolis Lumina",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 38,
+   "pret_noapte": 106,
+   "lat": 37.964791399999996,
+   "lng": 23.725727
+  },
+  {
+   "nume": "InterContinental Athenaeum Athens by IHG",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 7965,
+   "pret_noapte": 152,
+   "lat": 37.9595518,
+   "lng": 23.721764399999998
+  },
+  {
+   "nume": "507 Athens",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 126,
+   "pret_noapte": 120,
+   "lat": 37.9606226,
+   "lng": 23.7206594
+  },
+  {
+   "nume": "Heritage Hill",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 412,
+   "pret_noapte": 100,
+   "lat": 37.9624732,
+   "lng": 23.724310499999998
+  },
+  {
+   "nume": "Athenaeum Grand Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2747,
+   "pret_noapte": 132,
+   "lat": 37.9588071,
+   "lng": 23.7187906
+  },
+  {
+   "nume": "AthensOwl",
+   "stele": 4,
+   "nota": 5,
+   "recenzii": 156,
+   "pret_noapte": 129,
+   "lat": 37.96260360000001,
+   "lng": 23.7234856
+  },
+  {
+   "nume": "Acropolis Select Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1602,
+   "pret_noapte": 108,
+   "lat": 37.9657339,
+   "lng": 23.7274468
+  },
+  {
+   "nume": "Acropolis Magenta Luxury Suites",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 191,
+   "pret_noapte": 112,
+   "lat": 37.9656834,
+   "lng": 23.727903899999998
+  },
+  {
+   "nume": "Absolute Athens Acropolis Muses",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 125,
+   "pret_noapte": 134,
+   "lat": 37.9656509,
+   "lng": 23.723491799999998
+  },
+  {
+   "nume": "Marble House Hotel & Apartments",
+   "stele": 1,
+   "nota": 4.4,
+   "recenzii": 480,
+   "pret_noapte": 52,
+   "lat": 37.963935899999996,
+   "lng": 23.7241423
+  },
+  {
+   "nume": "Bliss Luxury Apartments",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 55,
+   "pret_noapte": 102,
+   "lat": 37.9663847,
+   "lng": 23.727998499999998
+  },
+  {
+   "nume": "Divani Palace Acropolis",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 3256,
+   "pret_noapte": 179,
+   "lat": 37.9674617,
+   "lng": 23.725952799999998
+  }
+ ]
+}

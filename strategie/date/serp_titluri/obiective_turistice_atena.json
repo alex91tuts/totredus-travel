@@ -1,0 +1,256 @@
+{
+"tipuri": [
+"organic",
+"local_pack",
+"compare_sites",
+"images"
+],
+"rezultate": [
+{
+"tip": "organic",
+"rank": 1,
+"site": "https://www.getyourguide.com",
+"titlu": "Prima dată în Atena: sfaturi, ce să mănânci și cele mai ..."
+},
+{
+"tip": "organic",
+"rank": 2,
+"site": "https://curatorial.ro",
+"titlu": "Explorator în Atena: 10+ obiective turistice care te vor inspira"
+},
+{
+"tip": "organic",
+"rank": 3,
+"site": "https://danaparaschiv.com",
+"titlu": "3 zile în Atena - Ghid turistic complet"
+},
+{
+"tip": "organic",
+"rank": 4,
+"site": "https://www.tripzaza.com",
+"titlu": "Cele mai bune 35 atracții în Atena 2026 (Multe fotografii)"
+},
+{
+"tip": "local_pack",
+"rank": 1,
+"site": "google.com",
+"titlu": "Acropola din Atena"
+},
+{
+"tip": "local_pack",
+"rank": 2,
+"site": "google.com",
+"titlu": "Agora antică din Atena"
+},
+{
+"tip": "local_pack",
+"rank": 3,
+"site": "google.com",
+"titlu": "Templul lui Zeus Olimpian, Atena"
+},
+{
+"tip": "local_pack",
+"rank": 4,
+"site": "www.google.com",
+"titlu": "Acropola din Atena"
+},
+{
+"tip": "local_pack",
+"rank": 5,
+"site": "www.google.com",
+"titlu": "Agora Ateniană"
+},
+{
+"tip": "local_pack",
+"rank": 6,
+"site": "www.google.com",
+"titlu": "Olympieion"
+},
+{
+"tip": "local_pack",
+"rank": 7,
+"site": "google.com",
+"titlu": "Acropolis of Athens"
+},
+{
+"tip": "local_pack",
+"rank": 8,
+"site": "google.com",
+"titlu": "Ancient Agora of Athens"
+},
+{
+"tip": "local_pack",
+"rank": 9,
+"site": "google.com",
+"titlu": "Temple of Olympian Zeus"
+},
+{
+"tip": "compare_sites",
+"rank": 1,
+"site": "",
+"titlu": "Site-uri similare"
+},
+{
+"tip": "organic",
+"rank": 5,
+"site": "https://calatorinbascheti.ro",
+"titlu": "Descoperă Atena: strada neștiută, cu nume românesc, din ..."
+},
+{
+"tip": "organic",
+"rank": 6,
+"site": "https://admiral.travel",
+"titlu": "Obiective turistice din Atena | Ce este de văzut și de vizitat ..."
+},
+{
+"tip": "organic",
+"rank": 7,
+"site": "https://www.airbnb.com.ro",
+"titlu": "Obiective turistice în Atena - Grecia - Airbnb"
+},
+{
+"tip": "organic",
+"rank": 8,
+"site": "https://www.dertour.ro",
+"titlu": "Obiective turistice Atena"
+},
+{
+"tip": "organic",
+"rank": 9,
+"site": "https://alexandracristian.ro",
+"titlu": "10 Obiective Turistice de neratat in Atena, Grecia"
+},
+{
+"tip": "organic",
+"rank": 10,
+"site": "https://tuktuk.ro",
+"titlu": "10 lucruri (aproape) gratuite pe care sa le faci in Atena"
+},
+{
+"tip": "images",
+"rank": 1,
+"site": "",
+"titlu": "Imagini"
+},
+{
+"tip": "organic",
+"rank": 11,
+"site": "https://aventurescu.ro",
+"titlu": "Tot ce trebuie să știi despre Atena"
+},
+{
+"tip": "organic",
+"rank": 12,
+"site": "https://www.getyourguide.com",
+"titlu": "Cele mai bune Atena Activități pentru familii"
+},
+{
+"tip": "organic",
+"rank": 13,
+"site": "13,3 K+",
+"titlu": "Atena, Grecia! 10 locuri pe care nu trebuie să le ratezi!"
+},
+{
+"tip": "organic",
+"rank": 14,
+"site": "https://grecia.de-weekend.ro",
+"titlu": "Obiective turistice Atena - Grecia de Weekend"
+},
+{
+"tip": "organic",
+"rank": 15,
+"site": "https://www.holidayoffice.ro",
+"titlu": "Atena – 10 atracții turistice pe care nu trebuie să le ratezi"
+},
+{
+"tip": "organic",
+"rank": 16,
+"site": "https://www.helloholidays.ro",
+"titlu": "Top 10 atractii turistice Atena"
+},
+{
+"tip": "organic",
+"rank": 17,
+"site": "https://www.directbooking.ro",
+"titlu": "Atractii Zona metropolitana Atena - Obiective turistice"
+},
+{
+"tip": "organic",
+"rank": 18,
+"site": "https://www.infotour.ro",
+"titlu": "Obiective si atractii turistice din Atena, Grecia"
+},
+{
+"tip": "organic",
+"rank": 19,
+"site": "https://elanomad.ro",
+"titlu": "Ce să vizitezi GRATIS în Atena"
+},
+{
+"tip": "organic",
+"rank": 20,
+"site": "https://www.infoturism.ro",
+"titlu": "Ghid Atena Obiective turistice"
+},
+{
+"tip": "organic",
+"rank": 21,
+"site": "https://www.tickets-athens.com",
+"titlu": "Atracții de top în Atena 2026 | Rezervați-vă biletele acum!"
+},
+{
+"tip": "organic",
+"rank": 22,
+"site": "https://our-story.ro",
+"titlu": "Top 15 Obiective Turistice Atena – Ghid Complet 2026"
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://www.sunbonoo.com",
+"titlu": "Top 30+ Tururi și activități în Atena 2026 & 2027"
+},
+{
+"tip": "organic",
+"rank": 24,
+"site": "https://www.getyourguide.com",
+"titlu": "Cele mai bune Atena Obiective turistice"
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://enterprise.ro",
+"titlu": "Top 10 obiective turistice de vizitat in Atena"
+},
+{
+"tip": "organic",
+"rank": 26,
+"site": "13,6 K+",
+"titlu": "Ce am vizitat 48 de ore în ATENA, Grecia"
+},
+{
+"tip": "organic",
+"rank": 27,
+"site": "https://turistiincapatanati.com",
+"titlu": "ATENA » Călătorind de una singură"
+},
+{
+"tip": "organic",
+"rank": 28,
+"site": "https://stirileprotv.ro",
+"titlu": "Atena - Grecia. Ce trebuie să știi dacă plănuiești o ..."
+},
+{
+"tip": "organic",
+"rank": 29,
+"site": "https://www.gotravel.ro",
+"titlu": "Turul orasului Atena"
+},
+{
+"tip": "organic",
+"rank": 30,
+"site": "https://surorilecalatoare.ro",
+"titlu": "Cum sa vizitezi Atena in doua zile"
+}
+]
+}

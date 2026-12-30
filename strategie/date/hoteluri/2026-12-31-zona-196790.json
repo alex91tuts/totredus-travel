@@ -1,0 +1,157 @@
+{
+ "hotels in Monastiraki Athens": [
+  {
+   "nume": "Ciel Athens Suites",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 159,
+   "pret_noapte": 101,
+   "lat": 37.9765146,
+   "lng": 23.7271985
+  },
+  {
+   "nume": "Athenian Sensations Apartments & Suites",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 28,
+   "pret_noapte": 78,
+   "lat": 37.97744230000001,
+   "lng": 23.7253271
+  },
+  {
+   "nume": "Athens Point Hotel Monastiraki",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 45,
+   "pret_noapte": 119,
+   "lat": 37.976947,
+   "lng": 23.7254294
+  },
+  {
+   "nume": "Hotel Metropolis",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 599,
+   "pret_noapte": 79,
+   "lat": 37.9754838,
+   "lng": 23.7306079
+  },
+  {
+   "nume": "Down Town Suites by Athens Tower Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 114,
+   "pret_noapte": 105,
+   "lat": 37.976548699999995,
+   "lng": 23.7269322
+  },
+  {
+   "nume": "Kimon Hotel Athens",
+   "stele": 1,
+   "nota": 4.3,
+   "recenzii": 480,
+   "pret_noapte": 82,
+   "lat": 37.9745592,
+   "lng": 23.7302167
+  },
+  {
+   "nume": "Parea Athens",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 254,
+   "pret_noapte": 110,
+   "lat": 37.9774088,
+   "lng": 23.7246362
+  },
+  {
+   "nume": "Athensotel",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 301,
+   "pret_noapte": 81,
+   "lat": 37.977843899999996,
+   "lng": 23.7258927
+  },
+  {
+   "nume": "Safestay Athens Monastiraki",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1580,
+   "pret_noapte": 32,
+   "lat": 37.9773241,
+   "lng": 23.7249847
+  },
+  {
+   "nume": "Tempi",
+   "stele": 1,
+   "nota": 4,
+   "recenzii": 675,
+   "pret_noapte": 47,
+   "lat": 37.9773281,
+   "lng": 23.7277137
+  },
+  {
+   "nume": "L'Avventura Athens",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 296,
+   "pret_noapte": 119,
+   "lat": 37.9775366,
+   "lng": 23.723108099999997
+  },
+  {
+   "nume": "Unspoiled Athens",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 50,
+   "pret_noapte": 115,
+   "lat": 37.9776873,
+   "lng": 23.721794
+  },
+  {
+   "nume": "Mariet Athens Boutique & Spa",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 67,
+   "pret_noapte": 106,
+   "lat": 37.97744230000001,
+   "lng": 23.7253271
+  },
+  {
+   "nume": "Athens Utopia Ermou",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 568,
+   "pret_noapte": 115,
+   "lat": 37.976311599999995,
+   "lng": 23.7293734
+  },
+  {
+   "nume": "Amazon Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1021,
+   "pret_noapte": 104,
+   "lat": 37.975234799999996,
+   "lng": 23.731758799999998
+  },
+  {
+   "nume": "Next door Athens",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 50,
+   "pret_noapte": 93,
+   "lat": 37.97714,
+   "lng": 23.726945
+  },
+  {
+   "nume": "Athens Tower Hotel by Palladian Hotels",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 579,
+   "pret_noapte": 137,
+   "lat": 37.9768262,
+   "lng": 23.7263593
+  }
+ ]
+}

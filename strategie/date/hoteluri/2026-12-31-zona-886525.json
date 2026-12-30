@@ -1,0 +1,157 @@
+{
+ "hotels in Plaka Athens": [
+  {
+   "nume": "Coco-Mat Athens BC",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1881,
+   "pret_noapte": 111,
+   "lat": 37.967259899999995,
+   "lng": 23.729122399999998
+  },
+  {
+   "nume": "Eternity",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 271,
+   "pret_noapte": 129,
+   "lat": 37.9758168,
+   "lng": 23.7289601
+  },
+  {
+   "nume": "Hotel Plaka",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 1897,
+   "pret_noapte": 125,
+   "lat": 37.9757618,
+   "lng": 23.728296
+  },
+  {
+   "nume": "The Marble Suites, PLAKA",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 172,
+   "pret_noapte": 158,
+   "lat": 37.9742511,
+   "lng": 23.7299974
+  },
+  {
+   "nume": "CityZoe Athens Suites",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 122,
+   "pret_noapte": 153,
+   "lat": 37.970756,
+   "lng": 23.7305515
+  },
+  {
+   "nume": "Electra Palace Athens",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 3525,
+   "pret_noapte": 257,
+   "lat": 37.97376130000001,
+   "lng": 23.731708599999997
+  },
+  {
+   "nume": "Herodion Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 2138,
+   "pret_noapte": 186,
+   "lat": 37.968322799999996,
+   "lng": 23.7271175
+  },
+  {
+   "nume": "Acropolian Spirit Boutique Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 637,
+   "pret_noapte": 118,
+   "lat": 37.967776799999996,
+   "lng": 23.7311262
+  },
+  {
+   "nume": "Niche Hotel Athens",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 952,
+   "pret_noapte": 175,
+   "lat": 37.967089099999995,
+   "lng": 23.7304007
+  },
+  {
+   "nume": "Enattica Monastiraki Living",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 69,
+   "pret_noapte": 75,
+   "lat": 37.975518799999996,
+   "lng": 23.728742699999998
+  },
+  {
+   "nume": "Acropolis View Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1036,
+   "pret_noapte": 150,
+   "lat": 37.9688781,
+   "lng": 23.7239346
+  },
+  {
+   "nume": "Hermes Hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 648,
+   "pret_noapte": 81,
+   "lat": 37.974652299999995,
+   "lng": 23.7312525
+  },
+  {
+   "nume": "Royal Olympic Hotel",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 5415,
+   "pret_noapte": 148,
+   "lat": 37.9676991,
+   "lng": 23.7322885
+  },
+  {
+   "nume": "Ethereal Athens",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 71,
+   "pret_noapte": 111,
+   "lat": 37.9759756,
+   "lng": 23.7321331
+  },
+  {
+   "nume": "Palladian Home",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 301,
+   "pret_noapte": 109,
+   "lat": 37.9718004,
+   "lng": 23.730880499999998
+  },
+  {
+   "nume": "Acro Urban Suites",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 377,
+   "pret_noapte": 99,
+   "lat": 37.9675375,
+   "lng": 23.7246231
+  },
+  {
+   "nume": "Ancient Agora Plaka",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 57,
+   "pret_noapte": 78,
+   "lat": 37.9760025,
+   "lng": 23.7239911
+  }
+ ]
+}

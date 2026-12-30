@@ -1,0 +1,166 @@
+{
+ "hotels in Psyrri Athens": [
+  {
+   "nume": "City Circus Athens Hostel",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 649,
+   "pret_noapte": 49,
+   "lat": 37.9795903,
+   "lng": 23.7233694
+  },
+  {
+   "nume": "Royalty Suites Psyrri",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 214,
+   "pret_noapte": 109,
+   "lat": 37.9792827,
+   "lng": 23.7226206
+  },
+  {
+   "nume": "Athenian Sensations Apartments & Suites",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 28,
+   "pret_noapte": 78,
+   "lat": 37.97744230000001,
+   "lng": 23.7253271
+  },
+  {
+   "nume": "Ciel Athens Suites",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 159,
+   "pret_noapte": 101,
+   "lat": 37.9765146,
+   "lng": 23.7271985
+  },
+  {
+   "nume": "A.P. Acropolis View Apartments",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 517,
+   "pret_noapte": 108,
+   "lat": 37.9790832,
+   "lng": 23.7226449
+  },
+  {
+   "nume": "Parea Athens",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 254,
+   "pret_noapte": 116,
+   "lat": 37.9774088,
+   "lng": 23.7246362
+  },
+  {
+   "nume": "L'Avventura Athens",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 296,
+   "pret_noapte": 130,
+   "lat": 37.9775366,
+   "lng": 23.723108099999997
+  },
+  {
+   "nume": "La Divina",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 148,
+   "pret_noapte": 135,
+   "lat": 37.976855,
+   "lng": 23.721521
+  },
+  {
+   "nume": "Ederlezi Boutique Hotel",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 291,
+   "pret_noapte": 108,
+   "lat": 37.9783226,
+   "lng": 23.7223161
+  },
+  {
+   "nume": "Mariet Athens Boutique & Spa",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 67,
+   "pret_noapte": 97,
+   "lat": 37.97744230000001,
+   "lng": 23.7253271
+  },
+  {
+   "nume": "MELO Athens",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 165,
+   "pret_noapte": 107,
+   "lat": 37.9782127,
+   "lng": 23.725039199999998
+  },
+  {
+   "nume": "Cecil Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 849,
+   "pret_noapte": 74,
+   "lat": 37.9792481,
+   "lng": 23.726633099999997
+  },
+  {
+   "nume": "Safestay Athens Monastiraki",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1580,
+   "pret_noapte": 32,
+   "lat": 37.9773241,
+   "lng": 23.7249847
+  },
+  {
+   "nume": "MEDLEY HOTEL",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 137,
+   "pret_noapte": 138,
+   "lat": 37.979167499999996,
+   "lng": 23.725484899999998
+  },
+  {
+   "nume": "PAME House",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 417,
+   "pret_noapte": 151,
+   "lat": 37.9781258,
+   "lng": 23.7250573
+  },
+  {
+   "nume": "Ernest Suites Psiri",
+   "stele": 0,
+   "nota": 4.9,
+   "recenzii": 45,
+   "pret_noapte": 116,
+   "lat": 37.978038,
+   "lng": 23.724501999999998
+  },
+  {
+   "nume": "Athens Point Hotel Monastiraki",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 45,
+   "pret_noapte": 119,
+   "lat": 37.976947,
+   "lng": 23.7254294
+  },
+  {
+   "nume": "Athensotel",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 301,
+   "pret_noapte": 81,
+   "lat": 37.977843899999996,
+   "lng": 23.7258927
+  }
+ ]
+}

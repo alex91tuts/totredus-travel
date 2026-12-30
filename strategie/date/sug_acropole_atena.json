@@ -1,0 +1,146 @@
+{
+"acropole atena": {
+"vol": 1300,
+"cpc": 0.51,
+"kd": 0,
+"intent": "informational"
+},
+"acropole din atena": {
+"vol": 40,
+"cpc": 3.73,
+"kd": 0,
+"intent": "informational"
+},
+"acropole atena bilete": {
+"vol": 30,
+"cpc": 0.71,
+"kd": 9,
+"intent": "transactional"
+},
+"bilet intrare acropole atena": {
+"vol": 30,
+"cpc": 0.56,
+"kd": null,
+"intent": "transactional"
+},
+"intrare acropole atena": {
+"vol": 30,
+"cpc": 0.32,
+"kd": null,
+"intent": "navigational"
+},
+"program acropole atena": {
+"vol": 20,
+"cpc": 0.06,
+"kd": null,
+"intent": "informational"
+},
+"acropole atena harta": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"acropole atena pret": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"acropole atena program": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"acropole atena imagini": {
+"vol": 10,
+"cpc": 0.03,
+"kd": null,
+"intent": "informational"
+},
+"acropole atena istorie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pret bilet acropole atena": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"pret intrare acropole atena": {
+"vol": 10,
+"cpc": 1.1,
+"kd": null,
+"intent": "informational"
+},
+"program vizitare acropole atena": {
+"vol": 10,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+"acropole atena informatii": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"parcare acropole atena": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"muzeul acropole atena wikipedia": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bilete online acropole atena": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"acropole atena referat": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pret intrare acropole atena 2017": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel acropole atena": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"parcare atena acropole": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"bilet atena acropole": {
+"vol": null,
+"cpc": null,
+"kd": 9,
+"intent": "transactional"
+},
+"acropole atena am fost acolo": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}
