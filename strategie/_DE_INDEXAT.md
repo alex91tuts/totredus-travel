@@ -18,3 +18,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/en/bucharest-to-brasov — [NOU] Bucharest to Brașov by train, bus or car
 - https://toplocuri.ro/obiective-turistice-paris — [NOU] 15 atracții din Paris pe care merită să le vezi
 - https://toplocuri.ro/cazare-paris — [NOU] În ce arondisment să stai în Paris
+- https://toplocuri.ro/en/palace-of-the-parliament — [NOU] Visiting the Palace of the Parliament in Bucharest
+- https://toplocuri.ro/en/is-bucharest-safe — [NOU] Is Bucharest safe for tourists? Crime, scams and nights out
