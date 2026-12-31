@@ -4,3 +4,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 
 - https://toplocuri.ro/obiective-turistice-atena — [NOU] Prima dată în Atena, de la Acropole până la Pireu
 - https://toplocuri.ro/cazare-atena — [NOU] În ce zonă să te cazezi în Atena
+- https://toplocuri.ro/en/bucharest-old-town — [NOU] A guide to Bucharest Old Town with a walking route
+- https://toplocuri.ro/en/bucharest-restaurants — [NOU] The best restaurants in Bucharest and what they cost

@@ -2,8 +2,8 @@
 "tipuri": [
 "find_results_on",
 "local_pack",
-"organic",
-"people_also_ask"
+"people_also_ask",
+"organic"
 ],
 "rezultate": [
 {
@@ -21,14 +21,20 @@
 {
 "tip": "local_pack",
 "rank": 2,
-"site": "aveforchetta.ro",
-"titlu": "AveForchetta"
+"site": "www.norbucharest.ro",
+"titlu": "Nor Sky Casual Restaurant"
 },
 {
 "tip": "local_pack",
 "rank": 3,
-"site": "www.norbucharest.ro",
-"titlu": "Nor Sky Casual Restaurant"
+"site": "aveforchetta.ro",
+"titlu": "AveForchetta"
+},
+{
+"tip": "people_also_ask",
+"rank": 1,
+"site": "",
+"titlu": ""
 },
 {
 "tip": "organic",
@@ -53,12 +59,6 @@
 "rank": 4,
 "site": "https://www.2foodtrippers.com",
 "titlu": "Bucharest Food Guide: 25 Best Restaurants, Cafes, ..."
-},
-{
-"tip": "people_also_ask",
-"rank": 1,
-"site": "",
-"titlu": ""
 },
 {
 "tip": "organic",
@@ -93,14 +93,14 @@
 {
 "tip": "organic",
 "rank": 10,
-"site": "https://uk.trip.com",
-"titlu": "10 BEST Restaurants in Bucharest (Updated December ..."
+"site": "https://jetsettingfools.com",
+"titlu": "Best Restaurants in Bucharest, Romania (& Fun Bars, too!)"
 },
 {
 "tip": "organic",
 "rank": 11,
-"site": "https://jetsettingfools.com",
-"titlu": "Best Restaurants in Bucharest, Romania (& Fun Bars, too!)"
+"site": "https://uk.trip.com",
+"titlu": "10 BEST Restaurants in Bucharest (Updated December ..."
 },
 {
 "tip": "organic",
@@ -117,32 +117,32 @@
 {
 "tip": "organic",
 "rank": 14,
+"site": "700+",
+"titlu": "Exploring Bucharest's Old Town Centrul Vechi Romanian ..."
+},
+{
+"tip": "organic",
+"rank": 15,
 "site": "https://www.londoncitycalling.com",
 "titlu": "5 of the Best Restaurants in Bucharest Romania"
 },
 {
 "tip": "organic",
-"rank": 15,
+"rank": 16,
 "site": "https://nomadicfoodist.com",
 "titlu": "8 Amazing Restaurants in Bucharest | Where to Eat ..."
 },
 {
 "tip": "organic",
-"rank": 16,
-"site": "https://int.fnl-guide.com",
-"titlu": "Bucharest: A stroll through its restaurant scene"
-},
-{
-"tip": "organic",
 "rank": 17,
-"site": "520+",
-"titlu": "Just a few of the best traditional restaurants in Bucharest. ..."
+"site": "https://www.viator.com",
+"titlu": "THE TOP 10 Bucharest Restaurants (w/Prices)"
 },
 {
 "tip": "organic",
 "rank": 18,
-"site": "https://www.fodors.com",
-"titlu": "9 Best Restaurants in Bucharest, Romania"
+"site": "https://int.fnl-guide.com",
+"titlu": "Bucharest: A stroll through its restaurant scene"
 },
 {
 "tip": "organic",
@@ -153,68 +153,68 @@
 {
 "tip": "organic",
 "rank": 20,
-"site": "https://www.bucharest-escape.com",
-"titlu": "Where to eat in Bucharest: best restaurants by area"
+"site": "https://www.fodors.com",
+"titlu": "9 Best Restaurants in Bucharest, Romania"
 },
 {
 "tip": "organic",
 "rank": 21,
-"site": "https://www.foodieflashpacker.com",
-"titlu": "21 Best Bucharest Restaurants | Where to Eat in ..."
-},
-{
-"tip": "organic",
-"rank": 22,
-"site": "https://travelnotesandbeyond.com",
-"titlu": "8 Best Restaurants in Bucharest: Where Locals Actually Eat"
-},
-{
-"tip": "organic",
-"rank": 23,
 "site": "https://www.trip.com",
 "titlu": "Must visit restaurant in Bucharest"
 },
 {
 "tip": "organic",
+"rank": 22,
+"site": "520+",
+"titlu": "Just a few of the best traditional restaurants in Bucharest. ..."
+},
+{
+"tip": "organic",
+"rank": 23,
+"site": "https://travelnotesandbeyond.com",
+"titlu": "8 Best Restaurants in Bucharest: Where Locals Actually Eat"
+},
+{
+"tip": "organic",
 "rank": 24,
+"site": "https://www.foodieflashpacker.com",
+"titlu": "21 Best Bucharest Restaurants | Where to Eat in ..."
+},
+{
+"tip": "organic",
+"rank": 25,
+"site": "https://www.bucharest-escape.com",
+"titlu": "Where to eat in Bucharest: best restaurants by area"
+},
+{
+"tip": "organic",
+"rank": 26,
 "site": "https://ceaun.ro",
 "titlu": "Best Restaurants in Bucharest 2026 — 9 Local Picks"
 },
 {
 "tip": "organic",
-"rank": 25,
-"site": "https://www.tasteatlas.com",
-"titlu": "The best traditional restaurants in Bucharest"
-},
-{
-"tip": "organic",
-"rank": 26,
-"site": "6.1k+",
-"titlu": "Best Cafes and Restaurants in Bucharest 🍁🇷🇴 Cozy ..."
-},
-{
-"tip": "organic",
 "rank": 27,
-"site": "https://wanderlog.com",
-"titlu": "Where to eat: the 50 best restaurants in Bucharest"
+"site": "151.6k+",
+"titlu": "Bucharest Food Marathon!! Ultimate Romanian Food Tour!!"
 },
 {
 "tip": "organic",
 "rank": 28,
-"site": "https://www.romaniaexperience.com",
-"titlu": "A Foodie's Guide to the Best Restaurants in Bucharest"
-},
-{
-"tip": "organic",
-"rank": 29,
 "site": "https://www.the50.com",
 "titlu": "The best restaurants, bars, hotels and vineyards in Bucharest"
 },
 {
 "tip": "organic",
+"rank": 29,
+"site": "https://www.tasteatlas.com",
+"titlu": "The best traditional restaurants in Bucharest"
+},
+{
+"tip": "organic",
 "rank": 30,
-"site": "https://restaurantguru.com",
-"titlu": "Top 20 restaurants in Bucharest, december 2026"
+"site": "https://wanderlog.com",
+"titlu": "Where to eat: the 50 best restaurants in Bucharest"
 }
 ]
 }
