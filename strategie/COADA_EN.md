@@ -23,8 +23,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 11 | ✅ 30.12.2026 | mașini | Renting a car in Bucharest | bucharest car rental (12.100, CPC 3,9 $), car hire bucharest airport (2.900, CPC 6,1 $) | car-rental-bucharest | - | DiscoverCars; rovinietă, garanție, limite de viteză, alcool 0; site oficial |
 | 12 | ✅ 31.12.2026 | obiectiv | Bucharest Old Town | bucharest old town (8.100; UK 1.300) | bucharest-old-town | centrul-vechi |  |
 | 13 | ✅ 31.12.2026 | mâncare | Where to eat in Bucharest | bucharest restaurants (12.100), best restaurants in bucharest (5.400) | bucharest-restaurants | - | 2+ surse pe local; Caru' cu Bere are articol separat |
-| 14 | ☐ | sfaturi | Is Bucharest worth visiting? | is bucharest worth visiting (1.600; UK 720) | is-bucharest-worth-visiting | - | răspuns cinstit, pentru cine da și pentru cine nu; include locul 2 în Bloomberg Where to Go 2027, cu link la sursa originală |
-| 15 | ☐ | sezon | Bucharest in winter | bucharest in winter (720), in december (390), in january (260) | bucharest-in-winter | - | de scris acum; piața de Crăciun pe scurt, cu datele ediției din sursa oficială |
+| 14 | ✅ 31.12.2026 | sfaturi | Is Bucharest worth visiting? | is bucharest worth visiting (1.600; UK 720) | is-bucharest-worth-visiting | - | răspuns cinstit, pentru cine da și pentru cine nu; include locul 2 în Bloomberg Where to Go 2027, cu link la sursa originală |
+| 15 | ✅ 31.12.2026 | sezon | Bucharest in winter | bucharest in winter (720), in december (390), in january (260) | bucharest-in-winter | - | de scris acum; piața de Crăciun pe scurt, cu datele ediției din sursa oficială |
 | 16 | ☐ | transport | Bucharest metro and public transport | bucharest metro (8.100), bucharest public transport (720) | bucharest-metro | - | metrorex.ro, stbsa.ro; plata contactless |
 | 17 | ☐ | obiectiv | Ceaușescu Mansion (Spring Palace) | ceausescu mansion (720), spring palace bucharest (210) | ceausescu-mansion | palatul-primaverii |  |
 | 18 | ☐ | noapte | Bucharest nightlife | bucharest nightlife (5.400), bucharest clubs (5.400), bars in bucharest (1.900) | bucharest-nightlife | bucuresti-noaptea |  |
