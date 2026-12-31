@@ -1,0 +1,166 @@
+{
+ "hotels in South Bank Waterloo London": [
+  {
+   "nume": "Travelodge London Central Waterloo",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 2801,
+   "pret_noapte": 136,
+   "lat": 51.5003606,
+   "lng": -0.10744659999999999
+  },
+  {
+   "nume": "Premier Inn London Waterloo (Westminster Bridge) hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2557,
+   "pret_noapte": 173,
+   "lat": 51.5018864,
+   "lng": -0.1165677
+  },
+  {
+   "nume": "Premier inn London Waterloo (Lambeth Road) hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 337,
+   "pret_noapte": 146,
+   "lat": 51.4959894,
+   "lng": -0.11276739999999999
+  },
+  {
+   "nume": "Premier Inn London Southwark (Southwark Station) hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1281,
+   "pret_noapte": 146,
+   "lat": 51.50324140000001,
+   "lng": -0.10646359999999999
+  },
+  {
+   "nume": "Travelodge London Central Elephant and Castle",
+   "stele": 0,
+   "nota": 3.8,
+   "recenzii": 814,
+   "pret_noapte": 98,
+   "lat": 51.497259899999996,
+   "lng": -0.0982304
+  },
+  {
+   "nume": "Travelodge London Central Southwark",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 2587,
+   "pret_noapte": 107,
+   "lat": 51.5038018,
+   "lng": -0.1025272
+  },
+  {
+   "nume": "ibis London Blackfriars",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 4763,
+   "pret_noapte": 175,
+   "lat": 51.5049421,
+   "lng": -0.10476469999999999
+  },
+  {
+   "nume": "Premier Inn London Southwark (Tate Modern) hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1192,
+   "pret_noapte": 151,
+   "lat": 51.5051065,
+   "lng": -0.10103369999999999
+  },
+  {
+   "nume": "Premier Inn London County Hall hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 3692,
+   "pret_noapte": 189,
+   "lat": 51.502499699999994,
+   "lng": -0.11807089999999999
+  },
+  {
+   "nume": "NOX Waterloo",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2291,
+   "pret_noapte": 186,
+   "lat": 51.500816699999994,
+   "lng": -0.1126205
+  },
+  {
+   "nume": "City London Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 894,
+   "pret_noapte": 122,
+   "lat": 51.4990856,
+   "lng": -0.1019678
+  },
+  {
+   "nume": "Hampton by Hilton London Waterloo",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 3583,
+   "pret_noapte": 229,
+   "lat": 51.5008417,
+   "lng": -0.10800119999999999
+  },
+  {
+   "nume": "Park Plaza London Waterloo",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 5111,
+   "pret_noapte": 248,
+   "lat": 51.498241,
+   "lng": -0.113548
+  },
+  {
+   "nume": "The Ship Rooms Hotel - London",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 88,
+   "pret_noapte": 139,
+   "lat": 51.493182499999996,
+   "lng": -0.1105183
+  },
+  {
+   "nume": "Premier Inn London Blackfriars (Fleet Street) hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 3091,
+   "pret_noapte": 150,
+   "lat": 51.512977,
+   "lng": -0.10511519999999999
+  },
+  {
+   "nume": "Onefam Waterloo Hostel London",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 551,
+   "pret_noapte": 70,
+   "lat": 51.494319600000004,
+   "lng": -0.11439639999999998
+  },
+  {
+   "nume": "The Walrus Bar & Hostel",
+   "stele": 2,
+   "nota": 4.1,
+   "recenzii": 1478,
+   "pret_noapte": 80,
+   "lat": 51.4999852,
+   "lng": -0.11436869999999999
+  },
+  {
+   "nume": "H10 London Waterloo",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2758,
+   "pret_noapte": 239,
+   "lat": 51.498924699999996,
+   "lng": -0.1063378
+  }
+ ]
+}

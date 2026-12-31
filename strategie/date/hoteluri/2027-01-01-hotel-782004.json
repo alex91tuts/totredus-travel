@@ -1,0 +1,193 @@
+{
+ "Number Sixteen Hotel London": [
+  {
+   "nume": "Number Sixteen",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 343,
+   "pret_noapte": 0,
+   "lat": 51.493067599999996,
+   "lng": -0.17553880000000002
+  }
+ ],
+ "Hotel Xenia London": [
+  {
+   "nume": "Premier Inn London Tolworth hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1323,
+   "pret_noapte": 56,
+   "lat": 51.376633999999996,
+   "lng": -0.2786664
+  }
+ ],
+ "Hux Hotel London": [
+  {
+   "nume": "Premier Inn London Tolworth hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1323,
+   "pret_noapte": 56,
+   "lat": 51.376633999999996,
+   "lng": -0.2786664
+  }
+ ],
+ "The Resident Kensington London": [],
+ "The Rembrandt Hotel London": [],
+ "Astor Hyde Park hostel London": [
+  {
+   "nume": "Smart Hyde Park Inn",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 2334,
+   "pret_noapte": 42,
+   "lat": 51.5123695,
+   "lng": -0.1861936
+  }
+ ],
+ "Meininger London Hyde Park": [],
+ "The Resident Victoria London": [],
+ "hub by Premier Inn London Westminster Abbey": [
+  {
+   "nume": "Premier Inn London Tolworth hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1323,
+   "pret_noapte": 56,
+   "lat": 51.376633999999996,
+   "lng": -0.2786664
+  }
+ ],
+ "St. Ermin's Hotel London": [
+  {
+   "nume": "Premier Inn London Tolworth hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1323,
+   "pret_noapte": 56,
+   "lat": 51.376633999999996,
+   "lng": -0.2786664
+  }
+ ],
+ "Lime Tree Hotel London Belgravia": [
+  {
+   "nume": "Lime Tree Hotel",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 345,
+   "pret_noapte": 0,
+   "lat": 51.493364199999995,
+   "lng": -0.1499588
+  }
+ ],
+ "The Sanctuary House Hotel London": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 100,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Georgian House Hotel London": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 100,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "citizenM Tower of London hotel": [],
+ "Motel One London Tower Hill": [],
+ "hub by Premier Inn London Tower Bridge": [
+  {
+   "nume": "Premier Inn London Tolworth hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1323,
+   "pret_noapte": 56,
+   "lat": 51.376633999999996,
+   "lng": -0.2786664
+  }
+ ],
+ "Aparthotel Adagio London City East": [
+  {
+   "nume": "Premier Inn London Canary Wharf (Westferry) hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1486,
+   "pret_noapte": 77,
+   "lat": 51.5097689,
+   "lng": -0.026492699999999998
+  }
+ ],
+ "wombat's City Hostel London": [],
+ "The Hoxton Shoreditch London": [],
+ "hub by Premier Inn London Spitalfields Brick Lane": [],
+ "Hampton by Hilton London City": [
+  {
+   "nume": "Hotel Pasha",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 598,
+   "pret_noapte": 17,
+   "lat": 44.0638085,
+   "lng": 28.6391804
+  }
+ ],
+ "Leonardo Royal London Tower Bridge": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 100,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Inhabit Southwick Street London": [],
+ "The Laslett London": [],
+ "Vancouver Studios London": [],
+ "Garden Court Hotel London Bayswater": [
+  {
+   "nume": "Hotel Bicaz Pirates Resort",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2172,
+   "pret_noapte": 29,
+   "lat": 44.256226999999996,
+   "lng": 28.6207966
+  }
+ ],
+ "The Westbourne Hyde Park Hotel London": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 100,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "Staycity Aparthotels London Greenwich High Road": [],
+ "DoubleTree by Hilton London Greenwich": [],
+ "Premier Inn London Greenwich": [],
+ "hub by Premier Inn London Paddington": [
+  {
+   "nume": "Nest Boutique Hostel",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 397,
+   "pret_noapte": 25,
+   "lat": 44.424876499999996,
+   "lng": 26.096443999999998
+  }
+ ]
+}

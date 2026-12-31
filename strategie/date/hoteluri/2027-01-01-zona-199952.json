@@ -1,0 +1,166 @@
+{
+ "hotels in Tower Hill City of London": [
+  {
+   "nume": "Travelodge London City",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2997,
+   "pret_noapte": 96,
+   "lat": 51.515337099999996,
+   "lng": -0.0748387
+  },
+  {
+   "nume": "Travelodge London Central City Road",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 5132,
+   "pret_noapte": 99,
+   "lat": 51.522597399999995,
+   "lng": -0.08699309999999999
+  },
+  {
+   "nume": "Travelodge London Central Tower Bridge",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 2553,
+   "pret_noapte": 108,
+   "lat": 51.5110737,
+   "lng": -0.0740567
+  },
+  {
+   "nume": "Travelodge London Central Aldgate East",
+   "stele": 3,
+   "nota": 2.6,
+   "recenzii": 1211,
+   "pret_noapte": 87,
+   "lat": 51.5112983,
+   "lng": -0.0695261
+  },
+  {
+   "nume": "hub by Premier Inn London Tower Bridge hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1524,
+   "pret_noapte": 121,
+   "lat": 51.5093726,
+   "lng": -0.0811137
+  },
+  {
+   "nume": "Travelodge London Liverpool Street",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 1662,
+   "pret_noapte": 103,
+   "lat": 51.5158098,
+   "lng": -0.0776873
+  },
+  {
+   "nume": "Travelodge London Bank",
+   "stele": 2,
+   "nota": 3.4,
+   "recenzii": 902,
+   "pret_noapte": 109,
+   "lat": 51.5118942,
+   "lng": -0.08900749999999999
+  },
+  {
+   "nume": "Premier Inn London City (Tower Hill) hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1712,
+   "pret_noapte": 134,
+   "lat": 51.5113183,
+   "lng": -0.0716663
+  },
+  {
+   "nume": "hub by Premier Inn London Shoreditch",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1141,
+   "pret_noapte": 109,
+   "lat": 51.5222438,
+   "lng": -0.07470539999999999
+  },
+  {
+   "nume": "hub by Premier Inn London Farringdon (Old Bailey)",
+   "stele": 2,
+   "nota": 4.3,
+   "recenzii": 200,
+   "pret_noapte": 127,
+   "lat": 51.5170472,
+   "lng": -0.1028387
+  },
+  {
+   "nume": "Premier Inn London Bank (Tower) hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1859,
+   "pret_noapte": 148,
+   "lat": 51.5096053,
+   "lng": -0.0835247
+  },
+  {
+   "nume": "hub by Premier Inn London City Bank hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 424,
+   "pret_noapte": 145,
+   "lat": 51.511893,
+   "lng": -0.08921899999999999
+  },
+  {
+   "nume": "City Rooms Guest House",
+   "stele": 2,
+   "nota": 3.2,
+   "recenzii": 23,
+   "pret_noapte": 115,
+   "lat": 51.516366399999995,
+   "lng": -0.0759654
+  },
+  {
+   "nume": "Premier Inn London City (Aldgate) hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 2665,
+   "pret_noapte": 132,
+   "lat": 51.514190199999994,
+   "lng": -0.0697005
+  },
+  {
+   "nume": "White Row Resident",
+   "stele": 2,
+   "nota": 2.9,
+   "recenzii": 40,
+   "pret_noapte": 93,
+   "lat": 51.5182998,
+   "lng": -0.07473769999999999
+  },
+  {
+   "nume": "Private Ensuite Room Liverpool Street",
+   "stele": 0,
+   "nota": 1.9,
+   "recenzii": 8,
+   "pret_noapte": 105,
+   "lat": 51.5182499,
+   "lng": -0.0741169
+  },
+  {
+   "nume": "Premier Inn London Farringdon (Smithfield) hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1960,
+   "pret_noapte": 148,
+   "lat": 51.517618399999996,
+   "lng": -0.10165669999999999
+  },
+  {
+   "nume": "St Christopher's Liverpool Street",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 399,
+   "pret_noapte": 86,
+   "lat": 51.5204534,
+   "lng": -0.08505589999999999
+  }
+ ]
+}

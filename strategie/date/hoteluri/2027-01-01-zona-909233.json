@@ -1,0 +1,166 @@
+{
+ "hotels in Greenwich London": [
+  {
+   "nume": "DoubleTree by Hilton London Greenwich",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1778,
+   "pret_noapte": 113,
+   "lat": 51.4743857,
+   "lng": -0.0194235
+  },
+  {
+   "nume": "Premier Inn London Greenwich hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1855,
+   "pret_noapte": 68,
+   "lat": 51.4759003,
+   "lng": -0.0197732
+  },
+  {
+   "nume": "Holiday Inn Express London - Greenwich by IHG",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 2858,
+   "pret_noapte": 138,
+   "lat": 51.4923225,
+   "lng": 0.009974799999999999
+  },
+  {
+   "nume": "Novotel London Greenwich",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 2562,
+   "pret_noapte": 119,
+   "lat": 51.477923399999995,
+   "lng": -0.0138196
+  },
+  {
+   "nume": "Travelodge London Greenwich High Road",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 1124,
+   "pret_noapte": 67,
+   "lat": 51.4773333,
+   "lng": -0.015174799999999999
+  },
+  {
+   "nume": "Zedwell Greenwich",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 903,
+   "pret_noapte": 85,
+   "lat": 51.4809189,
+   "lng": -0.0194613
+  },
+  {
+   "nume": "Travelodge London Greenwich",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 890,
+   "pret_noapte": 65,
+   "lat": 51.4739936,
+   "lng": -0.0214631
+  },
+  {
+   "nume": "ibis London Greenwich",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1561,
+   "pret_noapte": 104,
+   "lat": 51.479651499999996,
+   "lng": -0.0091903
+  },
+  {
+   "nume": "The Clarendon Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2275,
+   "pret_noapte": 113,
+   "lat": 51.468492499999996,
+   "lng": 0.0097267
+  },
+  {
+   "nume": "InterContinental London - the O2 by IHG",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 6214,
+   "pret_noapte": 319,
+   "lat": 51.5030175,
+   "lng": -0.00018319999999999998
+  },
+  {
+   "nume": "Premier Inn London Docklands (Canning Town) hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 768,
+   "pret_noapte": 60,
+   "lat": 51.5104641,
+   "lng": 0.011923099999999999
+  },
+  {
+   "nume": "TRIBE London Canary Wharf",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 2163,
+   "pret_noapte": 149,
+   "lat": 51.5032055,
+   "lng": -0.0132547
+  },
+  {
+   "nume": "Staycity Aparthotels, London, Greenwich High Road",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 2790,
+   "pret_noapte": 121,
+   "lat": 51.476133,
+   "lng": -0.0185203
+  },
+  {
+   "nume": "Premier Inn London Lewisham hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 828,
+   "pret_noapte": 67,
+   "lat": 51.465118499999996,
+   "lng": -0.010915000000000001
+  },
+  {
+   "nume": "Travelodge London Docklands Central",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 3692,
+   "pret_noapte": 81,
+   "lat": 51.511414699999996,
+   "lng": -0.00041779999999999996
+  },
+  {
+   "nume": "Vertus Edit Canary Wharf",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 474,
+   "pret_noapte": 123,
+   "lat": 51.502851400000004,
+   "lng": -0.0112864
+  },
+  {
+   "nume": "Staycity Aparthotels, London, Deptford Bridge",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 1401,
+   "pret_noapte": 87,
+   "lat": 51.474309,
+   "lng": -0.023136999999999998
+  },
+  {
+   "nume": "Innkeeper's Collection Greenwich",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 440,
+   "pret_noapte": 185,
+   "lat": 51.4801864,
+   "lng": -0.0096711
+  }
+ ]
+}

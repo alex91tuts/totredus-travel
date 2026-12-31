@@ -1,0 +1,166 @@
+{
+ "hotels in Paddington London": [
+  {
+   "nume": "Sunday London Paddington Hotel",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 2166,
+   "pret_noapte": 113,
+   "lat": 51.5135986,
+   "lng": -0.1799884
+  },
+  {
+   "nume": "hub by Premier Inn London Paddington hotel",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 307,
+   "pret_noapte": 127,
+   "lat": 51.5157958,
+   "lng": -0.1777715
+  },
+  {
+   "nume": "Premier Inn (Paddington Basin)",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1800,
+   "pret_noapte": 129,
+   "lat": 51.519616600000006,
+   "lng": -0.173339
+  },
+  {
+   "nume": "Lancaster Court Hotel",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 633,
+   "pret_noapte": 80,
+   "lat": 51.5140031,
+   "lng": -0.1753664
+  },
+  {
+   "nume": "Premier Inn London Paddington (Paddington Station) hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 471,
+   "pret_noapte": 157,
+   "lat": 51.51589260000001,
+   "lng": -0.1775945
+  },
+  {
+   "nume": "Royal Cambridge Hotel London",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 579,
+   "pret_noapte": 109,
+   "lat": 51.515802199999996,
+   "lng": -0.172116
+  },
+  {
+   "nume": "easyHotel London Paddington",
+   "stele": 2,
+   "nota": 3,
+   "recenzii": 792,
+   "pret_noapte": 116,
+   "lat": 51.5167836,
+   "lng": -0.1721808
+  },
+  {
+   "nume": "25 Paddington Hotel",
+   "stele": 4,
+   "nota": 3.4,
+   "recenzii": 355,
+   "pret_noapte": 110,
+   "lat": 51.514041299999995,
+   "lng": -0.17817349999999998
+  },
+  {
+   "nume": "NOX Edgware Road",
+   "stele": 4,
+   "nota": 3.8,
+   "recenzii": 372,
+   "pret_noapte": 133,
+   "lat": 51.522207699999996,
+   "lng": -0.1734906
+  },
+  {
+   "nume": "Park Grand Hyde Park",
+   "stele": 4,
+   "nota": 3.4,
+   "recenzii": 1266,
+   "pret_noapte": 152,
+   "lat": 51.5158059,
+   "lng": -0.18020899999999998
+  },
+  {
+   "nume": "Shakespeare Hotel London, Paddington",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 1351,
+   "pret_noapte": 126,
+   "lat": 51.5160717,
+   "lng": -0.17361469999999998
+  },
+  {
+   "nume": "The Westbourne Hyde Park Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1104,
+   "pret_noapte": 176,
+   "lat": 51.513228100000006,
+   "lng": -0.17782699999999999
+  },
+  {
+   "nume": "The Pilgrm Hotel Paddington",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1431,
+   "pret_noapte": 187,
+   "lat": 51.5157552,
+   "lng": -0.17448139999999998
+  },
+  {
+   "nume": "Líbere London Edgware Road",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 199,
+   "pret_noapte": 150,
+   "lat": 51.5192875,
+   "lng": -0.1685709
+  },
+  {
+   "nume": "Brunel Hotel",
+   "stele": 3,
+   "nota": 3.4,
+   "recenzii": 731,
+   "pret_noapte": 121,
+   "lat": 51.5138679,
+   "lng": -0.17893599999999998
+  },
+  {
+   "nume": "Hilton London Metropole",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 10316,
+   "pret_noapte": 221,
+   "lat": 51.5193229,
+   "lng": -0.1695228
+  },
+  {
+   "nume": "Edward Hotel Paddington | Hotel near Paddington Station London",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 781,
+   "pret_noapte": 155,
+   "lat": 51.5141801,
+   "lng": -0.1751267
+  },
+  {
+   "nume": "Dolphin Hotel",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 871,
+   "pret_noapte": 141,
+   "lat": 51.516204699999996,
+   "lng": -0.1733398
+  }
+ ]
+}

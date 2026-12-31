@@ -1,0 +1,166 @@
+{
+ "hotels in Bloomsbury London": [
+  {
+   "nume": "hub by Premier Inn London Goodge Street hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1498,
+   "pret_noapte": 148,
+   "lat": 51.5215141,
+   "lng": -0.13471539999999999
+  },
+  {
+   "nume": "Studios2let",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 1826,
+   "pret_noapte": 137,
+   "lat": 51.5271419,
+   "lng": -0.12762289999999998
+  },
+  {
+   "nume": "George Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 587,
+   "pret_noapte": 153,
+   "lat": 51.526153,
+   "lng": -0.1263551
+  },
+  {
+   "nume": "Mentone Hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 717,
+   "pret_noapte": 145,
+   "lat": 51.5261912,
+   "lng": -0.1266935
+  },
+  {
+   "nume": "Bedford Hotel",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1607,
+   "pret_noapte": 172,
+   "lat": 51.5207253,
+   "lng": -0.12349470000000001
+  },
+  {
+   "nume": "Tavistock Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 5350,
+   "pret_noapte": 145,
+   "lat": 51.524356,
+   "lng": -0.1282418
+  },
+  {
+   "nume": "Holiday Inn London - Bloomsbury by IHG",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 4530,
+   "pret_noapte": 228,
+   "lat": 51.523971499999995,
+   "lng": -0.1250204
+  },
+  {
+   "nume": "voco London - Bloomsbury by IHG",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 2017,
+   "pret_noapte": 248,
+   "lat": 51.5210441,
+   "lng": -0.1232537
+  },
+  {
+   "nume": "Royal National Hotel",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 18687,
+   "pret_noapte": 143,
+   "lat": 51.5234634,
+   "lng": -0.1273153
+  },
+  {
+   "nume": "Thistle London Bloomsbury Park",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 893,
+   "pret_noapte": 204,
+   "lat": 51.5208819,
+   "lng": -0.12296699999999999
+  },
+  {
+   "nume": "Guild Hotel Fitzrovia",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 2698,
+   "pret_noapte": 249,
+   "lat": 51.5241386,
+   "lng": -0.1380807
+  },
+  {
+   "nume": "President Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 6686,
+   "pret_noapte": 168,
+   "lat": 51.52219710000001,
+   "lng": -0.1240612
+  },
+  {
+   "nume": "STG Hotel Oxford Street",
+   "stele": 3,
+   "nota": 3.5,
+   "recenzii": 8695,
+   "pret_noapte": 157,
+   "lat": 51.517534299999994,
+   "lng": -0.1305981
+  },
+  {
+   "nume": "Travelodge London Covent Garden",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 6333,
+   "pret_noapte": 158,
+   "lat": 51.515694599999996,
+   "lng": -0.1241708
+  },
+  {
+   "nume": "Four Points Flex by Sheraton London Euston",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 641,
+   "pret_noapte": 176,
+   "lat": 51.5264789,
+   "lng": -0.1293945
+  },
+  {
+   "nume": "Premier Inn London Euston hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 3270,
+   "pret_noapte": 141,
+   "lat": 51.527608799999996,
+   "lng": -0.1292053
+  },
+  {
+   "nume": "Smart Russell Square",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 3579,
+   "pret_noapte": 66,
+   "lat": 51.5227976,
+   "lng": -0.1232087
+  },
+  {
+   "nume": "Guild Hotel Bloomsbury",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 2274,
+   "pret_noapte": 314,
+   "lat": 51.5179152,
+   "lng": -0.1281835
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "hotels in King's Cross London": [
+  {
+   "nume": "Hotel Pasha",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 598,
+   "pret_noapte": 17,
+   "lat": 44.0638085,
+   "lng": 28.6391804
+  },
+  {
+   "nume": "Grand Hotel Astoria",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 1506,
+   "pret_noapte": 18,
+   "lat": 44.240168499999996,
+   "lng": 28.622825400000004
+  },
+  {
+   "nume": "ibis Styles Venus",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 382,
+   "pret_noapte": 28,
+   "lat": 43.847086,
+   "lng": 28.598007799999998
+  },
+  {
+   "nume": "Resort EuroPark Fundata",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 2163,
+   "pret_noapte": 73,
+   "lat": 45.433255599999995,
+   "lng": 25.2978521
+  },
+  {
+   "nume": "Hotel Felix",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 767,
+   "pret_noapte": 36,
+   "lat": 44.0595372,
+   "lng": 28.633896999999997
+  },
+  {
+   "nume": "Hotel Poarta Transilvaniei",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 978,
+   "pret_noapte": 32,
+   "lat": 47.1628559,
+   "lng": 24.530809599999998
+  },
+  {
+   "nume": "Belvedere Hotel - Avenue Hotels",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 725,
+   "pret_noapte": 32,
+   "lat": 44.0587837,
+   "lng": 28.633473
+  },
+  {
+   "nume": "Pensiunea ANA",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 890,
+   "pret_noapte": 34,
+   "lat": 46.9524721,
+   "lng": 26.494070699999998
+  },
+  {
+   "nume": "Hotel Bicaz Pirates Resort",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2172,
+   "pret_noapte": 29,
+   "lat": 44.256226999999996,
+   "lng": 28.6207966
+  },
+  {
+   "nume": "Millennium Hub&Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 502,
+   "pret_noapte": 91,
+   "lat": 44.1898664,
+   "lng": 28.650648099999994
+  },
+  {
+   "nume": "Roata Panoramică Praid",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 173,
+   "pret_noapte": 28,
+   "lat": 46.55151,
+   "lng": 25.127218
+  },
+  {
+   "nume": "Zarug Guest House",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 194,
+   "pret_noapte": 26,
+   "lat": 46.7437044,
+   "lng": 25.5278535
+  },
+  {
+   "nume": "HOTEL BAVARIA",
+   "stele": 0,
+   "nota": 3.2,
+   "recenzii": 47,
+   "pret_noapte": 30,
+   "lat": 47.650460599999995,
+   "lng": 26.223502
+  },
+  {
+   "nume": "Hotel Romantic",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 307,
+   "pret_noapte": 21,
+   "lat": 44.2524507,
+   "lng": 28.618278699999998
+  },
+  {
+   "nume": "Pensiune La Padure",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 231,
+   "pret_noapte": 34,
+   "lat": 45.3945289,
+   "lng": 21.964967299999998
+  },
+  {
+   "nume": "Pensiunea La Iani",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 388,
+   "pret_noapte": 28,
+   "lat": 44.2139988,
+   "lng": 28.630205099999998
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 100,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ]
+}

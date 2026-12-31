@@ -1,0 +1,166 @@
+{
+ "hotels in Stratford London": [
+  {
+   "nume": "Premier Inn London Stratford hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2101,
+   "pret_noapte": 139,
+   "lat": 51.544128,
+   "lng": -0.009162
+  },
+  {
+   "nume": "Travelodge London Stratford Centre",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 126,
+   "pret_noapte": 112,
+   "lat": 51.539857299999994,
+   "lng": 0.0009631
+  },
+  {
+   "nume": "Travelodge London Stratford",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 2259,
+   "pret_noapte": 117,
+   "lat": 51.536899899999995,
+   "lng": -0.0039379
+  },
+  {
+   "nume": "Stratford Hotel LTD",
+   "stele": 2,
+   "nota": 3.4,
+   "recenzii": 202,
+   "pret_noapte": 86,
+   "lat": 51.5425459,
+   "lng": 0.007610099999999999
+  },
+  {
+   "nume": "Epsilon Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 838,
+   "pret_noapte": 100,
+   "lat": 51.542414099999995,
+   "lng": 0.006661599999999999
+  },
+  {
+   "nume": "City View Hotel Roman Road",
+   "stele": 2,
+   "nota": 2.4,
+   "recenzii": 257,
+   "pret_noapte": 41,
+   "lat": 51.5286744,
+   "lng": -0.049123099999999996
+  },
+  {
+   "nume": "City View Hotel Roman Road Market",
+   "stele": 2,
+   "nota": 2.7,
+   "recenzii": 276,
+   "pret_noapte": 52,
+   "lat": 51.532721699999996,
+   "lng": -0.0310049
+  },
+  {
+   "nume": "City Lodge London",
+   "stele": 2,
+   "nota": 3.4,
+   "recenzii": 202,
+   "pret_noapte": 74,
+   "lat": 51.528469099999995,
+   "lng": -0.0187219
+  },
+  {
+   "nume": "City View Hotel Stratford",
+   "stele": 2,
+   "nota": 2.9,
+   "recenzii": 312,
+   "pret_noapte": 71,
+   "lat": 51.536241999999994,
+   "lng": 0.0076584999999999995
+  },
+  {
+   "nume": "Moxy London Stratford",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2530,
+   "pret_noapte": 168,
+   "lat": 51.5428676,
+   "lng": -0.0011978
+  },
+  {
+   "nume": "Travelodge London Mile End",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 402,
+   "pret_noapte": 94,
+   "lat": 51.5216631,
+   "lng": -0.047888599999999996
+  },
+  {
+   "nume": "ibis London Stratford",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1547,
+   "pret_noapte": 175,
+   "lat": 51.5423568,
+   "lng": 0.0043706
+  },
+  {
+   "nume": "Park Villa Boutique Hostel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 373,
+   "pret_noapte": 79,
+   "lat": 51.5268717,
+   "lng": -0.036380600000000006
+  },
+  {
+   "nume": "The Westbridge Hotel London Stratford",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 1321,
+   "pret_noapte": 158,
+   "lat": 51.537498899999996,
+   "lng": -0.0022765999999999997
+  },
+  {
+   "nume": "Rahal Hotel Hackney London",
+   "stele": 4,
+   "nota": 3.6,
+   "recenzii": 22,
+   "pret_noapte": 97,
+   "lat": 51.545092200000006,
+   "lng": -0.0304428
+  },
+  {
+   "nume": "London Olympus Hotel Nirvana",
+   "stele": 2,
+   "nota": 3.7,
+   "recenzii": 281,
+   "pret_noapte": 97,
+   "lat": 51.54251490000001,
+   "lng": 0.007300300000000001
+  },
+  {
+   "nume": "YOTELPAD London Stratford",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 183,
+   "pret_noapte": 177,
+   "lat": 51.5426059,
+   "lng": 0.0030038
+  },
+  {
+   "nume": "CityStay Hotel",
+   "stele": 2,
+   "nota": 2.9,
+   "recenzii": 275,
+   "pret_noapte": 97,
+   "lat": 51.5277647,
+   "lng": -0.0211816
+  }
+ ]
+}

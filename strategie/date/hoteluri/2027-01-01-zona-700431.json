@@ -1,0 +1,166 @@
+{
+ "hotels in Shoreditch London": [
+  {
+   "nume": "hub by Premier Inn London Shoreditch",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1141,
+   "pret_noapte": 109,
+   "lat": 51.5222438,
+   "lng": -0.07470539999999999
+  },
+  {
+   "nume": "Travelodge London Central City Road",
+   "stele": 2,
+   "nota": 3.8,
+   "recenzii": 5132,
+   "pret_noapte": 99,
+   "lat": 51.522597399999995,
+   "lng": -0.08699309999999999
+  },
+  {
+   "nume": "Premier Inn London City (Old Street) hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2545,
+   "pret_noapte": 126,
+   "lat": 51.5274692,
+   "lng": -0.08763309999999999
+  },
+  {
+   "nume": "The Z Hotel Shoreditch",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1407,
+   "pret_noapte": 164,
+   "lat": 51.526856,
+   "lng": -0.088373
+  },
+  {
+   "nume": "hub by Premier Inn London Spitalfields, Brick Lane hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1914,
+   "pret_noapte": 123,
+   "lat": 51.519292199999995,
+   "lng": -0.071583
+  },
+  {
+   "nume": "Central Hoxton",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 445,
+   "pret_noapte": 134,
+   "lat": 51.529919299999996,
+   "lng": -0.07716329999999999
+  },
+  {
+   "nume": "ibis budget London Whitechapel - Brick Lane",
+   "stele": 2,
+   "nota": 4,
+   "recenzii": 4378,
+   "pret_noapte": 109,
+   "lat": 51.5176545,
+   "lng": -0.0647938
+  },
+  {
+   "nume": "Aparthotel Adagio London City East",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 2984,
+   "pret_noapte": 171,
+   "lat": 51.5177365,
+   "lng": -0.0650467
+  },
+  {
+   "nume": "The Hoxton, Shoreditch",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3389,
+   "pret_noapte": 342,
+   "lat": 51.5255754,
+   "lng": -0.0828845
+  },
+  {
+   "nume": "Courthouse Hotel Shoreditch",
+   "stele": 5,
+   "nota": 3.9,
+   "recenzii": 1155,
+   "pret_noapte": 233,
+   "lat": 51.5274137,
+   "lng": -0.0796113
+  },
+  {
+   "nume": "Brick Lane Hotel",
+   "stele": 0,
+   "nota": 4.1,
+   "recenzii": 96,
+   "pret_noapte": 138,
+   "lat": 51.517887699999996,
+   "lng": -0.0711706
+  },
+  {
+   "nume": "Aethos London Shoreditch",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 355,
+   "pret_noapte": 304,
+   "lat": 51.5251478,
+   "lng": -0.0829405
+  },
+  {
+   "nume": "St Christopher's Liverpool Street",
+   "stele": 2,
+   "nota": 4.2,
+   "recenzii": 399,
+   "pret_noapte": 86,
+   "lat": 51.5204534,
+   "lng": -0.08505589999999999
+  },
+  {
+   "nume": "d8house",
+   "stele": 4,
+   "nota": 3.5,
+   "recenzii": 89,
+   "pret_noapte": 155,
+   "lat": 51.5249671,
+   "lng": -0.07126389999999999
+  },
+  {
+   "nume": "Point A Hotel London, Shoreditch",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 2158,
+   "pret_noapte": 187,
+   "lat": 51.5225836,
+   "lng": -0.0843337
+  },
+  {
+   "nume": "Hampton by Hilton London City",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 2552,
+   "pret_noapte": 228,
+   "lat": 51.5167025,
+   "lng": -0.0699158
+  },
+  {
+   "nume": "Hampton by Hilton London Old Street",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 642,
+   "pret_noapte": 223,
+   "lat": 51.528852099999995,
+   "lng": -0.0903944
+  },
+  {
+   "nume": "Aimi residence luxury Hotel apartments",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 20,
+   "pret_noapte": 141,
+   "lat": 51.525201599999995,
+   "lng": -0.0712418
+  }
+ ]
+}

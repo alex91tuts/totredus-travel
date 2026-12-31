@@ -1,0 +1,166 @@
+{
+ "hotels in Westminster Victoria London": [
+  {
+   "nume": "Hotel Pasha",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 598,
+   "pret_noapte": 16,
+   "lat": 44.0638085,
+   "lng": 28.6391804
+  },
+  {
+   "nume": "ibis Styles Venus",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 382,
+   "pret_noapte": 25,
+   "lat": 43.847086,
+   "lng": 28.598007799999998
+  },
+  {
+   "nume": "Grand Hotel Astoria",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 1506,
+   "pret_noapte": 18,
+   "lat": 44.240168499999996,
+   "lng": 28.622825400000004
+  },
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 100,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  },
+  {
+   "nume": "Belvedere Hotel - Avenue Hotels",
+   "stele": 3,
+   "nota": 3.2,
+   "recenzii": 725,
+   "pret_noapte": 30,
+   "lat": 44.0587837,
+   "lng": 28.633473
+  },
+  {
+   "nume": "Academy Hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 632,
+   "pret_noapte": 26,
+   "lat": 43.8464622,
+   "lng": 28.599095499999997
+  },
+  {
+   "nume": "Restaurant Pensiune La Marian",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 375,
+   "pret_noapte": 32,
+   "lat": 46.4749295,
+   "lng": 22.8124122
+  },
+  {
+   "nume": "Millennium Hub&Hotel",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 502,
+   "pret_noapte": 91,
+   "lat": 44.1898664,
+   "lng": 28.650648099999994
+  },
+  {
+   "nume": "Hotel Bicaz Pirates Resort",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 2172,
+   "pret_noapte": 26,
+   "lat": 44.256226999999996,
+   "lng": 28.6207966
+  },
+  {
+   "nume": "Hotel Opera",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 378,
+   "pret_noapte": 88,
+   "lat": 45.7531282,
+   "lng": 21.2236849
+  },
+  {
+   "nume": "Hotel Uranus",
+   "stele": 2,
+   "nota": 3.6,
+   "recenzii": 751,
+   "pret_noapte": 27,
+   "lat": 44.444140399999995,
+   "lng": 26.0801558
+  },
+  {
+   "nume": "Vila Natalia",
+   "stele": 0,
+   "nota": 4.4,
+   "recenzii": 202,
+   "pret_noapte": 25,
+   "lat": 44.0693023,
+   "lng": 28.6377356
+  },
+  {
+   "nume": "Thaya Rooms",
+   "stele": 3,
+   "nota": 5,
+   "recenzii": 79,
+   "pret_noapte": 54,
+   "lat": 43.8138487,
+   "lng": 28.5772864
+  },
+  {
+   "nume": "Piata Unirii Cozy Inn",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 982,
+   "pret_noapte": 32,
+   "lat": 44.431266,
+   "lng": 26.1074815
+  },
+  {
+   "nume": "Cascada Hotel",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 441,
+   "pret_noapte": 65,
+   "lat": 45.2032751,
+   "lng": 24.242155399999998
+  },
+  {
+   "nume": "Calea Victoriei 54",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 122,
+   "pret_noapte": 27,
+   "lat": 44.4366753,
+   "lng": 26.0981268
+  },
+  {
+   "nume": "Hotel Felix",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 767,
+   "pret_noapte": 22,
+   "lat": 44.0595372,
+   "lng": 28.633896999999997
+  },
+  {
+   "nume": "Casa Gore",
+   "stele": 0,
+   "nota": 4.2,
+   "recenzii": 108,
+   "pret_noapte": 31,
+   "lat": 43.953383599999995,
+   "lng": 28.6322622
+  }
+ ]
+}

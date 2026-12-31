@@ -1,0 +1,206 @@
+{
+"cazare londra": {
+"vol": 1600,
+"cpc": 0.69,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare londra centru": {
+"vol": 140,
+"cpc": 0.88,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare londra airbnb": {
+"vol": 90,
+"cpc": 0.61,
+"kd": 1,
+"intent": "commercial"
+},
+"cazare londra ieftin": {
+"vol": 90,
+"cpc": 0.74,
+"kd": 0,
+"intent": "commercial"
+},
+"londra cazare": {
+"vol": 90,
+"cpc": 0.49,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare londra ieftina": {
+"vol": 90,
+"cpc": 0.74,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare londra booking": {
+"vol": 40,
+"cpc": 0.52,
+"kd": null,
+"intent": "transactional"
+},
+"cazare ieftina londra": {
+"vol": 40,
+"cpc": 1.01,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare in londra": {
+"vol": 40,
+"cpc": 1.1,
+"kd": 16,
+"intent": "commercial"
+},
+"locuri de munca londra cu cazare": {
+"vol": 30,
+"cpc": 0.12,
+"kd": 12,
+"intent": "navigational"
+},
+"cazare londra am fost acolo": {
+"vol": 20,
+"cpc": 0.59,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra forum": {
+"vol": 20,
+"cpc": 2.39,
+"kd": null,
+"intent": "navigational"
+},
+"cazare londra pareri": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra apartamente": {
+"vol": 10,
+"cpc": 0.59,
+"kd": null,
+"intent": "commercial"
+},
+"cazare apartament londra": {
+"vol": 10,
+"cpc": 1.84,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra ibis": {
+"vol": 10,
+"cpc": 0.1,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina londra centru": {
+"vol": 10,
+"cpc": 1.32,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra chirie": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina londra 2018": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra luton": {
+"vol": 10,
+"cpc": 1.44,
+"kd": null,
+"intent": "navigational"
+},
+"cazare ieftina londra forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare hotel londra": {
+"vol": 10,
+"cpc": 1.91,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra ieftin forum": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare ieftina londra 2019": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra pensiuni": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare in londra pentru studenti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"am fost acolo londra 2018 cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"avion si cazare londra": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra studenti": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra studio": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare buna si ieftina londra": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"ponturi cazare londra": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare londra zona 3": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"zone bune de cazare in londra": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}

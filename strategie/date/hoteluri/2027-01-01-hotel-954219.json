@@ -1,0 +1,119 @@
+{
+ "Premier Inn London County Hall": [],
+ "H10 London Waterloo": [],
+ "citizenM London Bankside": [],
+ "Onefam Waterloo Hostel London": [
+  {
+   "nume": "Onefam Waterloo Hostel London",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 551,
+   "pret_noapte": 70,
+   "lat": 51.494319600000004,
+   "lng": -0.11439639999999998
+  }
+ ],
+ "Premier Inn London Southwark Southwark Street": [
+  {
+   "nume": "Premier Inn London Southwark (Southwark Station) hotel",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1281,
+   "pret_noapte": 146,
+   "lat": 51.50324140000001,
+   "lng": -0.10646359999999999
+  }
+ ],
+ "The Hoxton Southwark London": [],
+ "Hampton by Hilton London Waterloo": [],
+ "Sea Containers London": [],
+ "The Resident Covent Garden London": [],
+ "The Fielding Hotel London": [
+  {
+   "nume": "Premier Inn London Tolworth hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1323,
+   "pret_noapte": 56,
+   "lat": 51.376633999999996,
+   "lng": -0.2786664
+  }
+ ],
+ "Hazlitt's Hotel London": [
+  {
+   "nume": "The Lansbury Heritage Hotel & Spa by Sunday Canary Wharf",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 785,
+   "pret_noapte": 65,
+   "lat": 51.5091025,
+   "lng": -0.01573
+  }
+ ],
+ "The Resident Soho London": [],
+ "The Z Hotel Strand London": [],
+ "Wilde Aparthotels London Covent Garden": [
+  {
+   "nume": "Wilde Aparthotels, London, Covent Garden",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 4740,
+   "pret_noapte": 282,
+   "lat": 51.509839799999995,
+   "lng": -0.12219109999999998
+  }
+ ],
+ "hub by Premier Inn London Covent Garden": [],
+ "The Hoxton Holborn London": [],
+ "The Montague on The Gardens London": [],
+ "The Bloomsbury Hotel London": [],
+ "Great Northern Hotel London": [
+  {
+   "nume": "Premier Inn London Tolworth hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1323,
+   "pret_noapte": 56,
+   "lat": 51.376633999999996,
+   "lng": -0.2786664
+  }
+ ],
+ "St. Pancras London Autograph Collection": [],
+ "Arosfa Hotel London": [
+  {
+   "nume": "Premier Inn London Tolworth hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1323,
+   "pret_noapte": 56,
+   "lat": 51.376633999999996,
+   "lng": -0.2786664
+  }
+ ],
+ "The Harlingford Hotel London": [
+  {
+   "nume": "Premier Inn London Tolworth hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 1323,
+   "pret_noapte": 56,
+   "lat": 51.376633999999996,
+   "lng": -0.2786664
+  }
+ ],
+ "Jesmond Hotel London": [
+  {
+   "nume": "Zenzia Glamping (Adults Only and Kids 14 Plus)",
+   "stele": 0,
+   "nota": 5,
+   "recenzii": 237,
+   "pret_noapte": 100,
+   "lat": 46.9180128,
+   "lng": 26.326753999999998
+  }
+ ],
+ "hub by Premier Inn London Goodge Street": [],
+ "hub by Premier Inn London King's Cross": [],
+ "Generator London hostel": [],
+ "The Academy London Bloomsbury": []
+}

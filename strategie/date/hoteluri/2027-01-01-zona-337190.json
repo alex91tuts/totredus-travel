@@ -1,0 +1,166 @@
+{
+ "hotels in Earl's Court London": [
+  {
+   "nume": "Premier Inn London Kensington (Olympia) hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 1054,
+   "pret_noapte": 125,
+   "lat": 51.494295,
+   "lng": -0.19727640000000002
+  },
+  {
+   "nume": "Premier Inn London Kensington (Earl's Court) hotel",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 2190,
+   "pret_noapte": 146,
+   "lat": 51.4936545,
+   "lng": -0.1909344
+  },
+  {
+   "nume": "Brit Hotels Earls Court",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 138,
+   "pret_noapte": 192,
+   "lat": 51.493059099999996,
+   "lng": -0.19729149999999998
+  },
+  {
+   "nume": "Hotel Earls Court",
+   "stele": 2,
+   "nota": 2.8,
+   "recenzii": 377,
+   "pret_noapte": 86,
+   "lat": 51.489902,
+   "lng": -0.1948222
+  },
+  {
+   "nume": "Residence Inn by Marriott London Kensington",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 5776,
+   "pret_noapte": 209,
+   "lat": 51.493606199999995,
+   "lng": -0.20220059999999998
+  },
+  {
+   "nume": "Kensington Court Hotel",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 556,
+   "pret_noapte": 151,
+   "lat": 51.4926372,
+   "lng": -0.19625569999999998
+  },
+  {
+   "nume": "Bob W London Earl's Court – Philbeach Gardens",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 321,
+   "pret_noapte": 131,
+   "lat": 51.490331600000005,
+   "lng": -0.1989318
+  },
+  {
+   "nume": "Rushmore Hotel",
+   "stele": 3,
+   "nota": 3.7,
+   "recenzii": 416,
+   "pret_noapte": 155,
+   "lat": 51.4922477,
+   "lng": -0.1944565
+  },
+  {
+   "nume": "easyHotel London South Kensington",
+   "stele": 2,
+   "nota": 3.2,
+   "recenzii": 788,
+   "pret_noapte": 76,
+   "lat": 51.4953839,
+   "lng": -0.1894899
+  },
+  {
+   "nume": "London Court Hotel",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 674,
+   "pret_noapte": 169,
+   "lat": 51.492777999999994,
+   "lng": -0.19408509999999998
+  },
+  {
+   "nume": "Exhibition Court Hotel 4",
+   "stele": 2,
+   "nota": 3.3,
+   "recenzii": 871,
+   "pret_noapte": 196,
+   "lat": 51.4939417,
+   "lng": -0.1897021
+  },
+  {
+   "nume": "BedStation Limited",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 2,
+   "pret_noapte": 119,
+   "lat": 51.4914087,
+   "lng": -0.19217199999999998
+  },
+  {
+   "nume": "Garden View Hotel",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 885,
+   "pret_noapte": 111,
+   "lat": 51.4916074,
+   "lng": -0.19698849999999998
+  },
+  {
+   "nume": "London Town Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 258,
+   "pret_noapte": 145,
+   "lat": 51.4909032,
+   "lng": -0.193316
+  },
+  {
+   "nume": "Westbury Hotel Kensington",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 871,
+   "pret_noapte": 0,
+   "lat": 51.4935634,
+   "lng": -0.18973070000000003
+  },
+  {
+   "nume": "London Marriott Hotel Kensington",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 1539,
+   "pret_noapte": 328,
+   "lat": 51.4943667,
+   "lng": -0.1898977
+  },
+  {
+   "nume": "Hotel Moonlight",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 140,
+   "pret_noapte": 0,
+   "lat": 51.494023299999995,
+   "lng": -0.1911281
+  },
+  {
+   "nume": "Trebovir Hotel",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 850,
+   "pret_noapte": 134,
+   "lat": 51.49191330000001,
+   "lng": -0.1944301
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "hotels in South Kensington London": [
+  {
+   "nume": "The Bailey’s Hotel London",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 2873,
+   "pret_noapte": 208,
+   "lat": 51.49386210000001,
+   "lng": -0.1824017
+  },
+  {
+   "nume": "Hux Hotel",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 1215,
+   "pret_noapte": 197,
+   "lat": 51.5022242,
+   "lng": -0.1879007
+  },
+  {
+   "nume": "Hotel Xenia, Autograph Collection",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 999,
+   "pret_noapte": 172,
+   "lat": 51.495008,
+   "lng": -0.1898414
+  },
+  {
+   "nume": "Kensington Gardens Hotel, Sonder",
+   "stele": 0,
+   "nota": 4,
+   "recenzii": 221,
+   "pret_noapte": 212,
+   "lat": 51.501304,
+   "lng": -0.18600799999999998
+  },
+  {
+   "nume": "The Barkston",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 27,
+   "pret_noapte": 160,
+   "lat": 51.492777999999994,
+   "lng": -0.1903138
+  },
+  {
+   "nume": "K Hotel",
+   "stele": 4,
+   "nota": 3.7,
+   "recenzii": 953,
+   "pret_noapte": 100,
+   "lat": 51.4944785,
+   "lng": -0.187321
+  },
+  {
+   "nume": "Copthorne Tara Hotel London Kensington",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 10696,
+   "pret_noapte": 142,
+   "lat": 51.4985046,
+   "lng": -0.19084289999999998
+  },
+  {
+   "nume": "100 Queen's Gate Hotel London Kensington, Curio Collection by Hilton",
+   "stele": 5,
+   "nota": 4.2,
+   "recenzii": 1255,
+   "pret_noapte": 278,
+   "lat": 51.4923839,
+   "lng": -0.17863769999999998
+  },
+  {
+   "nume": "Meliá London Kensington member of Meliá Collection",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 785,
+   "pret_noapte": 219,
+   "lat": 51.4957,
+   "lng": -0.1828
+  },
+  {
+   "nume": "Ashburn Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 243,
+   "pret_noapte": 182,
+   "lat": 51.494552,
+   "lng": -0.1860201
+  },
+  {
+   "nume": "Park City Grand Plaza Kensington Hotel",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 781,
+   "pret_noapte": 159,
+   "lat": 51.4956465,
+   "lng": -0.18921359999999998
+  },
+  {
+   "nume": "The Kensington Hotel",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1407,
+   "pret_noapte": 394,
+   "lat": 51.492511099999994,
+   "lng": -0.1781265
+  },
+  {
+   "nume": "ibis Styles London Gloucester Road",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1726,
+   "pret_noapte": 161,
+   "lat": 51.495117799999996,
+   "lng": -0.18427980000000002
+  },
+  {
+   "nume": "130 Queen's Gate Apartments",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 201,
+   "pret_noapte": 261,
+   "lat": 51.49455450000001,
+   "lng": -0.1784508
+  },
+  {
+   "nume": "Millennium Hotel and Conference Centre Gloucester London",
+   "stele": 4,
+   "nota": 3.9,
+   "recenzii": 6796,
+   "pret_noapte": 150,
+   "lat": 51.493324699999995,
+   "lng": -0.1832232
+  },
+  {
+   "nume": "The Rembrandt Hotel",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2893,
+   "pret_noapte": 250,
+   "lat": 51.496060799999995,
+   "lng": -0.1704114
+  },
+  {
+   "nume": "Kensington House Hotel",
+   "stele": 4,
+   "nota": 3.7,
+   "recenzii": 31,
+   "pret_noapte": 159,
+   "lat": 51.501186399999995,
+   "lng": -0.18602359999999998
+  },
+  {
+   "nume": "Aster House",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 61,
+   "pret_noapte": 0,
+   "lat": 51.4925806,
+   "lng": -0.17550090000000002
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "hotels in Covent Garden London": [
+  {
+   "nume": "Zedwell Piccadilly Circus",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 11257,
+   "pret_noapte": 111,
+   "lat": 51.5105066,
+   "lng": -0.1334589
+  },
+  {
+   "nume": "Travelodge London Covent Garden",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 6333,
+   "pret_noapte": 158,
+   "lat": 51.515694599999996,
+   "lng": -0.1241708
+  },
+  {
+   "nume": "Mimi's Hotel Soho",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 1036,
+   "pret_noapte": 184,
+   "lat": 51.514071099999995,
+   "lng": -0.13199829999999999
+  },
+  {
+   "nume": "The Z Hotel Trafalgar",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 1318,
+   "pret_noapte": 153,
+   "lat": 51.5099797,
+   "lng": -0.125387
+  },
+  {
+   "nume": "The Z Hotel Holborn",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1548,
+   "pret_noapte": 165,
+   "lat": 51.5157447,
+   "lng": -0.1196655
+  },
+  {
+   "nume": "hub by Premier Inn London Covent Garden hotel",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 2029,
+   "pret_noapte": 188,
+   "lat": 51.510036199999995,
+   "lng": -0.1271112
+  },
+  {
+   "nume": "The Z Hotel Covent Garden",
+   "stele": 3,
+   "nota": 4.3,
+   "recenzii": 1258,
+   "pret_noapte": 214,
+   "lat": 51.5110108,
+   "lng": -0.1244827
+  },
+  {
+   "nume": "The Z Hotel Leicester Square",
+   "stele": 3,
+   "nota": 4.5,
+   "recenzii": 207,
+   "pret_noapte": 193,
+   "lat": 51.5097246,
+   "lng": -0.1285507
+  },
+  {
+   "nume": "Wilde Aparthotels, London, Covent Garden",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 4740,
+   "pret_noapte": 264,
+   "lat": 51.509839799999995,
+   "lng": -0.12219109999999998
+  },
+  {
+   "nume": "Assembly Leicester Square",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 1848,
+   "pret_noapte": 196,
+   "lat": 51.510626599999995,
+   "lng": -0.1286406
+  },
+  {
+   "nume": "The Z Hotel Piccadilly",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 2407,
+   "pret_noapte": 177,
+   "lat": 51.5090368,
+   "lng": -0.13139199999999998
+  },
+  {
+   "nume": "The Z Hotel Strand",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 986,
+   "pret_noapte": 188,
+   "lat": 51.510008899999995,
+   "lng": -0.1230063
+  },
+  {
+   "nume": "Chic London Hotels",
+   "stele": 0,
+   "nota": 4.3,
+   "recenzii": 15,
+   "pret_noapte": 227,
+   "lat": 51.509828899999995,
+   "lng": -0.1293685
+  },
+  {
+   "nume": "St Martins Lane London, a Morgans Originals hotel",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 2891,
+   "pret_noapte": 329,
+   "lat": 51.510458,
+   "lng": -0.1266947
+  },
+  {
+   "nume": "Zedwell Capsule Hotel Leicester Square",
+   "stele": 0,
+   "nota": 3.2,
+   "recenzii": 47,
+   "pret_noapte": 102,
+   "lat": 51.5115122,
+   "lng": -0.1301351
+  },
+  {
+   "nume": "The Waldorf Hilton, London",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 4575,
+   "pret_noapte": 453,
+   "lat": 51.5125015,
+   "lng": -0.1189136
+  },
+  {
+   "nume": "The Trafalgar St. James London, Curio Collection by Hilton",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 1942,
+   "pret_noapte": 365,
+   "lat": 51.5073161,
+   "lng": -0.1291096
+  },
+  {
+   "nume": "The Royal Horseguards Hotel & One Whitehall Place, London",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 3472,
+   "pret_noapte": 359,
+   "lat": 51.5060478,
+   "lng": -0.12413679999999998
+  }
+ ]
+}
