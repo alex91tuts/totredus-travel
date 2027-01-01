@@ -27,8 +27,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 15 | ✅ 31.12.2026 | sezon | Bucharest in winter | bucharest in winter (720), in december (390), in january (260) | bucharest-in-winter | - | de scris acum; piața de Crăciun pe scurt, cu datele ediției din sursa oficială |
 | 16 | ✅ 01.01.2027 | transport | Bucharest metro and public transport | bucharest metro (8.100), bucharest public transport (720) | bucharest-metro | - | metrorex.ro, stbsa.ro; plata contactless |
 | 17 | ✅ 01.01.2027 | obiectiv | Ceaușescu Mansion (Spring Palace) | ceausescu mansion (720), spring palace bucharest (210) | ceausescu-mansion | palatul-primaverii |  |
-| 18 | ☐ | noapte | Bucharest nightlife | bucharest nightlife (5.400), bucharest clubs (5.400), bars in bucharest (1.900) | bucharest-nightlife | bucuresti-noaptea |  |
-| 19 | ☐ | excursii | Peleș Castle from Bucharest | bucharest to sinaia (320), peles castle from bucharest (90), peles castle (110.000) | peles-castle-from-bucharest | - | Peleș ca excursie; pagina despre castel vine în etapa România |
+| 18 | ✅ 01.01.2027 | noapte | Bucharest nightlife | bucharest nightlife (5.400), bucharest clubs (5.400), bars in bucharest (1.900) | bucharest-nightlife | bucuresti-noaptea |  |
+| 19 | ✅ 01.01.2027 | excursii | Peleș Castle from Bucharest | bucharest to sinaia (320), peles castle from bucharest (90), peles castle (110.000) | peles-castle-from-bucharest | - | Peleș ca excursie; pagina despre castel vine în etapa România |
 | 20 | ☐ | mâncare | Romanian food: what to eat | romanian food (40.500; US 14.800, UK 8.100) | romanian-food | - | feluri explicate + unde le găsești în București |
 | 21 | ☐ | obiectiv | Romanian Athenaeum | romanian athenaeum (5.400), tickets (320) | romanian-athenaeum | - | bilete de vizitare și concerte |
 | 22 | ☐ | mâncare | Caru' cu Bere | caru cu bere (135.000; UK 2.900, US 1.300) | caru-cu-bere | - | rezervare, istoric, meniu; fără păreri inventate |

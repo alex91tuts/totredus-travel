@@ -6,3 +6,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 - https://toplocuri.ro/cazare-londra — [NOU] Cel mai bun cartier în care să stai în Londra
 - https://toplocuri.ro/en/bucharest-metro — [NOU] How to use the Bucharest metro, buses and trams
 - https://toplocuri.ro/en/ceausescu-mansion — [NOU] Inside the Ceaușescu Mansion, Bucharest's Spring Palace
+- https://toplocuri.ro/en/bucharest-nightlife — [NOU] Bucharest nightlife guide to bars, clubs and live music
+- https://toplocuri.ro/en/peles-castle-from-bucharest — [NOU] Peleș Castle day trip from Bucharest by train, tour or car
