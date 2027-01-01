@@ -25,8 +25,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 13 | ✅ 31.12.2026 | mâncare | Where to eat in Bucharest | bucharest restaurants (12.100), best restaurants in bucharest (5.400) | bucharest-restaurants | - | 2+ surse pe local; Caru' cu Bere are articol separat |
 | 14 | ✅ 31.12.2026 | sfaturi | Is Bucharest worth visiting? | is bucharest worth visiting (1.600; UK 720) | is-bucharest-worth-visiting | - | răspuns cinstit, pentru cine da și pentru cine nu; include locul 2 în Bloomberg Where to Go 2027, cu link la sursa originală |
 | 15 | ✅ 31.12.2026 | sezon | Bucharest in winter | bucharest in winter (720), in december (390), in january (260) | bucharest-in-winter | - | de scris acum; piața de Crăciun pe scurt, cu datele ediției din sursa oficială |
-| 16 | ☐ | transport | Bucharest metro and public transport | bucharest metro (8.100), bucharest public transport (720) | bucharest-metro | - | metrorex.ro, stbsa.ro; plata contactless |
-| 17 | ☐ | obiectiv | Ceaușescu Mansion (Spring Palace) | ceausescu mansion (720), spring palace bucharest (210) | ceausescu-mansion | palatul-primaverii |  |
+| 16 | ✅ 01.01.2027 | transport | Bucharest metro and public transport | bucharest metro (8.100), bucharest public transport (720) | bucharest-metro | - | metrorex.ro, stbsa.ro; plata contactless |
+| 17 | ✅ 01.01.2027 | obiectiv | Ceaușescu Mansion (Spring Palace) | ceausescu mansion (720), spring palace bucharest (210) | ceausescu-mansion | palatul-primaverii |  |
 | 18 | ☐ | noapte | Bucharest nightlife | bucharest nightlife (5.400), bucharest clubs (5.400), bars in bucharest (1.900) | bucharest-nightlife | bucuresti-noaptea |  |
 | 19 | ☐ | excursii | Peleș Castle from Bucharest | bucharest to sinaia (320), peles castle from bucharest (90), peles castle (110.000) | peles-castle-from-bucharest | - | Peleș ca excursie; pagina despre castel vine în etapa România |
 | 20 | ☐ | mâncare | Romanian food: what to eat | romanian food (40.500; US 14.800, UK 8.100) | romanian-food | - | feluri explicate + unde le găsești în București |
