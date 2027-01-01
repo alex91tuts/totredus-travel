@@ -1,0 +1,166 @@
+{
+ "hotels in Bur Dubai Al Fahidi": [
+  {
+   "nume": "Admiral Plaza Hotel Dubai",
+   "stele": 3,
+   "nota": 3.9,
+   "recenzii": 3050,
+   "pret_noapte": 34,
+   "lat": 25.260149199999997,
+   "lng": 55.291363399999994
+  },
+  {
+   "nume": "Arabian Courtyard Hotel & Spa",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 3509,
+   "pret_noapte": 47,
+   "lat": 25.2626256,
+   "lng": 55.297567799999996
+  },
+  {
+   "nume": "Gateway Hotel",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 2870,
+   "pret_noapte": 41,
+   "lat": 25.260465999999997,
+   "lng": 55.2906271
+  },
+  {
+   "nume": "GRAND AMBASSADOR HOTEL",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 1334,
+   "pret_noapte": 51,
+   "lat": 25.2632063,
+   "lng": 55.2908785
+  },
+  {
+   "nume": "Royal Ascot Hotel",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 6265,
+   "pret_noapte": 64,
+   "lat": 25.259195899999998,
+   "lng": 55.291390899999996
+  },
+  {
+   "nume": "Concorde Inn Hotel Dubai",
+   "stele": 0,
+   "nota": 3.4,
+   "recenzii": 316,
+   "pret_noapte": 65,
+   "lat": 25.2628123,
+   "lng": 55.296473500000005
+  },
+  {
+   "nume": "York International Hotel",
+   "stele": 3,
+   "nota": 3.3,
+   "recenzii": 5229,
+   "pret_noapte": 57,
+   "lat": 25.258869299999997,
+   "lng": 55.296894099999996
+  },
+  {
+   "nume": "WeStay Capsule Hostel",
+   "stele": 0,
+   "nota": 4.5,
+   "recenzii": 252,
+   "pret_noapte": 26,
+   "lat": 25.2619218,
+   "lng": 55.2860844
+  },
+  {
+   "nume": "Palm Beach Hotel Bur Dubai",
+   "stele": 3,
+   "nota": 3.6,
+   "recenzii": 3201,
+   "pret_noapte": 217,
+   "lat": 25.2593301,
+   "lng": 55.28748220000001
+  },
+  {
+   "nume": "Aygro Hotel",
+   "stele": 1,
+   "nota": 4.3,
+   "recenzii": 131,
+   "pret_noapte": 65,
+   "lat": 25.2632986,
+   "lng": 55.2934317
+  },
+  {
+   "nume": "Dolphin Hotel Apartments",
+   "stele": 3,
+   "nota": 4,
+   "recenzii": 1147,
+   "pret_noapte": 0,
+   "lat": 25.2598983,
+   "lng": 55.2946004
+  },
+  {
+   "nume": "Howard Johnson by Wyndham Bur Dubai",
+   "stele": 3,
+   "nota": 4.4,
+   "recenzii": 5231,
+   "pret_noapte": 0,
+   "lat": 25.2601738,
+   "lng": 55.2854641
+  },
+  {
+   "nume": "New Penninsula hotel",
+   "stele": 0,
+   "nota": 3.2,
+   "recenzii": 759,
+   "pret_noapte": 66,
+   "lat": 25.2623401,
+   "lng": 55.289724
+  },
+  {
+   "nume": "Wescott Hotel",
+   "stele": 2,
+   "nota": 4.4,
+   "recenzii": 2668,
+   "pret_noapte": 389,
+   "lat": 25.263311299999998,
+   "lng": 55.289606600000006
+  },
+  {
+   "nume": "Arabian Boutique Hotel - فندق أريبيان بوتيك",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 183,
+   "pret_noapte": 125,
+   "lat": 25.2658587,
+   "lng": 55.2901272
+  },
+  {
+   "nume": "Dubai Nova Hotel",
+   "stele": 2,
+   "nota": 3.4,
+   "recenzii": 331,
+   "pret_noapte": 0,
+   "lat": 25.2622222,
+   "lng": 55.2958333
+  },
+  {
+   "nume": "Grand Astoria Hotel LLC",
+   "stele": 3,
+   "nota": 3.8,
+   "recenzii": 4060,
+   "pret_noapte": 0,
+   "lat": 25.2621455,
+   "lng": 55.2921003
+  },
+  {
+   "nume": "Hyde Park Hotel",
+   "stele": 2,
+   "nota": 3.7,
+   "recenzii": 1350,
+   "pret_noapte": 0,
+   "lat": 25.261209299999997,
+   "lng": 55.289022100000004
+  }
+ ]
+}

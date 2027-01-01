@@ -1,0 +1,166 @@
+{
+ "hotels in Deira Dubai": [
+  {
+   "nume": "Crowne Plaza Dubai - Deira by IHG",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 15512,
+   "pret_noapte": 44,
+   "lat": 25.270695699999997,
+   "lng": 55.3269599
+  },
+  {
+   "nume": "Novotel Deira Creekside Dubai",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 12638,
+   "pret_noapte": 46,
+   "lat": 25.2538104,
+   "lng": 55.3328061
+  },
+  {
+   "nume": "Hyatt Regency Dubai",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 12340,
+   "pret_noapte": 78,
+   "lat": 25.278897999999998,
+   "lng": 55.3044607
+  },
+  {
+   "nume": "Landmark Grand Hotel",
+   "stele": 4,
+   "nota": 4,
+   "recenzii": 3113,
+   "pret_noapte": 42,
+   "lat": 25.265511999999998,
+   "lng": 55.3172062
+  },
+  {
+   "nume": "Hyatt Place Dubai Al Rigga",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 7263,
+   "pret_noapte": 41,
+   "lat": 25.262907,
+   "lng": 55.32768480000001
+  },
+  {
+   "nume": "Asiana Grand Hotel Dubai",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 1539,
+   "pret_noapte": 48,
+   "lat": 25.264954799999998,
+   "lng": 55.32891
+  },
+  {
+   "nume": "Al Bandar Rotana - Dubai Creek",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 5869,
+   "pret_noapte": 79,
+   "lat": 25.2592347,
+   "lng": 55.319132100000004
+  },
+  {
+   "nume": "Copthorne Hotel Dubai",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 16108,
+   "pret_noapte": 42,
+   "lat": 25.2546818,
+   "lng": 55.3279752
+  },
+  {
+   "nume": "Hyatt Place Dubai Wasl District",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3708,
+   "pret_noapte": 55,
+   "lat": 25.270450099999998,
+   "lng": 55.3155817
+  },
+  {
+   "nume": "Khalidia Palace Hotel Dubai",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 3075,
+   "pret_noapte": 45,
+   "lat": 25.2613259,
+   "lng": 55.320521899999996
+  },
+  {
+   "nume": "Ramada Plaza by Wyndham Dubai Deira",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 4734,
+   "pret_noapte": 31,
+   "lat": 25.2700922,
+   "lng": 55.331124599999995
+  },
+  {
+   "nume": "Lotus Grand Hotel Dubai",
+   "stele": 4,
+   "nota": 3.4,
+   "recenzii": 1565,
+   "pret_noapte": 35,
+   "lat": 25.2647613,
+   "lng": 55.3188118
+  },
+  {
+   "nume": "The Leela Hotel Dubai",
+   "stele": 4,
+   "nota": 3.8,
+   "recenzii": 1959,
+   "pret_noapte": 44,
+   "lat": 25.252421299999998,
+   "lng": 55.335535899999996
+  },
+  {
+   "nume": "Hilton Garden Inn Dubai Deira",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 3779,
+   "pret_noapte": 54,
+   "lat": 25.2651239,
+   "lng": 55.329803299999995
+  },
+  {
+   "nume": "Avani Deira Dubai Hotel",
+   "stele": 5,
+   "nota": 4.1,
+   "recenzii": 4830,
+   "pret_noapte": 49,
+   "lat": 25.270875,
+   "lng": 55.329777
+  },
+  {
+   "nume": "ibis Styles Dubai Deira",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 3451,
+   "pret_noapte": 37,
+   "lat": 25.274058000000004,
+   "lng": 55.2975743
+  },
+  {
+   "nume": "Mercure Dubai Deira",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 2568,
+   "pret_noapte": 62,
+   "lat": 25.2762632,
+   "lng": 55.299886799999996
+  },
+  {
+   "nume": "ibis Dubai Al Rigga",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 24721,
+   "pret_noapte": 30,
+   "lat": 25.2652343,
+   "lng": 55.3213696
+  }
+ ]
+}

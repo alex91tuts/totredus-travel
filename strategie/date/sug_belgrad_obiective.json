@@ -1,0 +1,1202 @@
+{
+"belgrad": {
+"vol": 14800,
+"cpc": 0.85,
+"kd": 0,
+"intent": "informational"
+},
+"serbia belgrad": {
+"vol": 14800,
+"cpc": 0.85,
+"kd": 0,
+"intent": "informational"
+},
+"restaurant belgrad 2": {
+"vol": 2400,
+"cpc": 0.02,
+"kd": 0,
+"intent": "informational"
+},
+"steaua roșie belgrad": {
+"vol": 1900,
+"cpc": 0.77,
+"kd": 4,
+"intent": "informational"
+},
+"steaua rosie belgrad": {
+"vol": 1900,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+"vremea belgrad": {
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad serbia": {
+"vol": 1600,
+"cpc": 0.86,
+"kd": 8,
+"intent": "informational"
+},
+"cazare belgrad": {
+"vol": 880,
+"cpc": 0.41,
+"kd": 0,
+"intent": "commercial"
+},
+"belgrad nikola tesla": {
+"vol": 720,
+"cpc": 1.49,
+"kd": 10,
+"intent": "informational"
+},
+"partizan belgrad": {
+"vol": 590,
+"cpc": 0.28,
+"kd": 33,
+"intent": "informational"
+},
+"belgrad arena": {
+"vol": 390,
+"cpc": 2.28,
+"kd": 3,
+"intent": "informational"
+},
+"timisoara belgrad": {
+"vol": 390,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad timisoara": {
+"vol": 390,
+"cpc": 0.52,
+"kd": 0,
+"intent": "informational"
+},
+"bucurești belgrad": {
+"vol": 320,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad obiective turistice": {
+"vol": 320,
+"cpc": 0.5,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad capitala": {
+"vol": 320,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+"meteo belgrad": {
+"vol": 320,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"partizan belgrad basketball": {
+"vol": 260,
+"cpc": 1.65,
+"kd": 23,
+"intent": "informational"
+},
+"distanta timisoara belgrad": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"timisoara belgrad distanta": {
+"vol": 260,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ora belgrad": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"catedrala sfântul sava din belgrad": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"restaurante belgrad": {
+"vol": 210,
+"cpc": 0.16,
+"kd": 2,
+"intent": "informational"
+},
+"batalia de la belgrad": {
+"vol": 210,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"restaurant belgrad": {
+"vol": 210,
+"cpc": 0.16,
+"kd": 3,
+"intent": "commercial"
+},
+"belgrad vremea": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"metro belgrad": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"aeroport belgrad": {
+"vol": 170,
+"cpc": 1.24,
+"kd": 43,
+"intent": "navigational"
+},
+"zbor bucuresti belgrad": {
+"vol": 170,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"zoo belgrad": {
+"vol": 170,
+"cpc": 1.18,
+"kd": 6,
+"intent": "informational"
+},
+"bucuresti belgrad avion": {
+"vol": 170,
+"cpc": 0.83,
+"kd": 0,
+"intent": "navigational"
+},
+"zboruri bucuresti belgrad": {
+"vol": 170,
+"cpc": 0.55,
+"kd": 0,
+"intent": "informational"
+},
+"vremea in belgrad": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad vreme": {
+"vol": 170,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"obiective turistice belgrad": {
+"vol": 170,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+"restaurant belgrad timisoara": {
+"vol": 170,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"gradina zoologica belgrad": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"hotel elegance belgrad": {
+"vol": 140,
+"cpc": 0.23,
+"kd": 0,
+"intent": "navigational"
+},
+"catedrala sf sava belgrad": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"gradina zoo belgrad": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"distanta bucuresti belgrad": {
+"vol": 140,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad restaurant": {
+"vol": 140,
+"cpc": 0.24,
+"kd": 5,
+"intent": "informational"
+},
+"vremea la belgrad": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"tren timisoara belgrad": {
+"vol": 110,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"bucuresti belgrad distanta": {
+"vol": 110,
+"cpc": 0.95,
+"kd": 0,
+"intent": "informational"
+},
+"ofk belgrad": {
+"vol": 110,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri către belgrad": {
+"vol": 110,
+"cpc": 0.33,
+"kd": 0,
+"intent": "informational"
+},
+"booking belgrad": {
+"vol": 110,
+"cpc": 0.81,
+"kd": 1,
+"intent": "commercial"
+},
+"tren timișoara belgrad": {
+"vol": 110,
+"cpc": 0.46,
+"kd": 0,
+"intent": "informational"
+},
+"hotel moskva belgrad": {
+"vol": 110,
+"cpc": 0.41,
+"kd": 0,
+"intent": "navigational"
+},
+"timișoara belgrad": {
+"vol": 110,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+"centru belgrad": {
+"vol": 90,
+"cpc": 1.31,
+"kd": null,
+"intent": "informational"
+},
+"transport belgrad timisoara": {
+"vol": 90,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"vremea belgrad 10 zile": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"transport timișoara belgrad": {
+"vol": 90,
+"cpc": 0.37,
+"kd": 0,
+"intent": "navigational"
+},
+"cetate belgrad": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"ce poti vizita in belgrad": {
+"vol": 90,
+"cpc": 1,
+"kd": null,
+"intent": "informational"
+},
+"liste steaua roșie belgrad vs celta vigo": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel belgrad": {
+"vol": 90,
+"cpc": 0.56,
+"kd": 1,
+"intent": "commercial"
+},
+"fcsb steaua rosie belgrad": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"timisoara belgrad transport": {
+"vol": 90,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"parcare aeroport belgrad": {
+"vol": 90,
+"cpc": 0.59,
+"kd": 0,
+"intent": "commercial"
+},
+"transport timisoara belgrad": {
+"vol": 90,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+"de vizitat in belgrad": {
+"vol": 90,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+"cetatea belgrad": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"mall belgrad": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"avion bucuresti belgrad": {
+"vol": 90,
+"cpc": 0.72,
+"kd": 0,
+"intent": "navigational"
+},
+"belgrad cazare": {
+"vol": 90,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"meciuri din steaua roșie belgrad": {
+"vol": 90,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad timisoara distanta": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"hotel rex belgrad": {
+"vol": 70,
+"cpc": 0.69,
+"kd": null,
+"intent": "navigational"
+},
+"belgrad populatie": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"rex hotel belgrad": {
+"vol": 70,
+"cpc": 0.69,
+"kd": null,
+"intent": "informational"
+},
+"biserica sfantul sava belgrad": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta belgrad timisoara": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"bilete avion bucuresti belgrad": {
+"vol": 70,
+"cpc": 0.62,
+"kd": null,
+"intent": "transactional"
+},
+"catedrala belgrad": {
+"vol": 70,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"cluj belgrad": {
+"vol": 70,
+"cpc": 0.31,
+"kd": null,
+"intent": "informational"
+},
+"biserica sf sava belgrad": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"tren bucuresti belgrad": {
+"vol": 70,
+"cpc": 0.44,
+"kd": 13,
+"intent": "informational"
+},
+"timisoara belgrad bus": {
+"vol": 70,
+"cpc": 0.57,
+"kd": 0,
+"intent": "navigational"
+},
+"belgrad harta": {
+"vol": 70,
+"cpc": 0.03,
+"kd": 7,
+"intent": "informational"
+},
+"meteoblue belgrad": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"targ craciun belgrad": {
+"vol": 70,
+"cpc": 0.81,
+"kd": null,
+"intent": "informational"
+},
+"craiova belgrad": {
+"vol": 70,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+"cazare belgrad centru": {
+"vol": 70,
+"cpc": 0.57,
+"kd": null,
+"intent": "commercial"
+},
+"sky hotel belgrad": {
+"vol": 70,
+"cpc": 0.69,
+"kd": 0,
+"intent": "navigational"
+},
+"batalia de la belgrad 1456": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta craiova belgrad": {
+"vol": 70,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"proteste belgrad": {
+"vol": 50,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+"distanta arad belgrad": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"belgrad flights": {
+"vol": 50,
+"cpc": 0.46,
+"kd": null,
+"intent": "commercial"
+},
+"aqua park belgrad": {
+"vol": 50,
+"cpc": 1.23,
+"kd": null,
+"intent": "navigational"
+},
+"sf sava belgrad": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel belgrad serbia": {
+"vol": 50,
+"cpc": 0.74,
+"kd": 0,
+"intent": "commercial"
+},
+"belgrad map": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cruciada de la belgrad": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"flixbus timisoara belgrad": {
+"vol": 50,
+"cpc": 0.03,
+"kd": null,
+"intent": "navigational"
+},
+"autostrada timisoara belgrad": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zbor belgrad bucuresti": {
+"vol": 50,
+"cpc": 0.53,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad mall": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"steaua rosie belgrad lille": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"autobuz timisoara belgrad": {
+"vol": 50,
+"cpc": 0.24,
+"kd": null,
+"intent": "informational"
+},
+"partizan belgrad baschet": {
+"vol": 50,
+"cpc": 0.36,
+"kd": null,
+"intent": "informational"
+},
+"belgrad de vizitat": {
+"vol": 50,
+"cpc": 0.59,
+"kd": null,
+"intent": "informational"
+},
+"vremea belgrad 30 zile": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"arad belgrad": {
+"vol": 50,
+"cpc": 0.84,
+"kd": null,
+"intent": "informational"
+},
+"restaurant belgrad bucuresti": {
+"vol": 50,
+"cpc": 1.67,
+"kd": null,
+"intent": "informational"
+},
+"ce poti cumpara din belgrad": {
+"vol": 50,
+"cpc": 0.51,
+"kd": null,
+"intent": "commercial"
+},
+"vremea belgrad 7 zile": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"steaua rosie belgrad fcsb": {
+"vol": 50,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"timisoara belgrad autocar": {
+"vol": 50,
+"cpc": 0.18,
+"kd": 44,
+"intent": "informational"
+},
+"timisoara belgrad tren": {
+"vol": 50,
+"cpc": 0.4,
+"kd": 0,
+"intent": "informational"
+},
+"distanta bucuresti belgrad cu masina": {
+"vol": 50,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"craiova belgrad distanta": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare belgrad am fost acolo": {
+"vol": 40,
+"cpc": 0.53,
+"kd": null,
+"intent": "commercial"
+},
+"hoteluri belgrad": {
+"vol": 40,
+"cpc": 0.71,
+"kd": 0,
+"intent": "commercial"
+},
+"locuri de vizitat in belgrad": {
+"vol": 40,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+"capitala serbiei belgrad": {
+"vol": 40,
+"cpc": 1.05,
+"kd": null,
+"intent": "informational"
+},
+"atractii turistice belgrad": {
+"vol": 40,
+"cpc": 0.65,
+"kd": null,
+"intent": "informational"
+},
+"distanta belgrad zagreb": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"belgrad atractii turistice": {
+"vol": 40,
+"cpc": 0.09,
+"kd": null,
+"intent": "informational"
+},
+"catedrala sfantul sava belgrad": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"autocar timisoara belgrad": {
+"vol": 40,
+"cpc": 0.1,
+"kd": null,
+"intent": "navigational"
+},
+"ora belgrad fata de romania": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"activități în belgrad": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"pacea de la belgrad": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad restaurant bucuresti": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"belgrad bucuresti": {
+"vol": 40,
+"cpc": 0.6,
+"kd": 0,
+"intent": "informational"
+},
+"steaua rosie belgrad baschet": {
+"vol": 40,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti belgrad tren": {
+"vol": 40,
+"cpc": 0.55,
+"kd": 13,
+"intent": "informational"
+},
+"revelion belgrad 2026": {
+"vol": 40,
+"cpc": 0.32,
+"kd": null,
+"intent": "informational"
+},
+"restaurant belgrad 2 bucurești": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"belgrad proteste": {
+"vol": 40,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+"vremea in belgrad pe 7 zile": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta belgrad bucuresti": {
+"vol": 40,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"accuweather belgrad": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"targ de craciun belgrad 2025": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"populatie belgrad": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"hotel majestic belgrad": {
+"vol": 40,
+"cpc": 0.81,
+"kd": null,
+"intent": "navigational"
+},
+"distanta cluj belgrad": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"oră belgrad fata de romania": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"aeroport belgrad plecari": {
+"vol": 40,
+"cpc": 0.22,
+"kd": null,
+"intent": "informational"
+},
+"batalia de la belgrad iancu de hunedoara": {
+"vol": 40,
+"cpc": null,
+"kd": 40,
+"intent": "informational"
+},
+"sibiu belgrad distanta": {
+"vol": 40,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"steaua rosie belgrad transfermarkt": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"stadion steaua rosie belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+"cea mai buna ruta timisoara belgrad": {
+"vol": 30,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"vremea belgrad 14 zile": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"sosiri aeroport belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"belgrad wikipedia": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"piata republicii belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"vremea la belgrad pe 7 zile": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"zboruri belgrad": {
+"vol": 30,
+"cpc": 0.21,
+"kd": null,
+"intent": "informational"
+},
+"iancu de hunedoara belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"zemun belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta sibiu belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"parcare belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"locuri de vizitat belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"belgrad novi sad": {
+"vol": 30,
+"cpc": 0.14,
+"kd": null,
+"intent": "informational"
+},
+"muzeul tesla belgrad": {
+"vol": 30,
+"cpc": 0.61,
+"kd": null,
+"intent": "informational"
+},
+"ce sa faci in belgrad": {
+"vol": 30,
+"cpc": 0.86,
+"kd": null,
+"intent": "informational"
+},
+"distanta orsova belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"bucuresti belgrad cu masina": {
+"vol": 30,
+"cpc": 0.34,
+"kd": null,
+"intent": "navigational"
+},
+"aeroport belgrad sosiri": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"amsterdam hotel belgrad": {
+"vol": 30,
+"cpc": 0.86,
+"kd": null,
+"intent": "navigational"
+},
+"imt belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"revelion belgrad 2027": {
+"vol": 30,
+"cpc": 0.37,
+"kd": null,
+"intent": "informational"
+},
+"aquapark belgrad": {
+"vol": 30,
+"cpc": 0.19,
+"kd": null,
+"intent": "informational"
+},
+"excursie belgrad din timisoara": {
+"vol": 30,
+"cpc": 0.25,
+"kd": 19,
+"intent": "informational"
+},
+"excursie belgrad": {
+"vol": 30,
+"cpc": 0.19,
+"kd": null,
+"intent": "informational"
+},
+"traseu autostrada timisoara belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"excursii belgrad": {
+"vol": 30,
+"cpc": 0.19,
+"kd": null,
+"intent": "commercial"
+},
+"cazare in belgrad": {
+"vol": 30,
+"cpc": 0.44,
+"kd": null,
+"intent": "commercial"
+},
+"catedrala sfântul sava din belgrad fotografii": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"liste steaua roșie belgrad vs fcsb": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"iancu de hunedoara batalia de la belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": 40,
+"intent": "informational"
+},
+"bucuresti belgrad autocar": {
+"vol": 30,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+"belgrad ora": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"belgrad booking": {
+"vol": 30,
+"cpc": 0.34,
+"kd": null,
+"intent": "transactional"
+},
+"airbnb belgrad": {
+"vol": 30,
+"cpc": 0.49,
+"kd": null,
+"intent": "commercial"
+},
+"ce poti face in belgrad": {
+"vol": 30,
+"cpc": 0.25,
+"kd": null,
+"intent": "informational"
+},
+"city break belgrad": {
+"vol": 30,
+"cpc": 0.41,
+"kd": null,
+"intent": "informational"
+},
+"aeroportul belgrad": {
+"vol": 30,
+"cpc": 1.31,
+"kd": 43,
+"intent": "navigational"
+},
+"revelion belgrad": {
+"vol": 30,
+"cpc": 0.3,
+"kd": null,
+"intent": "informational"
+},
+"muzeul iluziilor belgrad": {
+"vol": 30,
+"cpc": 1.42,
+"kd": 3,
+"intent": "informational"
+},
+"vremea în belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+"metrou belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+"croaziera pe dunare orsova belgrad": {
+"vol": 30,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"belgrad este in ue": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta zagreb belgrad": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"harta obiective turistice belgrad": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"distanta resita belgrad": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"timisoara belgrad km": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"imagini belgrad": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"vremea belgrad maine": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"de vizitat in belgrad cu copii": {
+"vol": 20,
+"cpc": 0.37,
+"kd": null,
+"intent": "informational"
+},
+"distanta rutiera timisoara belgrad": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"spa belgrad": {
+"vol": 20,
+"cpc": 0.33,
+"kd": null,
+"intent": "commercial"
+},
+"o zi in belgrad": {
+"vol": 20,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+}
+}

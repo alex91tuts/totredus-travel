@@ -1,0 +1,166 @@
+{
+ "hotels in Al Barsha Dubai": [
+  {
+   "nume": "Novotel Suites Mall Avenue Dubai",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 12952,
+   "pret_noapte": 43,
+   "lat": 25.116723699999998,
+   "lng": 55.196053899999995
+  },
+  {
+   "nume": "Millennium Al Barsha",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 8165,
+   "pret_noapte": 55,
+   "lat": 25.114684999999998,
+   "lng": 55.1964079
+  },
+  {
+   "nume": "Novotel Dubai Al Barsha",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 18605,
+   "pret_noapte": 50,
+   "lat": 25.1124676,
+   "lng": 55.1886782
+  },
+  {
+   "nume": "Donatello Hotel Al Barsha Dubai",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 3428,
+   "pret_noapte": 39,
+   "lat": 25.115527,
+   "lng": 55.193946000000004
+  },
+  {
+   "nume": "ibis Mall Avenue Dubai",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 14934,
+   "pret_noapte": 35,
+   "lat": 25.1164893,
+   "lng": 55.1956923
+  },
+  {
+   "nume": "Atana Hotel Dubai",
+   "stele": 4,
+   "nota": 4.2,
+   "recenzii": 10319,
+   "pret_noapte": 44,
+   "lat": 25.1017691,
+   "lng": 55.1785509
+  },
+  {
+   "nume": "Radisson Blu Hotel, Dubai Barsha Heights",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 10960,
+   "pret_noapte": 65,
+   "lat": 25.0997244,
+   "lng": 55.179825099999995
+  },
+  {
+   "nume": "Rose Plaza Hotel - Al Barsha",
+   "stele": 3,
+   "nota": 4.2,
+   "recenzii": 994,
+   "pret_noapte": 44,
+   "lat": 25.1145043,
+   "lng": 55.2025778
+  },
+  {
+   "nume": "Premier Inn Dubai Barsha Heights Hotel",
+   "stele": 3,
+   "nota": 4.7,
+   "recenzii": 3294,
+   "pret_noapte": 46,
+   "lat": 25.097547,
+   "lng": 55.179964
+  },
+  {
+   "nume": "Citymax Hotel Al Barsha at the Mall",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 6877,
+   "pret_noapte": 42,
+   "lat": 25.1155814,
+   "lng": 55.203981399999996
+  },
+  {
+   "nume": "Asma Hotel Al Barsha",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 3919,
+   "pret_noapte": 47,
+   "lat": 25.110942800000004,
+   "lng": 55.1965803
+  },
+  {
+   "nume": "Flora Al Barsha Hotel At The Mall",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 4124,
+   "pret_noapte": 58,
+   "lat": 25.117679700000004,
+   "lng": 55.195887799999994
+  },
+  {
+   "nume": "Citymax Hotel Al Barsha",
+   "stele": 3,
+   "nota": 4.1,
+   "recenzii": 966,
+   "pret_noapte": 41,
+   "lat": 25.1144973,
+   "lng": 55.2021452
+  },
+  {
+   "nume": "Montreal Barsha Hotel",
+   "stele": 4,
+   "nota": 3.8,
+   "recenzii": 4819,
+   "pret_noapte": 57,
+   "lat": 25.1087933,
+   "lng": 55.20388690000001
+  },
+  {
+   "nume": "Al Khoory Atrium Hotel , Al Barsha",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 5719,
+   "pret_noapte": 46,
+   "lat": 25.1111884,
+   "lng": 55.195910299999994
+  },
+  {
+   "nume": "Hilton Garden Inn Dubai, Mall Avenue",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 8704,
+   "pret_noapte": 65,
+   "lat": 25.1160008,
+   "lng": 55.1964896
+  },
+  {
+   "nume": "Holiday Inn Express | Dubai Internet City, an IHG Hotel",
+   "stele": 3,
+   "nota": 4.6,
+   "recenzii": 8842,
+   "pret_noapte": 40,
+   "lat": 25.1043624,
+   "lng": 55.1660974
+  },
+  {
+   "nume": "Holiday Inn & Suites Dubai Science Park by IHG",
+   "stele": 0,
+   "nota": 4.7,
+   "recenzii": 2758,
+   "pret_noapte": 53,
+   "lat": 25.0756785,
+   "lng": 55.2487242
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "hotels in Jumeirah Beach Residence Dubai": [
+  {
+   "nume": "Sofitel Dubai Jumeirah Beach",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 23274,
+   "pret_noapte": 104,
+   "lat": 25.0752095,
+   "lng": 55.1321673
+  },
+  {
+   "nume": "Mövenpick Hotel Jumeirah Beach",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 12175,
+   "pret_noapte": 91,
+   "lat": 25.080131899999998,
+   "lng": 55.136881499999994
+  },
+  {
+   "nume": "Hilton Dubai Jumeirah",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 10786,
+   "pret_noapte": 156,
+   "lat": 25.0785373,
+   "lng": 55.1340691
+  },
+  {
+   "nume": "InterContinental Dubai Marina by IHG",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 11773,
+   "pret_noapte": 151,
+   "lat": 25.0785488,
+   "lng": 55.137938899999995
+  },
+  {
+   "nume": "Hilton Dubai The Walk",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 10021,
+   "pret_noapte": 121,
+   "lat": 25.0782225,
+   "lng": 55.1345563
+  },
+  {
+   "nume": "Amwaj Rotana - Jumeirah Beach",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 8632,
+   "pret_noapte": 106,
+   "lat": 25.0737123,
+   "lng": 55.130498599999996
+  },
+  {
+   "nume": "Sheraton Jumeirah Beach Resort",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 6193,
+   "pret_noapte": 167,
+   "lat": 25.073088799999997,
+   "lng": 55.1287944
+  },
+  {
+   "nume": "JA Ocean View Hotel Jumeirah Beach",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 5204,
+   "pret_noapte": 115,
+   "lat": 25.073153599999998,
+   "lng": 55.1301375
+  },
+  {
+   "nume": "FIVE LUXE JBR",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 10040,
+   "pret_noapte": 253,
+   "lat": 25.081115999999998,
+   "lng": 55.1368709
+  },
+  {
+   "nume": "Ramada Hotel & Suites by Wyndham Dubai JBR",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 4126,
+   "pret_noapte": 83,
+   "lat": 25.072286599999998,
+   "lng": 55.1297569
+  },
+  {
+   "nume": "Roda Amwaj Suites, Jumeirah Beach Road (JBR)",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 3324,
+   "pret_noapte": 74,
+   "lat": 25.074462900000004,
+   "lng": 55.131397899999996
+  },
+  {
+   "nume": "DoubleTree by Hilton Dubai - Jumeirah Beach",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 6165,
+   "pret_noapte": 188,
+   "lat": 25.0727075,
+   "lng": 55.1286297
+  },
+  {
+   "nume": "Sheraton The Walk, Dubai",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 1733,
+   "pret_noapte": 116,
+   "lat": 25.0778003,
+   "lng": 55.1361597
+  },
+  {
+   "nume": "Rixos Premium Dubai JBR",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 9879,
+   "pret_noapte": 264,
+   "lat": 25.080075,
+   "lng": 55.135853999999995
+  },
+  {
+   "nume": "Rove JBR",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 3199,
+   "pret_noapte": 168,
+   "lat": 25.082936099999998,
+   "lng": 55.139182899999994
+  },
+  {
+   "nume": "Jumeirah",
+   "stele": 0,
+   "nota": 4.8,
+   "recenzii": 20,
+   "pret_noapte": 0,
+   "lat": 25.0769441,
+   "lng": 55.134134599999996
+  },
+  {
+   "nume": "Suha JBR",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 1467,
+   "pret_noapte": 87,
+   "lat": 25.0797773,
+   "lng": 55.137473199999995
+  },
+  {
+   "nume": "Nirvana JBR",
+   "stele": 0,
+   "nota": 4.6,
+   "recenzii": 14,
+   "pret_noapte": 0,
+   "lat": 25.0758422,
+   "lng": 55.13337560000001
+  }
+ ]
+}

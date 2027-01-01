@@ -1,0 +1,248 @@
+{
+"cazare dubai": {
+"vol": 1900,
+"cpc": 0.3,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare in dubai": {
+"vol": 1900,
+"cpc": 0.3,
+"kd": 0,
+"intent": "commercial"
+},
+"dubai cazare": {
+"vol": 1900,
+"cpc": 0.3,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare dubai marina": {
+"vol": 260,
+"cpc": 0.45,
+"kd": 0,
+"intent": "commercial"
+},
+"dubai marina cazare": {
+"vol": 260,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+"cazare dubai ieftina": {
+"vol": 90,
+"cpc": 0.33,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare dubai burj al arab": {
+"vol": 90,
+"cpc": 0.36,
+"kd": 7,
+"intent": "transactional"
+},
+"locuri de munca in dubai cu cazare": {
+"vol": 50,
+"cpc": 0.36,
+"kd": null,
+"intent": "informational"
+},
+"dubai cazare si avion": {
+"vol": 40,
+"cpc": 0.36,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dubai all inclusive": {
+"vol": 40,
+"cpc": 0.66,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare dubai plaja": {
+"vol": 30,
+"cpc": 0.17,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dubai burj khalifa": {
+"vol": 30,
+"cpc": 0.38,
+"kd": null,
+"intent": "transactional"
+},
+"cazare dubai booking": {
+"vol": 20,
+"cpc": 0.39,
+"kd": 45,
+"intent": "transactional"
+},
+"cazare ieftina dubai": {
+"vol": 20,
+"cpc": 0.27,
+"kd": 0,
+"intent": "commercial"
+},
+"cazare dubai jumeirah": {
+"vol": 10,
+"cpc": 0.3,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dubai marina apartment": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare dubai langa plaja": {
+"vol": 10,
+"cpc": 0.08,
+"kd": null,
+"intent": "commercial"
+},
+"zbor si cazare dubai": {
+"vol": 10,
+"cpc": 0.37,
+"kd": null,
+"intent": "commercial"
+},
+"dubai cazare si transport": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dubai marina all inclusive": {
+"vol": 10,
+"cpc": 0.71,
+"kd": null,
+"intent": "informational"
+},
+"cazare dubai centru": {
+"vol": 10,
+"cpc": 0.1,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dubai forum": {
+"vol": 10,
+"cpc": 0.58,
+"kd": null,
+"intent": "informational"
+},
+"cazare si avion dubai": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"oferte cazare dubai": {
+"vol": 10,
+"cpc": 1.23,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dubai airbnb": {
+"vol": 10,
+"cpc": 0.8,
+"kd": null,
+"intent": "transactional"
+},
+"cazare dubai 2025": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"zbor cazare dubai": {
+"vol": 10,
+"cpc": 0.48,
+"kd": null,
+"intent": "transactional"
+},
+"cazare dubai cu avion": {
+"vol": 10,
+"cpc": 0.38,
+"kd": null,
+"intent": "transactional"
+},
+"cazare dubai apartamente": {
+"vol": 10,
+"cpc": 0.87,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dubai marina airbnb": {
+"vol": 10,
+"cpc": 0.51,
+"kd": null,
+"intent": "transactional"
+},
+"am fost acolo dubai cazare": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+"cazare dubai 2019": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare dubai 2022": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dubai 2020": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare vas de croaziera dubai": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare apartament dubai": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+"cazare apartamente dubai": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare plaja dubai": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare dubai preturi": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"oferte dubai avion si cazare": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"sfaturi cazare dubai": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}

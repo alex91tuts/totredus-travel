@@ -1,0 +1,166 @@
+{
+ "hotels in Dubai Marina": [
+  {
+   "nume": "Sofitel Dubai Jumeirah Beach",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 23274,
+   "pret_noapte": 104,
+   "lat": 25.0752095,
+   "lng": 55.1321673
+  },
+  {
+   "nume": "JW Marriott Hotel Marina",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 8016,
+   "pret_noapte": 176,
+   "lat": 25.0772683,
+   "lng": 55.140353000000005
+  },
+  {
+   "nume": "The First Collection Marina, Dubai, a Tribute Portfolio Hotel",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 6038,
+   "pret_noapte": 71,
+   "lat": 25.069184999999997,
+   "lng": 55.128546
+  },
+  {
+   "nume": "InterContinental Dubai Marina by IHG",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 11773,
+   "pret_noapte": 151,
+   "lat": 25.0785488,
+   "lng": 55.137938899999995
+  },
+  {
+   "nume": "Rove Dubai Marina",
+   "stele": 3,
+   "nota": 4.8,
+   "recenzii": 12558,
+   "pret_noapte": 53,
+   "lat": 25.069330400000002,
+   "lng": 55.1280176
+  },
+  {
+   "nume": "Millennium Place Marina",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 4276,
+   "pret_noapte": 87,
+   "lat": 25.071001799999998,
+   "lng": 55.136581199999995
+  },
+  {
+   "nume": "Crowne Plaza Dubai Marina by IHG",
+   "stele": 5,
+   "nota": 4.9,
+   "recenzii": 11778,
+   "pret_noapte": 130,
+   "lat": 25.0753639,
+   "lng": 55.1391965
+  },
+  {
+   "nume": "Stella Di Mare Dubai Marina Hotel",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 3724,
+   "pret_noapte": 78,
+   "lat": 25.0689577,
+   "lng": 55.133754499999995
+  },
+  {
+   "nume": "The Ritz-Carlton, Dubai",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 6562,
+   "pret_noapte": 260,
+   "lat": 25.082534199999998,
+   "lng": 55.137845399999996
+  },
+  {
+   "nume": "Vida Dubai Marina & Yacht Club",
+   "stele": 4,
+   "nota": 4.9,
+   "recenzii": 7483,
+   "pret_noapte": 130,
+   "lat": 25.072408799999998,
+   "lng": 55.135489899999996
+  },
+  {
+   "nume": "Address Beach Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 7731,
+   "pret_noapte": 270,
+   "lat": 25.0725843,
+   "lng": 55.1265674
+  },
+  {
+   "nume": "Hilton Dubai The Walk",
+   "stele": 4,
+   "nota": 4.6,
+   "recenzii": 10021,
+   "pret_noapte": 121,
+   "lat": 25.0782225,
+   "lng": 55.1345563
+  },
+  {
+   "nume": "Amwaj Rotana - Jumeirah Beach",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 8632,
+   "pret_noapte": 106,
+   "lat": 25.0737123,
+   "lng": 55.130498599999996
+  },
+  {
+   "nume": "Ciel Dubai Marina, Vignette Collection by IHG",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 1458,
+   "pret_noapte": 174,
+   "lat": 25.0874131,
+   "lng": 55.144780999999995
+  },
+  {
+   "nume": "Marina Byblos Hotel",
+   "stele": 4,
+   "nota": 4.1,
+   "recenzii": 3774,
+   "pret_noapte": 93,
+   "lat": 25.071095699999997,
+   "lng": 55.1350164
+  },
+  {
+   "nume": "Hilton Dubai Jumeirah",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 10786,
+   "pret_noapte": 156,
+   "lat": 25.0785373,
+   "lng": 55.1340691
+  },
+  {
+   "nume": "Barcelo Residences Dubai Marina",
+   "stele": 4,
+   "nota": 4.7,
+   "recenzii": 2799,
+   "pret_noapte": 81,
+   "lat": 25.084189499999997,
+   "lng": 55.1426437
+  },
+  {
+   "nume": "Ramada Hotel & Suites by Wyndham Dubai JBR",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 4126,
+   "pret_noapte": 83,
+   "lat": 25.072286599999998,
+   "lng": 55.1297569
+  }
+ ]
+}

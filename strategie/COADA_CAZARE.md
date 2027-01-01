@@ -130,10 +130,10 @@ Regula de ritm: **o singură destinație nouă pe zi, doar două articole: locur
 | 109 | ✅ 31.12.2026 | 4 | Atena | cazare (nou) | Unde să stai în Atena | cazare atena (1000) | cazare-atena | Acropola: interval orar obligatoriu, preț oficial; Pireu |
 | 110 | ✅ 01.01.2027 | 5 | Londra | obiective (nou) | Obiective turistice Londra | obiective turistice londra (total obiective 390) | obiective-turistice-londra | ETA pentru români, din gov.uk; muzee gratuite |
 | 111 | ✅ 01.01.2027 | 5 | Londra | cazare (nou) | Unde să stai în Londra | cazare londra (1600) | cazare-londra | ETA pentru români, din gov.uk; muzee gratuite |
-| 112 | ☐ | 6 | Dubai | obiective (nou) | Obiective turistice Dubai | obiective turistice dubai (total obiective 150) | obiective-turistice-dubai | zone: Marina, Downtown, Deira, JBR |
-| 113 | ☐ | 6 | Dubai | cazare (nou) | Unde să stai în Dubai | cazare dubai (1900) | cazare-dubai | zone: Marina, Downtown, Deira, JBR |
-| 114 | ☐ | 7 | Belgrad | obiective (nou) | Obiective turistice Belgrad | obiective turistice belgrad (total obiective 200) | obiective-turistice-belgrad | drumul cu mașina din România; transport public gratuit, de verificat |
-| 115 | ☐ | 7 | Belgrad | cazare (nou) | Unde să stai în Belgrad | cazare belgrad (880) | cazare-belgrad | drumul cu mașina din România; transport public gratuit, de verificat |
+| 112 | ⚠ 02.01.2027: MAE nivel 8 din 9 pentru Emirate, „evitați orice călătorie”; așteaptă decizia lui Alex | 6 | Dubai | obiective (nou) | Obiective turistice Dubai | obiective turistice dubai (total obiective 150) | obiective-turistice-dubai | zone: Marina, Downtown, Deira, JBR |
+| 113 | ⚠ 02.01.2027: MAE nivel 8 din 9 pentru Emirate, „evitați orice călătorie”; așteaptă decizia lui Alex | 6 | Dubai | cazare (nou) | Unde să stai în Dubai | cazare dubai (1900) | cazare-dubai | zone: Marina, Downtown, Deira, JBR |
+| 114 | ✅ 02.01.2027 | 7 | Belgrad | obiective (nou) | Obiective turistice Belgrad | obiective turistice belgrad (total obiective 200) | obiective-turistice-belgrad | drumul cu mașina din România; transport public gratuit, de verificat |
+| 115 | ✅ 02.01.2027 | 7 | Belgrad | cazare (nou) | Unde să stai în Belgrad | cazare belgrad (880) | cazare-belgrad | drumul cu mașina din România; transport public gratuit, de verificat |
 | 116 | ☐ | 8 | Tenerife | obiective (nou) | Obiective turistice Tenerife | obiective turistice tenerife (total obiective 130) | obiective-turistice-tenerife | sud sau nord; Teide: permis oficial |
 | 117 | ☐ | 8 | Tenerife | cazare (nou) | Unde să stai în Tenerife | cazare tenerife (1600) | cazare-tenerife | sud sau nord; Teide: permis oficial |
 | 118 | ☐ | 9 | Amsterdam | obiective (nou) | Obiective turistice Amsterdam | obiective turistice amsterdam (total obiective 170) | obiective-turistice-amsterdam | taxa turistică; Anne Frank se rezervă din timp |

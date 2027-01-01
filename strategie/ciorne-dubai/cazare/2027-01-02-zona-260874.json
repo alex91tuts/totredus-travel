@@ -1,0 +1,166 @@
+{
+ "hotels in Palm Jumeirah Dubai": [
+  {
+   "nume": "The Retreat Palm Dubai - MGallery Collection",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 11019,
+   "pret_noapte": 79,
+   "lat": 25.139212200000003,
+   "lng": 55.1424649
+  },
+  {
+   "nume": "Aloft by Marriott Palm Jumeirah",
+   "stele": 4,
+   "nota": 4.4,
+   "recenzii": 3376,
+   "pret_noapte": 64,
+   "lat": 25.1253644,
+   "lng": 55.1540112
+  },
+  {
+   "nume": "Radisson Beach Resort Palm Jumeirah",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 3518,
+   "pret_noapte": 144,
+   "lat": 25.108144499999998,
+   "lng": 55.142428499999994
+  },
+  {
+   "nume": "Avani+ Palm View Dubai Hotel & Suites",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 2809,
+   "pret_noapte": 123,
+   "lat": 25.098416,
+   "lng": 55.156943999999996
+  },
+  {
+   "nume": "Taj Exotica Resort & Spa, The Palm, Dubai",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 4165,
+   "pret_noapte": 182,
+   "lat": 25.1245831,
+   "lng": 55.15419
+  },
+  {
+   "nume": "Waldorf Astoria Dubai Palm Jumeirah",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 16232,
+   "pret_noapte": 215,
+   "lat": 25.134567099999998,
+   "lng": 55.1511192
+  },
+  {
+   "nume": "Andaz Dubai The Palm, by Hyatt",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 3229,
+   "pret_noapte": 145,
+   "lat": 25.115412,
+   "lng": 55.1406012
+  },
+  {
+   "nume": "FIVE Palm Jumeirah Hotel",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 25238,
+   "pret_noapte": 261,
+   "lat": 25.1043988,
+   "lng": 55.1484354
+  },
+  {
+   "nume": "Marriott Resort Palm Jumeirah, Dubai",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 3903,
+   "pret_noapte": 220,
+   "lat": 25.106963,
+   "lng": 55.145744
+  },
+  {
+   "nume": "Raffles The Palm Dubai",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 3476,
+   "pret_noapte": 278,
+   "lat": 25.110386899999998,
+   "lng": 55.1098091
+  },
+  {
+   "nume": "Sofitel Dubai The Palm",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 29799,
+   "pret_noapte": 235,
+   "lat": 25.1399425,
+   "lng": 55.132408399999996
+  },
+  {
+   "nume": "Atlantis The Royal",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 8199,
+   "pret_noapte": 629,
+   "lat": 25.138591299999998,
+   "lng": 55.1277493
+  },
+  {
+   "nume": "Atlantis The Palm",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 103734,
+   "pret_noapte": 427,
+   "lat": 25.130437999999998,
+   "lng": 55.117188
+  },
+  {
+   "nume": "NH Collection Dubai The Palm",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 8436,
+   "pret_noapte": 153,
+   "lat": 25.111528500000002,
+   "lng": 55.1385826
+  },
+  {
+   "nume": "Hilton Dubai Palm Jumeirah",
+   "stele": 5,
+   "nota": 4.9,
+   "recenzii": 24855,
+   "pret_noapte": 230,
+   "lat": 25.105711499999998,
+   "lng": 55.147307
+  },
+  {
+   "nume": "Royal Central Hotel and Resort The Palm Dubai",
+   "stele": 5,
+   "nota": 4.4,
+   "recenzii": 3934,
+   "pret_noapte": 113,
+   "lat": 25.125898499999998,
+   "lng": 55.1534237
+  },
+  {
+   "nume": "The St. Regis Dubai, The Palm",
+   "stele": 5,
+   "nota": 4.5,
+   "recenzii": 1891,
+   "pret_noapte": 292,
+   "lat": 25.114253599999998,
+   "lng": 55.1397759
+  },
+  {
+   "nume": "Anantara The Palm Dubai Resort",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 24720,
+   "pret_noapte": 278,
+   "lat": 25.129444,
+   "lng": 55.152778
+  }
+ ]
+}

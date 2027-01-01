@@ -1,0 +1,86 @@
+{
+"cazare belgrad": {
+"vol": 880,
+"cpc": 0.41,
+"kd": 0,
+"intent": "commercial"
+},
+"belgrad cazare": {
+"vol": 90,
+"cpc": 0.38,
+"kd": 0,
+"intent": "informational"
+},
+"cazare belgrad centru": {
+"vol": 70,
+"cpc": 0.57,
+"kd": null,
+"intent": "commercial"
+},
+"cazare belgrad am fost acolo": {
+"vol": 40,
+"cpc": 0.53,
+"kd": null,
+"intent": "commercial"
+},
+"cazare in belgrad": {
+"vol": 30,
+"cpc": 0.44,
+"kd": null,
+"intent": "commercial"
+},
+"cazare serbia belgrad": {
+"vol": 20,
+"cpc": 0.73,
+"kd": null,
+"intent": "commercial"
+},
+"cazare belgrad booking": {
+"vol": 20,
+"cpc": 0.55,
+"kd": null,
+"intent": "transactional"
+},
+"cazare belgrad cu piscina": {
+"vol": 10,
+"cpc": 0.4,
+"kd": null,
+"intent": "commercial"
+},
+"cazare belgrad ieftin": {
+"vol": 10,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare belgrad serbia": {
+"vol": 10,
+"cpc": 2.23,
+"kd": null,
+"intent": "commercial"
+},
+"cazare belgrad airbnb": {
+"vol": 10,
+"cpc": 0.49,
+"kd": null,
+"intent": "commercial"
+},
+"cazare belgrad forum": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+"cazare belgrad apartment": {
+"vol": 0,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+"cazare intre belgrad si zagreb": {
+"vol": null,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+}
+}

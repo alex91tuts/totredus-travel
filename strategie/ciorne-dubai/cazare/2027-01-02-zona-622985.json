@@ -1,0 +1,166 @@
+{
+ "hotels in Downtown Dubai": [
+  {
+   "nume": "Millennium Central Downtown - Dubai",
+   "stele": 4,
+   "nota": 4.3,
+   "recenzii": 7856,
+   "pret_noapte": 83,
+   "lat": 25.194243999999998,
+   "lng": 55.288915
+  },
+  {
+   "nume": "Pullman Dubai Downtown",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 7362,
+   "pret_noapte": 139,
+   "lat": 25.186867700000004,
+   "lng": 55.271648
+  },
+  {
+   "nume": "Dusit Thani Dubai",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 14263,
+   "pret_noapte": 101,
+   "lat": 25.2063526,
+   "lng": 55.272900199999995
+  },
+  {
+   "nume": "Taj Dubai",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 8190,
+   "pret_noapte": 177,
+   "lat": 25.1924238,
+   "lng": 55.267250000000004
+  },
+  {
+   "nume": "Sofitel Dubai Downtown",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 13502,
+   "pret_noapte": 201,
+   "lat": 25.199973500000002,
+   "lng": 55.269159
+  },
+  {
+   "nume": "Palace Downtown",
+   "stele": 5,
+   "nota": 4.7,
+   "recenzii": 6579,
+   "pret_noapte": 351,
+   "lat": 25.1936928,
+   "lng": 55.275727599999996
+  },
+  {
+   "nume": "Hotel Boulevard, Autograph Collection",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4407,
+   "pret_noapte": 143,
+   "lat": 25.189979299999997,
+   "lng": 55.274501799999996
+  },
+  {
+   "nume": "Rove Downtown",
+   "stele": 3,
+   "nota": 4.9,
+   "recenzii": 28451,
+   "pret_noapte": 118,
+   "lat": 25.203047899999998,
+   "lng": 55.2790883
+  },
+  {
+   "nume": "Hotel Indigo Dubai Downtown by IHG",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 9649,
+   "pret_noapte": 180,
+   "lat": 25.192295299999998,
+   "lng": 55.2872114
+  },
+  {
+   "nume": "Wyndham Downtown Dubai",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 7078,
+   "pret_noapte": 221,
+   "lat": 25.192874099999997,
+   "lng": 55.272453299999995
+  },
+  {
+   "nume": "Address Downtown",
+   "stele": 5,
+   "nota": 4.6,
+   "recenzii": 10057,
+   "pret_noapte": 586,
+   "lat": 25.1936328,
+   "lng": 55.279070999999995
+  },
+  {
+   "nume": "DoubleTree by Hilton Dubai - Business Bay",
+   "stele": 4,
+   "nota": 4.8,
+   "recenzii": 9555,
+   "pret_noapte": 160,
+   "lat": 25.186585500000003,
+   "lng": 55.280356299999994
+  },
+  {
+   "nume": "Swissôtel Al Murooj Dubai",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 28997,
+   "pret_noapte": 217,
+   "lat": 25.203198699999998,
+   "lng": 55.277797500000005
+  },
+  {
+   "nume": "Apartment Collection by Hilton, Dubai Downtown",
+   "stele": 0,
+   "nota": 2.9,
+   "recenzii": 25,
+   "pret_noapte": 125,
+   "lat": 25.1886672,
+   "lng": 55.2704365
+  },
+  {
+   "nume": "The Heritage Hotel, Autograph Collection",
+   "stele": 4,
+   "nota": 4.5,
+   "recenzii": 4662,
+   "pret_noapte": 177,
+   "lat": 25.191113400000003,
+   "lng": 55.277666499999995
+  },
+  {
+   "nume": "DAMAC Maison Distinction",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 3183,
+   "pret_noapte": 219,
+   "lat": 25.1879709,
+   "lng": 55.2796891
+  },
+  {
+   "nume": "Kempinski Central Avenue Dubai",
+   "stele": 5,
+   "nota": 4.8,
+   "recenzii": 15829,
+   "pret_noapte": 459,
+   "lat": 25.199825699999998,
+   "lng": 55.2773967
+  },
+  {
+   "nume": "The Dubai EDITION",
+   "stele": 5,
+   "nota": 4.3,
+   "recenzii": 1841,
+   "pret_noapte": 298,
+   "lat": 25.192114999999998,
+   "lng": 55.2806674
+  }
+ ]
+}
