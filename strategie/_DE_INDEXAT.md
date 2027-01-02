@@ -4,3 +4,5 @@ Rutina `toplocuri-rescriere` adaugă aici fiecare articol NOU după publicare (l
 
 - https://toplocuri.ro/obiective-turistice-belgrad — [NOU] Belgrad, 15 locuri de văzut în capitala Serbiei
 - https://toplocuri.ro/cazare-belgrad — [NOU] Șase zone bune de cazare în Belgrad
+- https://toplocuri.ro/en/romanian-food — [NOU] Romanian food guide with 15 traditional dishes to try
+- https://toplocuri.ro/en/romanian-athenaeum — [NOU] See Bucharest's Romanian Athenaeum by day or at a concert
