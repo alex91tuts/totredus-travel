@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
+import { enhanceTables } from './article-tables'
 import { remark } from 'remark'
 import remarkGfm from 'remark-gfm'
 import remarkRehype from 'remark-rehype'
@@ -525,7 +526,7 @@ export async function getPostBySlug(
     .use(() => (tree: Root) => normalizeRenderedArtifacts(tree))
     .use(rehypeStringify, { allowDangerousHtml: true })
     .process(processedContent)
-  let htmlContent = htmlProcessed.toString()
+  let htmlContent = enhanceTables(htmlProcessed.toString())
 
   let attractionContacts: string | undefined
   const separateContacts = separateAttractionContacts && isAttraction(normalizedFrontmatter)
