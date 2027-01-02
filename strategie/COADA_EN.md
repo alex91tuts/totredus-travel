@@ -31,8 +31,8 @@ Stare: ☐ de făcut · ◐ în lucru (cu ora) · ✅ publicat (cu data) · ⚠ 
 | 19 | ✅ 01.01.2027 | excursii | Peleș Castle from Bucharest | bucharest to sinaia (320), peles castle from bucharest (90), peles castle (110.000) | peles-castle-from-bucharest | - | Peleș ca excursie; pagina despre castel vine în etapa România |
 | 20 | ✅ 02.01.2027 | mâncare | Romanian food: what to eat | romanian food (40.500; US 14.800, UK 8.100) | romanian-food | - | feluri explicate + unde le găsești în București |
 | 21 | ✅ 02.01.2027 | obiectiv | Romanian Athenaeum | romanian athenaeum (5.400), tickets (320) | romanian-athenaeum | - | bilete de vizitare și concerte |
-| 22 | ☐ | mâncare | Caru' cu Bere | caru cu bere (135.000; UK 2.900, US 1.300) | caru-cu-bere | - | rezervare, istoric, meniu; fără păreri inventate |
-| 23 | ☐ | obiectiv | Village Museum | dimitrie gusti national village museum (18.100), village museum bucharest (1.900) | village-museum-bucharest | muzeul-national-al-satului-dimitrie-gusti |  |
+| 22 | ✅ 02.01.2027 | mâncare | Caru' cu Bere | caru cu bere (135.000; UK 2.900, US 1.300) | caru-cu-bere | - | rezervare, istoric, meniu; fără păreri inventate |
+| 23 | ✅ 02.01.2027 | obiectiv | Village Museum | dimitrie gusti national village museum (18.100), village museum bucharest (1.900) | village-museum-bucharest | muzeul-national-al-satului-dimitrie-gusti |  |
 | 24 | ☐ | obiective | Communist Bucharest | bucharest communist tour (110, CPC 2,2 $), revolution square bucharest (1.000) | communist-bucharest | - | locuri + tururi; include Piața Revoluției |
 | 25 | ☐ | sfaturi | Is Bucharest expensive? Prices and currency | bucharest currency (2.400; UK 1.000), is bucharest expensive (260), bucharest prices (170) | bucharest-prices | - | lei, carduri, bacșiș, schimb valutar; prețuri oficiale |
 | 26 | ☐ | obiectiv | Stavropoleos Monastery | stavropoleos monastery (8.100) | stavropoleos-monastery | manastirea-stavropoleos |  |
